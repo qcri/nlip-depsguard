@@ -1,0 +1,2111 @@
+{
+ "built_utc": "2026-11-04T15:15:25Z",
+ "cases": [
+  {
+   "ecosystem": "pypi",
+   "id": "cur:boto3",
+   "name": "boto3",
+   "rank": 1,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:packaging",
+   "name": "packaging",
+   "rank": 2,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:typing-extensions",
+   "name": "typing-extensions",
+   "rank": 3,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:certifi",
+   "name": "certifi",
+   "rank": 4,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:idna",
+   "name": "idna",
+   "rank": 5,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:urllib3",
+   "name": "urllib3",
+   "rank": 6,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:charset-normalizer",
+   "name": "charset-normalizer",
+   "rank": 7,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:requests",
+   "name": "requests",
+   "rank": 8,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:cryptography",
+   "name": "cryptography",
+   "rank": 9,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:cffi",
+   "name": "cffi",
+   "rank": 10,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pluggy",
+   "name": "pluggy",
+   "rank": 11,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pyyaml",
+   "name": "pyyaml",
+   "rank": 12,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pycparser",
+   "name": "pycparser",
+   "rank": 13,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pygments",
+   "name": "pygments",
+   "rank": 14,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:python-dateutil",
+   "name": "python-dateutil",
+   "rank": 15,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:six",
+   "name": "six",
+   "rank": 16,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:setuptools",
+   "name": "setuptools",
+   "rank": 17,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pydantic",
+   "name": "pydantic",
+   "rank": 18,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pydantic-core",
+   "name": "pydantic-core",
+   "rank": 19,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:click",
+   "name": "click",
+   "rank": 20,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:numpy",
+   "name": "numpy",
+   "rank": 21,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:botocore",
+   "name": "botocore",
+   "rank": 22,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:anyio",
+   "name": "anyio",
+   "rank": 23,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:annotated-types",
+   "name": "annotated-types",
+   "rank": 24,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pytest",
+   "name": "pytest",
+   "rank": 25,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:iniconfig",
+   "name": "iniconfig",
+   "rank": 26,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:typing-inspection",
+   "name": "typing-inspection",
+   "rank": 27,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:h11",
+   "name": "h11",
+   "rank": 28,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:attrs",
+   "name": "attrs",
+   "rank": 29,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:markupsafe",
+   "name": "markupsafe",
+   "rank": 30,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:httpx",
+   "name": "httpx",
+   "rank": 31,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:httpcore",
+   "name": "httpcore",
+   "rank": 32,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:s3transfer",
+   "name": "s3transfer",
+   "rank": 33,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:protobuf",
+   "name": "protobuf",
+   "rank": 34,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:python-dotenv",
+   "name": "python-dotenv",
+   "rank": 35,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pyjwt",
+   "name": "pyjwt",
+   "rank": 36,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jinja2",
+   "name": "jinja2",
+   "rank": 37,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pandas",
+   "name": "pandas",
+   "rank": 38,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:aiobotocore",
+   "name": "aiobotocore",
+   "rank": 39,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:starlette",
+   "name": "starlette",
+   "rank": 40,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:opentelemetry-api",
+   "name": "opentelemetry-api",
+   "rank": 41,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:platformdirs",
+   "name": "platformdirs",
+   "rank": 42,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pillow",
+   "name": "pillow",
+   "rank": 43,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:uvicorn",
+   "name": "uvicorn",
+   "rank": 44,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pathspec",
+   "name": "pathspec",
+   "rank": 45,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:rpds-py",
+   "name": "rpds-py",
+   "rank": 46,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:fsspec",
+   "name": "fsspec",
+   "rank": 47,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jsonschema",
+   "name": "jsonschema",
+   "rank": 48,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:filelock",
+   "name": "filelock",
+   "rank": 49,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jmespath",
+   "name": "jmespath",
+   "rank": 50,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tzdata",
+   "name": "tzdata",
+   "rank": 51,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:referencing",
+   "name": "referencing",
+   "rank": 52,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tomlkit",
+   "name": "tomlkit",
+   "rank": 53,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jsonschema-specifications",
+   "name": "jsonschema-specifications",
+   "rank": 54,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:multidict",
+   "name": "multidict",
+   "rank": 55,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:markdown-it-py",
+   "name": "markdown-it-py",
+   "rank": 56,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:rich",
+   "name": "rich",
+   "rank": 57,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:aiohttp",
+   "name": "aiohttp",
+   "rank": 58,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:yarl",
+   "name": "yarl",
+   "rank": 59,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:mdurl",
+   "name": "mdurl",
+   "rank": 60,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:propcache",
+   "name": "propcache",
+   "rank": 61,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pip",
+   "name": "pip",
+   "rank": 62,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:annotated-doc",
+   "name": "annotated-doc",
+   "rank": 63,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:websockets",
+   "name": "websockets",
+   "rank": 64,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:fastapi",
+   "name": "fastapi",
+   "rank": 65,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:googleapis-common-protos",
+   "name": "googleapis-common-protos",
+   "rank": 66,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pytz",
+   "name": "pytz",
+   "rank": 67,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:frozenlist",
+   "name": "frozenlist",
+   "rank": 68,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tqdm",
+   "name": "tqdm",
+   "rank": 69,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pyasn1",
+   "name": "pyasn1",
+   "rank": 70,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:aiosignal",
+   "name": "aiosignal",
+   "rank": 71,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:aiohappyeyeballs",
+   "name": "aiohappyeyeballs",
+   "rank": 72,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:sniffio",
+   "name": "sniffio",
+   "rank": 73,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pydantic-settings",
+   "name": "pydantic-settings",
+   "rank": 74,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:wrapt",
+   "name": "wrapt",
+   "rank": 75,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:python-multipart",
+   "name": "python-multipart",
+   "rank": 76,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-auth",
+   "name": "google-auth",
+   "rank": 77,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pyarrow",
+   "name": "pyarrow",
+   "rank": 78,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:trove-classifiers",
+   "name": "trove-classifiers",
+   "rank": 79,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:zipp",
+   "name": "zipp",
+   "rank": 80,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:lxml",
+   "name": "lxml",
+   "rank": 81,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tenacity",
+   "name": "tenacity",
+   "rank": 82,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:importlib-metadata",
+   "name": "importlib-metadata",
+   "rank": 83,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pyasn1-modules",
+   "name": "pyasn1-modules",
+   "rank": 84,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:ruff",
+   "name": "ruff",
+   "rank": 85,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:sqlalchemy",
+   "name": "sqlalchemy",
+   "rank": 86,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jiter",
+   "name": "jiter",
+   "rank": 87,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:greenlet",
+   "name": "greenlet",
+   "rank": 88,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:hatchling",
+   "name": "hatchling",
+   "rank": 89,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:wheel",
+   "name": "wheel",
+   "rank": 90,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pyparsing",
+   "name": "pyparsing",
+   "rank": 91,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:grpcio",
+   "name": "grpcio",
+   "rank": 92,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:regex",
+   "name": "regex",
+   "rank": 93,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:truststore",
+   "name": "truststore",
+   "rank": 94,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:scipy",
+   "name": "scipy",
+   "rank": 95,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:grpcio-status",
+   "name": "grpcio-status",
+   "rank": 96,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:openai",
+   "name": "openai",
+   "rank": 97,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:httpx2",
+   "name": "httpx2",
+   "rank": 98,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:watchfiles",
+   "name": "watchfiles",
+   "rank": 99,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:httpcore2",
+   "name": "httpcore2",
+   "rank": 100,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:psutil",
+   "name": "psutil",
+   "rank": 101,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-api-core",
+   "name": "google-api-core",
+   "rank": 102,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:openpyxl",
+   "name": "openpyxl",
+   "rank": 103,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:et-xmlfile",
+   "name": "et-xmlfile",
+   "rank": 104,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:soupsieve",
+   "name": "soupsieve",
+   "rank": 105,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:distro",
+   "name": "distro",
+   "rank": 106,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:opentelemetry-semantic-conventions",
+   "name": "opentelemetry-semantic-conventions",
+   "rank": 107,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:coverage",
+   "name": "coverage",
+   "rank": 108,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:opentelemetry-sdk",
+   "name": "opentelemetry-sdk",
+   "rank": 109,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:beautifulsoup4",
+   "name": "beautifulsoup4",
+   "rank": 110,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:shellingham",
+   "name": "shellingham",
+   "rank": 111,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:sse-starlette",
+   "name": "sse-starlette",
+   "rank": 112,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:s3fs",
+   "name": "s3fs",
+   "rank": 113,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:mypy-extensions",
+   "name": "mypy-extensions",
+   "rank": 114,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:typer",
+   "name": "typer",
+   "rank": 115,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:mcp",
+   "name": "mcp",
+   "rank": 116,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:proto-plus",
+   "name": "proto-plus",
+   "rank": 117,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:colorama",
+   "name": "colorama",
+   "rank": 118,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:wcwidth",
+   "name": "wcwidth",
+   "rank": 119,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:uvloop",
+   "name": "uvloop",
+   "rank": 120,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:huggingface-hub",
+   "name": "huggingface-hub",
+   "rank": 121,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:dnspython",
+   "name": "dnspython",
+   "rank": 122,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:requests-oauthlib",
+   "name": "requests-oauthlib",
+   "rank": 123,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:httptools",
+   "name": "httptools",
+   "rank": 124,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tomli",
+   "name": "tomli",
+   "rank": 125,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pytest-asyncio",
+   "name": "pytest-asyncio",
+   "rank": 126,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:cachetools",
+   "name": "cachetools",
+   "rank": 127,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:opentelemetry-proto",
+   "name": "opentelemetry-proto",
+   "rank": 128,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:docstring-parser",
+   "name": "docstring-parser",
+   "rank": 129,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:editables",
+   "name": "editables",
+   "rank": 130,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:oauthlib",
+   "name": "oauthlib",
+   "rank": 131,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:werkzeug",
+   "name": "werkzeug",
+   "rank": 132,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:more-itertools",
+   "name": "more-itertools",
+   "rank": 133,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:virtualenv",
+   "name": "virtualenv",
+   "rank": 134,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:defusedxml",
+   "name": "defusedxml",
+   "rank": 135,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:sortedcontainers",
+   "name": "sortedcontainers",
+   "rank": 136,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:opentelemetry-exporter-otlp-proto-common",
+   "name": "opentelemetry-exporter-otlp-proto-common",
+   "rank": 137,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:networkx",
+   "name": "networkx",
+   "rank": 138,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pytest-cov",
+   "name": "pytest-cov",
+   "rank": 139,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:redis",
+   "name": "redis",
+   "rank": 140,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:distlib",
+   "name": "distlib",
+   "rank": 141,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:exceptiongroup",
+   "name": "exceptiongroup",
+   "rank": 142,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:hf-xet",
+   "name": "hf-xet",
+   "rank": 143,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:fonttools",
+   "name": "fonttools",
+   "rank": 144,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:msgpack",
+   "name": "msgpack",
+   "rank": 145,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:psycopg2-binary",
+   "name": "psycopg2-binary",
+   "rank": 146,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:itsdangerous",
+   "name": "itsdangerous",
+   "rank": 147,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:opentelemetry-exporter-otlp-proto-http",
+   "name": "opentelemetry-exporter-otlp-proto-http",
+   "rank": 148,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:mako",
+   "name": "mako",
+   "rank": 149,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:alembic",
+   "name": "alembic",
+   "rank": 150,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:requests-toolbelt",
+   "name": "requests-toolbelt",
+   "rank": 151,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:orjson",
+   "name": "orjson",
+   "rank": 152,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:prompt-toolkit",
+   "name": "prompt-toolkit",
+   "rank": 153,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tiktoken",
+   "name": "tiktoken",
+   "rank": 154,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:scikit-learn",
+   "name": "scikit-learn",
+   "rank": 155,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tokenizers",
+   "name": "tokenizers",
+   "rank": 156,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:rsa",
+   "name": "rsa",
+   "rank": 157,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:cloudpickle",
+   "name": "cloudpickle",
+   "rank": 158,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:threadpoolctl",
+   "name": "threadpoolctl",
+   "rank": 159,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:mypy",
+   "name": "mypy",
+   "rank": 160,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:isodate",
+   "name": "isodate",
+   "rank": 161,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:flask",
+   "name": "flask",
+   "rank": 162,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:email-validator",
+   "name": "email-validator",
+   "rank": 163,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:anthropic",
+   "name": "anthropic",
+   "rank": 164,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:nodeenv",
+   "name": "nodeenv",
+   "rank": 165,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pyopenssl",
+   "name": "pyopenssl",
+   "rank": 166,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:python-discovery",
+   "name": "python-discovery",
+   "rank": 167,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:httpx-sse",
+   "name": "httpx-sse",
+   "rank": 168,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:joblib",
+   "name": "joblib",
+   "rank": 169,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:psycopg",
+   "name": "psycopg",
+   "rank": 170,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:blinker",
+   "name": "blinker",
+   "rank": 171,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:matplotlib",
+   "name": "matplotlib",
+   "rank": 172,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:zstandard",
+   "name": "zstandard",
+   "rank": 173,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tzlocal",
+   "name": "tzlocal",
+   "rank": 174,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:execnet",
+   "name": "execnet",
+   "rank": 175,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pytest-xdist",
+   "name": "pytest-xdist",
+   "rank": 176,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:h2",
+   "name": "h2",
+   "rank": 177,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-cloud-core",
+   "name": "google-cloud-core",
+   "rank": 178,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:hpack",
+   "name": "hpack",
+   "rank": 179,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:websocket-client",
+   "name": "websocket-client",
+   "rank": 180,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:psycopg-binary",
+   "name": "psycopg-binary",
+   "rank": 181,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:hyperframe",
+   "name": "hyperframe",
+   "rank": 182,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tabulate",
+   "name": "tabulate",
+   "rank": 183,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pynacl",
+   "name": "pynacl",
+   "rank": 184,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:azure-core",
+   "name": "azure-core",
+   "rank": 185,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:kiwisolver",
+   "name": "kiwisolver",
+   "rank": 186,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pypdf",
+   "name": "pypdf",
+   "rank": 187,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:ruamel-yaml",
+   "name": "ruamel-yaml",
+   "rank": 188,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:bcrypt",
+   "name": "bcrypt",
+   "rank": 189,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:opentelemetry-instrumentation",
+   "name": "opentelemetry-instrumentation",
+   "rank": 190,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-cloud-storage",
+   "name": "google-cloud-storage",
+   "rank": 191,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-cloud-bigquery",
+   "name": "google-cloud-bigquery",
+   "rank": 192,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:chardet",
+   "name": "chardet",
+   "rank": 193,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:msal",
+   "name": "msal",
+   "rank": 194,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-crc32c",
+   "name": "google-crc32c",
+   "rank": 195,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:contourpy",
+   "name": "contourpy",
+   "rank": 196,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:cycler",
+   "name": "cycler",
+   "rank": 197,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:langchain",
+   "name": "langchain",
+   "rank": 198,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:prometheus-client",
+   "name": "prometheus-client",
+   "rank": 199,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:dill",
+   "name": "dill",
+   "rank": 200,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:librt",
+   "name": "librt",
+   "rank": 201,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-resumable-media",
+   "name": "google-resumable-media",
+   "rank": 202,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-genai",
+   "name": "google-genai",
+   "rank": 203,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:xxhash",
+   "name": "xxhash",
+   "rank": 204,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:keyring",
+   "name": "keyring",
+   "rank": 205,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:xlsxwriter",
+   "name": "xlsxwriter",
+   "rank": 206,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:langchain-core",
+   "name": "langchain-core",
+   "rank": 207,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:decorator",
+   "name": "decorator",
+   "rank": 208,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:identify",
+   "name": "identify",
+   "rank": 209,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:grpcio-tools",
+   "name": "grpcio-tools",
+   "rank": 210,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pre-commit",
+   "name": "pre-commit",
+   "rank": 211,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jaraco-classes",
+   "name": "jaraco-classes",
+   "rank": 212,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:cfgv",
+   "name": "cfgv",
+   "rank": 213,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jaraco-functools",
+   "name": "jaraco-functools",
+   "rank": 214,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:uv",
+   "name": "uv",
+   "rank": 215,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jsonpointer",
+   "name": "jsonpointer",
+   "rank": 216,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:sentry-sdk",
+   "name": "sentry-sdk",
+   "rank": 217,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:sympy",
+   "name": "sympy",
+   "rank": 218,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jeepney",
+   "name": "jeepney",
+   "rank": 219,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:gitpython",
+   "name": "gitpython",
+   "rank": 220,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:mpmath",
+   "name": "mpmath",
+   "rank": 221,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:secretstorage",
+   "name": "secretstorage",
+   "rank": 222,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jaraco-context",
+   "name": "jaraco-context",
+   "rank": 223,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:backoff",
+   "name": "backoff",
+   "rank": 224,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:asgiref",
+   "name": "asgiref",
+   "rank": 225,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:docutils",
+   "name": "docutils",
+   "rank": 226,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:deprecated",
+   "name": "deprecated",
+   "rank": 227,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:docker",
+   "name": "docker",
+   "rank": 228,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:asn1crypto",
+   "name": "asn1crypto",
+   "rank": 229,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:toml",
+   "name": "toml",
+   "rank": 230,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:uritemplate",
+   "name": "uritemplate",
+   "rank": 231,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:smmap",
+   "name": "smmap",
+   "rank": 232,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:webencodings",
+   "name": "webencodings",
+   "rank": 233,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:ptyprocess",
+   "name": "ptyprocess",
+   "rank": 234,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:narwhals",
+   "name": "narwhals",
+   "rank": 235,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:traitlets",
+   "name": "traitlets",
+   "rank": 236,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:gitdb",
+   "name": "gitdb",
+   "rank": 237,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-api-python-client",
+   "name": "google-api-python-client",
+   "rank": 238,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:azure-identity",
+   "name": "azure-identity",
+   "rank": 239,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:asyncpg",
+   "name": "asyncpg",
+   "rank": 240,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:aiofiles",
+   "name": "aiofiles",
+   "rank": 241,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-auth-httplib2",
+   "name": "google-auth-httplib2",
+   "rank": 242,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pexpect",
+   "name": "pexpect",
+   "rank": 243,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:rapidfuzz",
+   "name": "rapidfuzz",
+   "rank": 244,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:httplib2",
+   "name": "httplib2",
+   "rank": 245,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:opentelemetry-util-http",
+   "name": "opentelemetry-util-http",
+   "rank": 246,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:msal-extensions",
+   "name": "msal-extensions",
+   "rank": 247,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:authlib",
+   "name": "authlib",
+   "rank": 248,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pytest-json-ctrf",
+   "name": "pytest-json-ctrf",
+   "rank": 249,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:fastjsonschema",
+   "name": "fastjsonschema",
+   "rank": 250,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jsonpatch",
+   "name": "jsonpatch",
+   "rank": 251,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:black",
+   "name": "black",
+   "rank": 252,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:playwright",
+   "name": "playwright",
+   "rank": 253,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:executing",
+   "name": "executing",
+   "rank": 254,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-auth-oauthlib",
+   "name": "google-auth-oauthlib",
+   "rank": 255,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:opentelemetry-exporter-otlp-proto-grpc",
+   "name": "opentelemetry-exporter-otlp-proto-grpc",
+   "rank": 256,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:sqlparse",
+   "name": "sqlparse",
+   "rank": 257,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:python-docx",
+   "name": "python-docx",
+   "rank": 258,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:babel",
+   "name": "babel",
+   "rank": 259,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pyee",
+   "name": "pyee",
+   "rank": 260,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:async-timeout",
+   "name": "async-timeout",
+   "rank": 261,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pymupdf",
+   "name": "pymupdf",
+   "rank": 262,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:gunicorn",
+   "name": "gunicorn",
+   "rank": 263,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tornado",
+   "name": "tornado",
+   "rank": 264,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:markdown",
+   "name": "markdown",
+   "rank": 265,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:grpc-google-iam-v1",
+   "name": "grpc-google-iam-v1",
+   "rank": 266,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:joserfc",
+   "name": "joserfc",
+   "rank": 267,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:python-pptx",
+   "name": "python-pptx",
+   "rank": 268,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:transformers",
+   "name": "transformers",
+   "rank": 269,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:tinycss2",
+   "name": "tinycss2",
+   "rank": 270,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:paramiko",
+   "name": "paramiko",
+   "rank": 271,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jedi",
+   "name": "jedi",
+   "rank": 272,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:structlog",
+   "name": "structlog",
+   "rank": 273,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:parso",
+   "name": "parso",
+   "rank": 274,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:snowflake-connector-python",
+   "name": "snowflake-connector-python",
+   "rank": 275,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:flatbuffers",
+   "name": "flatbuffers",
+   "rank": 276,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:ipython",
+   "name": "ipython",
+   "rank": 277,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:asttokens",
+   "name": "asttokens",
+   "rank": 278,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:xmltodict",
+   "name": "xmltodict",
+   "rank": 279,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:mcp-types",
+   "name": "mcp-types",
+   "rank": 280,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pyzmq",
+   "name": "pyzmq",
+   "rank": 281,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pytest-timeout",
+   "name": "pytest-timeout",
+   "rank": 282,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:brotli",
+   "name": "brotli",
+   "rank": 283,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pyproject-hooks",
+   "name": "pyproject-hooks",
+   "rank": 284,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:onnxruntime",
+   "name": "onnxruntime",
+   "rank": 285,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:matplotlib-inline",
+   "name": "matplotlib-inline",
+   "rank": 286,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:pure-eval",
+   "name": "pure-eval",
+   "rank": 287,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:azure-storage-blob",
+   "name": "azure-storage-blob",
+   "rank": 288,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:watchdog",
+   "name": "watchdog",
+   "rank": 289,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:build",
+   "name": "build",
+   "rank": 290,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:ast-serialize",
+   "name": "ast-serialize",
+   "rank": 291,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:stack-data",
+   "name": "stack-data",
+   "rank": 292,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:python-json-logger",
+   "name": "python-json-logger",
+   "rank": 293,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:aioitertools",
+   "name": "aioitertools",
+   "rank": 294,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:litellm",
+   "name": "litellm",
+   "rank": 295,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:isort",
+   "name": "isort",
+   "rank": 296,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:cachecontrol",
+   "name": "cachecontrol",
+   "rank": 297,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:griffelib",
+   "name": "griffelib",
+   "rank": 298,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:google-cloud-aiplatform",
+   "name": "google-cloud-aiplatform",
+   "rank": 299,
+   "version": null
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "cur:jupyter-core",
+   "name": "jupyter-core",
+   "rank": 300,
+   "version": null
+  }
+ ],
+ "count": 300,
+ "format": 1,
+ "seed": 20261104,
+ "set": "clean_current",
+ "source": "top_pypi.json",
+ "what": "newest release of the most downloaded PyPI projects (unpinned `pip install NAME`)"
+}

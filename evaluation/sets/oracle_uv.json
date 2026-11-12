@@ -1,0 +1,5646 @@
+{
+ "cases": {
+  "cur:aiobotocore": {
+   "closure": {
+    "aiobotocore": "3.10.0",
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.5",
+    "aioitertools": "0.13.0",
+    "aiosignal": "1.4.0",
+    "attrs": "26.1.0",
+    "botocore": "1.43.117",
+    "frozenlist": "1.8.0",
+    "idna": "3.20",
+    "jmespath": "1.1.0",
+    "multidict": "7.2.1",
+    "propcache": "0.5.4",
+    "python-dateutil": "2.9.0.post0",
+    "six": "1.17.0",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0",
+    "wrapt": "2.5.2",
+    "yarl": "1.25.1"
+   },
+   "spec": "aiobotocore",
+   "status": "ok"
+  },
+  "cur:aiofiles": {
+   "closure": {
+    "aiofiles": "25.1.0"
+   },
+   "spec": "aiofiles",
+   "status": "ok"
+  },
+  "cur:aiohappyeyeballs": {
+   "closure": {
+    "aiohappyeyeballs": "2.7.1"
+   },
+   "spec": "aiohappyeyeballs",
+   "status": "ok"
+  },
+  "cur:aiohttp": {
+   "closure": {
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.5",
+    "aiosignal": "1.4.0",
+    "attrs": "26.1.0",
+    "frozenlist": "1.8.0",
+    "idna": "3.20",
+    "multidict": "7.2.1",
+    "propcache": "0.5.4",
+    "typing-extensions": "4.16.0",
+    "yarl": "1.25.1"
+   },
+   "spec": "aiohttp",
+   "status": "ok"
+  },
+  "cur:aioitertools": {
+   "closure": {
+    "aioitertools": "0.13.0"
+   },
+   "spec": "aioitertools",
+   "status": "ok"
+  },
+  "cur:aiosignal": {
+   "closure": {
+    "aiosignal": "1.4.0",
+    "frozenlist": "1.8.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "aiosignal",
+   "status": "ok"
+  },
+  "cur:alembic": {
+   "closure": {
+    "alembic": "1.20.1",
+    "mako": "1.4.3",
+    "markupsafe": "3.0.4",
+    "sqlalchemy": "2.1.8",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "alembic",
+   "status": "ok"
+  },
+  "cur:annotated-doc": {
+   "closure": {
+    "annotated-doc": "0.0.5"
+   },
+   "spec": "annotated-doc",
+   "status": "ok"
+  },
+  "cur:annotated-types": {
+   "closure": {
+    "annotated-types": "0.8.0"
+   },
+   "spec": "annotated-types",
+   "status": "ok"
+  },
+  "cur:anthropic": {
+   "closure": {
+    "annotated-types": "0.8.0",
+    "anthropic": "2.4.0",
+    "anyio": "4.16.0",
+    "docstring-parser": "0.18.0",
+    "h11": "0.16.0",
+    "httpcore2": "2.16.0",
+    "httpx2": "2.16.0",
+    "idna": "3.20",
+    "jiter": "0.18.0",
+    "opentelemetry-api": "1.45.2",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "sniffio": "1.3.1",
+    "truststore": "0.10.5",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5"
+   },
+   "spec": "anthropic",
+   "status": "ok"
+  },
+  "cur:anyio": {
+   "closure": {
+    "anyio": "4.16.0",
+    "idna": "3.20",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "anyio",
+   "status": "ok"
+  },
+  "cur:asgiref": {
+   "closure": {
+    "asgiref": "3.13.0"
+   },
+   "spec": "asgiref",
+   "status": "ok"
+  },
+  "cur:asn1crypto": {
+   "closure": {
+    "asn1crypto": "1.5.1"
+   },
+   "spec": "asn1crypto",
+   "status": "ok"
+  },
+  "cur:ast-serialize": {
+   "closure": {
+    "ast-serialize": "0.13.1"
+   },
+   "spec": "ast-serialize",
+   "status": "ok"
+  },
+  "cur:asttokens": {
+   "closure": {
+    "asttokens": "3.0.2"
+   },
+   "spec": "asttokens",
+   "status": "ok"
+  },
+  "cur:async-timeout": {
+   "closure": {
+    "async-timeout": "5.0.1"
+   },
+   "spec": "async-timeout",
+   "status": "ok"
+  },
+  "cur:asyncpg": {
+   "closure": {
+    "asyncpg": "0.32.0"
+   },
+   "spec": "asyncpg",
+   "status": "ok"
+  },
+  "cur:attrs": {
+   "closure": {
+    "attrs": "26.1.0"
+   },
+   "spec": "attrs",
+   "status": "ok"
+  },
+  "cur:authlib": {
+   "closure": {
+    "authlib": "1.9.4",
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "joserfc": "1.8.0",
+    "pycparser": "3.12"
+   },
+   "spec": "authlib",
+   "status": "ok"
+  },
+  "cur:azure-core": {
+   "closure": {
+    "azure-core": "1.41.0",
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "idna": "3.20",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "azure-core",
+   "status": "ok"
+  },
+  "cur:azure-identity": {
+   "closure": {
+    "azure-core": "1.41.0",
+    "azure-identity": "1.27.0",
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "idna": "3.20",
+    "msal": "1.39.0",
+    "msal-extensions": "1.3.1",
+    "pycparser": "3.12",
+    "pyjwt": "2.15.1",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "azure-identity",
+   "status": "ok"
+  },
+  "cur:azure-storage-blob": {
+   "closure": {
+    "azure-core": "1.41.0",
+    "azure-storage-blob": "12.31.1",
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "idna": "3.20",
+    "isodate": "0.7.2",
+    "pycparser": "3.12",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "azure-storage-blob",
+   "status": "ok"
+  },
+  "cur:babel": {
+   "closure": {
+    "babel": "2.18.0"
+   },
+   "spec": "babel",
+   "status": "ok"
+  },
+  "cur:backoff": {
+   "closure": {
+    "backoff": "2.2.1"
+   },
+   "spec": "backoff",
+   "status": "ok"
+  },
+  "cur:bcrypt": {
+   "closure": {
+    "bcrypt": "5.0.0"
+   },
+   "spec": "bcrypt",
+   "status": "ok"
+  },
+  "cur:beautifulsoup4": {
+   "closure": {
+    "beautifulsoup4": "4.15.0",
+    "soupsieve": "4.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "beautifulsoup4",
+   "status": "ok"
+  },
+  "cur:black": {
+   "closure": {
+    "black": "26.10.1",
+    "click": "8.5.0",
+    "mypy-extensions": "1.2.0",
+    "packaging": "26.3",
+    "pathspec": "1.1.1",
+    "platformdirs": "4.14.4",
+    "pytokens": "0.4.1"
+   },
+   "spec": "black",
+   "status": "ok"
+  },
+  "cur:blinker": {
+   "closure": {
+    "blinker": "1.9.0"
+   },
+   "spec": "blinker",
+   "status": "ok"
+  },
+  "cur:boto3": {
+   "closure": {
+    "boto3": "1.43.123",
+    "botocore": "1.43.123",
+    "jmespath": "1.1.0",
+    "python-dateutil": "2.9.0.post0",
+    "s3transfer": "0.19.3",
+    "six": "1.17.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "boto3",
+   "status": "ok"
+  },
+  "cur:botocore": {
+   "closure": {
+    "botocore": "1.43.123",
+    "jmespath": "1.1.0",
+    "python-dateutil": "2.9.0.post0",
+    "six": "1.17.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "botocore",
+   "status": "ok"
+  },
+  "cur:brotli": {
+   "closure": {
+    "brotli": "1.2.1"
+   },
+   "spec": "brotli",
+   "status": "ok"
+  },
+  "cur:build": {
+   "closure": {
+    "build": "1.6.1",
+    "packaging": "26.3",
+    "pyproject-hooks": "1.3.3"
+   },
+   "spec": "build",
+   "status": "ok"
+  },
+  "cur:cachecontrol": {
+   "closure": {
+    "cachecontrol": "0.14.4",
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "idna": "3.20",
+    "msgpack": "1.2.4",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0"
+   },
+   "spec": "cachecontrol",
+   "status": "ok"
+  },
+  "cur:cachetools": {
+   "closure": {
+    "cachetools": "7.2.8"
+   },
+   "spec": "cachetools",
+   "status": "ok"
+  },
+  "cur:certifi": {
+   "closure": {
+    "certifi": "2026.10.23"
+   },
+   "spec": "certifi",
+   "status": "ok"
+  },
+  "cur:cffi": {
+   "closure": {
+    "cffi": "2.1.1",
+    "pycparser": "3.12"
+   },
+   "spec": "cffi",
+   "status": "ok"
+  },
+  "cur:cfgv": {
+   "closure": {
+    "cfgv": "3.5.0"
+   },
+   "spec": "cfgv",
+   "status": "ok"
+  },
+  "cur:chardet": {
+   "closure": {
+    "chardet": "7.7.0"
+   },
+   "spec": "chardet",
+   "status": "ok"
+  },
+  "cur:charset-normalizer": {
+   "closure": {
+    "charset-normalizer": "3.5.2"
+   },
+   "spec": "charset-normalizer",
+   "status": "ok"
+  },
+  "cur:click": {
+   "closure": {
+    "click": "8.5.0"
+   },
+   "spec": "click",
+   "status": "ok"
+  },
+  "cur:cloudpickle": {
+   "closure": {
+    "cloudpickle": "3.1.2"
+   },
+   "spec": "cloudpickle",
+   "status": "ok"
+  },
+  "cur:colorama": {
+   "closure": {
+    "colorama": "0.4.6"
+   },
+   "spec": "colorama",
+   "status": "ok"
+  },
+  "cur:contourpy": {
+   "closure": {
+    "contourpy": "1.4.0",
+    "numpy": "2.5.4"
+   },
+   "spec": "contourpy",
+   "status": "ok"
+  },
+  "cur:coverage": {
+   "closure": {
+    "coverage": "7.17.1"
+   },
+   "spec": "coverage",
+   "status": "ok"
+  },
+  "cur:cryptography": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "pycparser": "3.12"
+   },
+   "spec": "cryptography",
+   "status": "ok"
+  },
+  "cur:cycler": {
+   "closure": {
+    "cycler": "0.12.1"
+   },
+   "spec": "cycler",
+   "status": "ok"
+  },
+  "cur:decorator": {
+   "closure": {
+    "decorator": "5.3.1"
+   },
+   "spec": "decorator",
+   "status": "ok"
+  },
+  "cur:defusedxml": {
+   "closure": {
+    "defusedxml": "0.7.1"
+   },
+   "spec": "defusedxml",
+   "status": "ok"
+  },
+  "cur:deprecated": {
+   "closure": {
+    "deprecated": "3.0.1",
+    "wrapt": "2.5.2"
+   },
+   "spec": "deprecated",
+   "status": "ok"
+  },
+  "cur:dill": {
+   "closure": {
+    "dill": "0.4.1"
+   },
+   "spec": "dill",
+   "status": "ok"
+  },
+  "cur:distlib": {
+   "closure": {
+    "distlib": "0.4.4"
+   },
+   "spec": "distlib",
+   "status": "ok"
+  },
+  "cur:distro": {
+   "closure": {
+    "distro": "1.9.0"
+   },
+   "spec": "distro",
+   "status": "ok"
+  },
+  "cur:dnspython": {
+   "closure": {
+    "dnspython": "2.9.2"
+   },
+   "spec": "dnspython",
+   "status": "ok"
+  },
+  "cur:docker": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "docker": "7.2.0",
+    "idna": "3.20",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0"
+   },
+   "spec": "docker",
+   "status": "ok"
+  },
+  "cur:docstring-parser": {
+   "closure": {
+    "docstring-parser": "0.18.0"
+   },
+   "spec": "docstring-parser",
+   "status": "ok"
+  },
+  "cur:docutils": {
+   "closure": {
+    "docutils": "0.23"
+   },
+   "spec": "docutils",
+   "status": "ok"
+  },
+  "cur:editables": {
+   "closure": {
+    "editables": "0.6"
+   },
+   "spec": "editables",
+   "status": "ok"
+  },
+  "cur:email-validator": {
+   "closure": {
+    "dnspython": "2.9.2",
+    "email-validator": "2.3.0",
+    "idna": "3.20"
+   },
+   "spec": "email-validator",
+   "status": "ok"
+  },
+  "cur:et-xmlfile": {
+   "closure": {
+    "et-xmlfile": "2.0.0"
+   },
+   "spec": "et-xmlfile",
+   "status": "ok"
+  },
+  "cur:exceptiongroup": {
+   "closure": {
+    "exceptiongroup": "1.3.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "exceptiongroup",
+   "status": "ok"
+  },
+  "cur:execnet": {
+   "closure": {
+    "execnet": "2.1.2"
+   },
+   "spec": "execnet",
+   "status": "ok"
+  },
+  "cur:executing": {
+   "closure": {
+    "executing": "2.3.0"
+   },
+   "spec": "executing",
+   "status": "ok"
+  },
+  "cur:fastapi": {
+   "closure": {
+    "annotated-doc": "0.0.5",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "fastapi": "0.162.0",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "starlette": "1.10.0",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5"
+   },
+   "spec": "fastapi",
+   "status": "ok"
+  },
+  "cur:fastjsonschema": {
+   "closure": {
+    "fastjsonschema": "2.22.3"
+   },
+   "spec": "fastjsonschema",
+   "status": "ok"
+  },
+  "cur:filelock": {
+   "closure": {
+    "filelock": "4.2.8"
+   },
+   "spec": "filelock",
+   "status": "ok"
+  },
+  "cur:flask": {
+   "closure": {
+    "blinker": "1.9.0",
+    "click": "8.5.0",
+    "flask": "3.1.3",
+    "itsdangerous": "2.2.0",
+    "jinja2": "3.1.6",
+    "markupsafe": "3.0.4",
+    "werkzeug": "3.1.9"
+   },
+   "spec": "flask",
+   "status": "ok"
+  },
+  "cur:flatbuffers": {
+   "closure": {
+    "flatbuffers": "25.12.19"
+   },
+   "spec": "flatbuffers",
+   "status": "ok"
+  },
+  "cur:fonttools": {
+   "closure": {
+    "fonttools": "4.68.0"
+   },
+   "spec": "fonttools",
+   "status": "ok"
+  },
+  "cur:frozenlist": {
+   "closure": {
+    "frozenlist": "1.8.0"
+   },
+   "spec": "frozenlist",
+   "status": "ok"
+  },
+  "cur:fsspec": {
+   "closure": {
+    "fsspec": "2026.9.0"
+   },
+   "spec": "fsspec",
+   "status": "ok"
+  },
+  "cur:gitdb": {
+   "closure": {
+    "gitdb": "4.0.12",
+    "smmap": "5.0.3"
+   },
+   "spec": "gitdb",
+   "status": "ok"
+  },
+  "cur:gitpython": {
+   "closure": {
+    "gitdb": "4.0.12",
+    "gitpython": "3.2.1",
+    "smmap": "5.0.3"
+   },
+   "spec": "gitpython",
+   "status": "ok"
+  },
+  "cur:google-api-core": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.43.2",
+    "google-auth": "2.62.1",
+    "googleapis-common-protos": "1.76.0",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "proto-plus": "1.29.0",
+    "protobuf": "7.36.2",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-api-core",
+   "status": "ok"
+  },
+  "cur:google-api-python-client": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.43.2",
+    "google-api-python-client": "2.201.0",
+    "google-auth": "2.62.1",
+    "google-auth-httplib2": "0.4.4",
+    "googleapis-common-protos": "1.76.0",
+    "httplib2": "0.32.1",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "proto-plus": "1.29.0",
+    "protobuf": "7.36.2",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "pyparsing": "3.3.3",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "uritemplate": "4.2.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-api-python-client",
+   "status": "ok"
+  },
+  "cur:google-auth": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "google-auth": "2.62.1",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12"
+   },
+   "spec": "google-auth",
+   "status": "ok"
+  },
+  "cur:google-auth-httplib2": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "google-auth": "2.62.1",
+    "google-auth-httplib2": "0.4.4",
+    "httplib2": "0.32.1",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "pyparsing": "3.3.3"
+   },
+   "spec": "google-auth-httplib2",
+   "status": "ok"
+  },
+  "cur:google-auth-oauthlib": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-auth": "2.62.1",
+    "google-auth-oauthlib": "1.5.0",
+    "idna": "3.20",
+    "oauthlib": "4.0.1",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "requests": "2.34.2",
+    "requests-oauthlib": "2.0.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-auth-oauthlib",
+   "status": "ok"
+  },
+  "cur:google-cloud-aiplatform": {
+   "closure": {
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "distro": "1.9.0",
+    "docstring-parser": "0.18.0",
+    "google-api-core": "2.43.2",
+    "google-auth": "2.62.1",
+    "google-cloud-aiplatform": "2.7.0",
+    "google-cloud-bigquery": "3.47.0",
+    "google-cloud-core": "2.8.0",
+    "google-cloud-resource-manager": "1.19.0",
+    "google-cloud-storage": "3.17.1",
+    "google-crc32c": "1.9.0",
+    "google-genai": "2.34.0",
+    "google-resumable-media": "2.11.0",
+    "googleapis-common-protos": "1.76.0",
+    "grpc-google-iam-v1": "0.14.6",
+    "grpcio": "1.85.1",
+    "grpcio-status": "1.85.1",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httpx": "0.28.1",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "packaging": "26.3",
+    "proto-plus": "1.29.0",
+    "protobuf": "7.36.2",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "python-dateutil": "2.9.0.post0",
+    "requests": "2.34.2",
+    "six": "1.17.0",
+    "sniffio": "1.3.1",
+    "tenacity": "9.1.4",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "urllib3": "2.8.0",
+    "websockets": "17.4"
+   },
+   "spec": "google-cloud-aiplatform",
+   "status": "ok"
+  },
+  "cur:google-cloud-bigquery": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.43.2",
+    "google-auth": "2.62.1",
+    "google-cloud-bigquery": "3.47.0",
+    "google-cloud-core": "2.8.0",
+    "google-crc32c": "1.9.0",
+    "google-resumable-media": "2.11.0",
+    "googleapis-common-protos": "1.76.0",
+    "grpcio": "1.85.1",
+    "grpcio-status": "1.85.1",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "packaging": "26.3",
+    "proto-plus": "1.29.0",
+    "protobuf": "7.36.2",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "python-dateutil": "2.9.0.post0",
+    "requests": "2.34.2",
+    "six": "1.17.0",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-cloud-bigquery",
+   "status": "ok"
+  },
+  "cur:google-cloud-core": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.43.2",
+    "google-auth": "2.62.1",
+    "google-cloud-core": "2.8.0",
+    "googleapis-common-protos": "1.76.0",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "proto-plus": "1.29.0",
+    "protobuf": "7.36.2",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-cloud-core",
+   "status": "ok"
+  },
+  "cur:google-cloud-storage": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.43.2",
+    "google-auth": "2.62.1",
+    "google-cloud-core": "2.8.0",
+    "google-cloud-storage": "3.17.1",
+    "google-crc32c": "1.9.0",
+    "google-resumable-media": "2.11.0",
+    "googleapis-common-protos": "1.76.0",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "proto-plus": "1.29.0",
+    "protobuf": "7.36.2",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-cloud-storage",
+   "status": "ok"
+  },
+  "cur:google-crc32c": {
+   "closure": {
+    "google-crc32c": "1.9.0"
+   },
+   "spec": "google-crc32c",
+   "status": "ok"
+  },
+  "cur:google-genai": {
+   "closure": {
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "distro": "1.9.0",
+    "google-auth": "2.62.1",
+    "google-genai": "2.34.0",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httpx": "0.28.1",
+    "idna": "3.20",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "requests": "2.34.2",
+    "sniffio": "1.3.1",
+    "tenacity": "9.1.4",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "urllib3": "2.8.0",
+    "websockets": "17.4"
+   },
+   "spec": "google-genai",
+   "status": "ok"
+  },
+  "cur:google-resumable-media": {
+   "closure": {
+    "google-crc32c": "1.9.0",
+    "google-resumable-media": "2.11.0"
+   },
+   "spec": "google-resumable-media",
+   "status": "ok"
+  },
+  "cur:googleapis-common-protos": {
+   "closure": {
+    "googleapis-common-protos": "1.76.0",
+    "protobuf": "7.36.2"
+   },
+   "spec": "googleapis-common-protos",
+   "status": "ok"
+  },
+  "cur:greenlet": {
+   "closure": {
+    "greenlet": "3.5.6"
+   },
+   "spec": "greenlet",
+   "status": "ok"
+  },
+  "cur:griffelib": {
+   "closure": {
+    "griffelib": "2.4.1"
+   },
+   "spec": "griffelib",
+   "status": "ok"
+  },
+  "cur:grpc-google-iam-v1": {
+   "closure": {
+    "googleapis-common-protos": "1.76.0",
+    "grpc-google-iam-v1": "0.14.6",
+    "grpcio": "1.85.1",
+    "protobuf": "7.36.2",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "grpc-google-iam-v1",
+   "status": "ok"
+  },
+  "cur:grpcio": {
+   "closure": {
+    "grpcio": "1.85.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "grpcio",
+   "status": "ok"
+  },
+  "cur:grpcio-status": {
+   "closure": {
+    "googleapis-common-protos": "1.76.0",
+    "grpcio": "1.85.1",
+    "grpcio-status": "1.85.1",
+    "protobuf": "7.36.2",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "grpcio-status",
+   "status": "ok"
+  },
+  "cur:grpcio-tools": {
+   "closure": {
+    "grpcio": "1.85.1",
+    "grpcio-tools": "1.85.1",
+    "protobuf": "7.36.2",
+    "setuptools": "84.2.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "grpcio-tools",
+   "status": "ok"
+  },
+  "cur:gunicorn": {
+   "closure": {
+    "gunicorn": "26.2.0"
+   },
+   "spec": "gunicorn",
+   "status": "ok"
+  },
+  "cur:h11": {
+   "closure": {
+    "h11": "0.16.0"
+   },
+   "spec": "h11",
+   "status": "ok"
+  },
+  "cur:h2": {
+   "closure": {
+    "h2": "4.4.1",
+    "hpack": "4.2.0",
+    "hyperframe": "6.1.0"
+   },
+   "spec": "h2",
+   "status": "ok"
+  },
+  "cur:hatchling": {
+   "closure": {
+    "hatchling": "1.33.0",
+    "packaging": "26.3",
+    "pathspec": "1.1.1",
+    "pluggy": "1.7.0",
+    "tomlkit": "0.15.2",
+    "trove-classifiers": "2026.9.21.13"
+   },
+   "spec": "hatchling",
+   "status": "ok"
+  },
+  "cur:hf-xet": {
+   "closure": {
+    "hf-xet": "1.8.0"
+   },
+   "spec": "hf-xet",
+   "status": "ok"
+  },
+  "cur:hpack": {
+   "closure": {
+    "hpack": "4.2.0"
+   },
+   "spec": "hpack",
+   "status": "ok"
+  },
+  "cur:httpcore": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9"
+   },
+   "spec": "httpcore",
+   "status": "ok"
+  },
+  "cur:httpcore2": {
+   "closure": {
+    "h11": "0.16.0",
+    "httpcore2": "2.16.0",
+    "truststore": "0.10.5"
+   },
+   "spec": "httpcore2",
+   "status": "ok"
+  },
+  "cur:httplib2": {
+   "closure": {
+    "httplib2": "0.32.1",
+    "pyparsing": "3.3.3"
+   },
+   "spec": "httplib2",
+   "status": "ok"
+  },
+  "cur:httptools": {
+   "closure": {
+    "httptools": "0.9.0"
+   },
+   "spec": "httptools",
+   "status": "ok"
+  },
+  "cur:httpx": {
+   "closure": {
+    "anyio": "4.16.0",
+    "certifi": "2026.10.23",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httpx": "0.28.1",
+    "idna": "3.20",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "httpx",
+   "status": "ok"
+  },
+  "cur:httpx-sse": {
+   "closure": {
+    "httpx-sse": "0.4.3"
+   },
+   "spec": "httpx-sse",
+   "status": "ok"
+  },
+  "cur:httpx2": {
+   "closure": {
+    "anyio": "4.16.0",
+    "h11": "0.16.0",
+    "httpcore2": "2.16.0",
+    "httpx2": "2.16.0",
+    "idna": "3.20",
+    "truststore": "0.10.5",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "httpx2",
+   "status": "ok"
+  },
+  "cur:huggingface-hub": {
+   "closure": {
+    "anyio": "4.16.0",
+    "click": "8.5.0",
+    "filelock": "4.2.8",
+    "fsspec": "2026.9.0",
+    "h11": "0.16.0",
+    "hf-xet": "1.8.0",
+    "httpcore2": "2.16.0",
+    "httpx2": "2.16.0",
+    "huggingface-hub": "2.4.0",
+    "idna": "3.20",
+    "packaging": "26.3",
+    "pyyaml": "6.0.3",
+    "tqdm": "4.70.1",
+    "truststore": "0.10.5",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "huggingface-hub",
+   "status": "ok"
+  },
+  "cur:hyperframe": {
+   "closure": {
+    "hyperframe": "6.1.0"
+   },
+   "spec": "hyperframe",
+   "status": "ok"
+  },
+  "cur:identify": {
+   "closure": {
+    "identify": "2.6.20"
+   },
+   "spec": "identify",
+   "status": "ok"
+  },
+  "cur:idna": {
+   "closure": {
+    "idna": "3.20"
+   },
+   "spec": "idna",
+   "status": "ok"
+  },
+  "cur:importlib-metadata": {
+   "closure": {
+    "importlib-metadata": "10.1.0",
+    "zipp": "4.1.2"
+   },
+   "spec": "importlib-metadata",
+   "status": "ok"
+  },
+  "cur:iniconfig": {
+   "closure": {
+    "iniconfig": "2.3.1"
+   },
+   "spec": "iniconfig",
+   "status": "ok"
+  },
+  "cur:ipython": {
+   "closure": {
+    "asttokens": "3.0.2",
+    "executing": "2.3.0",
+    "ipython": "9.18.1",
+    "ipython-pygments-lexers": "1.1.1",
+    "jedi": "0.20.1",
+    "matplotlib-inline": "0.2.2",
+    "parso": "0.8.7",
+    "pexpect": "4.9.0",
+    "prompt-toolkit": "3.0.53",
+    "psutil": "7.2.2",
+    "ptyprocess": "0.7.0",
+    "pure-eval": "0.2.4",
+    "pygments": "2.21.0",
+    "stack-data": "0.6.3",
+    "traitlets": "5.16.1",
+    "wcwidth": "0.9.4"
+   },
+   "spec": "ipython",
+   "status": "ok"
+  },
+  "cur:isodate": {
+   "closure": {
+    "isodate": "0.7.2"
+   },
+   "spec": "isodate",
+   "status": "ok"
+  },
+  "cur:isort": {
+   "closure": {
+    "isort": "9.0.2",
+    "mypy-extensions": "1.2.0"
+   },
+   "spec": "isort",
+   "status": "ok"
+  },
+  "cur:itsdangerous": {
+   "closure": {
+    "itsdangerous": "2.2.0"
+   },
+   "spec": "itsdangerous",
+   "status": "ok"
+  },
+  "cur:jaraco-classes": {
+   "closure": {
+    "jaraco-classes": "3.4.0",
+    "more-itertools": "11.2.1"
+   },
+   "spec": "jaraco-classes",
+   "status": "ok"
+  },
+  "cur:jaraco-context": {
+   "closure": {
+    "jaraco-context": "6.1.2"
+   },
+   "spec": "jaraco-context",
+   "status": "ok"
+  },
+  "cur:jaraco-functools": {
+   "closure": {
+    "jaraco-functools": "4.6.0",
+    "more-itertools": "11.2.1"
+   },
+   "spec": "jaraco-functools",
+   "status": "ok"
+  },
+  "cur:jedi": {
+   "closure": {
+    "jedi": "0.20.1",
+    "parso": "0.8.7"
+   },
+   "spec": "jedi",
+   "status": "ok"
+  },
+  "cur:jeepney": {
+   "closure": {
+    "jeepney": "0.9.0"
+   },
+   "spec": "jeepney",
+   "status": "ok"
+  },
+  "cur:jinja2": {
+   "closure": {
+    "jinja2": "3.1.6",
+    "markupsafe": "3.0.4"
+   },
+   "spec": "jinja2",
+   "status": "ok"
+  },
+  "cur:jiter": {
+   "closure": {
+    "jiter": "0.18.0"
+   },
+   "spec": "jiter",
+   "status": "ok"
+  },
+  "cur:jmespath": {
+   "closure": {
+    "jmespath": "1.1.0"
+   },
+   "spec": "jmespath",
+   "status": "ok"
+  },
+  "cur:joblib": {
+   "closure": {
+    "cloudpickle": "3.1.2",
+    "joblib": "1.6.0"
+   },
+   "spec": "joblib",
+   "status": "ok"
+  },
+  "cur:joserfc": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "joserfc": "1.8.0",
+    "pycparser": "3.12"
+   },
+   "spec": "joserfc",
+   "status": "ok"
+  },
+  "cur:jsonpatch": {
+   "closure": {
+    "jsonpatch": "1.42",
+    "jsonpointer": "3.8"
+   },
+   "spec": "jsonpatch",
+   "status": "ok"
+  },
+  "cur:jsonpointer": {
+   "closure": {
+    "jsonpointer": "3.8"
+   },
+   "spec": "jsonpointer",
+   "status": "ok"
+  },
+  "cur:jsonschema": {
+   "closure": {
+    "attrs": "26.1.0",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "jsonschema",
+   "status": "ok"
+  },
+  "cur:jsonschema-specifications": {
+   "closure": {
+    "attrs": "26.1.0",
+    "jsonschema-specifications": "2025.9.1",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "jsonschema-specifications",
+   "status": "ok"
+  },
+  "cur:jupyter-core": {
+   "closure": {
+    "jupyter-core": "5.9.1",
+    "platformdirs": "4.14.4",
+    "traitlets": "5.16.1"
+   },
+   "spec": "jupyter-core",
+   "status": "ok"
+  },
+  "cur:keyring": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "jaraco-classes": "3.4.0",
+    "jaraco-context": "6.1.2",
+    "jaraco-functools": "4.6.0",
+    "jeepney": "0.9.0",
+    "keyring": "25.7.0",
+    "more-itertools": "11.2.1",
+    "pycparser": "3.12",
+    "secretstorage": "3.5.0"
+   },
+   "spec": "keyring",
+   "status": "ok"
+  },
+  "cur:kiwisolver": {
+   "closure": {
+    "kiwisolver": "1.5.1"
+   },
+   "spec": "kiwisolver",
+   "status": "ok"
+  },
+  "cur:langchain": {
+   "closure": {
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "distro": "1.9.0",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httpcore2": "2.16.0",
+    "httpx": "0.28.1",
+    "httpx2": "2.16.0",
+    "idna": "3.20",
+    "jsonpatch": "1.42",
+    "jsonpointer": "3.8",
+    "langchain": "1.4.8",
+    "langchain-core": "1.7.4",
+    "langchain-protocol": "0.0.20",
+    "langgraph": "1.2.19",
+    "langgraph-checkpoint": "4.3.1",
+    "langgraph-prebuilt": "1.1.1",
+    "langgraph-sdk": "0.4.12",
+    "langsmith": "0.14.17",
+    "orjson": "3.13.0",
+    "ormsgpack": "1.13.0",
+    "packaging": "26.3",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "pyyaml": "6.0.3",
+    "requests": "2.34.2",
+    "requests-toolbelt": "1.0.0",
+    "sniffio": "1.3.1",
+    "tenacity": "9.2.1",
+    "truststore": "0.10.5",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "urllib3": "2.8.0",
+    "uuid-utils": "0.19.0",
+    "websockets": "17.4",
+    "xxhash": "4.0.2",
+    "zstandard": "0.25.0"
+   },
+   "spec": "langchain",
+   "status": "ok"
+  },
+  "cur:langchain-core": {
+   "closure": {
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "distro": "1.9.0",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httpcore2": "2.16.0",
+    "httpx": "0.28.1",
+    "httpx2": "2.16.0",
+    "idna": "3.20",
+    "jsonpatch": "1.42",
+    "jsonpointer": "3.8",
+    "langchain-core": "1.7.4",
+    "langchain-protocol": "0.0.20",
+    "langsmith": "0.14.17",
+    "orjson": "3.13.0",
+    "packaging": "26.3",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "pyyaml": "6.0.3",
+    "requests": "2.34.2",
+    "requests-toolbelt": "1.0.0",
+    "sniffio": "1.3.1",
+    "tenacity": "9.2.1",
+    "truststore": "0.10.5",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "urllib3": "2.8.0",
+    "uuid-utils": "0.19.0",
+    "websockets": "17.4",
+    "xxhash": "4.0.2",
+    "zstandard": "0.25.0"
+   },
+   "spec": "langchain-core",
+   "status": "ok"
+  },
+  "cur:librt": {
+   "closure": {
+    "librt": "0.16.0"
+   },
+   "spec": "librt",
+   "status": "ok"
+  },
+  "cur:litellm": {
+   "closure": {
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.5",
+    "aiosignal": "1.4.0",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "attrs": "26.1.0",
+    "boto3": "1.43.123",
+    "botocore": "1.43.123",
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "click": "8.5.0",
+    "fastuuid": "0.14.0",
+    "filelock": "3.32.7",
+    "frozenlist": "1.8.0",
+    "fsspec": "2026.9.0",
+    "h11": "0.16.0",
+    "h2": "4.4.1",
+    "hf-xet": "1.8.0",
+    "hpack": "4.2.0",
+    "httpcore": "1.0.9",
+    "httpcore2": "2.16.0",
+    "httpx": "0.28.1",
+    "httpx2": "2.16.0",
+    "huggingface-hub": "1.33.0",
+    "hyperframe": "6.1.0",
+    "idna": "3.20",
+    "importlib-metadata": "8.9.0",
+    "jinja2": "3.1.6",
+    "jiter": "0.18.0",
+    "jmespath": "1.1.0",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "litellm": "1.108.0",
+    "markupsafe": "3.0.4",
+    "multidict": "7.2.1",
+    "openai": "3.45.0",
+    "packaging": "26.3",
+    "propcache": "0.5.4",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "pydantic-settings": "2.16.2",
+    "python-dateutil": "2.9.0.post0",
+    "python-dotenv": "1.2.4",
+    "pyyaml": "6.0.3",
+    "referencing": "0.37.0",
+    "regex": "2026.9.29",
+    "requests": "2.34.2",
+    "rpds-py": "2026.9.1",
+    "s3transfer": "0.19.3",
+    "six": "1.17.0",
+    "sniffio": "1.3.1",
+    "tiktoken": "0.14.0",
+    "tokenizers": "0.23.3",
+    "tqdm": "4.70.1",
+    "truststore": "0.10.5",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "urllib3": "2.8.0",
+    "yarl": "1.25.1",
+    "zipp": "4.1.2"
+   },
+   "spec": "litellm",
+   "status": "ok"
+  },
+  "cur:lxml": {
+   "closure": {
+    "lxml": "6.1.3"
+   },
+   "spec": "lxml",
+   "status": "ok"
+  },
+  "cur:mako": {
+   "closure": {
+    "mako": "1.4.3",
+    "markupsafe": "3.0.4"
+   },
+   "spec": "mako",
+   "status": "ok"
+  },
+  "cur:markdown": {
+   "closure": {
+    "markdown": "3.11.2"
+   },
+   "spec": "markdown",
+   "status": "ok"
+  },
+  "cur:markdown-it-py": {
+   "closure": {
+    "markdown-it-py": "4.2.0",
+    "mdurl": "0.1.2"
+   },
+   "spec": "markdown-it-py",
+   "status": "ok"
+  },
+  "cur:markupsafe": {
+   "closure": {
+    "markupsafe": "3.0.4"
+   },
+   "spec": "markupsafe",
+   "status": "ok"
+  },
+  "cur:matplotlib": {
+   "closure": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.68.0",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "packaging": "26.3",
+    "pillow": "13.0.0",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "tzdata": "2026.6"
+   },
+   "spec": "matplotlib",
+   "status": "ok"
+  },
+  "cur:matplotlib-inline": {
+   "closure": {
+    "matplotlib-inline": "0.2.2",
+    "traitlets": "5.16.1"
+   },
+   "spec": "matplotlib-inline",
+   "status": "ok"
+  },
+  "cur:mcp": {
+   "closure": {
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "attrs": "26.1.0",
+    "cffi": "2.1.1",
+    "click": "8.5.0",
+    "cryptography": "50.0.2",
+    "h11": "0.16.0",
+    "httpcore2": "2.16.0",
+    "httpx2": "2.16.0",
+    "idna": "3.20",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "mcp": "2.3.0",
+    "mcp-types": "2.3.0",
+    "opentelemetry-api": "1.45.2",
+    "pycparser": "3.12",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "pyjwt": "2.15.1",
+    "python-multipart": "0.0.33",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "sse-starlette": "3.6.0",
+    "starlette": "1.10.0",
+    "truststore": "0.10.5",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "uvicorn": "0.54.0"
+   },
+   "spec": "mcp",
+   "status": "ok"
+  },
+  "cur:mcp-types": {
+   "closure": {
+    "annotated-types": "0.8.0",
+    "mcp-types": "2.3.0",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5"
+   },
+   "spec": "mcp-types",
+   "status": "ok"
+  },
+  "cur:mdurl": {
+   "closure": {
+    "mdurl": "0.1.2"
+   },
+   "spec": "mdurl",
+   "status": "ok"
+  },
+  "cur:more-itertools": {
+   "closure": {
+    "more-itertools": "11.2.1"
+   },
+   "spec": "more-itertools",
+   "status": "ok"
+  },
+  "cur:mpmath": {
+   "closure": {
+    "mpmath": "1.4.1"
+   },
+   "spec": "mpmath",
+   "status": "ok"
+  },
+  "cur:msal": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "idna": "3.20",
+    "msal": "1.39.0",
+    "pycparser": "3.12",
+    "pyjwt": "2.15.1",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0"
+   },
+   "spec": "msal",
+   "status": "ok"
+  },
+  "cur:msal-extensions": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "idna": "3.20",
+    "msal": "1.39.0",
+    "msal-extensions": "1.3.1",
+    "pycparser": "3.12",
+    "pyjwt": "2.15.1",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0"
+   },
+   "spec": "msal-extensions",
+   "status": "ok"
+  },
+  "cur:msgpack": {
+   "closure": {
+    "msgpack": "1.2.4"
+   },
+   "spec": "msgpack",
+   "status": "ok"
+  },
+  "cur:multidict": {
+   "closure": {
+    "multidict": "7.2.1"
+   },
+   "spec": "multidict",
+   "status": "ok"
+  },
+  "cur:mypy": {
+   "closure": {
+    "ast-serialize": "0.13.1",
+    "librt": "0.16.0",
+    "mypy": "2.4.1",
+    "mypy-extensions": "1.2.0",
+    "pathspec": "1.1.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "mypy",
+   "status": "ok"
+  },
+  "cur:mypy-extensions": {
+   "closure": {
+    "mypy-extensions": "1.2.0"
+   },
+   "spec": "mypy-extensions",
+   "status": "ok"
+  },
+  "cur:narwhals": {
+   "closure": {
+    "narwhals": "2.28.0"
+   },
+   "spec": "narwhals",
+   "status": "ok"
+  },
+  "cur:networkx": {
+   "closure": {
+    "networkx": "3.7"
+   },
+   "spec": "networkx",
+   "status": "ok"
+  },
+  "cur:nodeenv": {
+   "closure": {
+    "nodeenv": "1.12.0"
+   },
+   "spec": "nodeenv",
+   "status": "ok"
+  },
+  "cur:numpy": {
+   "closure": {
+    "numpy": "2.5.4"
+   },
+   "spec": "numpy",
+   "status": "ok"
+  },
+  "cur:oauthlib": {
+   "closure": {
+    "oauthlib": "4.0.1"
+   },
+   "spec": "oauthlib",
+   "status": "ok"
+  },
+  "cur:onnxruntime": {
+   "closure": {
+    "flatbuffers": "25.12.19",
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "packaging": "26.3",
+    "protobuf": "7.36.2"
+   },
+   "spec": "onnxruntime",
+   "status": "ok"
+  },
+  "cur:openai": {
+   "closure": {
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "h11": "0.16.0",
+    "httpcore2": "2.16.0",
+    "httpx2": "2.16.0",
+    "idna": "3.20",
+    "jiter": "0.18.0",
+    "openai": "3.45.0",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "sniffio": "1.3.1",
+    "truststore": "0.10.5",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5"
+   },
+   "spec": "openai",
+   "status": "ok"
+  },
+  "cur:openpyxl": {
+   "closure": {
+    "et-xmlfile": "2.0.0",
+    "openpyxl": "3.1.5"
+   },
+   "spec": "openpyxl",
+   "status": "ok"
+  },
+  "cur:opentelemetry-api": {
+   "closure": {
+    "opentelemetry-api": "1.45.2",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "opentelemetry-api",
+   "status": "ok"
+  },
+  "cur:opentelemetry-exporter-otlp-proto-common": {
+   "closure": {
+    "opentelemetry-exporter-otlp-proto-common": "1.45.2",
+    "opentelemetry-proto": "1.45.2",
+    "protobuf": "7.36.2"
+   },
+   "spec": "opentelemetry-exporter-otlp-proto-common",
+   "status": "ok"
+  },
+  "cur:opentelemetry-exporter-otlp-proto-grpc": {
+   "closure": {
+    "googleapis-common-protos": "1.76.0",
+    "grpcio": "1.85.1",
+    "opentelemetry-api": "1.45.2",
+    "opentelemetry-exporter-otlp-common": "0.66b2",
+    "opentelemetry-exporter-otlp-proto-common": "1.45.2",
+    "opentelemetry-exporter-otlp-proto-grpc": "1.45.2",
+    "opentelemetry-proto": "1.45.2",
+    "opentelemetry-sdk": "1.45.2",
+    "opentelemetry-semantic-conventions": "0.66b2",
+    "protobuf": "7.36.2",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "opentelemetry-exporter-otlp-proto-grpc",
+   "status": "ok"
+  },
+  "cur:opentelemetry-exporter-otlp-proto-http": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "googleapis-common-protos": "1.76.0",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "opentelemetry-exporter-http-transport": "0.66b2",
+    "opentelemetry-exporter-otlp-common": "0.66b2",
+    "opentelemetry-exporter-otlp-proto-common": "1.45.2",
+    "opentelemetry-exporter-otlp-proto-http": "1.45.2",
+    "opentelemetry-proto": "1.45.2",
+    "opentelemetry-sdk": "1.45.2",
+    "opentelemetry-semantic-conventions": "0.66b2",
+    "protobuf": "7.36.2",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "opentelemetry-exporter-otlp-proto-http",
+   "status": "ok"
+  },
+  "cur:opentelemetry-instrumentation": {
+   "closure": {
+    "opentelemetry-api": "1.45.2",
+    "opentelemetry-instrumentation": "0.66b2",
+    "opentelemetry-semantic-conventions": "0.66b2",
+    "packaging": "26.3",
+    "typing-extensions": "4.16.0",
+    "wrapt": "2.5.2"
+   },
+   "spec": "opentelemetry-instrumentation",
+   "status": "ok"
+  },
+  "cur:opentelemetry-proto": {
+   "closure": {
+    "opentelemetry-proto": "1.45.2",
+    "protobuf": "7.36.2"
+   },
+   "spec": "opentelemetry-proto",
+   "status": "ok"
+  },
+  "cur:opentelemetry-sdk": {
+   "closure": {
+    "opentelemetry-api": "1.45.2",
+    "opentelemetry-sdk": "1.45.2",
+    "opentelemetry-semantic-conventions": "0.66b2",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "opentelemetry-sdk",
+   "status": "ok"
+  },
+  "cur:opentelemetry-semantic-conventions": {
+   "closure": {
+    "opentelemetry-api": "1.45.2",
+    "opentelemetry-semantic-conventions": "0.66b2",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "opentelemetry-semantic-conventions",
+   "status": "ok"
+  },
+  "cur:opentelemetry-util-http": {
+   "closure": {
+    "opentelemetry-util-http": "0.66b2"
+   },
+   "spec": "opentelemetry-util-http",
+   "status": "ok"
+  },
+  "cur:orjson": {
+   "closure": {
+    "orjson": "3.13.0"
+   },
+   "spec": "orjson",
+   "status": "ok"
+  },
+  "cur:packaging": {
+   "closure": {
+    "packaging": "26.3"
+   },
+   "spec": "packaging",
+   "status": "ok"
+  },
+  "cur:pandas": {
+   "closure": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "python-dateutil": "4.0.0",
+    "tzdata": "2026.6"
+   },
+   "spec": "pandas",
+   "status": "ok"
+  },
+  "cur:paramiko": {
+   "closure": {
+    "bcrypt": "5.0.0",
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "invoke": "3.0.3",
+    "paramiko": "5.1.0",
+    "pycparser": "3.12",
+    "pynacl": "1.6.2"
+   },
+   "spec": "paramiko",
+   "status": "ok"
+  },
+  "cur:parso": {
+   "closure": {
+    "parso": "0.8.7"
+   },
+   "spec": "parso",
+   "status": "ok"
+  },
+  "cur:pathspec": {
+   "closure": {
+    "pathspec": "1.1.1"
+   },
+   "spec": "pathspec",
+   "status": "ok"
+  },
+  "cur:pexpect": {
+   "closure": {
+    "pexpect": "4.9.0",
+    "ptyprocess": "0.7.0"
+   },
+   "spec": "pexpect",
+   "status": "ok"
+  },
+  "cur:pillow": {
+   "closure": {
+    "pillow": "13.0.0"
+   },
+   "spec": "pillow",
+   "status": "ok"
+  },
+  "cur:pip": {
+   "closure": {
+    "pip": "26.3"
+   },
+   "spec": "pip",
+   "status": "ok"
+  },
+  "cur:platformdirs": {
+   "closure": {
+    "platformdirs": "4.14.4"
+   },
+   "spec": "platformdirs",
+   "status": "ok"
+  },
+  "cur:playwright": {
+   "closure": {
+    "greenlet": "3.5.6",
+    "playwright": "1.64.1",
+    "pyee": "14.0.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "playwright",
+   "status": "ok"
+  },
+  "cur:pluggy": {
+   "closure": {
+    "pluggy": "1.7.0"
+   },
+   "spec": "pluggy",
+   "status": "ok"
+  },
+  "cur:pre-commit": {
+   "closure": {
+    "cfgv": "3.5.0",
+    "distlib": "0.4.4",
+    "filelock": "4.2.8",
+    "identify": "2.6.20",
+    "nodeenv": "1.12.0",
+    "packaging": "26.3",
+    "platformdirs": "4.14.4",
+    "pre-commit": "4.7.0",
+    "python-discovery": "1.9.4",
+    "pyyaml": "6.0.3",
+    "virtualenv": "21.15.5"
+   },
+   "spec": "pre-commit",
+   "status": "ok"
+  },
+  "cur:prometheus-client": {
+   "closure": {
+    "prometheus-client": "0.26.0"
+   },
+   "spec": "prometheus-client",
+   "status": "ok"
+  },
+  "cur:prompt-toolkit": {
+   "closure": {
+    "prompt-toolkit": "3.0.53",
+    "wcwidth": "0.9.4"
+   },
+   "spec": "prompt-toolkit",
+   "status": "ok"
+  },
+  "cur:propcache": {
+   "closure": {
+    "propcache": "0.5.4"
+   },
+   "spec": "propcache",
+   "status": "ok"
+  },
+  "cur:proto-plus": {
+   "closure": {
+    "proto-plus": "1.29.0",
+    "protobuf": "7.36.2"
+   },
+   "spec": "proto-plus",
+   "status": "ok"
+  },
+  "cur:protobuf": {
+   "closure": {
+    "protobuf": "7.36.2"
+   },
+   "spec": "protobuf",
+   "status": "ok"
+  },
+  "cur:psutil": {
+   "closure": {
+    "psutil": "7.2.2"
+   },
+   "spec": "psutil",
+   "status": "ok"
+  },
+  "cur:psycopg": {
+   "closure": {
+    "psycopg": "3.3.8",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "psycopg",
+   "status": "ok"
+  },
+  "cur:psycopg-binary": {
+   "closure": {
+    "psycopg-binary": "3.3.8"
+   },
+   "spec": "psycopg-binary",
+   "status": "ok"
+  },
+  "cur:psycopg2-binary": {
+   "closure": {
+    "psycopg2-binary": "2.9.13"
+   },
+   "spec": "psycopg2-binary",
+   "status": "ok"
+  },
+  "cur:ptyprocess": {
+   "closure": {
+    "ptyprocess": "0.7.0"
+   },
+   "spec": "ptyprocess",
+   "status": "ok"
+  },
+  "cur:pure-eval": {
+   "closure": {
+    "pure-eval": "0.2.4"
+   },
+   "spec": "pure-eval",
+   "status": "ok"
+  },
+  "cur:pyarrow": {
+   "closure": {
+    "pyarrow": "26.0.1"
+   },
+   "spec": "pyarrow",
+   "status": "ok"
+  },
+  "cur:pyasn1": {
+   "closure": {
+    "pyasn1": "0.6.5"
+   },
+   "spec": "pyasn1",
+   "status": "ok"
+  },
+  "cur:pyasn1-modules": {
+   "closure": {
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2"
+   },
+   "spec": "pyasn1-modules",
+   "status": "ok"
+  },
+  "cur:pycparser": {
+   "closure": {
+    "pycparser": "3.12"
+   },
+   "spec": "pycparser",
+   "status": "ok"
+  },
+  "cur:pydantic": {
+   "closure": {
+    "annotated-types": "0.8.0",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5"
+   },
+   "spec": "pydantic",
+   "status": "ok"
+  },
+  "cur:pydantic-core": {
+   "closure": {
+    "pydantic-core": "2.50.2",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "pydantic-core",
+   "status": "ok"
+  },
+  "cur:pydantic-settings": {
+   "closure": {
+    "annotated-types": "0.8.0",
+    "pydantic": "2.14.2",
+    "pydantic-core": "2.50.2",
+    "pydantic-settings": "2.16.2",
+    "python-dotenv": "1.2.4",
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5"
+   },
+   "spec": "pydantic-settings",
+   "status": "ok"
+  },
+  "cur:pyee": {
+   "closure": {
+    "pyee": "16.0.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "pyee",
+   "status": "ok"
+  },
+  "cur:pygments": {
+   "closure": {
+    "pygments": "2.21.0"
+   },
+   "spec": "pygments",
+   "status": "ok"
+  },
+  "cur:pyjwt": {
+   "closure": {
+    "pyjwt": "2.15.1"
+   },
+   "spec": "pyjwt",
+   "status": "ok"
+  },
+  "cur:pymupdf": {
+   "closure": {
+    "flatbuffers": "25.12.19",
+    "networkx": "3.7",
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "packaging": "26.3",
+    "protobuf": "7.36.2",
+    "psutil": "7.2.2",
+    "pymupdf": "2.1",
+    "pymupdf-layout": "2.1",
+    "pymupdf4llm": "2.1",
+    "pyyaml": "6.0.3",
+    "tabulate": "0.10.0"
+   },
+   "spec": "pymupdf",
+   "status": "ok"
+  },
+  "cur:pynacl": {
+   "closure": {
+    "cffi": "2.1.1",
+    "pycparser": "3.12",
+    "pynacl": "1.6.2"
+   },
+   "spec": "pynacl",
+   "status": "ok"
+  },
+  "cur:pyopenssl": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "pycparser": "3.12",
+    "pyopenssl": "26.4.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "pyopenssl",
+   "status": "ok"
+  },
+  "cur:pyparsing": {
+   "closure": {
+    "pyparsing": "3.3.3"
+   },
+   "spec": "pyparsing",
+   "status": "ok"
+  },
+  "cur:pypdf": {
+   "closure": {
+    "pypdf": "6.21.4"
+   },
+   "spec": "pypdf",
+   "status": "ok"
+  },
+  "cur:pyproject-hooks": {
+   "closure": {
+    "pyproject-hooks": "1.3.3"
+   },
+   "spec": "pyproject-hooks",
+   "status": "ok"
+  },
+  "cur:pytest": {
+   "closure": {
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0"
+   },
+   "spec": "pytest",
+   "status": "ok"
+  },
+  "cur:pytest-asyncio": {
+   "closure": {
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pytest-asyncio": "1.4.1.post1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "pytest-asyncio",
+   "status": "ok"
+  },
+  "cur:pytest-cov": {
+   "closure": {
+    "coverage": "7.17.1",
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pytest-cov": "7.1.0"
+   },
+   "spec": "pytest-cov",
+   "status": "ok"
+  },
+  "cur:pytest-json-ctrf": {
+   "closure": {
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pytest-json-ctrf": "0.6.1"
+   },
+   "spec": "pytest-json-ctrf",
+   "status": "ok"
+  },
+  "cur:pytest-timeout": {
+   "closure": {
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pytest-timeout": "2.4.0"
+   },
+   "spec": "pytest-timeout",
+   "status": "ok"
+  },
+  "cur:pytest-xdist": {
+   "closure": {
+    "execnet": "2.1.2",
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pytest-xdist": "3.8.0"
+   },
+   "spec": "pytest-xdist",
+   "status": "ok"
+  },
+  "cur:python-dateutil": {
+   "closure": {
+    "python-dateutil": "4.0.0",
+    "tzdata": "2026.6"
+   },
+   "spec": "python-dateutil",
+   "status": "ok"
+  },
+  "cur:python-discovery": {
+   "closure": {
+    "filelock": "4.2.8",
+    "python-discovery": "1.9.4"
+   },
+   "spec": "python-discovery",
+   "status": "ok"
+  },
+  "cur:python-docx": {
+   "closure": {
+    "lxml": "6.1.3",
+    "python-docx": "1.2.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "python-docx",
+   "status": "ok"
+  },
+  "cur:python-dotenv": {
+   "closure": {
+    "python-dotenv": "1.2.4"
+   },
+   "spec": "python-dotenv",
+   "status": "ok"
+  },
+  "cur:python-json-logger": {
+   "closure": {
+    "python-json-logger": "4.2.0"
+   },
+   "spec": "python-json-logger",
+   "status": "ok"
+  },
+  "cur:python-multipart": {
+   "closure": {
+    "python-multipart": "0.0.33"
+   },
+   "spec": "python-multipart",
+   "status": "ok"
+  },
+  "cur:python-pptx": {
+   "closure": {
+    "lxml": "6.1.3",
+    "pillow": "13.0.0",
+    "python-pptx": "1.0.2",
+    "typing-extensions": "4.16.0",
+    "xlsxwriter": "3.3.1"
+   },
+   "spec": "python-pptx",
+   "status": "ok"
+  },
+  "cur:pytz": {
+   "closure": {
+    "pytz": "2026.6"
+   },
+   "spec": "pytz",
+   "status": "ok"
+  },
+  "cur:pyyaml": {
+   "closure": {
+    "pyyaml": "6.0.3"
+   },
+   "spec": "pyyaml",
+   "status": "ok"
+  },
+  "cur:pyzmq": {
+   "closure": {
+    "pyzmq": "27.3.0"
+   },
+   "spec": "pyzmq",
+   "status": "ok"
+  },
+  "cur:rapidfuzz": {
+   "closure": {
+    "rapidfuzz": "3.14.6"
+   },
+   "spec": "rapidfuzz",
+   "status": "ok"
+  },
+  "cur:redis": {
+   "closure": {
+    "redis": "8.1.0"
+   },
+   "spec": "redis",
+   "status": "ok"
+  },
+  "cur:referencing": {
+   "closure": {
+    "attrs": "26.1.0",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "referencing",
+   "status": "ok"
+  },
+  "cur:regex": {
+   "closure": {
+    "regex": "2026.9.29"
+   },
+   "spec": "regex",
+   "status": "ok"
+  },
+  "cur:requests": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "idna": "3.20",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0"
+   },
+   "spec": "requests",
+   "status": "ok"
+  },
+  "cur:requests-oauthlib": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "idna": "3.20",
+    "oauthlib": "4.0.1",
+    "requests": "2.34.2",
+    "requests-oauthlib": "2.0.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "requests-oauthlib",
+   "status": "ok"
+  },
+  "cur:requests-toolbelt": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "idna": "3.20",
+    "requests": "2.34.2",
+    "requests-toolbelt": "1.0.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "requests-toolbelt",
+   "status": "ok"
+  },
+  "cur:rich": {
+   "closure": {
+    "markdown-it-py": "4.2.0",
+    "mdurl": "0.1.2",
+    "pygments": "2.21.0",
+    "rich": "15.0.0"
+   },
+   "spec": "rich",
+   "status": "ok"
+  },
+  "cur:rpds-py": {
+   "closure": {
+    "rpds-py": "2026.9.1"
+   },
+   "spec": "rpds-py",
+   "status": "ok"
+  },
+  "cur:rsa": {
+   "closure": {
+    "pyasn1": "0.6.5",
+    "rsa": "4.9.1"
+   },
+   "spec": "rsa",
+   "status": "ok"
+  },
+  "cur:ruamel-yaml": {
+   "closure": {
+    "ruamel-yaml": "0.19.1"
+   },
+   "spec": "ruamel-yaml",
+   "status": "ok"
+  },
+  "cur:ruff": {
+   "closure": {
+    "ruff": "0.17.3"
+   },
+   "spec": "ruff",
+   "status": "ok"
+  },
+  "cur:s3fs": {
+   "closure": {
+    "aiobotocore": "3.10.0",
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.5",
+    "aioitertools": "0.13.0",
+    "aiosignal": "1.4.0",
+    "attrs": "26.1.0",
+    "botocore": "1.43.117",
+    "frozenlist": "1.8.0",
+    "fsspec": "2026.9.0",
+    "idna": "3.20",
+    "jmespath": "1.1.0",
+    "multidict": "7.2.1",
+    "propcache": "0.5.4",
+    "python-dateutil": "2.9.0.post0",
+    "s3fs": "2026.9.0",
+    "six": "1.17.0",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0",
+    "wrapt": "2.5.2",
+    "yarl": "1.25.1"
+   },
+   "spec": "s3fs",
+   "status": "ok"
+  },
+  "cur:s3transfer": {
+   "closure": {
+    "botocore": "1.43.123",
+    "jmespath": "1.1.0",
+    "python-dateutil": "2.9.0.post0",
+    "s3transfer": "0.19.3",
+    "six": "1.17.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "s3transfer",
+   "status": "ok"
+  },
+  "cur:scikit-learn": {
+   "closure": {
+    "cloudpickle": "3.1.2",
+    "joblib": "1.6.0",
+    "narwhals": "2.28.0",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.7.0"
+   },
+   "spec": "scikit-learn",
+   "status": "ok"
+  },
+  "cur:scipy": {
+   "closure": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+   },
+   "spec": "scipy",
+   "status": "ok"
+  },
+  "cur:secretstorage": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "jeepney": "0.9.0",
+    "pycparser": "3.12",
+    "secretstorage": "3.5.0"
+   },
+   "spec": "secretstorage",
+   "status": "ok"
+  },
+  "cur:sentry-sdk": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "sentry-sdk": "2.73.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "sentry-sdk",
+   "status": "ok"
+  },
+  "cur:setuptools": {
+   "closure": {
+    "setuptools": "84.2.1"
+   },
+   "spec": "setuptools",
+   "status": "ok"
+  },
+  "cur:shellingham": {
+   "closure": {
+    "shellingham": "1.5.4"
+   },
+   "spec": "shellingham",
+   "status": "ok"
+  },
+  "cur:six": {
+   "closure": {
+    "six": "1.17.0"
+   },
+   "spec": "six",
+   "status": "ok"
+  },
+  "cur:smmap": {
+   "closure": {
+    "smmap": "5.0.3"
+   },
+   "spec": "smmap",
+   "status": "ok"
+  },
+  "cur:sniffio": {
+   "closure": {
+    "sniffio": "1.3.1"
+   },
+   "spec": "sniffio",
+   "status": "ok"
+  },
+  "cur:snowflake-connector-python": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "protobuf": "6.33.6",
+    "pycparser": "3.12",
+    "pytz": "2026.6",
+    "snowflake-connector-python": "5.1.0",
+    "tomlkit": "0.15.2"
+   },
+   "spec": "snowflake-connector-python",
+   "status": "ok"
+  },
+  "cur:sortedcontainers": {
+   "closure": {
+    "sortedcontainers": "2.4.0"
+   },
+   "spec": "sortedcontainers",
+   "status": "ok"
+  },
+  "cur:soupsieve": {
+   "closure": {
+    "soupsieve": "4.0"
+   },
+   "spec": "soupsieve",
+   "status": "ok"
+  },
+  "cur:sqlalchemy": {
+   "closure": {
+    "sqlalchemy": "2.1.8",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "sqlalchemy",
+   "status": "ok"
+  },
+  "cur:sqlparse": {
+   "closure": {
+    "sqlparse": "0.6.1"
+   },
+   "spec": "sqlparse",
+   "status": "ok"
+  },
+  "cur:sse-starlette": {
+   "closure": {
+    "anyio": "4.16.0",
+    "idna": "3.20",
+    "sse-starlette": "3.6.0",
+    "starlette": "1.10.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "sse-starlette",
+   "status": "ok"
+  },
+  "cur:stack-data": {
+   "closure": {
+    "asttokens": "3.0.2",
+    "executing": "2.3.0",
+    "pure-eval": "0.2.4",
+    "stack-data": "0.6.3"
+   },
+   "spec": "stack-data",
+   "status": "ok"
+  },
+  "cur:starlette": {
+   "closure": {
+    "anyio": "4.16.0",
+    "idna": "3.20",
+    "starlette": "1.10.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "starlette",
+   "status": "ok"
+  },
+  "cur:structlog": {
+   "closure": {
+    "structlog": "26.1.0"
+   },
+   "spec": "structlog",
+   "status": "ok"
+  },
+  "cur:sympy": {
+   "closure": {
+    "mpmath": "1.3.0",
+    "sympy": "1.14.0"
+   },
+   "spec": "sympy",
+   "status": "ok"
+  },
+  "cur:tabulate": {
+   "closure": {
+    "tabulate": "0.10.0"
+   },
+   "spec": "tabulate",
+   "status": "ok"
+  },
+  "cur:tenacity": {
+   "closure": {
+    "tenacity": "9.2.1"
+   },
+   "spec": "tenacity",
+   "status": "ok"
+  },
+  "cur:threadpoolctl": {
+   "closure": {
+    "threadpoolctl": "3.7.0"
+   },
+   "spec": "threadpoolctl",
+   "status": "ok"
+  },
+  "cur:tiktoken": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "idna": "3.20",
+    "regex": "2026.9.29",
+    "requests": "2.34.2",
+    "tiktoken": "0.14.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "tiktoken",
+   "status": "ok"
+  },
+  "cur:tinycss2": {
+   "closure": {
+    "tinycss2": "1.5.1",
+    "webencodings": "0.6.1"
+   },
+   "spec": "tinycss2",
+   "status": "ok"
+  },
+  "cur:tokenizers": {
+   "closure": {
+    "anyio": "4.16.0",
+    "click": "8.5.0",
+    "filelock": "4.2.8",
+    "fsspec": "2026.9.0",
+    "h11": "0.16.0",
+    "hf-xet": "1.8.0",
+    "httpcore2": "2.16.0",
+    "httpx2": "2.16.0",
+    "huggingface-hub": "2.4.0",
+    "idna": "3.20",
+    "packaging": "26.3",
+    "pyyaml": "6.0.3",
+    "tokenizers": "0.23.3",
+    "tqdm": "4.70.1",
+    "truststore": "0.10.5",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "tokenizers",
+   "status": "ok"
+  },
+  "cur:toml": {
+   "closure": {
+    "toml": "0.10.2"
+   },
+   "spec": "toml",
+   "status": "ok"
+  },
+  "cur:tomli": {
+   "closure": {
+    "tomli": "2.5.0"
+   },
+   "spec": "tomli",
+   "status": "ok"
+  },
+  "cur:tomlkit": {
+   "closure": {
+    "tomlkit": "0.15.2"
+   },
+   "spec": "tomlkit",
+   "status": "ok"
+  },
+  "cur:tornado": {
+   "closure": {
+    "tornado": "6.6"
+   },
+   "spec": "tornado",
+   "status": "ok"
+  },
+  "cur:tqdm": {
+   "closure": {
+    "tqdm": "4.70.1"
+   },
+   "spec": "tqdm",
+   "status": "ok"
+  },
+  "cur:traitlets": {
+   "closure": {
+    "traitlets": "5.16.1"
+   },
+   "spec": "traitlets",
+   "status": "ok"
+  },
+  "cur:transformers": {
+   "closure": {
+    "annotated-doc": "0.0.5",
+    "anyio": "4.16.0",
+    "click": "8.5.0",
+    "filelock": "4.2.8",
+    "fsspec": "2026.9.0",
+    "h11": "0.16.0",
+    "hf-xet": "1.8.0",
+    "httpcore2": "2.16.0",
+    "httpx2": "2.16.0",
+    "huggingface-hub": "2.4.0",
+    "idna": "3.20",
+    "markdown-it-py": "4.2.0",
+    "mdurl": "0.1.2",
+    "numpy": "2.5.4",
+    "packaging": "26.3",
+    "pygments": "2.21.0",
+    "pyyaml": "6.0.3",
+    "regex": "2026.9.29",
+    "rich": "15.0.0",
+    "safetensors": "0.8.0",
+    "shellingham": "1.5.4",
+    "tokenizers": "0.23.3",
+    "tqdm": "4.70.1",
+    "transformers": "5.22.1",
+    "truststore": "0.10.5",
+    "typer": "0.27.3",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "transformers",
+   "status": "ok"
+  },
+  "cur:trove-classifiers": {
+   "closure": {
+    "trove-classifiers": "2026.9.21.13"
+   },
+   "spec": "trove-classifiers",
+   "status": "ok"
+  },
+  "cur:truststore": {
+   "closure": {
+    "truststore": "0.10.5"
+   },
+   "spec": "truststore",
+   "status": "ok"
+  },
+  "cur:typer": {
+   "closure": {
+    "annotated-doc": "0.0.5",
+    "markdown-it-py": "4.2.0",
+    "mdurl": "0.1.2",
+    "pygments": "2.21.0",
+    "rich": "15.0.0",
+    "shellingham": "1.5.4",
+    "typer": "0.27.3"
+   },
+   "spec": "typer",
+   "status": "ok"
+  },
+  "cur:typing-extensions": {
+   "closure": {
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "typing-extensions",
+   "status": "ok"
+  },
+  "cur:typing-inspection": {
+   "closure": {
+    "typing-extensions": "4.16.0",
+    "typing-inspection": "0.4.5"
+   },
+   "spec": "typing-inspection",
+   "status": "ok"
+  },
+  "cur:tzdata": {
+   "closure": {
+    "tzdata": "2026.6"
+   },
+   "spec": "tzdata",
+   "status": "ok"
+  },
+  "cur:tzlocal": {
+   "closure": {
+    "tzlocal": "5.4.5"
+   },
+   "spec": "tzlocal",
+   "status": "ok"
+  },
+  "cur:uritemplate": {
+   "closure": {
+    "uritemplate": "4.2.0"
+   },
+   "spec": "uritemplate",
+   "status": "ok"
+  },
+  "cur:urllib3": {
+   "closure": {
+    "urllib3": "2.8.0"
+   },
+   "spec": "urllib3",
+   "status": "ok"
+  },
+  "cur:uv": {
+   "closure": {
+    "uv": "0.13.7"
+   },
+   "spec": "uv",
+   "status": "ok"
+  },
+  "cur:uvicorn": {
+   "closure": {
+    "click": "8.5.0",
+    "h11": "0.16.0",
+    "uvicorn": "0.54.0"
+   },
+   "spec": "uvicorn",
+   "status": "ok"
+  },
+  "cur:uvloop": {
+   "closure": {
+    "uvloop": "0.23.0"
+   },
+   "spec": "uvloop",
+   "status": "ok"
+  },
+  "cur:virtualenv": {
+   "closure": {
+    "distlib": "0.4.4",
+    "filelock": "4.2.8",
+    "packaging": "26.3",
+    "platformdirs": "4.14.4",
+    "python-discovery": "1.9.4",
+    "virtualenv": "21.15.5"
+   },
+   "spec": "virtualenv",
+   "status": "ok"
+  },
+  "cur:watchdog": {
+   "closure": {
+    "watchdog": "7.0.0"
+   },
+   "spec": "watchdog",
+   "status": "ok"
+  },
+  "cur:watchfiles": {
+   "closure": {
+    "anyio": "4.16.0",
+    "idna": "3.20",
+    "typing-extensions": "4.16.0",
+    "watchfiles": "1.3.0"
+   },
+   "spec": "watchfiles",
+   "status": "ok"
+  },
+  "cur:wcwidth": {
+   "closure": {
+    "wcwidth": "0.9.4"
+   },
+   "spec": "wcwidth",
+   "status": "ok"
+  },
+  "cur:webencodings": {
+   "closure": {
+    "webencodings": "0.6.1"
+   },
+   "spec": "webencodings",
+   "status": "ok"
+  },
+  "cur:websocket-client": {
+   "closure": {
+    "websocket-client": "1.9.2"
+   },
+   "spec": "websocket-client",
+   "status": "ok"
+  },
+  "cur:websockets": {
+   "closure": {
+    "websockets": "17.4"
+   },
+   "spec": "websockets",
+   "status": "ok"
+  },
+  "cur:werkzeug": {
+   "closure": {
+    "markupsafe": "3.0.4",
+    "werkzeug": "3.1.9"
+   },
+   "spec": "werkzeug",
+   "status": "ok"
+  },
+  "cur:wheel": {
+   "closure": {
+    "packaging": "26.3",
+    "wheel": "0.48.0"
+   },
+   "spec": "wheel",
+   "status": "ok"
+  },
+  "cur:wrapt": {
+   "closure": {
+    "wrapt": "2.5.2"
+   },
+   "spec": "wrapt",
+   "status": "ok"
+  },
+  "cur:xlsxwriter": {
+   "closure": {
+    "xlsxwriter": "3.3.1"
+   },
+   "spec": "xlsxwriter",
+   "status": "ok"
+  },
+  "cur:xmltodict": {
+   "closure": {
+    "xmltodict": "1.0.4"
+   },
+   "spec": "xmltodict",
+   "status": "ok"
+  },
+  "cur:xxhash": {
+   "closure": {
+    "xxhash": "4.0.2"
+   },
+   "spec": "xxhash",
+   "status": "ok"
+  },
+  "cur:yarl": {
+   "closure": {
+    "idna": "3.20",
+    "multidict": "7.2.1",
+    "propcache": "0.5.4",
+    "yarl": "1.25.1"
+   },
+   "spec": "yarl",
+   "status": "ok"
+  },
+  "cur:zipp": {
+   "closure": {
+    "zipp": "4.1.2"
+   },
+   "spec": "zipp",
+   "status": "ok"
+  },
+  "cur:zstandard": {
+   "closure": {
+    "zstandard": "0.25.0"
+   },
+   "spec": "zstandard",
+   "status": "ok"
+  },
+  "old:aiobotocore==2.4.2": {
+   "closure": {
+    "aiobotocore": "2.4.2",
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.5",
+    "aioitertools": "0.13.0",
+    "aiosignal": "1.4.0",
+    "attrs": "26.1.0",
+    "botocore": "1.27.59",
+    "frozenlist": "1.8.0",
+    "idna": "3.20",
+    "jmespath": "1.1.0",
+    "multidict": "7.2.1",
+    "propcache": "0.5.4",
+    "python-dateutil": "2.9.0.post0",
+    "six": "1.17.0",
+    "typing-extensions": "4.16.0",
+    "urllib3": "1.26.20",
+    "wrapt": "2.5.2",
+    "yarl": "1.25.1"
+   },
+   "spec": "aiobotocore==2.4.2",
+   "status": "ok"
+  },
+  "old:aiofiles==22.1.0": {
+   "closure": {
+    "aiofiles": "22.1.0"
+   },
+   "spec": "aiofiles==22.1.0",
+   "status": "ok"
+  },
+  "old:aiohttp==3.8.3": {
+   "error": "error: No solution found when resolving dependencies cause: Because aiohttp==3.8.3 has no usable wheels and you require aiohttp==3.8.3, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `aiohttp` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "aiohttp==3.8.3",
+   "status": "failed"
+  },
+  "old:aioitertools==0.11.0": {
+   "closure": {
+    "aioitertools": "0.11.0"
+   },
+   "spec": "aioitertools==0.11.0",
+   "status": "ok"
+  },
+  "old:aiosignal==1.3.1": {
+   "closure": {
+    "aiosignal": "1.3.1",
+    "frozenlist": "1.8.0"
+   },
+   "spec": "aiosignal==1.3.1",
+   "status": "ok"
+  },
+  "old:alembic==1.9.1": {
+   "closure": {
+    "alembic": "1.9.1",
+    "mako": "1.4.3",
+    "markupsafe": "3.0.4",
+    "sqlalchemy": "2.1.8",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "alembic==1.9.1",
+   "status": "ok"
+  },
+  "old:annotated-types==0.4.0": {
+   "closure": {
+    "annotated-types": "0.4.0"
+   },
+   "spec": "annotated-types==0.4.0",
+   "status": "ok"
+  },
+  "old:anyio==3.6.2": {
+   "closure": {
+    "anyio": "3.6.2",
+    "idna": "3.20",
+    "sniffio": "1.3.1"
+   },
+   "spec": "anyio==3.6.2",
+   "status": "ok"
+  },
+  "old:asgiref==3.6.0": {
+   "closure": {
+    "asgiref": "3.6.0"
+   },
+   "spec": "asgiref==3.6.0",
+   "status": "ok"
+  },
+  "old:asn1crypto==1.5.1": {
+   "closure": {
+    "asn1crypto": "1.5.1"
+   },
+   "spec": "asn1crypto==1.5.1",
+   "status": "ok"
+  },
+  "old:asttokens==2.2.1": {
+   "closure": {
+    "asttokens": "2.2.1",
+    "six": "1.17.0"
+   },
+   "spec": "asttokens==2.2.1",
+   "status": "ok"
+  },
+  "old:async-timeout==4.0.2": {
+   "closure": {
+    "async-timeout": "4.0.2"
+   },
+   "spec": "async-timeout==4.0.2",
+   "status": "ok"
+  },
+  "old:asyncpg==0.27.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because asyncpg==0.27.0 has no usable wheels and you require asyncpg==0.27.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `asyncpg` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "asyncpg==0.27.0",
+   "status": "failed"
+  },
+  "old:attrs==22.2.0": {
+   "closure": {
+    "attrs": "22.2.0"
+   },
+   "spec": "attrs==22.2.0",
+   "status": "ok"
+  },
+  "old:authlib==1.2.0": {
+   "closure": {
+    "authlib": "1.2.0",
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "pycparser": "3.12"
+   },
+   "spec": "authlib==1.2.0",
+   "status": "ok"
+  },
+  "old:awscli==1.27.41": {
+   "error": "error: No solution found when resolving dependencies cause: Because all of: pyyaml<=5.1b5 pyyaml>=5.1,<=5.4.1 have no usable wheels and only the following versions of pyyaml are available: pyyaml<=5.1b5 pyyaml==5.1b7 pyyaml>=5.1 we can conclude that all of: pyyaml<5.1b7 pyyaml>5.1b7,<=5.4.1 cannot be used. And because pyyaml==5.1b7 has no wheels with a matching Python implementation tag (e.g., `cp",
+   "spec": "awscli==1.27.41",
+   "status": "failed"
+  },
+  "old:awswrangler==2.18.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because all of: pandas>=1.2.0,<=1.4.4 pandas==1.5.1 have no usable wheels and only the following versions of pandas are available: pandas<=1.4.4 pandas==1.5.0 pandas>=1.5.1 we can conclude that all of: pandas>=1.2.0,<1.5.0 pandas>1.5.0,<=1.5.1 cannot be used. And because awswrangler==2.18.0 depends on one of: pandas>=1.2.0,<1.5.0 pandas>1",
+   "spec": "awswrangler==2.18.0",
+   "status": "failed"
+  },
+  "old:azure-core==1.26.1": {
+   "closure": {
+    "azure-core": "1.26.1",
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "idna": "3.20",
+    "requests": "2.34.2",
+    "six": "1.17.0",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "azure-core==1.26.1",
+   "status": "ok"
+  },
+  "old:azure-identity==1.12.0": {
+   "closure": {
+    "azure-core": "1.41.0",
+    "azure-identity": "1.12.0",
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "idna": "3.20",
+    "msal": "1.39.0",
+    "msal-extensions": "1.3.1",
+    "pycparser": "3.12",
+    "pyjwt": "2.15.1",
+    "requests": "2.34.2",
+    "six": "1.17.0",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "azure-identity==1.12.0",
+   "status": "ok"
+  },
+  "old:azure-storage-blob==12.14.1": {
+   "closure": {
+    "azure-core": "1.41.0",
+    "azure-storage-blob": "12.14.1",
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "idna": "3.20",
+    "isodate": "0.7.2",
+    "msrest": "0.7.1",
+    "oauthlib": "4.0.1",
+    "pycparser": "3.12",
+    "requests": "2.34.2",
+    "requests-oauthlib": "2.0.0",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "azure-storage-blob==12.14.1",
+   "status": "ok"
+  },
+  "old:babel==2.11.0": {
+   "closure": {
+    "babel": "2.11.0",
+    "pytz": "2026.6"
+   },
+   "spec": "babel==2.11.0",
+   "status": "ok"
+  },
+  "old:backoff==2.2.1": {
+   "closure": {
+    "backoff": "2.2.1"
+   },
+   "spec": "backoff==2.2.1",
+   "status": "ok"
+  },
+  "old:bcrypt==4.0.1": {
+   "closure": {
+    "bcrypt": "4.0.1"
+   },
+   "spec": "bcrypt==4.0.1",
+   "status": "ok"
+  },
+  "old:beartype==0.11.0": {
+   "closure": {
+    "beartype": "0.11.0"
+   },
+   "spec": "beartype==0.11.0",
+   "status": "ok"
+  },
+  "old:beautifulsoup4==4.11.1": {
+   "closure": {
+    "beautifulsoup4": "4.11.1",
+    "soupsieve": "4.0"
+   },
+   "spec": "beautifulsoup4==4.11.1",
+   "status": "ok"
+  },
+  "old:black==22.12.0": {
+   "closure": {
+    "black": "22.12.0",
+    "click": "8.5.0",
+    "mypy-extensions": "1.2.0",
+    "pathspec": "1.1.1",
+    "platformdirs": "4.14.4"
+   },
+   "spec": "black==22.12.0",
+   "status": "ok"
+  },
+  "old:blinker==1.5": {
+   "closure": {
+    "blinker": "1.5"
+   },
+   "spec": "blinker==1.5",
+   "status": "ok"
+  },
+  "old:boto3==1.26.41": {
+   "closure": {
+    "boto3": "1.26.41",
+    "botocore": "1.29.165",
+    "jmespath": "1.1.0",
+    "python-dateutil": "2.9.0.post0",
+    "s3transfer": "0.6.2",
+    "six": "1.17.0",
+    "urllib3": "1.26.20"
+   },
+   "spec": "boto3==1.26.41",
+   "status": "ok"
+  },
+  "old:botocore==1.29.41": {
+   "closure": {
+    "botocore": "1.29.41",
+    "jmespath": "1.1.0",
+    "python-dateutil": "2.9.0.post0",
+    "six": "1.17.0",
+    "urllib3": "1.26.20"
+   },
+   "spec": "botocore==1.29.41",
+   "status": "ok"
+  },
+  "old:brotli==1.0.9": {
+   "error": "error: No solution found when resolving dependencies cause: Because brotli==1.0.9 has no usable wheels and you require brotli==1.0.9, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `brotli` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "brotli==1.0.9",
+   "status": "failed"
+  },
+  "old:build==0.9.0": {
+   "closure": {
+    "build": "0.9.0",
+    "packaging": "26.3",
+    "pep517": "0.13.1"
+   },
+   "spec": "build==0.9.0",
+   "status": "ok"
+  },
+  "old:cachecontrol==0.12.11": {
+   "closure": {
+    "cachecontrol": "0.12.11",
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "idna": "3.20",
+    "msgpack": "1.2.4",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0"
+   },
+   "spec": "cachecontrol==0.12.11",
+   "status": "ok"
+  },
+  "old:cachetools==5.2.0": {
+   "closure": {
+    "cachetools": "5.2.0"
+   },
+   "spec": "cachetools==5.2.0",
+   "status": "ok"
+  },
+  "old:certifi==2022.12.7": {
+   "closure": {
+    "certifi": "2022.12.7"
+   },
+   "spec": "certifi==2022.12.7",
+   "status": "ok"
+  },
+  "old:cffi==1.15.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because cffi==1.15.1 has no usable wheels and you require cffi==1.15.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `cffi` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "cffi==1.15.1",
+   "status": "failed"
+  },
+  "old:cfgv==3.3.1": {
+   "closure": {
+    "cfgv": "3.3.1"
+   },
+   "spec": "cfgv==3.3.1",
+   "status": "ok"
+  },
+  "old:chardet==5.1.0": {
+   "closure": {
+    "chardet": "5.1.0"
+   },
+   "spec": "chardet==5.1.0",
+   "status": "ok"
+  },
+  "old:charset-normalizer==3.0.1": {
+   "closure": {
+    "charset-normalizer": "3.0.1"
+   },
+   "spec": "charset-normalizer==3.0.1",
+   "status": "ok"
+  },
+  "old:click==8.1.3": {
+   "closure": {
+    "click": "8.1.3"
+   },
+   "spec": "click==8.1.3",
+   "status": "ok"
+  },
+  "old:cloudpickle==2.2.0": {
+   "closure": {
+    "cloudpickle": "2.2.0"
+   },
+   "spec": "cloudpickle==2.2.0",
+   "status": "ok"
+  },
+  "old:colorama==0.4.6": {
+   "closure": {
+    "colorama": "0.4.6"
+   },
+   "spec": "colorama==0.4.6",
+   "status": "ok"
+  },
+  "old:contourpy==1.0.6": {
+   "error": "error: No solution found when resolving dependencies cause: Because contourpy==1.0.6 has no usable wheels and you require contourpy==1.0.6, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `contourpy` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "contourpy==1.0.6",
+   "status": "failed"
+  },
+  "old:coverage==7.0.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because coverage==7.0.1 has no usable wheels and you require coverage==7.0.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `coverage` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "coverage==7.0.1",
+   "status": "failed"
+  },
+  "old:croniter==1.3.8": {
+   "closure": {
+    "croniter": "1.3.8",
+    "python-dateutil": "4.0.0",
+    "tzdata": "2026.6"
+   },
+   "spec": "croniter==1.3.8",
+   "status": "ok"
+  },
+  "old:cryptography==38.0.4": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "38.0.4",
+    "pycparser": "3.12"
+   },
+   "spec": "cryptography==38.0.4",
+   "status": "ok"
+  },
+  "old:cycler==0.11.0": {
+   "closure": {
+    "cycler": "0.11.0"
+   },
+   "spec": "cycler==0.11.0",
+   "status": "ok"
+  },
+  "old:cython==0.29.32": {
+   "closure": {
+    "cython": "0.29.32"
+   },
+   "spec": "cython==0.29.32",
+   "status": "ok"
+  },
+  "old:debugpy==1.6.4": {
+   "closure": {
+    "debugpy": "1.6.4"
+   },
+   "spec": "debugpy==1.6.4",
+   "status": "ok"
+  },
+  "old:decorator==5.1.1": {
+   "closure": {
+    "decorator": "5.1.1"
+   },
+   "spec": "decorator==5.1.1",
+   "status": "ok"
+  },
+  "old:defusedxml==0.7.1": {
+   "closure": {
+    "defusedxml": "0.7.1"
+   },
+   "spec": "defusedxml==0.7.1",
+   "status": "ok"
+  },
+  "old:deprecated==1.2.13": {
+   "closure": {
+    "deprecated": "1.2.13",
+    "wrapt": "1.17.3"
+   },
+   "spec": "deprecated==1.2.13",
+   "status": "ok"
+  },
+  "old:dill==0.3.6": {
+   "closure": {
+    "dill": "0.3.6"
+   },
+   "spec": "dill==0.3.6",
+   "status": "ok"
+  },
+  "old:distlib==0.3.6": {
+   "closure": {
+    "distlib": "0.3.6"
+   },
+   "spec": "distlib==0.3.6",
+   "status": "ok"
+  },
+  "old:distro==1.8.0": {
+   "closure": {
+    "distro": "1.8.0"
+   },
+   "spec": "distro==1.8.0",
+   "status": "ok"
+  },
+  "old:dnspython==2.2.1": {
+   "closure": {
+    "dnspython": "2.2.1"
+   },
+   "spec": "dnspython==2.2.1",
+   "status": "ok"
+  },
+  "old:docker==6.0.1": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "docker": "6.0.1",
+    "idna": "3.20",
+    "packaging": "26.3",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0",
+    "websocket-client": "1.9.2"
+   },
+   "spec": "docker==6.0.1",
+   "status": "ok"
+  },
+  "old:docstring-parser==0.15": {
+   "closure": {
+    "docstring-parser": "0.15"
+   },
+   "spec": "docstring-parser==0.15",
+   "status": "ok"
+  },
+  "old:docutils==0.19": {
+   "closure": {
+    "docutils": "0.19"
+   },
+   "spec": "docutils==0.19",
+   "status": "ok"
+  },
+  "old:editables==0.3": {
+   "closure": {
+    "editables": "0.3"
+   },
+   "spec": "editables==0.3",
+   "status": "ok"
+  },
+  "old:email-validator==1.3.0": {
+   "closure": {
+    "dnspython": "2.9.2",
+    "email-validator": "1.3.0",
+    "idna": "3.20"
+   },
+   "spec": "email-validator==1.3.0",
+   "status": "ok"
+  },
+  "old:et-xmlfile==1.1.0": {
+   "closure": {
+    "et-xmlfile": "1.1.0"
+   },
+   "spec": "et-xmlfile==1.1.0",
+   "status": "ok"
+  },
+  "old:exceptiongroup==1.1.0": {
+   "closure": {
+    "exceptiongroup": "1.1.0"
+   },
+   "spec": "exceptiongroup==1.1.0",
+   "status": "ok"
+  },
+  "old:execnet==1.9.0": {
+   "closure": {
+    "execnet": "1.9.0"
+   },
+   "spec": "execnet==1.9.0",
+   "status": "ok"
+  },
+  "old:executing==1.2.0": {
+   "closure": {
+    "executing": "1.2.0"
+   },
+   "spec": "executing==1.2.0",
+   "status": "ok"
+  },
+  "old:fastapi==0.88.0": {
+   "closure": {
+    "anyio": "4.16.0",
+    "fastapi": "0.88.0",
+    "idna": "3.20",
+    "pydantic": "1.10.27",
+    "starlette": "0.22.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "fastapi==0.88.0",
+   "status": "ok"
+  },
+  "old:fastjsonschema==2.16.2": {
+   "closure": {
+    "fastjsonschema": "2.16.2"
+   },
+   "spec": "fastjsonschema==2.16.2",
+   "status": "ok"
+  },
+  "old:fastuuid==0.8.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because fastuuid==0.8.0 has no usable wheels and you require fastuuid==0.8.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `fastuuid` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "fastuuid==0.8.0",
+   "status": "failed"
+  },
+  "old:filelock==3.9.0": {
+   "closure": {
+    "filelock": "3.9.0"
+   },
+   "spec": "filelock==3.9.0",
+   "status": "ok"
+  },
+  "old:flask==2.2.2": {
+   "closure": {
+    "click": "8.5.0",
+    "flask": "2.2.2",
+    "itsdangerous": "2.2.0",
+    "jinja2": "3.1.6",
+    "markupsafe": "3.0.4",
+    "werkzeug": "3.1.9"
+   },
+   "spec": "flask==2.2.2",
+   "status": "ok"
+  },
+  "old:flatbuffers==22.12.6": {
+   "closure": {
+    "flatbuffers": "22.12.6"
+   },
+   "spec": "flatbuffers==22.12.6",
+   "status": "ok"
+  },
+  "old:fonttools==4.38.0": {
+   "closure": {
+    "fonttools": "4.38.0"
+   },
+   "spec": "fonttools==4.38.0",
+   "status": "ok"
+  },
+  "old:frozenlist==1.3.3": {
+   "error": "error: No solution found when resolving dependencies cause: Because frozenlist==1.3.3 has no usable wheels and you require frozenlist==1.3.3, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `frozenlist` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "frozenlist==1.3.3",
+   "status": "failed"
+  },
+  "old:fsspec==2022.11.0": {
+   "closure": {
+    "fsspec": "2022.11.0"
+   },
+   "spec": "fsspec==2022.11.0",
+   "status": "ok"
+  },
+  "old:gitdb==4.0.10": {
+   "closure": {
+    "gitdb": "4.0.10",
+    "smmap": "5.0.3"
+   },
+   "spec": "gitdb==4.0.10",
+   "status": "ok"
+  },
+  "old:gitpython==3.1.30": {
+   "closure": {
+    "gitdb": "4.0.12",
+    "gitpython": "3.1.30",
+    "smmap": "5.0.3"
+   },
+   "spec": "gitpython==3.1.30",
+   "status": "ok"
+  },
+  "old:google-api-core==2.11.0": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.11.0",
+    "google-auth": "2.62.1",
+    "googleapis-common-protos": "1.75.0",
+    "idna": "3.20",
+    "protobuf": "4.25.9",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-api-core==2.11.0",
+   "status": "ok"
+  },
+  "old:google-api-python-client==2.70.0": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.43.2",
+    "google-api-python-client": "2.70.0",
+    "google-auth": "2.62.1",
+    "google-auth-httplib2": "0.4.4",
+    "googleapis-common-protos": "1.76.0",
+    "httplib2": "0.32.1",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "proto-plus": "1.29.0",
+    "protobuf": "7.36.2",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "pyparsing": "3.3.3",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "uritemplate": "4.2.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-api-python-client==2.70.0",
+   "status": "ok"
+  },
+  "old:google-auth-httplib2==0.1.0": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "google-auth": "2.62.1",
+    "google-auth-httplib2": "0.1.0",
+    "httplib2": "0.32.1",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "pyparsing": "3.3.3",
+    "six": "1.17.0"
+   },
+   "spec": "google-auth-httplib2==0.1.0",
+   "status": "ok"
+  },
+  "old:google-auth-oauthlib==0.8.0": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-auth": "2.62.1",
+    "google-auth-oauthlib": "0.8.0",
+    "idna": "3.20",
+    "oauthlib": "4.0.1",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "requests": "2.34.2",
+    "requests-oauthlib": "2.0.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-auth-oauthlib==0.8.0",
+   "status": "ok"
+  },
+  "old:google-auth==2.15.0": {
+   "closure": {
+    "cachetools": "5.5.2",
+    "google-auth": "2.15.0",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "rsa": "4.9.1",
+    "six": "1.17.0"
+   },
+   "spec": "google-auth==2.15.0",
+   "status": "ok"
+  },
+  "old:google-cloud-aiplatform==1.20.0": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.30.3",
+    "google-auth": "2.62.1",
+    "google-cloud-aiplatform": "1.20.0",
+    "google-cloud-bigquery": "2.34.3",
+    "google-cloud-core": "2.8.0",
+    "google-cloud-resource-manager": "1.18.0",
+    "google-cloud-storage": "2.19.0",
+    "google-crc32c": "1.9.0",
+    "google-resumable-media": "2.11.0",
+    "googleapis-common-protos": "1.75.0",
+    "grpc-google-iam-v1": "0.14.4",
+    "grpcio": "1.85.1",
+    "grpcio-status": "1.62.3",
+    "idna": "3.20",
+    "packaging": "21.3",
+    "proto-plus": "1.28.2",
+    "protobuf": "4.25.9",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "2.9.0.post0",
+    "requests": "2.34.2",
+    "six": "1.17.0",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-cloud-aiplatform==1.20.0",
+   "status": "ok"
+  },
+  "old:google-cloud-bigquery==3.4.1": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.30.3",
+    "google-auth": "2.62.1",
+    "google-cloud-bigquery": "3.4.1",
+    "google-cloud-core": "2.8.0",
+    "google-crc32c": "1.9.0",
+    "google-resumable-media": "2.11.0",
+    "googleapis-common-protos": "1.75.0",
+    "grpcio": "1.85.1",
+    "grpcio-status": "1.62.3",
+    "idna": "3.20",
+    "packaging": "21.3",
+    "proto-plus": "1.28.2",
+    "protobuf": "4.25.9",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "2.9.0.post0",
+    "requests": "2.34.2",
+    "six": "1.17.0",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-cloud-bigquery==3.4.1",
+   "status": "ok"
+  },
+  "old:google-cloud-core==2.3.2": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.43.2",
+    "google-auth": "2.62.1",
+    "google-cloud-core": "2.3.2",
+    "googleapis-common-protos": "1.76.0",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "proto-plus": "1.29.0",
+    "protobuf": "7.36.2",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-cloud-core==2.3.2",
+   "status": "ok"
+  },
+  "old:google-cloud-storage==2.7.0": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-api-core": "2.43.2",
+    "google-auth": "2.62.1",
+    "google-cloud-core": "2.8.0",
+    "google-cloud-storage": "2.7.0",
+    "google-crc32c": "1.9.0",
+    "google-resumable-media": "2.11.0",
+    "googleapis-common-protos": "1.76.0",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "proto-plus": "1.29.0",
+    "protobuf": "7.36.2",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "google-cloud-storage==2.7.0",
+   "status": "ok"
+  },
+  "old:google-crc32c==1.5.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because google-crc32c==1.5.0 has no usable wheels and you require google-crc32c==1.5.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `google-crc32c` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "google-crc32c==1.5.0",
+   "status": "failed"
+  },
+  "old:google-resumable-media==2.4.0": {
+   "closure": {
+    "google-crc32c": "1.9.0",
+    "google-resumable-media": "2.4.0"
+   },
+   "spec": "google-resumable-media==2.4.0",
+   "status": "ok"
+  },
+  "old:googleapis-common-protos==1.57.0": {
+   "closure": {
+    "googleapis-common-protos": "1.57.0",
+    "protobuf": "4.25.9"
+   },
+   "spec": "googleapis-common-protos==1.57.0",
+   "status": "ok"
+  },
+  "old:greenlet==2.0.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because greenlet==2.0.1 has no usable wheels and you require greenlet==2.0.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `greenlet` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "greenlet==2.0.1",
+   "status": "failed"
+  },
+  "old:grpc-google-iam-v1==0.12.4": {
+   "closure": {
+    "googleapis-common-protos": "1.76.0",
+    "grpc-google-iam-v1": "0.12.4",
+    "grpcio": "1.85.1",
+    "protobuf": "7.36.2",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "grpc-google-iam-v1==0.12.4",
+   "status": "ok"
+  },
+  "old:grpcio-status==1.51.1": {
+   "closure": {
+    "googleapis-common-protos": "1.76.0",
+    "grpcio": "1.85.1",
+    "grpcio-status": "1.51.1",
+    "protobuf": "7.36.2",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "grpcio-status==1.51.1",
+   "status": "ok"
+  },
+  "old:grpcio-tools==1.51.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because grpcio-tools==1.51.1 has no usable wheels and you require grpcio-tools==1.51.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `grpcio-tools` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "grpcio-tools==1.51.1",
+   "status": "failed"
+  },
+  "old:grpcio==1.51.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because grpcio==1.51.1 has no usable wheels and you require grpcio==1.51.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `grpcio` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "grpcio==1.51.1",
+   "status": "failed"
+  },
+  "old:gunicorn==20.1.0": {
+   "closure": {
+    "gunicorn": "20.1.0",
+    "setuptools": "84.2.1"
+   },
+   "spec": "gunicorn==20.1.0",
+   "status": "ok"
+  },
+  "old:h11==0.14.0": {
+   "closure": {
+    "h11": "0.14.0"
+   },
+   "spec": "h11==0.14.0",
+   "status": "ok"
+  },
+  "old:h2==4.1.0": {
+   "closure": {
+    "h2": "4.1.0",
+    "hpack": "4.2.0",
+    "hyperframe": "6.1.0"
+   },
+   "spec": "h2==4.1.0",
+   "status": "ok"
+  },
+  "old:hatchling==1.12.1": {
+   "closure": {
+    "editables": "0.6",
+    "hatchling": "1.12.1",
+    "packaging": "26.3",
+    "pathspec": "1.1.1",
+    "pluggy": "1.7.0"
+   },
+   "spec": "hatchling==1.12.1",
+   "status": "ok"
+  },
+  "old:hpack==4.0.0": {
+   "closure": {
+    "hpack": "4.0.0"
+   },
+   "spec": "hpack==4.0.0",
+   "status": "ok"
+  },
+  "old:httpcore==0.16.3": {
+   "closure": {
+    "anyio": "4.16.0",
+    "certifi": "2026.10.23",
+    "h11": "0.14.0",
+    "httpcore": "0.16.3",
+    "idna": "3.20",
+    "sniffio": "1.3.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "httpcore==0.16.3",
+   "status": "ok"
+  },
+  "old:httplib2==0.21.0": {
+   "closure": {
+    "httplib2": "0.21.0",
+    "pyparsing": "3.3.3"
+   },
+   "spec": "httplib2==0.21.0",
+   "status": "ok"
+  },
+  "old:httptools==0.5.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because httptools==0.5.0 has no usable wheels and you require httptools==0.5.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `httptools` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "httptools==0.5.0",
+   "status": "failed"
+  },
+  "old:httpx==0.23.1": {
+   "closure": {
+    "anyio": "4.16.0",
+    "certifi": "2026.10.23",
+    "h11": "0.14.0",
+    "httpcore": "0.16.3",
+    "httpx": "0.23.1",
+    "idna": "3.20",
+    "rfc3986": "1.5.0",
+    "sniffio": "1.3.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "httpx==0.23.1",
+   "status": "ok"
+  },
+  "old:huggingface-hub==0.11.1": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "filelock": "4.2.8",
+    "huggingface-hub": "0.11.1",
+    "idna": "3.20",
+    "packaging": "26.3",
+    "pyyaml": "6.0.3",
+    "requests": "2.34.2",
+    "tqdm": "4.70.1",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "huggingface-hub==0.11.1",
+   "status": "ok"
+  },
+  "old:hyperframe==6.0.1": {
+   "closure": {
+    "hyperframe": "6.0.1"
+   },
+   "spec": "hyperframe==6.0.1",
+   "status": "ok"
+  },
+  "old:identify==2.5.11": {
+   "closure": {
+    "identify": "2.5.11"
+   },
+   "spec": "identify==2.5.11",
+   "status": "ok"
+  },
+  "old:idna==3.4": {
+   "closure": {
+    "idna": "3.4"
+   },
+   "spec": "idna==3.4",
+   "status": "ok"
+  },
+  "old:importlib-metadata==5.2.0": {
+   "closure": {
+    "importlib-metadata": "5.2.0",
+    "zipp": "4.1.2"
+   },
+   "spec": "importlib-metadata==5.2.0",
+   "status": "ok"
+  },
+  "old:iniconfig==1.1.1": {
+   "closure": {
+    "iniconfig": "1.1.1"
+   },
+   "spec": "iniconfig==1.1.1",
+   "status": "ok"
+  },
+  "old:ipython==8.7.0": {
+   "closure": {
+    "asttokens": "3.0.2",
+    "backcall": "0.2.0",
+    "decorator": "5.3.1",
+    "executing": "2.3.0",
+    "ipython": "8.7.0",
+    "jedi": "0.20.1",
+    "matplotlib-inline": "0.2.2",
+    "parso": "0.8.7",
+    "pexpect": "4.9.0",
+    "pickleshare": "0.7.5",
+    "prompt-toolkit": "3.0.53",
+    "ptyprocess": "0.7.0",
+    "pure-eval": "0.2.4",
+    "pygments": "2.21.0",
+    "stack-data": "0.6.3",
+    "traitlets": "5.16.1",
+    "wcwidth": "0.9.4"
+   },
+   "spec": "ipython==8.7.0",
+   "status": "ok"
+  },
+  "old:isodate==0.6.1": {
+   "closure": {
+    "isodate": "0.6.1",
+    "six": "1.17.0"
+   },
+   "spec": "isodate==0.6.1",
+   "status": "ok"
+  },
+  "old:isort==5.11.4": {
+   "closure": {
+    "isort": "5.11.4"
+   },
+   "spec": "isort==5.11.4",
+   "status": "ok"
+  },
+  "old:itsdangerous==2.1.2": {
+   "closure": {
+    "itsdangerous": "2.1.2"
+   },
+   "spec": "itsdangerous==2.1.2",
+   "status": "ok"
+  },
+  "old:jaraco-classes==3.2.3": {
+   "closure": {
+    "jaraco-classes": "3.2.3",
+    "more-itertools": "11.2.1"
+   },
+   "spec": "jaraco-classes==3.2.3",
+   "status": "ok"
+  },
+  "old:jaraco-context==4.2.0": {
+   "closure": {
+    "jaraco-context": "4.2.0"
+   },
+   "spec": "jaraco-context==4.2.0",
+   "status": "ok"
+  },
+  "old:jaraco-functools==3.5.2": {
+   "closure": {
+    "jaraco-functools": "3.5.2",
+    "more-itertools": "11.2.1"
+   },
+   "spec": "jaraco-functools==3.5.2",
+   "status": "ok"
+  },
+  "old:jedi==0.18.2": {
+   "closure": {
+    "jedi": "0.18.2",
+    "parso": "0.8.7"
+   },
+   "spec": "jedi==0.18.2",
+   "status": "ok"
+  },
+  "old:jeepney==0.8.0": {
+   "closure": {
+    "jeepney": "0.8.0"
+   },
+   "spec": "jeepney==0.8.0",
+   "status": "ok"
+  },
+  "old:jinja2==3.1.2": {
+   "closure": {
+    "jinja2": "3.1.2",
+    "markupsafe": "3.0.4"
+   },
+   "spec": "jinja2==3.1.2",
+   "status": "ok"
+  },
+  "old:jmespath==1.0.1": {
+   "closure": {
+    "jmespath": "1.0.1"
+   },
+   "spec": "jmespath==1.0.1",
+   "status": "ok"
+  },
+  "old:joblib==1.2.0": {
+   "closure": {
+    "joblib": "1.2.0"
+   },
+   "spec": "joblib==1.2.0",
+   "status": "ok"
+  },
+  "old:jsonpatch==1.32": {
+   "closure": {
+    "jsonpatch": "1.32",
+    "jsonpointer": "3.8"
+   },
+   "spec": "jsonpatch==1.32",
+   "status": "ok"
+  },
+  "old:jsonpointer==2.3": {
+   "closure": {
+    "jsonpointer": "2.3"
+   },
+   "spec": "jsonpointer==2.3",
+   "status": "ok"
+  },
+  "old:jsonref==1.0.1": {
+   "closure": {
+    "jsonref": "1.0.1"
+   },
+   "spec": "jsonref==1.0.1",
+   "status": "ok"
+  },
+  "old:jsonschema-specifications==2022.12.3": {
+   "closure": {
+    "attrs": "26.1.0",
+    "jsonschema-specifications": "2022.12.3",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "jsonschema-specifications==2022.12.3",
+   "status": "ok"
+  },
+  "old:jsonschema==4.17.3": {
+   "closure": {
+    "attrs": "26.1.0",
+    "jsonschema": "4.17.3",
+    "pyrsistent": "0.20.0"
+   },
+   "spec": "jsonschema==4.17.3",
+   "status": "ok"
+  },
+  "old:jupyter-client==7.4.8": {
+   "closure": {
+    "entrypoints": "0.4.2",
+    "jupyter-client": "7.4.8",
+    "jupyter-core": "5.9.1",
+    "nest-asyncio": "1.6.0",
+    "platformdirs": "4.14.4",
+    "python-dateutil": "4.0.0",
+    "pyzmq": "27.3.0",
+    "tornado": "6.6",
+    "traitlets": "5.16.1",
+    "tzdata": "2026.6"
+   },
+   "spec": "jupyter-client==7.4.8",
+   "status": "ok"
+  },
+  "old:jupyter-core==5.1.1": {
+   "closure": {
+    "jupyter-core": "5.1.1",
+    "platformdirs": "4.14.4",
+    "traitlets": "5.16.1"
+   },
+   "spec": "jupyter-core==5.1.1",
+   "status": "ok"
+  },
+  "old:keyring==23.13.1": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "jaraco-classes": "3.4.0",
+    "jeepney": "0.9.0",
+    "keyring": "23.13.1",
+    "more-itertools": "11.2.1",
+    "pycparser": "3.12",
+    "secretstorage": "3.5.0"
+   },
+   "spec": "keyring==23.13.1",
+   "status": "ok"
+  },
+  "old:kiwisolver==1.4.4": {
+   "error": "error: No solution found when resolving dependencies cause: Because kiwisolver==1.4.4 has no usable wheels and you require kiwisolver==1.4.4, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `kiwisolver` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "kiwisolver==1.4.4",
+   "status": "failed"
+  },
+  "old:kubernetes==25.3.0": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "google-auth": "2.62.1",
+    "idna": "3.20",
+    "kubernetes": "25.3.0",
+    "oauthlib": "4.0.1",
+    "pyasn1": "0.6.5",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "3.12",
+    "python-dateutil": "4.0.0",
+    "pyyaml": "6.0.3",
+    "requests": "2.34.2",
+    "requests-oauthlib": "2.0.0",
+    "setuptools": "84.2.1",
+    "six": "1.17.0",
+    "tzdata": "2026.6",
+    "urllib3": "2.8.0",
+    "websocket-client": "1.9.2"
+   },
+   "spec": "kubernetes==25.3.0",
+   "status": "ok"
+  },
+  "old:langchain==0.0.53": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "greenlet": "3.5.6",
+    "idna": "3.20",
+    "langchain": "0.0.53",
+    "numpy": "1.26.4",
+    "pydantic": "1.10.27",
+    "pyyaml": "6.0.3",
+    "requests": "2.34.2",
+    "sqlalchemy": "1.4.54",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "langchain==0.0.53",
+   "status": "ok"
+  },
+  "old:lark==1.1.5": {
+   "closure": {
+    "lark": "1.1.5"
+   },
+   "spec": "lark==1.1.5",
+   "status": "ok"
+  },
+  "old:loguru==0.6.0": {
+   "closure": {
+    "loguru": "0.6.0"
+   },
+   "spec": "loguru==0.6.0",
+   "status": "ok"
+  },
+  "old:lxml==4.9.2": {
+   "error": "error: No solution found when resolving dependencies cause: Because lxml==4.9.2 has no usable wheels and you require lxml==4.9.2, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `lxml` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "lxml==4.9.2",
+   "status": "failed"
+  },
+  "old:lz4==4.3.2": {
+   "error": "error: No solution found when resolving dependencies cause: Because lz4==4.3.2 has no usable wheels and you require lz4==4.3.2, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `lz4` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "lz4==4.3.2",
+   "status": "failed"
+  },
+  "old:mako==1.2.4": {
+   "closure": {
+    "mako": "1.2.4",
+    "markupsafe": "3.0.4"
+   },
+   "spec": "mako==1.2.4",
+   "status": "ok"
+  },
+  "old:markdown-it-py==2.1.0": {
+   "closure": {
+    "markdown-it-py": "2.1.0",
+    "mdurl": "0.1.2"
+   },
+   "spec": "markdown-it-py==2.1.0",
+   "status": "ok"
+  },
+  "old:markdown==3.4.1": {
+   "closure": {
+    "markdown": "3.4.1"
+   },
+   "spec": "markdown==3.4.1",
+   "status": "ok"
+  },
+  "old:markupsafe==2.1.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because markupsafe==2.1.1 has no usable wheels and you require markupsafe==2.1.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `markupsafe` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "markupsafe==2.1.1",
+   "status": "failed"
+  },
+  "old:marshmallow==3.19.0": {
+   "closure": {
+    "marshmallow": "3.19.0",
+    "packaging": "26.3"
+   },
+   "spec": "marshmallow==3.19.0",
+   "status": "ok"
+  },
+  "old:matplotlib-inline==0.1.6": {
+   "closure": {
+    "matplotlib-inline": "0.1.6",
+    "traitlets": "5.16.1"
+   },
+   "spec": "matplotlib-inline==0.1.6",
+   "status": "ok"
+  },
+  "old:matplotlib==3.6.2": {
+   "error": "error: No solution found when resolving dependencies cause: Because matplotlib==3.6.2 has no usable wheels and you require matplotlib==3.6.2, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `matplotlib` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "matplotlib==3.6.2",
+   "status": "failed"
+  },
+  "old:mdurl==0.1.2": {
+   "closure": {
+    "mdurl": "0.1.2"
+   },
+   "spec": "mdurl==0.1.2",
+   "status": "ok"
+  },
+  "old:more-itertools==9.0.0": {
+   "closure": {
+    "more-itertools": "9.0.0"
+   },
+   "spec": "more-itertools==9.0.0",
+   "status": "ok"
+  },
+  "old:mpmath==1.2.1": {
+   "closure": {
+    "mpmath": "1.2.1"
+   },
+   "spec": "mpmath==1.2.1",
+   "status": "ok"
+  },
+  "old:msal-extensions==1.0.0": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "50.0.2",
+    "idna": "3.20",
+    "msal": "1.39.0",
+    "msal-extensions": "1.0.0",
+    "portalocker": "2.10.1",
+    "pycparser": "3.12",
+    "pyjwt": "2.15.1",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0"
+   },
+   "spec": "msal-extensions==1.0.0",
+   "status": "ok"
+  },
+  "old:msal==1.20.0": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "cryptography": "40.0.2",
+    "idna": "3.20",
+    "msal": "1.20.0",
+    "pycparser": "3.12",
+    "pyjwt": "2.15.1",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0"
+   },
+   "spec": "msal==1.20.0",
+   "status": "ok"
+  },
+  "old:msgpack==1.0.4": {
+   "error": "error: No solution found when resolving dependencies cause: Because msgpack==1.0.4 has no usable wheels and you require msgpack==1.0.4, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `msgpack` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "msgpack==1.0.4",
+   "status": "failed"
+  },
+  "old:multidict==6.0.4": {
+   "error": "error: No solution found when resolving dependencies cause: Because multidict==6.0.4 has no usable wheels and you require multidict==6.0.4, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `multidict` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "multidict==6.0.4",
+   "status": "failed"
+  },
+  "old:multiprocess==0.70.14": {
+   "closure": {
+    "dill": "0.4.1",
+    "multiprocess": "0.70.14"
+   },
+   "spec": "multiprocess==0.70.14",
+   "status": "ok"
+  },
+  "old:mypy-extensions==0.4.3": {
+   "closure": {
+    "mypy-extensions": "0.4.3"
+   },
+   "spec": "mypy-extensions==0.4.3",
+   "status": "ok"
+  },
+  "old:mypy==0.991": {
+   "closure": {
+    "mypy": "0.991",
+    "mypy-extensions": "1.2.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "mypy==0.991",
+   "status": "ok"
+  },
+  "old:nbformat==5.7.1": {
+   "closure": {
+    "attrs": "26.1.0",
+    "fastjsonschema": "2.22.3",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "jupyter-core": "5.9.1",
+    "nbformat": "5.7.1",
+    "platformdirs": "4.14.4",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "traitlets": "5.16.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "nbformat==5.7.1",
+   "status": "ok"
+  },
+  "old:nest-asyncio==1.5.6": {
+   "closure": {
+    "nest-asyncio": "1.5.6"
+   },
+   "spec": "nest-asyncio==1.5.6",
+   "status": "ok"
+  },
+  "old:networkx==2.8.8": {
+   "closure": {
+    "networkx": "2.8.8"
+   },
+   "spec": "networkx==2.8.8",
+   "status": "ok"
+  },
+  "old:nodeenv==1.7.0": {
+   "closure": {
+    "nodeenv": "1.7.0",
+    "setuptools": "84.2.1"
+   },
+   "spec": "nodeenv==1.7.0",
+   "status": "ok"
+  },
+  "old:numpy==1.24.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because numpy==1.24.1 has no usable wheels and you require numpy==1.24.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `numpy` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "numpy==1.24.1",
+   "status": "failed"
+  },
+  "old:oauthlib==3.2.2": {
+   "closure": {
+    "oauthlib": "3.2.2"
+   },
+   "spec": "oauthlib==3.2.2",
+   "status": "ok"
+  },
+  "old:onnxruntime==1.13.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because onnxruntime==1.13.1 has no wheels with a matching Python ABI tag (e.g., `cp312`) and you require onnxruntime==1.13.1, we can conclude that your requirements are unsatisfiable. hint: You require CPython 3.12 (`cp312`), but we only found wheels for `onnxruntime` (v1.13.1) with the following Python ABI tags: `cp37m`, `cp38`, `cp39`, ",
+   "spec": "onnxruntime==1.13.1",
+   "status": "failed"
+  },
+  "old:openpyxl==3.0.10": {
+   "closure": {
+    "et-xmlfile": "2.0.0",
+    "openpyxl": "3.0.10"
+   },
+   "spec": "openpyxl==3.0.10",
+   "status": "ok"
+  },
+  "old:opentelemetry-api==1.15.0": {
+   "closure": {
+    "deprecated": "3.0.1",
+    "opentelemetry-api": "1.15.0",
+    "setuptools": "84.2.1",
+    "wrapt": "2.5.2"
+   },
+   "spec": "opentelemetry-api==1.15.0",
+   "status": "ok"
+  },
+  "old:opentelemetry-exporter-otlp-proto-grpc==1.15.0": {
+   "closure": {
+    "backoff": "2.2.1",
+    "googleapis-common-protos": "1.75.0",
+    "grpcio": "1.85.1",
+    "opentelemetry-api": "1.45.2",
+    "opentelemetry-exporter-otlp-proto-grpc": "1.15.0",
+    "opentelemetry-proto": "1.15.0",
+    "opentelemetry-sdk": "1.45.2",
+    "opentelemetry-semantic-conventions": "0.66b2",
+    "protobuf": "4.25.9",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "opentelemetry-exporter-otlp-proto-grpc==1.15.0",
+   "status": "ok"
+  },
+  "old:opentelemetry-exporter-otlp-proto-http==1.15.0": {
+   "closure": {
+    "backoff": "2.2.1",
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "googleapis-common-protos": "1.75.0",
+    "idna": "3.20",
+    "opentelemetry-api": "1.45.2",
+    "opentelemetry-exporter-otlp-proto-http": "1.15.0",
+    "opentelemetry-proto": "1.15.0",
+    "opentelemetry-sdk": "1.45.2",
+    "opentelemetry-semantic-conventions": "0.66b2",
+    "protobuf": "4.25.9",
+    "requests": "2.34.2",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "opentelemetry-exporter-otlp-proto-http==1.15.0",
+   "status": "ok"
+  },
+  "old:opentelemetry-proto==1.15.0": {
+   "closure": {
+    "opentelemetry-proto": "1.15.0",
+    "protobuf": "4.25.9"
+   },
+   "spec": "opentelemetry-proto==1.15.0",
+   "status": "ok"
+  },
+  "old:opentelemetry-sdk==1.15.0": {
+   "closure": {
+    "deprecated": "3.0.1",
+    "opentelemetry-api": "1.15.0",
+    "opentelemetry-sdk": "1.15.0",
+    "opentelemetry-semantic-conventions": "0.36b0",
+    "setuptools": "84.2.1",
+    "typing-extensions": "4.16.0",
+    "wrapt": "2.5.2"
+   },
+   "spec": "opentelemetry-sdk==1.15.0",
+   "status": "ok"
+  },
+  "old:orjson==3.8.3": {
+   "error": "error: No solution found when resolving dependencies cause: Because orjson==3.8.3 has no usable wheels and you require orjson==3.8.3, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `orjson` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "orjson==3.8.3",
+   "status": "failed"
+  },
+  "old:packaging==22.0": {
+   "closure": {
+    "packaging": "22.0"
+   },
+   "spec": "packaging==22.0",
+   "status": "ok"
+  },
+  "old:pandas==1.5.2": {
+   "error": "error: No solution found when resolving dependencies cause: Because pandas==1.5.2 has no usable wheels and you require pandas==1.5.2, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `pandas` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "pandas==1.5.2",
+   "status": "failed"
+  },
+  "old:paramiko==2.12.0": {
+   "closure": {
+    "bcrypt": "5.0.0",
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "paramiko": "2.12.0",
+    "pycparser": "3.12",
+    "pynacl": "1.6.2",
+    "six": "1.17.0"
+   },
+   "spec": "paramiko==2.12.0",
+   "status": "ok"
+  },
+  "old:parso==0.8.3": {
+   "closure": {
+    "parso": "0.8.3"
+   },
+   "spec": "parso==0.8.3",
+   "status": "ok"
+  },
+  "old:pathspec==0.10.3": {
+   "closure": {
+    "pathspec": "0.10.3"
+   },
+   "spec": "pathspec==0.10.3",
+   "status": "ok"
+  },
+  "old:pexpect==4.8.0": {
+   "closure": {
+    "pexpect": "4.8.0",
+    "ptyprocess": "0.7.0"
+   },
+   "spec": "pexpect==4.8.0",
+   "status": "ok"
+  },
+  "old:pillow==9.3.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because pillow==9.3.0 has no usable wheels and you require pillow==9.3.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `pillow` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "pillow==9.3.0",
+   "status": "failed"
+  },
+  "old:pip==22.3.1": {
+   "closure": {
+    "pip": "22.3.1"
+   },
+   "spec": "pip==22.3.1",
+   "status": "ok"
+  },
+  "old:platformdirs==2.6.2": {
+   "closure": {
+    "platformdirs": "2.6.2"
+   },
+   "spec": "platformdirs==2.6.2",
+   "status": "ok"
+  },
+  "old:playwright==1.29.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because greenlet==2.0.1 has no usable wheels and playwright==1.29.0 depends on greenlet==2.0.1, we can conclude that playwright==1.29.0 cannot be used. And because you require playwright==1.29.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `greenlet` because building from source is disabled for ",
+   "spec": "playwright==1.29.0",
+   "status": "failed"
+  },
+  "old:pluggy==1.0.0": {
+   "closure": {
+    "pluggy": "1.0.0"
+   },
+   "spec": "pluggy==1.0.0",
+   "status": "ok"
+  },
+  "old:poetry-core==1.4.0": {
+   "closure": {
+    "poetry-core": "1.4.0"
+   },
+   "spec": "poetry-core==1.4.0",
+   "status": "ok"
+  },
+  "old:pre-commit==2.21.0": {
+   "closure": {
+    "cfgv": "3.5.0",
+    "distlib": "0.4.4",
+    "filelock": "4.2.8",
+    "identify": "2.6.20",
+    "nodeenv": "1.12.0",
+    "packaging": "26.3",
+    "platformdirs": "4.14.4",
+    "pre-commit": "2.21.0",
+    "python-discovery": "1.9.4",
+    "pyyaml": "6.0.3",
+    "virtualenv": "21.15.5"
+   },
+   "spec": "pre-commit==2.21.0",
+   "status": "ok"
+  },
+  "old:prometheus-client==0.15.0": {
+   "closure": {
+    "prometheus-client": "0.15.0"
+   },
+   "spec": "prometheus-client==0.15.0",
+   "status": "ok"
+  },
+  "old:prompt-toolkit==3.0.36": {
+   "closure": {
+    "prompt-toolkit": "3.0.36",
+    "wcwidth": "0.9.4"
+   },
+   "spec": "prompt-toolkit==3.0.36",
+   "status": "ok"
+  },
+  "old:proto-plus==1.22.1": {
+   "closure": {
+    "proto-plus": "1.22.1",
+    "protobuf": "4.25.9"
+   },
+   "spec": "proto-plus==1.22.1",
+   "status": "ok"
+  },
+  "old:protobuf==4.21.12": {
+   "closure": {
+    "protobuf": "4.21.12"
+   },
+   "spec": "protobuf==4.21.12",
+   "status": "ok"
+  },
+  "old:psutil==5.9.4": {
+   "closure": {
+    "psutil": "5.9.4"
+   },
+   "spec": "psutil==5.9.4",
+   "status": "ok"
+  },
+  "old:psycopg-binary==3.1.6": {
+   "error": "error: No solution found when resolving dependencies cause: Because psycopg-binary==3.1.6 has no wheels with a matching Python ABI tag (e.g., `cp312`) and you require psycopg-binary==3.1.6, we can conclude that your requirements are unsatisfiable. hint: You require CPython 3.12 (`cp312`), but we only found wheels for `psycopg-binary` (v3.1.6) with the following Python ABI tags: `cp37m`, `cp38`, `c",
+   "spec": "psycopg-binary==3.1.6",
+   "status": "failed"
+  },
+  "old:psycopg2-binary==2.9.5": {
+   "error": "error: No solution found when resolving dependencies cause: Because psycopg2-binary==2.9.5 has no usable wheels and you require psycopg2-binary==2.9.5, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `psycopg2-binary` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "psycopg2-binary==2.9.5",
+   "status": "failed"
+  },
+  "old:psycopg==3.1.7": {
+   "closure": {
+    "psycopg": "3.1.7",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "psycopg==3.1.7",
+   "status": "ok"
+  },
+  "old:ptyprocess==0.7.0": {
+   "closure": {
+    "ptyprocess": "0.7.0"
+   },
+   "spec": "ptyprocess==0.7.0",
+   "status": "ok"
+  },
+  "old:pure-eval==0.2.2": {
+   "closure": {
+    "pure-eval": "0.2.2"
+   },
+   "spec": "pure-eval==0.2.2",
+   "status": "ok"
+  },
+  "old:pyarrow==10.0.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because pyarrow==10.0.1 has no usable wheels and you require pyarrow==10.0.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `pyarrow` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "pyarrow==10.0.1",
+   "status": "failed"
+  },
+  "old:pyasn1-modules==0.2.8": {
+   "closure": {
+    "pyasn1": "0.4.8",
+    "pyasn1-modules": "0.2.8"
+   },
+   "spec": "pyasn1-modules==0.2.8",
+   "status": "ok"
+  },
+  "old:pyasn1==0.4.8": {
+   "closure": {
+    "pyasn1": "0.4.8"
+   },
+   "spec": "pyasn1==0.4.8",
+   "status": "ok"
+  },
+  "old:pycparser==2.21": {
+   "closure": {
+    "pycparser": "2.21"
+   },
+   "spec": "pycparser==2.21",
+   "status": "ok"
+  },
+  "old:pycryptodome==3.16.0": {
+   "closure": {
+    "pycryptodome": "3.16.0"
+   },
+   "spec": "pycryptodome==3.16.0",
+   "status": "ok"
+  },
+  "old:pydantic-core==0.7.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because pydantic-core==0.7.1 has no usable wheels and you require pydantic-core==0.7.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `pydantic-core` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "pydantic-core==0.7.1",
+   "status": "failed"
+  },
+  "old:pydantic-settings==0.2.5": {
+   "error": "error: No solution found when resolving dependencies cause: Because pyyaml>=5.1.2,<=5.4.1 has no usable wheels and only the following versions of pyyaml are available: pyyaml<=5.4.1 pyyaml>=6.0.0 we can conclude that pyyaml>=5.1.2,<6.0.0 cannot be used. And because pydantic-settings==0.2.5 depends on pyyaml>=5.1.2,<6.0.0 and you require pydantic-settings==0.2.5, we can conclude that your requireme",
+   "spec": "pydantic-settings==0.2.5",
+   "status": "failed"
+  },
+  "old:pydantic==1.10.4": {
+   "closure": {
+    "pydantic": "1.10.4",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "pydantic==1.10.4",
+   "status": "ok"
+  },
+  "old:pyee==9.0.4": {
+   "closure": {
+    "pyee": "9.0.4",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "pyee==9.0.4",
+   "status": "ok"
+  },
+  "old:pygments==2.13.0": {
+   "closure": {
+    "pygments": "2.13.0"
+   },
+   "spec": "pygments==2.13.0",
+   "status": "ok"
+  },
+  "old:pyjwt==2.6.0": {
+   "closure": {
+    "pyjwt": "2.6.0"
+   },
+   "spec": "pyjwt==2.6.0",
+   "status": "ok"
+  },
+  "old:pymupdf==2.0": {
+   "closure": {
+    "flatbuffers": "25.12.19",
+    "networkx": "3.7",
+    "numpy": "2.5.4",
+    "onnxruntime": "1.31.1",
+    "packaging": "26.3",
+    "protobuf": "7.36.2",
+    "psutil": "7.2.2",
+    "pymupdf": "2.0",
+    "pymupdf-layout": "2.0",
+    "pymupdf4llm": "2.0",
+    "pyyaml": "6.0.3",
+    "tabulate": "0.10.0"
+   },
+   "spec": "pymupdf==2.0",
+   "status": "ok"
+  },
+  "old:pymysql==1.0.2": {
+   "closure": {
+    "pymysql": "1.0.2"
+   },
+   "spec": "pymysql==1.0.2",
+   "status": "ok"
+  },
+  "old:pynacl==1.5.0": {
+   "closure": {
+    "cffi": "2.1.1",
+    "pycparser": "3.12",
+    "pynacl": "1.5.0"
+   },
+   "spec": "pynacl==1.5.0",
+   "status": "ok"
+  },
+  "old:pyopenssl==22.1.0": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "38.0.4",
+    "pycparser": "3.12",
+    "pyopenssl": "22.1.0"
+   },
+   "spec": "pyopenssl==22.1.0",
+   "status": "ok"
+  },
+  "old:pyparsing==3.0.9": {
+   "closure": {
+    "pyparsing": "3.0.9"
+   },
+   "spec": "pyparsing==3.0.9",
+   "status": "ok"
+  },
+  "old:pypdf==3.2.0": {
+   "closure": {
+    "pypdf": "3.2.0"
+   },
+   "spec": "pypdf==3.2.0",
+   "status": "ok"
+  },
+  "old:pypdfium2==3.15.0": {
+   "closure": {
+    "pypdfium2": "3.15.0"
+   },
+   "spec": "pypdfium2==3.15.0",
+   "status": "ok"
+  },
+  "old:pyproject-hooks==1.0.0": {
+   "closure": {
+    "pyproject-hooks": "1.0.0"
+   },
+   "spec": "pyproject-hooks==1.0.0",
+   "status": "ok"
+  },
+  "old:pytest-asyncio==0.20.3": {
+   "closure": {
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pytest-asyncio": "0.20.3"
+   },
+   "spec": "pytest-asyncio==0.20.3",
+   "status": "ok"
+  },
+  "old:pytest-cov==4.0.0": {
+   "closure": {
+    "coverage": "7.17.1",
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pytest-cov": "4.0.0"
+   },
+   "spec": "pytest-cov==4.0.0",
+   "status": "ok"
+  },
+  "old:pytest-mock==3.10.0": {
+   "closure": {
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pytest-mock": "3.10.0"
+   },
+   "spec": "pytest-mock==3.10.0",
+   "status": "ok"
+  },
+  "old:pytest-timeout==2.1.0": {
+   "closure": {
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pytest-timeout": "2.1.0"
+   },
+   "spec": "pytest-timeout==2.1.0",
+   "status": "ok"
+  },
+  "old:pytest-xdist==3.1.0": {
+   "closure": {
+    "execnet": "2.1.2",
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "pytest-xdist": "3.1.0"
+   },
+   "spec": "pytest-xdist==3.1.0",
+   "status": "ok"
+  },
+  "old:pytest==7.2.0": {
+   "closure": {
+    "attrs": "26.1.0",
+    "iniconfig": "2.3.1",
+    "packaging": "26.3",
+    "pluggy": "1.7.0",
+    "pytest": "7.2.0"
+   },
+   "spec": "pytest==7.2.0",
+   "status": "ok"
+  },
+  "old:python-dateutil==2.8.2": {
+   "closure": {
+    "python-dateutil": "2.8.2",
+    "six": "1.17.0"
+   },
+   "spec": "python-dateutil==2.8.2",
+   "status": "ok"
+  },
+  "old:python-dotenv==0.21.0": {
+   "closure": {
+    "python-dotenv": "0.21.0"
+   },
+   "spec": "python-dotenv==0.21.0",
+   "status": "ok"
+  },
+  "old:python-json-logger==2.0.4": {
+   "closure": {
+    "python-json-logger": "2.0.4"
+   },
+   "spec": "python-json-logger==2.0.4",
+   "status": "ok"
+  },
+  "old:python-multipart==0.0.4": {
+   "closure": {
+    "python-multipart": "0.0.4",
+    "six": "1.17.0"
+   },
+   "spec": "python-multipart==0.0.4",
+   "status": "ok"
+  },
+  "old:pytz==2022.7": {
+   "closure": {
+    "pytz": "2022.7"
+   },
+   "spec": "pytz==2022.7",
+   "status": "ok"
+  },
+  "old:pyyaml==6.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because pyyaml==6.0 has no usable wheels and you require pyyaml==6.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `pyyaml` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "pyyaml==6.0",
+   "status": "failed"
+  },
+  "old:pyzmq==24.0.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because pyzmq==24.0.1 has no usable wheels and you require pyzmq==24.0.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `pyzmq` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "pyzmq==24.0.1",
+   "status": "failed"
+  },
+  "old:rapidfuzz==2.13.7": {
+   "error": "error: No solution found when resolving dependencies cause: Because rapidfuzz==2.13.7 has no usable wheels and you require rapidfuzz==2.13.7, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `rapidfuzz` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "rapidfuzz==2.13.7",
+   "status": "failed"
+  },
+  "old:redis==4.4.0": {
+   "closure": {
+    "async-timeout": "5.0.1",
+    "redis": "4.4.0"
+   },
+   "spec": "redis==4.4.0",
+   "status": "ok"
+  },
+  "old:referencing==0.8.11": {
+   "closure": {
+    "attrs": "26.1.0",
+    "idna": "3.20",
+    "multidict": "7.2.1",
+    "propcache": "0.5.4",
+    "pyrsistent": "0.20.0",
+    "referencing": "0.8.11",
+    "yarl": "1.25.1"
+   },
+   "spec": "referencing==0.8.11",
+   "status": "ok"
+  },
+  "old:regex==2022.10.31": {
+   "error": "error: No solution found when resolving dependencies cause: Because regex==2022.10.31 has no usable wheels and you require regex==2022.10.31, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `regex` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "regex==2022.10.31",
+   "status": "failed"
+  },
+  "old:reportlab==3.6.12": {
+   "error": "error: No solution found when resolving dependencies cause: Because reportlab==3.6.12 has no usable wheels and you require reportlab==3.6.12, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `reportlab` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "reportlab==3.6.12",
+   "status": "failed"
+  },
+  "old:requests-oauthlib==1.3.1": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "idna": "3.20",
+    "oauthlib": "4.0.1",
+    "requests": "2.34.2",
+    "requests-oauthlib": "1.3.1",
+    "urllib3": "2.8.0"
+   },
+   "spec": "requests-oauthlib==1.3.1",
+   "status": "ok"
+  },
+  "old:requests-toolbelt==0.10.1": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "idna": "3.20",
+    "requests": "2.34.2",
+    "requests-toolbelt": "0.10.1",
+    "urllib3": "2.8.0"
+   },
+   "spec": "requests-toolbelt==0.10.1",
+   "status": "ok"
+  },
+  "old:requests==2.28.1": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "2.1.1",
+    "idna": "3.20",
+    "requests": "2.28.1",
+    "urllib3": "1.26.20"
+   },
+   "spec": "requests==2.28.1",
+   "status": "ok"
+  },
+  "old:rich==13.0.0": {
+   "closure": {
+    "commonmark": "0.9.2",
+    "pygments": "2.21.0",
+    "rich": "13.0.0"
+   },
+   "spec": "rich==13.0.0",
+   "status": "ok"
+  },
+  "old:rsa==4.9": {
+   "closure": {
+    "pyasn1": "0.6.5",
+    "rsa": "4.9"
+   },
+   "spec": "rsa==4.9",
+   "status": "ok"
+  },
+  "old:ruamel-yaml==0.17.21": {
+   "closure": {
+    "ruamel-yaml": "0.17.21"
+   },
+   "spec": "ruamel-yaml==0.17.21",
+   "status": "ok"
+  },
+  "old:ruff==0.0.205": {
+   "closure": {
+    "ruff": "0.0.205"
+   },
+   "spec": "ruff==0.0.205",
+   "status": "ok"
+  },
+  "old:s3fs==2022.11.0": {
+   "closure": {
+    "aiobotocore": "2.4.2",
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.5",
+    "aioitertools": "0.13.0",
+    "aiosignal": "1.4.0",
+    "attrs": "26.1.0",
+    "botocore": "1.27.59",
+    "frozenlist": "1.8.0",
+    "fsspec": "2022.11.0",
+    "idna": "3.20",
+    "jmespath": "1.1.0",
+    "multidict": "7.2.1",
+    "propcache": "0.5.4",
+    "python-dateutil": "2.9.0.post0",
+    "s3fs": "2022.11.0",
+    "six": "1.17.0",
+    "typing-extensions": "4.16.0",
+    "urllib3": "1.26.20",
+    "wrapt": "2.5.2",
+    "yarl": "1.25.1"
+   },
+   "spec": "s3fs==2022.11.0",
+   "status": "ok"
+  },
+  "old:s3transfer==0.6.0": {
+   "closure": {
+    "botocore": "1.43.123",
+    "jmespath": "1.1.0",
+    "python-dateutil": "2.9.0.post0",
+    "s3transfer": "0.6.0",
+    "six": "1.17.0",
+    "urllib3": "2.8.0"
+   },
+   "spec": "s3transfer==0.6.0",
+   "status": "ok"
+  },
+  "old:safetensors==0.2.7": {
+   "error": "error: No solution found when resolving dependencies cause: Because safetensors==0.2.7 has no usable wheels and you require safetensors==0.2.7, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `safetensors` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "safetensors==0.2.7",
+   "status": "failed"
+  },
+  "old:scikit-learn==1.2.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because scikit-learn==1.2.0 has no usable wheels and you require scikit-learn==1.2.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `scikit-learn` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "scikit-learn==1.2.0",
+   "status": "failed"
+  },
+  "old:scipy==1.9.3": {
+   "error": "error: No solution found when resolving dependencies cause: Because scipy==1.9.3 has no usable wheels and you require scipy==1.9.3, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `scipy` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "scipy==1.9.3",
+   "status": "failed"
+  },
+  "old:secretstorage==3.3.3": {
+   "closure": {
+    "cffi": "2.1.1",
+    "cryptography": "50.0.2",
+    "jeepney": "0.9.0",
+    "pycparser": "3.12",
+    "secretstorage": "3.3.3"
+   },
+   "spec": "secretstorage==3.3.3",
+   "status": "ok"
+  },
+  "old:sentry-sdk==1.12.1": {
+   "closure": {
+    "certifi": "2026.10.23",
+    "sentry-sdk": "1.12.1",
+    "urllib3": "2.8.0"
+   },
+   "spec": "sentry-sdk==1.12.1",
+   "status": "ok"
+  },
+  "old:setuptools-scm==7.1.0": {
+   "closure": {
+    "packaging": "26.3",
+    "setuptools": "84.2.1",
+    "setuptools-scm": "7.1.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "setuptools-scm==7.1.0",
+   "status": "ok"
+  },
+  "old:setuptools==65.6.3": {
+   "closure": {
+    "setuptools": "65.6.3"
+   },
+   "spec": "setuptools==65.6.3",
+   "status": "ok"
+  },
+  "old:shellingham==1.4.0": {
+   "closure": {
+    "shellingham": "1.4.0"
+   },
+   "spec": "shellingham==1.4.0",
+   "status": "ok"
+  },
+  "old:six==1.16.0": {
+   "closure": {
+    "six": "1.16.0"
+   },
+   "spec": "six==1.16.0",
+   "status": "ok"
+  },
+  "old:slack-sdk==3.19.5": {
+   "closure": {
+    "slack-sdk": "3.19.5"
+   },
+   "spec": "slack-sdk==3.19.5",
+   "status": "ok"
+  },
+  "old:smmap==5.0.0": {
+   "closure": {
+    "smmap": "5.0.0"
+   },
+   "spec": "smmap==5.0.0",
+   "status": "ok"
+  },
+  "old:sniffio==1.3.0": {
+   "closure": {
+    "sniffio": "1.3.0"
+   },
+   "spec": "sniffio==1.3.0",
+   "status": "ok"
+  },
+  "old:snowflake-connector-python==2.9.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because snowflake-connector-python==2.9.0 has no usable wheels and you require snowflake-connector-python==2.9.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `snowflake-connector-python` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "snowflake-connector-python==2.9.0",
+   "status": "failed"
+  },
+  "old:sortedcontainers==2.4.0": {
+   "closure": {
+    "sortedcontainers": "2.4.0"
+   },
+   "spec": "sortedcontainers==2.4.0",
+   "status": "ok"
+  },
+  "old:soupsieve==2.3.2.post1": {
+   "closure": {
+    "soupsieve": "2.3.2.post1"
+   },
+   "spec": "soupsieve==2.3.2.post1",
+   "status": "ok"
+  },
+  "old:sqlalchemy==1.4.45": {
+   "error": "error: No solution found when resolving dependencies cause: Because sqlalchemy==1.4.45 has no usable wheels and you require sqlalchemy==1.4.45, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `sqlalchemy` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "sqlalchemy==1.4.45",
+   "status": "failed"
+  },
+  "old:sqlglot==10.3.2": {
+   "closure": {
+    "sqlglot": "10.3.2"
+   },
+   "spec": "sqlglot==10.3.2",
+   "status": "ok"
+  },
+  "old:sqlparse==0.4.3": {
+   "closure": {
+    "sqlparse": "0.4.3"
+   },
+   "spec": "sqlparse==0.4.3",
+   "status": "ok"
+  },
+  "old:sse-starlette==1.2.1": {
+   "closure": {
+    "anyio": "4.16.0",
+    "idna": "3.20",
+    "sse-starlette": "1.2.1",
+    "starlette": "1.10.0",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "sse-starlette==1.2.1",
+   "status": "ok"
+  },
+  "old:stack-data==0.6.2": {
+   "closure": {
+    "asttokens": "3.0.2",
+    "executing": "2.3.0",
+    "pure-eval": "0.2.4",
+    "stack-data": "0.6.2"
+   },
+   "spec": "stack-data==0.6.2",
+   "status": "ok"
+  },
+  "old:starlette==0.23.1": {
+   "closure": {
+    "anyio": "4.16.0",
+    "idna": "3.20",
+    "starlette": "0.23.1",
+    "typing-extensions": "4.16.0"
+   },
+   "spec": "starlette==0.23.1",
+   "status": "ok"
+  },
+  "old:structlog==22.3.0": {
+   "closure": {
+    "structlog": "22.3.0"
+   },
+   "spec": "structlog==22.3.0",
+   "status": "ok"
+  },
+  "old:sympy==1.11.1": {
+   "closure": {
+    "mpmath": "1.4.1",
+    "sympy": "1.11.1"
+   },
+   "spec": "sympy==1.11.1",
+   "status": "ok"
+  },
+  "old:tabulate==0.9.0": {
+   "closure": {
+    "tabulate": "0.9.0"
+   },
+   "spec": "tabulate==0.9.0",
+   "status": "ok"
+  },
+  "old:tenacity==8.1.0": {
+   "closure": {
+    "tenacity": "8.1.0"
+   },
+   "spec": "tenacity==8.1.0",
+   "status": "ok"
+  },
+  "old:termcolor==2.1.1": {
+   "closure": {
+    "termcolor": "2.1.1"
+   },
+   "spec": "termcolor==2.1.1",
+   "status": "ok"
+  },
+  "old:threadpoolctl==3.1.0": {
+   "closure": {
+    "threadpoolctl": "3.1.0"
+   },
+   "spec": "threadpoolctl==3.1.0",
+   "status": "ok"
+  },
+  "old:tiktoken==0.1.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because tiktoken==0.1.1 has no usable wheels and you require tiktoken==0.1.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `tiktoken` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "tiktoken==0.1.1",
+   "status": "failed"
+  },
+  "old:tinycss2==1.2.1": {
+   "closure": {
+    "tinycss2": "1.2.1",
+    "webencodings": "0.6.1"
+   },
+   "spec": "tinycss2==1.2.1",
+   "status": "ok"
+  },
+  "old:tokenizers==0.13.2": {
+   "error": "error: No solution found when resolving dependencies cause: Because tokenizers==0.13.2 has no usable wheels and you require tokenizers==0.13.2, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `tokenizers` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "tokenizers==0.13.2",
+   "status": "failed"
+  },
+  "old:toml==0.10.2": {
+   "closure": {
+    "toml": "0.10.2"
+   },
+   "spec": "toml==0.10.2",
+   "status": "ok"
+  },
+  "old:tomli-w==1.0.0": {
+   "closure": {
+    "tomli-w": "1.0.0"
+   },
+   "spec": "tomli-w==1.0.0",
+   "status": "ok"
+  },
+  "old:tomli==2.0.1": {
+   "closure": {
+    "tomli": "2.0.1"
+   },
+   "spec": "tomli==2.0.1",
+   "status": "ok"
+  },
+  "old:tomlkit==0.11.6": {
+   "closure": {
+    "tomlkit": "0.11.6"
+   },
+   "spec": "tomlkit==0.11.6",
+   "status": "ok"
+  },
+  "old:tornado==6.2": {
+   "closure": {
+    "tornado": "6.2"
+   },
+   "spec": "tornado==6.2",
+   "status": "ok"
+  },
+  "old:tqdm==4.64.1": {
+   "closure": {
+    "tqdm": "4.64.1"
+   },
+   "spec": "tqdm==4.64.1",
+   "status": "ok"
+  },
+  "old:traitlets==5.8.0": {
+   "closure": {
+    "traitlets": "5.8.0"
+   },
+   "spec": "traitlets==5.8.0",
+   "status": "ok"
+  },
+  "old:transformers==4.25.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because all of: tokenizers>=0.11.1,<=0.11.2 tokenizers>=0.11.4,<=0.13.3 have no usable wheels and only the following versions of tokenizers are available: tokenizers<=0.11.2 tokenizers==0.11.3 tokenizers>=0.11.4,<=0.13.3 tokenizers>=0.14 we can conclude that all of: tokenizers>=0.11.1,<0.11.3 tokenizers>0.11.3,<0.14 cannot be used. And be",
+   "spec": "transformers==4.25.1",
+   "status": "failed"
+  },
+  "old:trove-classifiers==2022.12.22": {
+   "closure": {
+    "trove-classifiers": "2022.12.22"
+   },
+   "spec": "trove-classifiers==2022.12.22",
+   "status": "ok"
+  },
+  "old:truststore==0.5.0": {
+   "closure": {
+    "truststore": "0.5.0"
+   },
+   "spec": "truststore==0.5.0",
+   "status": "ok"
+  },
+  "old:typer==0.7.0": {
+   "closure": {
+    "click": "8.5.0",
+    "typer": "0.7.0"
+   },
+   "spec": "typer==0.7.0",
+   "status": "ok"
+  },
+  "old:types-pyyaml==6.0.12.2": {
+   "closure": {
+    "types-pyyaml": "6.0.12.2"
+   },
+   "spec": "types-pyyaml==6.0.12.2",
+   "status": "ok"
+  },
+  "old:types-requests==2.28.11.7": {
+   "closure": {
+    "types-requests": "2.28.11.7",
+    "types-urllib3": "1.26.25.14"
+   },
+   "spec": "types-requests==2.28.11.7",
+   "status": "ok"
+  },
+  "old:typing-extensions==4.4.0": {
+   "closure": {
+    "typing-extensions": "4.4.0"
+   },
+   "spec": "typing-extensions==4.4.0",
+   "status": "ok"
+  },
+  "old:tzdata==2022.7": {
+   "closure": {
+    "tzdata": "2022.7"
+   },
+   "spec": "tzdata==2022.7",
+   "status": "ok"
+  },
+  "old:tzlocal==4.2": {
+   "closure": {
+    "pytz-deprecation-shim": "0.1.0.post0",
+    "tzdata": "2026.6",
+    "tzlocal": "4.2"
+   },
+   "spec": "tzlocal==4.2",
+   "status": "ok"
+  },
+  "old:uritemplate==4.1.1": {
+   "closure": {
+    "uritemplate": "4.1.1"
+   },
+   "spec": "uritemplate==4.1.1",
+   "status": "ok"
+  },
+  "old:urllib3==1.26.13": {
+   "closure": {
+    "urllib3": "1.26.13"
+   },
+   "spec": "urllib3==1.26.13",
+   "status": "ok"
+  },
+  "old:uvicorn==0.20.0": {
+   "closure": {
+    "click": "8.5.0",
+    "h11": "0.16.0",
+    "uvicorn": "0.20.0"
+   },
+   "spec": "uvicorn==0.20.0",
+   "status": "ok"
+  },
+  "old:uvloop==0.17.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because uvloop==0.17.0 has no usable wheels and you require uvloop==0.17.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `uvloop` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "uvloop==0.17.0",
+   "status": "failed"
+  },
+  "old:virtualenv==20.17.1": {
+   "closure": {
+    "distlib": "0.4.4",
+    "filelock": "3.32.7",
+    "platformdirs": "2.6.2",
+    "virtualenv": "20.17.1"
+   },
+   "spec": "virtualenv==20.17.1",
+   "status": "ok"
+  },
+  "old:watchdog==2.2.0": {
+   "closure": {
+    "watchdog": "2.2.0"
+   },
+   "spec": "watchdog==2.2.0",
+   "status": "ok"
+  },
+  "old:watchfiles==0.18.1": {
+   "closure": {
+    "anyio": "4.16.0",
+    "idna": "3.20",
+    "typing-extensions": "4.16.0",
+    "watchfiles": "0.18.1"
+   },
+   "spec": "watchfiles==0.18.1",
+   "status": "ok"
+  },
+  "old:wcwidth==0.2.5": {
+   "closure": {
+    "wcwidth": "0.2.5"
+   },
+   "spec": "wcwidth==0.2.5",
+   "status": "ok"
+  },
+  "old:webencodings==0.5.1": {
+   "closure": {
+    "webencodings": "0.5.1"
+   },
+   "spec": "webencodings==0.5.1",
+   "status": "ok"
+  },
+  "old:websocket-client==1.4.2": {
+   "closure": {
+    "websocket-client": "1.4.2"
+   },
+   "spec": "websocket-client==1.4.2",
+   "status": "ok"
+  },
+  "old:websockets==10.4": {
+   "error": "error: No solution found when resolving dependencies cause: Because websockets==10.4 has no usable wheels and you require websockets==10.4, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `websockets` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "websockets==10.4",
+   "status": "failed"
+  },
+  "old:werkzeug==2.2.2": {
+   "closure": {
+    "markupsafe": "3.0.4",
+    "werkzeug": "2.2.2"
+   },
+   "spec": "werkzeug==2.2.2",
+   "status": "ok"
+  },
+  "old:wheel==0.38.4": {
+   "closure": {
+    "wheel": "0.38.4"
+   },
+   "spec": "wheel==0.38.4",
+   "status": "ok"
+  },
+  "old:wrapt==1.14.1": {
+   "error": "error: No solution found when resolving dependencies cause: Because wrapt==1.14.1 has no usable wheels and you require wrapt==1.14.1, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `wrapt` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "wrapt==1.14.1",
+   "status": "failed"
+  },
+  "old:xlsxwriter==3.0.5": {
+   "closure": {
+    "xlsxwriter": "3.0.5"
+   },
+   "spec": "xlsxwriter==3.0.5",
+   "status": "ok"
+  },
+  "old:xmltodict==0.13.0": {
+   "closure": {
+    "xmltodict": "0.13.0"
+   },
+   "spec": "xmltodict==0.13.0",
+   "status": "ok"
+  },
+  "old:xxhash==3.2.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because xxhash==3.2.0 has no usable wheels and you require xxhash==3.2.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `xxhash` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "xxhash==3.2.0",
+   "status": "failed"
+  },
+  "old:yarl==1.8.2": {
+   "error": "error: No solution found when resolving dependencies cause: Because yarl==1.8.2 has no usable wheels and you require yarl==1.8.2, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `yarl` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "yarl==1.8.2",
+   "status": "failed"
+  },
+  "old:zipp==3.11.0": {
+   "closure": {
+    "zipp": "3.11.0"
+   },
+   "spec": "zipp==3.11.0",
+   "status": "ok"
+  },
+  "old:zstandard==0.19.0": {
+   "error": "error: No solution found when resolving dependencies cause: Because zstandard==0.19.0 has no usable wheels and you require zstandard==0.19.0, we can conclude that your requirements are unsatisfiable. hint: Wheels are required for `zstandard` because building from source is disabled for all packages (i.e., with `--no-build`)",
+   "spec": "zstandard==0.19.0",
+   "status": "failed"
+  }
+ },
+ "flags": "--no-build",
+ "platform": "x86_64-unknown-linux-gnu",
+ "python": "3.12",
+ "tool": "uv 0.13.4 (aarch64-unknown-linux-gnu)",
+ "updated_utc": "2026-11-04T15:20:21Z"
+}

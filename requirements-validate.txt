@@ -1,0 +1,5 @@
+# optional: independent checkers for the standards output (sbom.py); the tests and evaluation/sbom_check.py use them when installed
+#   cyclonedx-python-lib  ships the official CycloneDX JSON schemas (1.6 and 1.7) and a validator
+#   packageurl-python     the reference Package-URL (ECMA-427) parser and writer
+cyclonedx-python-lib[json-validation]>=11
+packageurl-python>=0.17

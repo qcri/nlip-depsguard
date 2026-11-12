@@ -1,0 +1,365 @@
+{
+  "format": "text",
+  "subformat": "english",
+  "content": "BLOCK npm:lodash==4.17.15 - lodash@4.17.15 itself has 5 known advisories: GHSA-29mw-wpgm-hmr9, GHSA-35jh-r3h4-6jhm, GHSA-p6mc-m468-83gw, GHSA-r5fr-rjxr-66jc, GHSA-xxjr-mmjv-4gpg [closure=1, <varies> ms, cache=miss]",
+  "submessages": [
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "decision": "block",
+        "applicable": true,
+        "verdicts": [
+          {
+            "decision": "block",
+            "reasons": [
+              "lodash@4.17.15 itself has 5 known advisories: GHSA-29mw-wpgm-hmr9, GHSA-35jh-r3h4-6jhm, GHSA-p6mc-m468-83gw, GHSA-r5fr-rjxr-66jc, GHSA-xxjr-mmjv-4gpg"
+            ],
+            "request": {
+              "ecosystem": "npm",
+              "name": "lodash",
+              "version_requested": "4.17.15",
+              "version_resolved": "4.17.15",
+              "purl": "pkg:npm/lodash@4.17.15"
+            },
+            "root_advisories": [
+              {
+                "id": "GHSA-29mw-wpgm-hmr9",
+                "aliases": [
+                  "CVE-2020-28500"
+                ],
+                "summary": "Regular Expression Denial of Service (ReDoS) in lodash",
+                "fixed_in": [
+                  "4.17.21"
+                ],
+                "severity": "MEDIUM",
+                "malicious": false,
+                "extrapolated": false
+              },
+              {
+                "id": "GHSA-35jh-r3h4-6jhm",
+                "aliases": [
+                  "CVE-2021-23337"
+                ],
+                "summary": "Command Injection in lodash",
+                "fixed_in": [
+                  "4.17.21"
+                ],
+                "severity": "HIGH",
+                "malicious": false,
+                "extrapolated": false
+              },
+              {
+                "id": "GHSA-p6mc-m468-83gw",
+                "aliases": [
+                  "CVE-2020-8203"
+                ],
+                "summary": "Prototype Pollution in lodash",
+                "fixed_in": [
+                  "4.17.19",
+                  "4.17.20"
+                ],
+                "severity": "HIGH",
+                "malicious": false,
+                "extrapolated": false
+              },
+              {
+                "id": "GHSA-r5fr-rjxr-66jc",
+                "aliases": [
+                  "CVE-2026-4800"
+                ],
+                "summary": "lodash vulnerable to Code Injection via `_.template` imports key names",
+                "fixed_in": [
+                  "4.18.0"
+                ],
+                "severity": "HIGH",
+                "malicious": false,
+                "extrapolated": false
+              },
+              {
+                "id": "GHSA-xxjr-mmjv-4gpg",
+                "aliases": [
+                  "CVE-2025-13465"
+                ],
+                "summary": "Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",
+                "fixed_in": [
+                  "4.17.23",
+                  "4.18.0"
+                ],
+                "severity": "MEDIUM",
+                "malicious": false,
+                "extrapolated": false
+              }
+            ],
+            "transitive": [],
+            "closure_size": 1,
+            "closure": [
+              "lodash@4.17.15"
+            ],
+            "closure_complete": true,
+            "notes": [],
+            "policy": {
+              "block_not_found": true,
+              "block_malicious": true,
+              "block_root_advisories": true,
+              "block_extrapolated": false,
+              "warn_transitive_advisories": true,
+              "block_transitive_severities": [
+                "CRITICAL"
+              ],
+              "fail_closed": true,
+              "unvettable_remote": "block",
+              "unvettable_local": "warn",
+              "warn_lookalike": true,
+              "lookalike_top": 1000,
+              "lookalike_min_length": 6
+            },
+            "intel": "deps.dev+osv",
+            "intel_data": {},
+            "cache": "miss",
+            "http_calls": 7,
+            "timing_ms": {
+              "total": "<varies>"
+            },
+            "lookalike": null,
+            "lookalike_data": null
+          }
+        ]
+      },
+      "label": "verdict"
+    },
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "bomFormat": "CycloneDX",
+        "specVersion": "1.7",
+        "version": 1,
+        "metadata": {
+          "tools": {
+            "components": [
+              {
+                "type": "application",
+                "name": "nlip-depsguard",
+                "version": "0.1.0"
+              }
+            ]
+          },
+          "component": {
+            "type": "library",
+            "bom-ref": "pkg:npm/lodash@4.17.15",
+            "name": "lodash",
+            "purl": "pkg:npm/lodash@4.17.15",
+            "version": "4.17.15"
+          },
+          "properties": [
+            {
+              "name": "depsguard:decision",
+              "value": "block"
+            },
+            {
+              "name": "depsguard:reason",
+              "value": "lodash@4.17.15 itself has 5 known advisories: GHSA-29mw-wpgm-hmr9, GHSA-35jh-r3h4-6jhm, GHSA-p6mc-m468-83gw, GHSA-r5fr-rjxr-66jc, GHSA-xxjr-mmjv-4gpg"
+            },
+            {
+              "name": "depsguard:closure-complete",
+              "value": "true"
+            },
+            {
+              "name": "depsguard:intel",
+              "value": "deps.dev+osv"
+            },
+            {
+              "name": "depsguard:policy",
+              "value": "{\"block_extrapolated\":false,\"block_malicious\":true,\"block_not_found\":true,\"block_root_advisories\":true,\"block_transitive_severities\":[\"CRITICAL\"],\"fail_closed\":true,\"lookalike_min_length\":6,\"lookalike_top\":1000,\"unvettable_local\":\"warn\",\"unvettable_remote\":\"block\",\"warn_lookalike\":true,\"warn_transitive_advisories\":true}"
+            }
+          ]
+        },
+        "dependencies": [
+          {
+            "ref": "pkg:npm/lodash@4.17.15"
+          }
+        ],
+        "vulnerabilities": [
+          {
+            "id": "GHSA-29mw-wpgm-hmr9",
+            "source": {
+              "name": "GitHub Advisory Database",
+              "url": "https://github.com/advisories/GHSA-29mw-wpgm-hmr9"
+            },
+            "references": [
+              {
+                "id": "CVE-2020-28500",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-28500"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "Regular Expression Denial of Service (ReDoS) in lodash",
+            "recommendation": "Use a release that contains the fix: 4.17.21",
+            "affects": [
+              {
+                "ref": "pkg:npm/lodash@4.17.15",
+                "versions": [
+                  {
+                    "version": "4.17.15",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "GHSA-35jh-r3h4-6jhm",
+            "source": {
+              "name": "GitHub Advisory Database",
+              "url": "https://github.com/advisories/GHSA-35jh-r3h4-6jhm"
+            },
+            "references": [
+              {
+                "id": "CVE-2021-23337",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23337"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "high",
+                "method": "other"
+              }
+            ],
+            "description": "Command Injection in lodash",
+            "recommendation": "Use a release that contains the fix: 4.17.21",
+            "affects": [
+              {
+                "ref": "pkg:npm/lodash@4.17.15",
+                "versions": [
+                  {
+                    "version": "4.17.15",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "GHSA-p6mc-m468-83gw",
+            "source": {
+              "name": "GitHub Advisory Database",
+              "url": "https://github.com/advisories/GHSA-p6mc-m468-83gw"
+            },
+            "references": [
+              {
+                "id": "CVE-2020-8203",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "high",
+                "method": "other"
+              }
+            ],
+            "description": "Prototype Pollution in lodash",
+            "recommendation": "Use a release that contains the fix: 4.17.19, 4.17.20",
+            "affects": [
+              {
+                "ref": "pkg:npm/lodash@4.17.15",
+                "versions": [
+                  {
+                    "version": "4.17.15",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "GHSA-r5fr-rjxr-66jc",
+            "source": {
+              "name": "GitHub Advisory Database",
+              "url": "https://github.com/advisories/GHSA-r5fr-rjxr-66jc"
+            },
+            "references": [
+              {
+                "id": "CVE-2026-4800",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4800"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "high",
+                "method": "other"
+              }
+            ],
+            "description": "lodash vulnerable to Code Injection via `_.template` imports key names",
+            "recommendation": "Use a release that contains the fix: 4.18.0",
+            "affects": [
+              {
+                "ref": "pkg:npm/lodash@4.17.15",
+                "versions": [
+                  {
+                    "version": "4.17.15",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "GHSA-xxjr-mmjv-4gpg",
+            "source": {
+              "name": "GitHub Advisory Database",
+              "url": "https://github.com/advisories/GHSA-xxjr-mmjv-4gpg"
+            },
+            "references": [
+              {
+                "id": "CVE-2025-13465",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-13465"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",
+            "recommendation": "Use a release that contains the fix: 4.17.23, 4.18.0",
+            "affects": [
+              {
+                "ref": "pkg:npm/lodash@4.17.15",
+                "versions": [
+                  {
+                    "version": "4.17.15",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "serialNumber": "urn:uuid:8482934e-e10a-5f09-9969-6df1bfbce9ce"
+      },
+      "label": "cyclonedx"
+    }
+  ]
+}

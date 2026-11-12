@@ -1,0 +1,13 @@
+# Kept out of the image: nothing in it reads these, and they differ from one machine to the next.
+.git
+.venv
+.venv-uv
+.pytest_cache
+__pycache__
+*.pyc
+*.egg-info
+.DS_Store
+# Docker matches each line above only at the top of the build folder; these lines match in every folder.
+**/__pycache__
+**/*.pyc
+**/.DS_Store

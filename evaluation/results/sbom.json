@@ -1,0 +1,139 @@
+{
+ "external": {
+  "purl_reference": {
+   "checked": 3099,
+   "identical": 3099
+  },
+  "schema": {
+   "1.6": {
+    "checked": 1200,
+    "valid": 1200
+   },
+   "1.7": {
+    "checked": 1200,
+    "valid": 1200
+   }
+  },
+  "versions": {
+   "cyclonedx-python-lib": "11.12.0",
+   "packageurl-python": "0.17.6"
+  }
+ },
+ "sets": {
+  "clean_current": {
+   "advisories_match": 300,
+   "bytes_max": 22605,
+   "bytes_median": 1298,
+   "bytes_p95": 4653,
+   "closure_match": 300,
+   "closures_with_unreachable": 0,
+   "components": 1230,
+   "edges": 1267,
+   "multi": 144,
+   "no_bom": 0,
+   "purls": 1230,
+   "purls_identical": 1230,
+   "requests": 300,
+   "stable": 300,
+   "structure_ok": 300,
+   "unreachable": 0,
+   "valid_1.6": 300,
+   "valid_1.7": 300,
+   "vulnerabilities": 13,
+   "with_edges": 144
+  },
+  "made_up": {
+   "advisories_match": 200,
+   "bytes_max": 1810,
+   "bytes_median": 1401,
+   "bytes_p95": 1437,
+   "closure_match": 200,
+   "components": 200,
+   "no_bom": 0,
+   "purls": 200,
+   "purls_identical": 200,
+   "requests": 200,
+   "stable": 200,
+   "structure_ok": 200,
+   "valid_1.6": 200,
+   "valid_1.7": 200,
+   "vulnerabilities": 5
+  },
+  "malicious": {
+   "advisories_match": 300,
+   "bytes_max": 2012,
+   "bytes_median": 1773,
+   "bytes_p95": 1939,
+   "closure_match": 300,
+   "components": 300,
+   "no_bom": 0,
+   "purls": 300,
+   "purls_identical": 300,
+   "requests": 300,
+   "stable": 300,
+   "structure_ok": 300,
+   "valid_1.6": 300,
+   "valid_1.7": 300,
+   "vulnerabilities": 300
+  },
+  "old_pins": {
+   "advisories_match": 300,
+   "bytes_max": 46460,
+   "bytes_median": 1498,
+   "bytes_p95": 11093,
+   "closure_match": 300,
+   "closures_with_unreachable": 0,
+   "components": 1070,
+   "edges": 903,
+   "multi": 140,
+   "no_bom": 0,
+   "purls": 1070,
+   "purls_identical": 1070,
+   "requests": 300,
+   "stable": 300,
+   "structure_ok": 300,
+   "unreachable": 0,
+   "valid_1.6": 300,
+   "valid_1.7": 300,
+   "vulnerabilities": 674,
+   "with_edges": 140
+  },
+  "real_name_variants": {
+   "advisories_match": 100,
+   "bytes_max": 5942,
+   "bytes_median": 1302,
+   "bytes_p95": 3062,
+   "closure_match": 100,
+   "closures_with_unreachable": 0,
+   "components": 299,
+   "edges": 221,
+   "multi": 48,
+   "no_bom": 0,
+   "purls": 299,
+   "purls_identical": 299,
+   "requests": 100,
+   "stable": 100,
+   "structure_ok": 100,
+   "unreachable": 0,
+   "valid_1.6": 100,
+   "valid_1.7": 100,
+   "vulnerabilities": 0,
+   "with_edges": 48
+  }
+ },
+ "total": {
+  "advisories_match": 1200,
+  "closure_match": 1200,
+  "closures_with_unreachable": 0,
+  "components": 3099,
+  "edges": 2391,
+  "multi": 332,
+  "no_bom": 0,
+  "requests": 1200,
+  "stable": 1200,
+  "structure_ok": 1200,
+  "unreachable": 0,
+  "vulnerabilities": 992,
+  "with_edges": 332
+ }
+}

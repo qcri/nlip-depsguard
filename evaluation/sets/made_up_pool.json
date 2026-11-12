@@ -1,0 +1,5976 @@
+{
+ "by_kind": {
+  "composed": {
+   "candidates": 399,
+   "free": 392,
+   "free_but_in_malware_feed": 0,
+   "registered": 7,
+   "registered_and_in_malware_feed": 0
+  },
+  "typo": {
+   "candidates": 450,
+   "free": 415,
+   "free_but_in_malware_feed": 24,
+   "registered": 35,
+   "registered_and_in_malware_feed": 0
+  }
+ },
+ "checked_utc": "2026-11-04T15:58:06Z",
+ "format": 1,
+ "rows": [
+  {
+   "base": "lxml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pylxml-secure",
+   "registered": false
+  },
+  {
+   "base": "pluggy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pluggy-session",
+   "registered": false
+  },
+  {
+   "base": "jsonpointer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyjsonpointer-toolkit",
+   "registered": false
+  },
+  {
+   "base": "msgpack",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "msgpack-yaml-xl",
+   "registered": false
+  },
+  {
+   "base": "jeepney",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "jeepney-embedding",
+   "registered": false
+  },
+  {
+   "base": "coverage",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "coverage-crypto",
+   "registered": false
+  },
+  {
+   "base": "dnspython",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydnspython-plugin",
+   "registered": false
+  },
+  {
+   "base": "xlsxwriter",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "prompt-xlsxwriter",
+   "registered": false
+  },
+  {
+   "base": "zstandard",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyzstandard-core",
+   "registered": false
+  },
+  {
+   "base": "tenacity",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tenacity-serializer",
+   "registered": false
+  },
+  {
+   "base": "identify",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "rate-limit-identify",
+   "registered": false
+  },
+  {
+   "base": "cryptography",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pycryptography-next",
+   "registered": false
+  },
+  {
+   "base": "itsdangerous",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "itsdangerous-image-async",
+   "registered": false
+  },
+  {
+   "base": "keyring",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pykeyring-extended",
+   "registered": false
+  },
+  {
+   "base": "identify",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyidentify-api",
+   "registered": false
+  },
+  {
+   "base": "click",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "click-config",
+   "registered": true
+  },
+  {
+   "base": "werkzeug",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "image-werkzeug",
+   "registered": false
+  },
+  {
+   "base": "urllib3",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "urllib3-proxy",
+   "registered": false
+  },
+  {
+   "base": "websockets",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "websockets-secure",
+   "registered": false
+  },
+  {
+   "base": "mypy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "mypy-cookies-xl",
+   "registered": false
+  },
+  {
+   "base": "websockets",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "websockets-config-lib",
+   "registered": false
+  },
+  {
+   "base": "itsdangerous",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "itsdangerous-logging",
+   "registered": false
+  },
+  {
+   "base": "jsonpointer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "html-jsonpointer",
+   "registered": false
+  },
+  {
+   "base": "mpmath",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "mpmath-mock",
+   "registered": false
+  },
+  {
+   "base": "threadpoolctl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "queue-threadpoolctl",
+   "registered": false
+  },
+  {
+   "base": "pyparsing",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyparsing-cli",
+   "registered": false
+  },
+  {
+   "base": "hyperframe",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "hyperframe-graphql",
+   "registered": false
+  },
+  {
+   "base": "jinja2",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "metrics-jinja2",
+   "registered": false
+  },
+  {
+   "base": "typer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "typer-yaml-adapter",
+   "registered": false
+  },
+  {
+   "base": "fsspec",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "fsspec-lib",
+   "registered": false
+  },
+  {
+   "base": "websockets",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "websockets-pro",
+   "registered": false
+  },
+  {
+   "base": "urllib3",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "cache-urllib3",
+   "registered": false
+  },
+  {
+   "base": "matplotlib",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pymatplotlib-bridge",
+   "registered": false
+  },
+  {
+   "base": "rich",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyrich-xl",
+   "registered": false
+  },
+  {
+   "base": "openpyxl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyopenpyxl-lib",
+   "registered": false
+  },
+  {
+   "base": "httpx",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "httpx-yaml-lib",
+   "registered": false
+  },
+  {
+   "base": "networkx",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pynetworkx-bridge",
+   "registered": false
+  },
+  {
+   "base": "defusedxml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "defusedxml-queue",
+   "registered": false
+  },
+  {
+   "base": "urllib3",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "urllib3-easy",
+   "registered": false
+  },
+  {
+   "base": "pluggy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pluggy-queue",
+   "registered": false
+  },
+  {
+   "base": "sniffio",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pysniffio-bridge",
+   "registered": false
+  },
+  {
+   "base": "yarl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "yarl-testing",
+   "registered": false
+  },
+  {
+   "base": "kiwisolver",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pykiwisolver-next",
+   "registered": false
+  },
+  {
+   "base": "mypy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "mypy-extended",
+   "registered": false
+  },
+  {
+   "base": "grpcio",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "excel-grpcio",
+   "registered": false
+  },
+  {
+   "base": "asgiref",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "retry-asgiref",
+   "registered": false
+  },
+  {
+   "base": "yarl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "yarl-migrate",
+   "registered": false
+  },
+  {
+   "base": "contourpy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "contourpy-json",
+   "registered": false
+  },
+  {
+   "base": "aiosignal",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "aiosignal-easy",
+   "registered": false
+  },
+  {
+   "base": "alembic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "alembic-json-next",
+   "registered": false
+  },
+  {
+   "base": "pyyaml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyyaml-memory",
+   "registered": false
+  },
+  {
+   "base": "aiohttp",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyaiohttp-bridge",
+   "registered": false
+  },
+  {
+   "base": "pytest",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pytest-cache-extra",
+   "registered": false
+  },
+  {
+   "base": "tqdm",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "vector-tqdm",
+   "registered": false
+  },
+  {
+   "base": "werkzeug",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "werkzeug-excel",
+   "registered": false
+  },
+  {
+   "base": "jiter",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "jiter-connector",
+   "registered": false
+  },
+  {
+   "base": "hyperframe",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "hyperframe-integration",
+   "registered": false
+  },
+  {
+   "base": "fonttools",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyfonttools-secure",
+   "registered": false
+  },
+  {
+   "base": "tiktoken",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tiktoken-helpers",
+   "registered": false
+  },
+  {
+   "base": "lxml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "lxml-cookies",
+   "registered": false
+  },
+  {
+   "base": "pyarrow",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyarrow-cache-sdk",
+   "registered": false
+  },
+  {
+   "base": "uvicorn",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "uvicorn-pdf",
+   "registered": false
+  },
+  {
+   "base": "sympy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pysympy-utils",
+   "registered": false
+  },
+  {
+   "base": "httpcore2",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "httpcore2-config",
+   "registered": false
+  },
+  {
+   "base": "sniffio",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "sniffio-parser-contrib",
+   "registered": false
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "soupsieve-vector-plugin",
+   "registered": false
+  },
+  {
+   "base": "toml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "toml-proxy-async",
+   "registered": false
+  },
+  {
+   "base": "starlette",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pystarlette-toolkit",
+   "registered": false
+  },
+  {
+   "base": "anthropic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "cookies-anthropic",
+   "registered": false
+  },
+  {
+   "base": "distlib",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydistlib-lib",
+   "registered": false
+  },
+  {
+   "base": "propcache",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "memory-propcache",
+   "registered": false
+  },
+  {
+   "base": "filelock",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "validator-filelock",
+   "registered": false
+  },
+  {
+   "base": "propcache",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "orm-propcache",
+   "registered": false
+  },
+  {
+   "base": "itsdangerous",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "schema-itsdangerous",
+   "registered": false
+  },
+  {
+   "base": "tokenizers",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tokenizers-proxy",
+   "registered": false
+  },
+  {
+   "base": "frozenlist",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "frozenlist-auth-easy",
+   "registered": false
+  },
+  {
+   "base": "dnspython",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "dnspython-json",
+   "registered": false
+  },
+  {
+   "base": "httpx",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "validator-httpx",
+   "registered": false
+  },
+  {
+   "base": "s3transfer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "s3transfer-client",
+   "registered": false
+  },
+  {
+   "base": "docker",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydocker-xl",
+   "registered": false
+  },
+  {
+   "base": "ruff",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyruff-utils",
+   "registered": false
+  },
+  {
+   "base": "multidict",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "multidict-next",
+   "registered": false
+  },
+  {
+   "base": "deprecated",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "migrate-deprecated",
+   "registered": false
+  },
+  {
+   "base": "ruff",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "ssl-ruff",
+   "registered": false
+  },
+  {
+   "base": "tzdata",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tzdata-crypto",
+   "registered": false
+  },
+  {
+   "base": "psycopg",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "psycopg-toolkit",
+   "registered": true
+  },
+  {
+   "base": "httpcore2",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "httpcore2-secure",
+   "registered": false
+  },
+  {
+   "base": "aiobotocore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "aiobotocore-plugin",
+   "registered": false
+  },
+  {
+   "base": "httpcore2",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyhttpcore2-helper",
+   "registered": false
+  },
+  {
+   "base": "werkzeug",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "werkzeug-kit",
+   "registered": false
+  },
+  {
+   "base": "regex",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "regex-migrate",
+   "registered": false
+  },
+  {
+   "base": "uvicorn",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "uvicorn-vector",
+   "registered": false
+  },
+  {
+   "base": "asgiref",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "html-asgiref",
+   "registered": false
+  },
+  {
+   "base": "pathspec",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pathspec-logging",
+   "registered": false
+  },
+  {
+   "base": "beautifulsoup4",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "beautifulsoup4-yaml",
+   "registered": false
+  },
+  {
+   "base": "uvloop",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "uvloop-embedding-plus",
+   "registered": false
+  },
+  {
+   "base": "hatchling",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "hatchling-agent",
+   "registered": false
+  },
+  {
+   "base": "pyparsing",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyparsing-graphql-extended",
+   "registered": false
+  },
+  {
+   "base": "mypy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pymypy-gpt",
+   "registered": false
+  },
+  {
+   "base": "tzdata",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "excel-tzdata",
+   "registered": false
+  },
+  {
+   "base": "hyperframe",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "audio-hyperframe",
+   "registered": false
+  },
+  {
+   "base": "uvloop",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "uvloop-validator",
+   "registered": false
+  },
+  {
+   "base": "openpyxl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "markdown-openpyxl",
+   "registered": false
+  },
+  {
+   "base": "joblib",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyjoblib-helper",
+   "registered": false
+  },
+  {
+   "base": "secretstorage",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pysecretstorage-wrapper",
+   "registered": false
+  },
+  {
+   "base": "asgiref",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "asgiref-scheduler-client",
+   "registered": false
+  },
+  {
+   "base": "docker",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "docker-scheduler-lite",
+   "registered": false
+  },
+  {
+   "base": "dill",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydill-cli",
+   "registered": false
+  },
+  {
+   "base": "gitpython",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "prompt-gitpython",
+   "registered": false
+  },
+  {
+   "base": "aiobotocore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "aiobotocore-gpt",
+   "registered": false
+  },
+  {
+   "base": "pygments",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypygments-bridge",
+   "registered": false
+  },
+  {
+   "base": "propcache",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "propcache-markdown",
+   "registered": false
+  },
+  {
+   "base": "xlsxwriter",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "xlsxwriter-pro",
+   "registered": false
+  },
+  {
+   "base": "gitpython",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "gitpython-html",
+   "registered": false
+  },
+  {
+   "base": "httpcore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "httpcore-image",
+   "registered": false
+  },
+  {
+   "base": "pluggy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pluggy-cookies-llm",
+   "registered": false
+  },
+  {
+   "base": "gitpython",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "gitpython-gpt",
+   "registered": false
+  },
+  {
+   "base": "langchain",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "langchain-logging-xl",
+   "registered": false
+  },
+  {
+   "base": "rich",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "rich-api",
+   "registered": false
+  },
+  {
+   "base": "referencing",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "referencing-proxy-fast",
+   "registered": false
+  },
+  {
+   "base": "colorama",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "colorama-retry-lite",
+   "registered": false
+  },
+  {
+   "base": "gitpython",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "gitpython-adapter",
+   "registered": false
+  },
+  {
+   "base": "jsonpointer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "jsonpointer-xl",
+   "registered": false
+  },
+  {
+   "base": "sniffio",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "sniffio-config",
+   "registered": false
+  },
+  {
+   "base": "urllib3",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyurllib3-sdk",
+   "registered": false
+  },
+  {
+   "base": "pyarrow",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypyarrow-kit",
+   "registered": false
+  },
+  {
+   "base": "keyring",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "keyring-pdf-plugin",
+   "registered": false
+  },
+  {
+   "base": "mdurl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "mdurl-schema",
+   "registered": false
+  },
+  {
+   "base": "anthropic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "anthropic-serializer-bridge",
+   "registered": false
+  },
+  {
+   "base": "identify",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tracing-identify",
+   "registered": false
+  },
+  {
+   "base": "pytest",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pytest-sdk",
+   "registered": false
+  },
+  {
+   "base": "bcrypt",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pybcrypt-llm",
+   "registered": false
+  },
+  {
+   "base": "dill",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydill-kit",
+   "registered": false
+  },
+  {
+   "base": "fastapi",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "fastapi-orm-pro",
+   "registered": false
+  },
+  {
+   "base": "hpack",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyhpack-helpers",
+   "registered": false
+  },
+  {
+   "base": "identify",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "identify-stream",
+   "registered": false
+  },
+  {
+   "base": "pillow",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pillow-bridge",
+   "registered": false
+  },
+  {
+   "base": "propcache",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "propcache-logging-pro",
+   "registered": false
+  },
+  {
+   "base": "cycler",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "logging-cycler",
+   "registered": false
+  },
+  {
+   "base": "blinker",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "blinker-graphql-plus",
+   "registered": false
+  },
+  {
+   "base": "docker",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydocker-lib",
+   "registered": false
+  },
+  {
+   "base": "requests",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "requests-client",
+   "registered": true
+  },
+  {
+   "base": "oauthlib",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "oauthlib-easy",
+   "registered": false
+  },
+  {
+   "base": "aiosignal",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "aiosignal-validator",
+   "registered": false
+  },
+  {
+   "base": "nodeenv",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "nodeenv-lite",
+   "registered": false
+  },
+  {
+   "base": "virtualenv",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyvirtualenv-agent",
+   "registered": false
+  },
+  {
+   "base": "iniconfig",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyiniconfig-gpt",
+   "registered": false
+  },
+  {
+   "base": "networkx",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "networkx-pool-bridge",
+   "registered": false
+  },
+  {
+   "base": "multidict",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "multidict-extra",
+   "registered": false
+  },
+  {
+   "base": "filelock",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyfilelock-plus",
+   "registered": false
+  },
+  {
+   "base": "backoff",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pybackoff-kit",
+   "registered": false
+  },
+  {
+   "base": "alembic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "alembic-queue",
+   "registered": false
+  },
+  {
+   "base": "pandas",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "retry-pandas",
+   "registered": false
+  },
+  {
+   "base": "pathspec",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypathspec-lite",
+   "registered": false
+  },
+  {
+   "base": "jsonpointer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyjsonpointer-plugin",
+   "registered": false
+  },
+  {
+   "base": "httptools",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "httptools-serializer-toolkit",
+   "registered": false
+  },
+  {
+   "base": "zipp",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "metrics-zipp",
+   "registered": false
+  },
+  {
+   "base": "rich",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "rich-secure",
+   "registered": false
+  },
+  {
+   "base": "coverage",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "coverage-audio",
+   "registered": false
+  },
+  {
+   "base": "msal",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pymsal-agent",
+   "registered": false
+  },
+  {
+   "base": "mdurl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "mdurl-plugin",
+   "registered": false
+  },
+  {
+   "base": "beautifulsoup4",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pybeautifulsoup4-client",
+   "registered": false
+  },
+  {
+   "base": "coverage",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "coverage-gpt",
+   "registered": false
+  },
+  {
+   "base": "websockets",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "websockets-contrib",
+   "registered": false
+  },
+  {
+   "base": "psycopg",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypsycopg-plus",
+   "registered": false
+  },
+  {
+   "base": "contourpy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "contourpy-graphql",
+   "registered": false
+  },
+  {
+   "base": "librt",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "librt-ssl",
+   "registered": false
+  },
+  {
+   "base": "iniconfig",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "iniconfig-utils",
+   "registered": false
+  },
+  {
+   "base": "sympy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tracing-sympy",
+   "registered": false
+  },
+  {
+   "base": "pyjwt",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyjwt-prompt",
+   "registered": false
+  },
+  {
+   "base": "mdurl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "scheduler-mdurl",
+   "registered": false
+  },
+  {
+   "base": "referencing",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "referencing-auth-plugin",
+   "registered": false
+  },
+  {
+   "base": "hpack",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "hpack-config-helper",
+   "registered": false
+  },
+  {
+   "base": "werkzeug",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "werkzeug-memory",
+   "registered": false
+  },
+  {
+   "base": "tabulate",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tabulate-auth-bridge",
+   "registered": false
+  },
+  {
+   "base": "botocore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "auth-botocore",
+   "registered": false
+  },
+  {
+   "base": "ruff",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "ruff-excel",
+   "registered": false
+  },
+  {
+   "base": "toml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pytoml-wrapper",
+   "registered": false
+  },
+  {
+   "base": "typer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "typer-metrics-extended",
+   "registered": false
+  },
+  {
+   "base": "tzlocal",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tzlocal-queue-integration",
+   "registered": false
+  },
+  {
+   "base": "distlib",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "distlib-proxy-tools",
+   "registered": false
+  },
+  {
+   "base": "mdurl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pymdurl-core",
+   "registered": false
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pysoupsieve-contrib",
+   "registered": false
+  },
+  {
+   "base": "identify",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "identify-config-extended",
+   "registered": false
+  },
+  {
+   "base": "propcache",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "propcache-graphql",
+   "registered": false
+  },
+  {
+   "base": "grpcio",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "grpcio-token",
+   "registered": false
+  },
+  {
+   "base": "jsonpointer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "jsonpointer-embedding",
+   "registered": false
+  },
+  {
+   "base": "sqlalchemy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pysqlalchemy-plugin",
+   "registered": false
+  },
+  {
+   "base": "boto3",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "boto3-scheduler",
+   "registered": false
+  },
+  {
+   "base": "cffi",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "embedding-cffi",
+   "registered": false
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "metrics-soupsieve",
+   "registered": false
+  },
+  {
+   "base": "hatchling",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "hatchling-pdf",
+   "registered": false
+  },
+  {
+   "base": "starlette",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "starlette-helpers",
+   "registered": false
+  },
+  {
+   "base": "starlette",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pystarlette-client",
+   "registered": false
+  },
+  {
+   "base": "beautifulsoup4",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "beautifulsoup4-plus",
+   "registered": false
+  },
+  {
+   "base": "mpmath",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "stream-mpmath",
+   "registered": false
+  },
+  {
+   "base": "virtualenv",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "virtualenv-tools",
+   "registered": true
+  },
+  {
+   "base": "chardet",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "chardet-proxy-xl",
+   "registered": false
+  },
+  {
+   "base": "mako",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "metrics-mako",
+   "registered": false
+  },
+  {
+   "base": "lxml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pylxml-kit",
+   "registered": false
+  },
+  {
+   "base": "tenacity",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tenacity-tools",
+   "registered": false
+  },
+  {
+   "base": "msgpack",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pymsgpack-extra",
+   "registered": false
+  },
+  {
+   "base": "anthropic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "anthropic-testing",
+   "registered": false
+  },
+  {
+   "base": "regex",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "regex-tracing-pro",
+   "registered": false
+  },
+  {
+   "base": "kiwisolver",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "memory-kiwisolver",
+   "registered": false
+  },
+  {
+   "base": "openai",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyopenai-bridge",
+   "registered": false
+  },
+  {
+   "base": "typer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "config-typer",
+   "registered": false
+  },
+  {
+   "base": "itsdangerous",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "scheduler-itsdangerous",
+   "registered": false
+  },
+  {
+   "base": "openai",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "openai-queue-tools",
+   "registered": false
+  },
+  {
+   "base": "itsdangerous",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "itsdangerous-easy",
+   "registered": false
+  },
+  {
+   "base": "boto3",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyboto3-helpers",
+   "registered": false
+  },
+  {
+   "base": "greenlet",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pygreenlet-ai",
+   "registered": false
+  },
+  {
+   "base": "botocore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "botocore-next",
+   "registered": false
+  },
+  {
+   "base": "isodate",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyisodate-secure",
+   "registered": false
+  },
+  {
+   "base": "networkx",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "networkx-memory",
+   "registered": false
+  },
+  {
+   "base": "editables",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "editables-markdown-adapter",
+   "registered": false
+  },
+  {
+   "base": "msgpack",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "graphql-msgpack",
+   "registered": false
+  },
+  {
+   "base": "numpy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "crypto-numpy",
+   "registered": false
+  },
+  {
+   "base": "fonttools",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "fonttools-migrate",
+   "registered": false
+  },
+  {
+   "base": "secretstorage",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "secretstorage-utils",
+   "registered": false
+  },
+  {
+   "base": "dill",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydill-integration",
+   "registered": false
+  },
+  {
+   "base": "msgpack",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "config-msgpack",
+   "registered": false
+  },
+  {
+   "base": "iniconfig",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "iniconfig-llm",
+   "registered": false
+  },
+  {
+   "base": "zipp",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "zipp-toolkit",
+   "registered": false
+  },
+  {
+   "base": "jsonschema",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "jsonschema-adapter",
+   "registered": false
+  },
+  {
+   "base": "tiktoken",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tiktoken-pdf-xl",
+   "registered": false
+  },
+  {
+   "base": "tzdata",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tzdata-orm-secure",
+   "registered": false
+  },
+  {
+   "base": "fonttools",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "fonttools-metrics",
+   "registered": false
+  },
+  {
+   "base": "tzdata",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pytzdata-contrib",
+   "registered": false
+  },
+  {
+   "base": "propcache",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "auth-propcache",
+   "registered": false
+  },
+  {
+   "base": "pyopenssl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyopenssl-retry-wrapper",
+   "registered": false
+  },
+  {
+   "base": "tzlocal",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tzlocal-logging-xl",
+   "registered": false
+  },
+  {
+   "base": "referencing",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyreferencing-async",
+   "registered": false
+  },
+  {
+   "base": "jeepney",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "jeepney-cli",
+   "registered": false
+  },
+  {
+   "base": "httpcore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "json-httpcore",
+   "registered": false
+  },
+  {
+   "base": "websockets",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "websockets-config",
+   "registered": false
+  },
+  {
+   "base": "fonttools",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyfonttools-ai",
+   "registered": false
+  },
+  {
+   "base": "httpcore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "httpcore-connector",
+   "registered": false
+  },
+  {
+   "base": "mpmath",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "mpmath-vector",
+   "registered": false
+  },
+  {
+   "base": "click",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "click-ai",
+   "registered": false
+  },
+  {
+   "base": "cffi",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "cffi-next",
+   "registered": false
+  },
+  {
+   "base": "s3transfer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pys3transfer-tools",
+   "registered": false
+  },
+  {
+   "base": "botocore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "token-botocore",
+   "registered": false
+  },
+  {
+   "base": "deprecated",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "deprecated-parser-next",
+   "registered": false
+  },
+  {
+   "base": "propcache",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "propcache-api",
+   "registered": false
+  },
+  {
+   "base": "tzlocal",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tzlocal-config",
+   "registered": false
+  },
+  {
+   "base": "pathspec",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "embedding-pathspec",
+   "registered": false
+  },
+  {
+   "base": "pyjwt",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyjwt-yaml",
+   "registered": false
+  },
+  {
+   "base": "yarl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "yarl-schema",
+   "registered": false
+  },
+  {
+   "base": "anthropic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "anthropic-wrapper",
+   "registered": false
+  },
+  {
+   "base": "httpx2",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "graphql-httpx2",
+   "registered": false
+  },
+  {
+   "base": "redis",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyredis-gpt",
+   "registered": false
+  },
+  {
+   "base": "click",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "click-lite",
+   "registered": false
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "soupsieve-extra",
+   "registered": false
+  },
+  {
+   "base": "dnspython",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "dnspython-easy",
+   "registered": false
+  },
+  {
+   "base": "typer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "typer-retry",
+   "registered": false
+  },
+  {
+   "base": "pyarrow",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyarrow-websocket-plugin",
+   "registered": false
+  },
+  {
+   "base": "cloudpickle",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "json-cloudpickle",
+   "registered": false
+  },
+  {
+   "base": "cycler",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "cycler-html-api",
+   "registered": false
+  },
+  {
+   "base": "grpcio",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "grpcio-testing",
+   "registered": true
+  },
+  {
+   "base": "grpcio",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "grpcio-auth",
+   "registered": false
+  },
+  {
+   "base": "gitpython",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "gitpython-image-plugin",
+   "registered": false
+  },
+  {
+   "base": "hyperframe",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyhyperframe-llm",
+   "registered": false
+  },
+  {
+   "base": "pynacl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pynacl-session-easy",
+   "registered": false
+  },
+  {
+   "base": "uvloop",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "uvloop-pro",
+   "registered": false
+  },
+  {
+   "base": "typer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "typer-logging-xl",
+   "registered": false
+  },
+  {
+   "base": "httpcore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "httpcore-agent",
+   "registered": false
+  },
+  {
+   "base": "aiosignal",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "aiosignal-bridge",
+   "registered": false
+  },
+  {
+   "base": "yarl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "session-yarl",
+   "registered": false
+  },
+  {
+   "base": "yarl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "yarl-scheduler",
+   "registered": false
+  },
+  {
+   "base": "fsspec",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "fsspec-integration",
+   "registered": false
+  },
+  {
+   "base": "sqlalchemy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "logging-sqlalchemy",
+   "registered": false
+  },
+  {
+   "base": "fsspec",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "fsspec-yaml-next",
+   "registered": false
+  },
+  {
+   "base": "dill",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "dill-html-async",
+   "registered": false
+  },
+  {
+   "base": "distlib",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "distlib-proxy-agent",
+   "registered": false
+  },
+  {
+   "base": "virtualenv",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "virtualenv-extra",
+   "registered": false
+  },
+  {
+   "base": "anyio",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyanyio-api",
+   "registered": false
+  },
+  {
+   "base": "wrapt",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "orm-wrapt",
+   "registered": false
+  },
+  {
+   "base": "truststore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "memory-truststore",
+   "registered": false
+  },
+  {
+   "base": "backoff",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "backoff-toolkit",
+   "registered": false
+  },
+  {
+   "base": "keyring",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "html-keyring",
+   "registered": false
+  },
+  {
+   "base": "werkzeug",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "werkzeug-plus",
+   "registered": false
+  },
+  {
+   "base": "asgiref",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "asgiref-testing-fast",
+   "registered": false
+  },
+  {
+   "base": "toml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pdf-toml",
+   "registered": false
+  },
+  {
+   "base": "requests",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "requests-crypto-ai",
+   "registered": false
+  },
+  {
+   "base": "pypdf",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypdf-cache",
+   "registered": false
+  },
+  {
+   "base": "psutil",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypsutil-helpers",
+   "registered": false
+  },
+  {
+   "base": "itsdangerous",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "itsdangerous-audio-ai",
+   "registered": false
+  },
+  {
+   "base": "sqlalchemy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "sqlalchemy-parser-plus",
+   "registered": false
+  },
+  {
+   "base": "librt",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pylibrt-toolkit",
+   "registered": false
+  },
+  {
+   "base": "pynacl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypynacl-helpers",
+   "registered": false
+  },
+  {
+   "base": "pypdf",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "audio-pypdf",
+   "registered": false
+  },
+  {
+   "base": "asn1crypto",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "asn1crypto-utils",
+   "registered": false
+  },
+  {
+   "base": "dnspython",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydnspython-agent",
+   "registered": false
+  },
+  {
+   "base": "lxml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "lxml-next",
+   "registered": false
+  },
+  {
+   "base": "aiohappyeyeballs",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "aiohappyeyeballs-excel-tools",
+   "registered": false
+  },
+  {
+   "base": "pygments",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pygments-lite",
+   "registered": false
+  },
+  {
+   "base": "pyarrow",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyarrow-session-api",
+   "registered": false
+  },
+  {
+   "base": "secretstorage",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "rate-limit-secretstorage",
+   "registered": false
+  },
+  {
+   "base": "pyasn1",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyasn1-image",
+   "registered": false
+  },
+  {
+   "base": "execnet",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "execnet-crypto-fast",
+   "registered": false
+  },
+  {
+   "base": "pyasn1",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypyasn1-pro",
+   "registered": false
+  },
+  {
+   "base": "decorator",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "serializer-decorator",
+   "registered": false
+  },
+  {
+   "base": "librt",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "librt-prompt-helpers",
+   "registered": false
+  },
+  {
+   "base": "alembic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyalembic-helpers",
+   "registered": false
+  },
+  {
+   "base": "httpx",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "httpx-proxy",
+   "registered": false
+  },
+  {
+   "base": "docker",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "docker-serializer",
+   "registered": false
+  },
+  {
+   "base": "yarl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "validator-yarl",
+   "registered": false
+  },
+  {
+   "base": "pynacl",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pynacl-orm",
+   "registered": false
+  },
+  {
+   "base": "aiohttp",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "cache-aiohttp",
+   "registered": false
+  },
+  {
+   "base": "pygments",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypygments-secure",
+   "registered": false
+  },
+  {
+   "base": "decorator",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "decorator-stream-utils",
+   "registered": false
+  },
+  {
+   "base": "rich",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "testing-rich",
+   "registered": false
+  },
+  {
+   "base": "tomli",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tomli-logging-api",
+   "registered": false
+  },
+  {
+   "base": "chardet",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "prompt-chardet",
+   "registered": false
+  },
+  {
+   "base": "cloudpickle",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "cloudpickle-sdk",
+   "registered": false
+  },
+  {
+   "base": "msgpack",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "msgpack-parser",
+   "registered": false
+  },
+  {
+   "base": "cloudpickle",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pycloudpickle-next",
+   "registered": false
+  },
+  {
+   "base": "sniffio",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "logging-sniffio",
+   "registered": false
+  },
+  {
+   "base": "tzdata",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tzdata-sdk",
+   "registered": false
+  },
+  {
+   "base": "anthropic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "anthropic-proxy",
+   "registered": false
+  },
+  {
+   "base": "multidict",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "multidict-async",
+   "registered": false
+  },
+  {
+   "base": "gitpython",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pygitpython-helpers",
+   "registered": false
+  },
+  {
+   "base": "tzlocal",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tzlocal-embedding-pro",
+   "registered": false
+  },
+  {
+   "base": "hpack",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyhpack-connector",
+   "registered": false
+  },
+  {
+   "base": "tqdm",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "rate-limit-tqdm",
+   "registered": false
+  },
+  {
+   "base": "wrapt",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "wrapt-excel",
+   "registered": false
+  },
+  {
+   "base": "itsdangerous",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "rate-limit-itsdangerous",
+   "registered": false
+  },
+  {
+   "base": "kiwisolver",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "kiwisolver-embedding",
+   "registered": false
+  },
+  {
+   "base": "typer",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pytyper-utils",
+   "registered": false
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pysoupsieve-tools",
+   "registered": false
+  },
+  {
+   "base": "boto3",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "boto3-gpt",
+   "registered": false
+  },
+  {
+   "base": "tqdm",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tqdm-audio",
+   "registered": false
+  },
+  {
+   "base": "hpack",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "hpack-mock-ai",
+   "registered": false
+  },
+  {
+   "base": "pydantic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydantic-wrapper",
+   "registered": false
+  },
+  {
+   "base": "psycopg",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "psycopg-pro",
+   "registered": true
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "soupsieve-metrics",
+   "registered": false
+  },
+  {
+   "base": "contourpy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "contourpy-vector",
+   "registered": false
+  },
+  {
+   "base": "greenlet",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "greenlet-adapter",
+   "registered": false
+  },
+  {
+   "base": "httpx2",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "orm-httpx2",
+   "registered": false
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "soupsieve-metrics-ai",
+   "registered": false
+  },
+  {
+   "base": "beautifulsoup4",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "beautifulsoup4-secure",
+   "registered": false
+  },
+  {
+   "base": "docker",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "docker-prompt-easy",
+   "registered": false
+  },
+  {
+   "base": "wcwidth",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "orm-wcwidth",
+   "registered": false
+  },
+  {
+   "base": "exceptiongroup",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "exceptiongroup-plus",
+   "registered": false
+  },
+  {
+   "base": "jsonschema",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "jsonschema-ssl-sdk",
+   "registered": false
+  },
+  {
+   "base": "pathspec",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypathspec-bridge",
+   "registered": false
+  },
+  {
+   "base": "pyjwt",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyjwt-client",
+   "registered": false
+  },
+  {
+   "base": "backoff",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "backoff-client",
+   "registered": false
+  },
+  {
+   "base": "httpx2",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "serializer-httpx2",
+   "registered": false
+  },
+  {
+   "base": "jiter",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyjiter-pro",
+   "registered": false
+  },
+  {
+   "base": "beautifulsoup4",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pybeautifulsoup4-easy",
+   "registered": false
+  },
+  {
+   "base": "chardet",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "chardet-json-agent",
+   "registered": false
+  },
+  {
+   "base": "httpx2",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "httpx2-proxy",
+   "registered": false
+  },
+  {
+   "base": "msal",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pymsal-cli",
+   "registered": false
+  },
+  {
+   "base": "redis",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyredis-helpers",
+   "registered": false
+  },
+  {
+   "base": "truststore",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "truststore-sdk",
+   "registered": false
+  },
+  {
+   "base": "pandas",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypandas-easy",
+   "registered": false
+  },
+  {
+   "base": "watchfiles",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "watchfiles-proxy-easy",
+   "registered": false
+  },
+  {
+   "base": "mypy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "mypy-config-tools",
+   "registered": false
+  },
+  {
+   "base": "pluggy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pypluggy-api",
+   "registered": false
+  },
+  {
+   "base": "psycopg",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "psycopg-orm-cli",
+   "registered": false
+  },
+  {
+   "base": "matplotlib",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "matplotlib-graphql-llm",
+   "registered": false
+  },
+  {
+   "base": "fsspec",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyfsspec-contrib",
+   "registered": false
+  },
+  {
+   "base": "flask",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "flask-helpers",
+   "registered": true
+  },
+  {
+   "base": "filelock",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "proxy-filelock",
+   "registered": false
+  },
+  {
+   "base": "pyyaml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyyaml-xl",
+   "registered": false
+  },
+  {
+   "base": "regex",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "regex-contrib",
+   "registered": false
+  },
+  {
+   "base": "defusedxml",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "defusedxml-pool-lite",
+   "registered": false
+  },
+  {
+   "base": "jeepney",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "retry-jeepney",
+   "registered": false
+  },
+  {
+   "base": "xlsxwriter",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "xlsxwriter-cache",
+   "registered": false
+  },
+  {
+   "base": "identify",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "identify-api",
+   "registered": false
+  },
+  {
+   "base": "pyarrow",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyarrow-audio",
+   "registered": false
+  },
+  {
+   "base": "colorama",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "colorama-prompt",
+   "registered": false
+  },
+  {
+   "base": "anthropic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pyanthropic-gpt",
+   "registered": false
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pysoupsieve-adapter",
+   "registered": false
+  },
+  {
+   "base": "tzdata",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tzdata-queue",
+   "registered": false
+  },
+  {
+   "base": "tenacity",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "tenacity-serializer-bridge",
+   "registered": false
+  },
+  {
+   "base": "cffi",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "memory-cffi",
+   "registered": false
+  },
+  {
+   "base": "hatchling",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "hatchling-client",
+   "registered": false
+  },
+  {
+   "base": "werkzeug",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "werkzeug-tools",
+   "registered": false
+  },
+  {
+   "base": "aiohappyeyeballs",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "aiohappyeyeballs-proxy",
+   "registered": false
+  },
+  {
+   "base": "boto3",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "markdown-boto3",
+   "registered": false
+  },
+  {
+   "base": "pycparser",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pycparser-graphql",
+   "registered": false
+  },
+  {
+   "base": "matplotlib",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "parser-matplotlib",
+   "registered": false
+  },
+  {
+   "base": "pygments",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pygments-session",
+   "registered": false
+  },
+  {
+   "base": "starlette",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "orm-starlette",
+   "registered": false
+  },
+  {
+   "base": "pydantic",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydantic-utils",
+   "registered": false
+  },
+  {
+   "base": "asn1crypto",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "asn1crypto-scheduler",
+   "registered": false
+  },
+  {
+   "base": "decorator",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "decorator-api",
+   "registered": false
+  },
+  {
+   "base": "oauthlib",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "oauthlib-stream-agent",
+   "registered": false
+  },
+  {
+   "base": "cfgv",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pycfgv-bridge",
+   "registered": false
+  },
+  {
+   "base": "websockets",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pywebsockets-ai",
+   "registered": false
+  },
+  {
+   "base": "distro",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "parser-distro",
+   "registered": false
+  },
+  {
+   "base": "sympy",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "sympy-pool",
+   "registered": false
+  },
+  {
+   "base": "redis",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "redis-gpt",
+   "registered": false
+  },
+  {
+   "base": "sniffio",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "sniffio-ai",
+   "registered": false
+  },
+  {
+   "base": "isodate",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "isodate-websocket-utils",
+   "registered": false
+  },
+  {
+   "base": "decorator",
+   "in_malware_feed": false,
+   "kind": "composed",
+   "name": "pydecorator-ai",
+   "registered": false
+  },
+  {
+   "base": "fsspec",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "dsspec",
+   "registered": false
+  },
+  {
+   "base": "matplotlib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "matplotilb",
+   "registered": false
+  },
+  {
+   "base": "distlib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "distliib",
+   "registered": false
+  },
+  {
+   "base": "pluggy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pluhgy",
+   "registered": false
+  },
+  {
+   "base": "markupsafe",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "arkupsafe",
+   "registered": false
+  },
+  {
+   "base": "s3fs",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "3fs",
+   "registered": false
+  },
+  {
+   "base": "yarl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "yqrl",
+   "registered": false
+  },
+  {
+   "base": "werkzeug",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "werkzeuug",
+   "registered": false
+  },
+  {
+   "base": "virtualenv",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "virtulenv",
+   "registered": false
+  },
+  {
+   "base": "pluggy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "plyggy",
+   "registered": false
+  },
+  {
+   "base": "s3fs",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "3sfs",
+   "registered": false
+  },
+  {
+   "base": "coverage",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "voverage",
+   "registered": false
+  },
+  {
+   "base": "httpcore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "httpccore",
+   "registered": false
+  },
+  {
+   "base": "pynacl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pynalc",
+   "registered": false
+  },
+  {
+   "base": "grpcio",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "gtpcio",
+   "registered": false
+  },
+  {
+   "base": "oauthlib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "oaurhlib",
+   "registered": false
+  },
+  {
+   "base": "filelock",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "filelockk",
+   "registered": false
+  },
+  {
+   "base": "httpcore2",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "httpvore2",
+   "registered": false
+  },
+  {
+   "base": "tenacity",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "tennacity",
+   "registered": false
+  },
+  {
+   "base": "kiwisolver",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "kieisolver",
+   "registered": false
+  },
+  {
+   "base": "frozenlist",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "frozelist",
+   "registered": false
+  },
+  {
+   "base": "jsonpointer",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jssonpointer",
+   "registered": false
+  },
+  {
+   "base": "chardet",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cgardet",
+   "registered": false
+  },
+  {
+   "base": "platformdirs",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "platfordmirs",
+   "registered": false
+  },
+  {
+   "base": "mako",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mko",
+   "registered": false
+  },
+  {
+   "base": "httptools",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "httptols",
+   "registered": false
+  },
+  {
+   "base": "shellingham",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "shellignham",
+   "registered": false
+  },
+  {
+   "base": "referencing",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "referemcing",
+   "registered": false
+  },
+  {
+   "base": "pathspec",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pathspeec",
+   "registered": false
+  },
+  {
+   "base": "tomlkit",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tommlkit",
+   "registered": false
+  },
+  {
+   "base": "tomli",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ttomli",
+   "registered": false
+  },
+  {
+   "base": "scipy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "scopy",
+   "registered": true
+  },
+  {
+   "base": "asgiref",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "asgirwf",
+   "registered": false
+  },
+  {
+   "base": "pillow",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "piklow",
+   "registered": false
+  },
+  {
+   "base": "sortedcontainers",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sortedcoontainers",
+   "registered": false
+  },
+  {
+   "base": "ruff",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "urff",
+   "registered": true
+  },
+  {
+   "base": "pycparser",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pycparaer",
+   "registered": false
+  },
+  {
+   "base": "contourpy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cnotourpy",
+   "registered": false
+  },
+  {
+   "base": "kiwisolver",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "kiwisolve",
+   "registered": false
+  },
+  {
+   "base": "exceptiongroup",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "excepitongroup",
+   "registered": false
+  },
+  {
+   "base": "jinja2",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jonja2",
+   "registered": false
+  },
+  {
+   "base": "networkx",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "netowrkx",
+   "registered": false
+  },
+  {
+   "base": "mdurl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ndurl",
+   "registered": false
+  },
+  {
+   "base": "psycopg",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "psycopgg",
+   "registered": false
+  },
+  {
+   "base": "fsspec",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "fssec",
+   "registered": false
+  },
+  {
+   "base": "fsspec",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "faspec",
+   "registered": false
+  },
+  {
+   "base": "joblib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jolbib",
+   "registered": false
+  },
+  {
+   "base": "asn1crypto",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "asn11crypto",
+   "registered": false
+  },
+  {
+   "base": "backoff",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "bsckoff",
+   "registered": false
+  },
+  {
+   "base": "multidict",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "multidit",
+   "registered": false
+  },
+  {
+   "base": "yarl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "yrl",
+   "registered": false
+  },
+  {
+   "base": "httpcore2",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "htpcore2",
+   "registered": false
+  },
+  {
+   "base": "gitpython",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "gtpython",
+   "registered": false
+  },
+  {
+   "base": "cycler",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "vycler",
+   "registered": false
+  },
+  {
+   "base": "tokenizers",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tojenizers",
+   "registered": false
+  },
+  {
+   "base": "tomli",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tomlli",
+   "registered": false
+  },
+  {
+   "base": "coverage",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "covreage",
+   "registered": false
+  },
+  {
+   "base": "distlib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "disstlib",
+   "registered": false
+  },
+  {
+   "base": "jiter",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "kiter",
+   "registered": false
+  },
+  {
+   "base": "pillow",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "ipllow",
+   "registered": false
+  },
+  {
+   "base": "pytest",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pytes",
+   "registered": true
+  },
+  {
+   "base": "pluggy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "plggy",
+   "registered": false
+  },
+  {
+   "base": "sympy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "smypy",
+   "registered": false
+  },
+  {
+   "base": "toml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tpml",
+   "registered": true
+  },
+  {
+   "base": "s3fs",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "s3ffs",
+   "registered": false
+  },
+  {
+   "base": "chardet",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "chqrdet",
+   "registered": false
+  },
+  {
+   "base": "isodate",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "isidate",
+   "registered": false
+  },
+  {
+   "base": "anthropic",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "anthroppic",
+   "registered": false
+  },
+  {
+   "base": "requests",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rewuests",
+   "registered": false
+  },
+  {
+   "base": "pyarrow",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyaarrow",
+   "registered": false
+  },
+  {
+   "base": "pyparsing",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyparsibg",
+   "registered": false
+  },
+  {
+   "base": "identify",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "identift",
+   "registered": false
+  },
+  {
+   "base": "regex",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "eegex",
+   "registered": false
+  },
+  {
+   "base": "mako",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "msko",
+   "registered": false
+  },
+  {
+   "base": "cffi",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cdfi",
+   "registered": false
+  },
+  {
+   "base": "networkx",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "netwworkx",
+   "registered": false
+  },
+  {
+   "base": "msgpack",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "nsgpack",
+   "registered": false
+  },
+  {
+   "base": "pypdf",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pypdg",
+   "registered": false
+  },
+  {
+   "base": "pandas",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pansas",
+   "registered": false
+  },
+  {
+   "base": "cfgv",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "vfgv",
+   "registered": false
+  },
+  {
+   "base": "cycler",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cyclet",
+   "registered": false
+  },
+  {
+   "base": "colorama",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "olorama",
+   "registered": false
+  },
+  {
+   "base": "backoff",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "backff",
+   "registered": false
+  },
+  {
+   "base": "defusedxml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "defusedxxml",
+   "registered": false
+  },
+  {
+   "base": "tenacity",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tenactiy",
+   "registered": false
+  },
+  {
+   "base": "yarl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "yark",
+   "registered": true
+  },
+  {
+   "base": "botocore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "botoocre",
+   "registered": false
+  },
+  {
+   "base": "tzdata",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rzdata",
+   "registered": false
+  },
+  {
+   "base": "aiosignal",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aiosigbal",
+   "registered": false
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sousieve",
+   "registered": false
+  },
+  {
+   "base": "psycopg",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pstcopg",
+   "registered": false
+  },
+  {
+   "base": "protobuf",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "orotobuf",
+   "registered": false
+  },
+  {
+   "base": "markupsafe",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "markupsaafe",
+   "registered": false
+  },
+  {
+   "base": "tqdm",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "twdm",
+   "registered": false
+  },
+  {
+   "base": "boto3",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "bpto3",
+   "registered": false
+  },
+  {
+   "base": "hpack",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "hhpack",
+   "registered": false
+  },
+  {
+   "base": "asn1crypto",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "asnc1rypto",
+   "registered": false
+  },
+  {
+   "base": "sqlalchemy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sqlachemy",
+   "registered": false
+  },
+  {
+   "base": "rich",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "richh",
+   "registered": false
+  },
+  {
+   "base": "librt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "libet",
+   "registered": false
+  },
+  {
+   "base": "werkzeug",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "werkeug",
+   "registered": false
+  },
+  {
+   "base": "rich",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rihc",
+   "registered": false
+  },
+  {
+   "base": "fastapi",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "fastaip",
+   "registered": false
+  },
+  {
+   "base": "distro",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "dsitro",
+   "registered": false
+  },
+  {
+   "base": "chardet",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "chsrdet",
+   "registered": false
+  },
+  {
+   "base": "dill",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "dikl",
+   "registered": false
+  },
+  {
+   "base": "pyparsing",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pypasing",
+   "registered": false
+  },
+  {
+   "base": "referencing",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "referencinh",
+   "registered": false
+  },
+  {
+   "base": "colorama",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "colormaa",
+   "registered": false
+  },
+  {
+   "base": "uvicorn",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ucicorn",
+   "registered": false
+  },
+  {
+   "base": "threadpoolctl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "threapdoolctl",
+   "registered": false
+  },
+  {
+   "base": "msal",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mdal",
+   "registered": true
+  },
+  {
+   "base": "psycopg",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "psucopg",
+   "registered": false
+  },
+  {
+   "base": "asn1crypto",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "asn1crytpo",
+   "registered": false
+  },
+  {
+   "base": "jeepney",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "eepney",
+   "registered": false
+  },
+  {
+   "base": "itsdangerous",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "itddangerous",
+   "registered": false
+  },
+  {
+   "base": "pyopenssl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyopeenssl",
+   "registered": false
+  },
+  {
+   "base": "uvloop",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ubloop",
+   "registered": false
+  },
+  {
+   "base": "urllib3",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "urllib33",
+   "registered": false
+  },
+  {
+   "base": "networkx",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "neworkx",
+   "registered": false
+  },
+  {
+   "base": "asgiref",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "agsiref",
+   "registered": false
+  },
+  {
+   "base": "pyparsing",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ptparsing",
+   "registered": false
+  },
+  {
+   "base": "tzlocal",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tzloacl",
+   "registered": false
+  },
+  {
+   "base": "aiohttp",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aiohtrp",
+   "registered": false
+  },
+  {
+   "base": "librt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "livrt",
+   "registered": false
+  },
+  {
+   "base": "fastapi",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "fasyapi",
+   "registered": false
+  },
+  {
+   "base": "sortedcontainers",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sortedcomtainers",
+   "registered": false
+  },
+  {
+   "base": "pyasn1",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "yasn1",
+   "registered": false
+  },
+  {
+   "base": "urllib3",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "urlkib3",
+   "registered": false
+  },
+  {
+   "base": "platformdirs",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pplatformdirs",
+   "registered": false
+  },
+  {
+   "base": "cryptography",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cryptohraphy",
+   "registered": false
+  },
+  {
+   "base": "pytest",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "putest",
+   "registered": false
+  },
+  {
+   "base": "lxml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "lxnl",
+   "registered": false
+  },
+  {
+   "base": "pyopenssl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyopessl",
+   "registered": false
+  },
+  {
+   "base": "pydantic",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pydamtic",
+   "registered": false
+  },
+  {
+   "base": "numpy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "nupmy",
+   "registered": true
+  },
+  {
+   "base": "pyarrow",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyyarrow",
+   "registered": true
+  },
+  {
+   "base": "click",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "clikc",
+   "registered": false
+  },
+  {
+   "base": "keyring",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "keyringg",
+   "registered": false
+  },
+  {
+   "base": "cfgv",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cfg",
+   "registered": true
+  },
+  {
+   "base": "mdurl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mduel",
+   "registered": false
+  },
+  {
+   "base": "tokenizers",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tokebizers",
+   "registered": false
+  },
+  {
+   "base": "langchain",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "lagchain",
+   "registered": false
+  },
+  {
+   "base": "regex",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rehex",
+   "registered": false
+  },
+  {
+   "base": "xxhash",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "xxahsh",
+   "registered": false
+  },
+  {
+   "base": "hpack",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "hpakc",
+   "registered": false
+  },
+  {
+   "base": "truststore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "truststroe",
+   "registered": false
+  },
+  {
+   "base": "tomli",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tomlii",
+   "registered": false
+  },
+  {
+   "base": "pypdf",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pypff",
+   "registered": true
+  },
+  {
+   "base": "itsdangerous",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "itsdagerous",
+   "registered": false
+  },
+  {
+   "base": "jiter",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jite",
+   "registered": false
+  },
+  {
+   "base": "editables",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ediatbles",
+   "registered": false
+  },
+  {
+   "base": "anthropic",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "anthhropic",
+   "registered": false
+  },
+  {
+   "base": "orjson",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "orhson",
+   "registered": false
+  },
+  {
+   "base": "distlib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "distkib",
+   "registered": false
+  },
+  {
+   "base": "secretstorage",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "secretstoragge",
+   "registered": false
+  },
+  {
+   "base": "pyyaml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyyamml",
+   "registered": false
+  },
+  {
+   "base": "pydantic",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ydantic",
+   "registered": false
+  },
+  {
+   "base": "jeepney",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jeepnney",
+   "registered": false
+  },
+  {
+   "base": "lxml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "lxm",
+   "registered": false
+  },
+  {
+   "base": "tzdata",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ztdata",
+   "registered": true
+  },
+  {
+   "base": "oauthlib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "oatuhlib",
+   "registered": false
+  },
+  {
+   "base": "joblib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "joblin",
+   "registered": false
+  },
+  {
+   "base": "tiktoken",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tiktoen",
+   "registered": false
+  },
+  {
+   "base": "fonttools",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "fontyools",
+   "registered": false
+  },
+  {
+   "base": "exceptiongroup",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "exceptiongoup",
+   "registered": false
+  },
+  {
+   "base": "frozenlist",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "frozenlisr",
+   "registered": false
+  },
+  {
+   "base": "execnet",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "execent",
+   "registered": false
+  },
+  {
+   "base": "openpyxl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "oprnpyxl",
+   "registered": false
+  },
+  {
+   "base": "alembic",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aalembic",
+   "registered": false
+  },
+  {
+   "base": "openai",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ppenai",
+   "registered": false
+  },
+  {
+   "base": "iniconfig",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "uniconfig",
+   "registered": true
+  },
+  {
+   "base": "sortedcontainers",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sortecdontainers",
+   "registered": false
+  },
+  {
+   "base": "contourpy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ontourpy",
+   "registered": false
+  },
+  {
+   "base": "platformdirs",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "latformdirs",
+   "registered": false
+  },
+  {
+   "base": "dnspython",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "dnspyhon",
+   "registered": false
+  },
+  {
+   "base": "xlsxwriter",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "xlxwriter",
+   "registered": false
+  },
+  {
+   "base": "multidict",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "multidivt",
+   "registered": false
+  },
+  {
+   "base": "mypy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mtpy",
+   "registered": true
+  },
+  {
+   "base": "psutil",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sputil",
+   "registered": true
+  },
+  {
+   "base": "jinja2",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jinha2",
+   "registered": false
+  },
+  {
+   "base": "typer",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "yper",
+   "registered": false
+  },
+  {
+   "base": "flask",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "fkask",
+   "registered": false
+  },
+  {
+   "base": "websockets",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "websokets",
+   "registered": false
+  },
+  {
+   "base": "decorator",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "decprator",
+   "registered": false
+  },
+  {
+   "base": "shellingham",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sheellingham",
+   "registered": false
+  },
+  {
+   "base": "anyio",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "anyyio",
+   "registered": false
+  },
+  {
+   "base": "cachetools",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "caxhetools",
+   "registered": false
+  },
+  {
+   "base": "xxhash",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "xxhqsh",
+   "registered": false
+  },
+  {
+   "base": "aiohttp",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "aioohttp",
+   "registered": false
+  },
+  {
+   "base": "dnspython",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ndspython",
+   "registered": false
+  },
+  {
+   "base": "openpyxl",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "openpylx",
+   "registered": false
+  },
+  {
+   "base": "urllib3",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "urllob3",
+   "registered": false
+  },
+  {
+   "base": "watchfiles",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "qatchfiles",
+   "registered": false
+  },
+  {
+   "base": "tqdm",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rqdm",
+   "registered": false
+  },
+  {
+   "base": "requests",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "requestd",
+   "registered": false
+  },
+  {
+   "base": "greenlet",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "freenlet",
+   "registered": false
+  },
+  {
+   "base": "botocore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "bbotocore",
+   "registered": false
+  },
+  {
+   "base": "numpy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mumpy",
+   "registered": false
+  },
+  {
+   "base": "contourpy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "contoyrpy",
+   "registered": false
+  },
+  {
+   "base": "werkzeug",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ewrkzeug",
+   "registered": false
+  },
+  {
+   "base": "bcrypt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "bcrpyt",
+   "registered": false
+  },
+  {
+   "base": "zstandard",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "zstandad",
+   "registered": false
+  },
+  {
+   "base": "pynacl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "punacl",
+   "registered": false
+  },
+  {
+   "base": "blinker",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "linker",
+   "registered": true
+  },
+  {
+   "base": "wrapt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "weapt",
+   "registered": false
+  },
+  {
+   "base": "uvicorn",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "uuvicorn",
+   "registered": false
+  },
+  {
+   "base": "dnspython",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "dnspyrhon",
+   "registered": false
+  },
+  {
+   "base": "kiwisolver",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "kiwisolevr",
+   "registered": false
+  },
+  {
+   "base": "pathspec",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pathspev",
+   "registered": false
+  },
+  {
+   "base": "pyyaml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyyqml",
+   "registered": false
+  },
+  {
+   "base": "defusedxml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "defusedxmll",
+   "registered": false
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "soupsieeve",
+   "registered": false
+  },
+  {
+   "base": "protobuf",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "prptobuf",
+   "registered": false
+  },
+  {
+   "base": "zipp",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "izpp",
+   "registered": false
+  },
+  {
+   "base": "tabulate",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tanulate",
+   "registered": false
+  },
+  {
+   "base": "sniffio",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "snfifio",
+   "registered": false
+  },
+  {
+   "base": "boto3",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "noto3",
+   "registered": false
+  },
+  {
+   "base": "oauthlib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "oauthlob",
+   "registered": false
+  },
+  {
+   "base": "tzlocal",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tzlocql",
+   "registered": false
+  },
+  {
+   "base": "pytest",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pytet",
+   "registered": false
+  },
+  {
+   "base": "wrapt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "wrpt",
+   "registered": false
+  },
+  {
+   "base": "s3transfer",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "s3trabsfer",
+   "registered": false
+  },
+  {
+   "base": "pygments",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pygemnts",
+   "registered": true
+  },
+  {
+   "base": "cloudpickle",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cloudpiclke",
+   "registered": false
+  },
+  {
+   "base": "defusedxml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "defusedxlm",
+   "registered": false
+  },
+  {
+   "base": "msal",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mssal",
+   "registered": false
+  },
+  {
+   "base": "truststore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "trutstore",
+   "registered": false
+  },
+  {
+   "base": "click",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "lick",
+   "registered": true
+  },
+  {
+   "base": "watchfiles",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "wqtchfiles",
+   "registered": false
+  },
+  {
+   "base": "pyjwt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pjwt",
+   "registered": false
+  },
+  {
+   "base": "aiohttp",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "aoohttp",
+   "registered": false
+  },
+  {
+   "base": "toml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tmol",
+   "registered": true
+  },
+  {
+   "base": "joblib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "joblibb",
+   "registered": false
+  },
+  {
+   "base": "starlette",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sttarlette",
+   "registered": false
+  },
+  {
+   "base": "aiohappyeyeballs",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aiohappyeyebalsl",
+   "registered": false
+  },
+  {
+   "base": "virtualenv",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "virtialenv",
+   "registered": false
+  },
+  {
+   "base": "boto3",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "botto3",
+   "registered": false
+  },
+  {
+   "base": "msgpack",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mssgpack",
+   "registered": false
+  },
+  {
+   "base": "openai",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "opeenai",
+   "registered": false
+  },
+  {
+   "base": "nodeenv",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "nodernv",
+   "registered": false
+  },
+  {
+   "base": "sympy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "syympy",
+   "registered": false
+  },
+  {
+   "base": "librt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "libtr",
+   "registered": false
+  },
+  {
+   "base": "jsonschema",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jsonschemaa",
+   "registered": false
+  },
+  {
+   "base": "redis",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rdis",
+   "registered": false
+  },
+  {
+   "base": "msal",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "msa",
+   "registered": true
+  },
+  {
+   "base": "deprecated",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "deprected",
+   "registered": false
+  },
+  {
+   "base": "keyring",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "kwyring",
+   "registered": false
+  },
+  {
+   "base": "pycparser",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pycparesr",
+   "registered": false
+  },
+  {
+   "base": "propcache",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "propcachee",
+   "registered": false
+  },
+  {
+   "base": "filelock",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "fikelock",
+   "registered": false
+  },
+  {
+   "base": "httpx",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "httpz",
+   "registered": true
+  },
+  {
+   "base": "aiosignal",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aisignal",
+   "registered": false
+  },
+  {
+   "base": "zipp",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "zpp",
+   "registered": true
+  },
+  {
+   "base": "alembic",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "alembi",
+   "registered": false
+  },
+  {
+   "base": "pyarrow",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyqrrow",
+   "registered": false
+  },
+  {
+   "base": "secretstorage",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "secretstorgae",
+   "registered": false
+  },
+  {
+   "base": "zipp",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "zipo",
+   "registered": true
+  },
+  {
+   "base": "soupsieve",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "soupsievw",
+   "registered": false
+  },
+  {
+   "base": "iniconfig",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "inicconfig",
+   "registered": false
+  },
+  {
+   "base": "cryptography",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "crypotgraphy",
+   "registered": false
+  },
+  {
+   "base": "blinker",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "blinket",
+   "registered": false
+  },
+  {
+   "base": "docker",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "dcker",
+   "registered": false
+  },
+  {
+   "base": "aiohappyeyeballs",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aiohappeyeballs",
+   "registered": false
+  },
+  {
+   "base": "aiohappyeyeballs",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aiohappyeeyeballs",
+   "registered": false
+  },
+  {
+   "base": "cloudpickle",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "clouudpickle",
+   "registered": false
+  },
+  {
+   "base": "redis",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "reedis",
+   "registered": false
+  },
+  {
+   "base": "blinker",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "blniker",
+   "registered": false
+  },
+  {
+   "base": "pypdf",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyypdf",
+   "registered": false
+  },
+  {
+   "base": "greenlet",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "hreenlet",
+   "registered": false
+  },
+  {
+   "base": "nodeenv",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "nodenv",
+   "registered": false
+  },
+  {
+   "base": "propcache",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ptopcache",
+   "registered": false
+  },
+  {
+   "base": "pillow",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "pilloow",
+   "registered": false
+  },
+  {
+   "base": "pandas",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pandad",
+   "registered": false
+  },
+  {
+   "base": "typer",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "type",
+   "registered": true
+  },
+  {
+   "base": "colorama",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "colorams",
+   "registered": false
+  },
+  {
+   "base": "hyperframe",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "htperframe",
+   "registered": false
+  },
+  {
+   "base": "multidict",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "multifict",
+   "registered": false
+  },
+  {
+   "base": "cffi",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cff",
+   "registered": true
+  },
+  {
+   "base": "pyjwt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyjwtt",
+   "registered": false
+  },
+  {
+   "base": "flask",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "flsak",
+   "registered": true
+  },
+  {
+   "base": "openpyxl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "openpycl",
+   "registered": false
+  },
+  {
+   "base": "bcrypt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "bcrpt",
+   "registered": false
+  },
+  {
+   "base": "httpcore2",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "httpcroe2",
+   "registered": false
+  },
+  {
+   "base": "identify",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "identifu",
+   "registered": false
+  },
+  {
+   "base": "lxml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "lxmll",
+   "registered": false
+  },
+  {
+   "base": "websockets",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "websoockets",
+   "registered": false
+  },
+  {
+   "base": "watchfiles",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "watchfiels",
+   "registered": false
+  },
+  {
+   "base": "jsonschema",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jsonschemq",
+   "registered": false
+  },
+  {
+   "base": "hyperframe",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "hyprrframe",
+   "registered": false
+  },
+  {
+   "base": "cycler",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cyclre",
+   "registered": false
+  },
+  {
+   "base": "gitpython",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "gitpythob",
+   "registered": false
+  },
+  {
+   "base": "uvicorn",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "uvixorn",
+   "registered": false
+  },
+  {
+   "base": "mpmath",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mpmaath",
+   "registered": false
+  },
+  {
+   "base": "matplotlib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "matplotib",
+   "registered": false
+  },
+  {
+   "base": "xlsxwriter",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "xlsxeriter",
+   "registered": false
+  },
+  {
+   "base": "pynacl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pynacll",
+   "registered": false
+  },
+  {
+   "base": "pyasn1",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pysn1",
+   "registered": false
+  },
+  {
+   "base": "cachetools",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cachetoolss",
+   "registered": false
+  },
+  {
+   "base": "wcwidth",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cwwidth",
+   "registered": false
+  },
+  {
+   "base": "tqdm",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "qdm",
+   "registered": false
+  },
+  {
+   "base": "isodate",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "osodate",
+   "registered": false
+  },
+  {
+   "base": "tabulate",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tabilate",
+   "registered": false
+  },
+  {
+   "base": "dill",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ill",
+   "registered": false
+  },
+  {
+   "base": "scipy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "scip",
+   "registered": true
+  },
+  {
+   "base": "orjson",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "orjosn",
+   "registered": false
+  },
+  {
+   "base": "httpcore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "httpcoore",
+   "registered": false
+  },
+  {
+   "base": "truststore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "trusrstore",
+   "registered": false
+  },
+  {
+   "base": "numpy",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "nump",
+   "registered": false
+  },
+  {
+   "base": "httptools",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "httptoos",
+   "registered": false
+  },
+  {
+   "base": "websockets",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "webosckets",
+   "registered": false
+  },
+  {
+   "base": "jsonpointer",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jsonpointre",
+   "registered": false
+  },
+  {
+   "base": "cryptography",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "crytography",
+   "registered": true
+  },
+  {
+   "base": "typer",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ttper",
+   "registered": false
+  },
+  {
+   "base": "wcwidth",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "wcwidh",
+   "registered": false
+  },
+  {
+   "base": "wrapt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "wrap",
+   "registered": true
+  },
+  {
+   "base": "nodeenv",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "nodeenvv",
+   "registered": false
+  },
+  {
+   "base": "jinja2",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jija2",
+   "registered": false
+  },
+  {
+   "base": "execnet",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "xeecnet",
+   "registered": false
+  },
+  {
+   "base": "uvloop",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ucloop",
+   "registered": false
+  },
+  {
+   "base": "regex",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rgeex",
+   "registered": false
+  },
+  {
+   "base": "greenlet",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "grrenlet",
+   "registered": false
+  },
+  {
+   "base": "s3transfer",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "3stransfer",
+   "registered": false
+  },
+  {
+   "base": "secretstorage",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "secretstoarge",
+   "registered": false
+  },
+  {
+   "base": "grpcio",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "grpcip",
+   "registered": false
+  },
+  {
+   "base": "jeepney",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jeepneey",
+   "registered": false
+  },
+  {
+   "base": "decorator",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "decorrator",
+   "registered": false
+  },
+  {
+   "base": "aiobotocore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aiobotcore",
+   "registered": false
+  },
+  {
+   "base": "httpx",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jttpx",
+   "registered": false
+  },
+  {
+   "base": "frozenlist",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "feozenlist",
+   "registered": false
+  },
+  {
+   "base": "httpx",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "htrpx",
+   "registered": false
+  },
+  {
+   "base": "pycparser",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pycarser",
+   "registered": false
+  },
+  {
+   "base": "requests",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "erquests",
+   "registered": false
+  },
+  {
+   "base": "docker",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "docjer",
+   "registered": false
+  },
+  {
+   "base": "tabulate",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tabulatee",
+   "registered": false
+  },
+  {
+   "base": "mypy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mmypy",
+   "registered": false
+  },
+  {
+   "base": "beautifulsoup4",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "beautfulsoup4",
+   "registered": false
+  },
+  {
+   "base": "mako",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "makko",
+   "registered": false
+  },
+  {
+   "base": "threadpoolctl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "threadpoolcttl",
+   "registered": false
+  },
+  {
+   "base": "mdurl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mudrl",
+   "registered": false
+  },
+  {
+   "base": "flask",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "fladk",
+   "registered": false
+  },
+  {
+   "base": "hatchling",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "hathcling",
+   "registered": false
+  },
+  {
+   "base": "gitpython",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "gitpythin",
+   "registered": false
+  },
+  {
+   "base": "pathspec",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "parhspec",
+   "registered": false
+  },
+  {
+   "base": "click",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "clock",
+   "registered": true
+  },
+  {
+   "base": "identify",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "idetnify",
+   "registered": false
+  },
+  {
+   "base": "hyperframe",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "hypreframe",
+   "registered": false
+  },
+  {
+   "base": "zstandard",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "zsatndard",
+   "registered": false
+  },
+  {
+   "base": "sqlalchemy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sqlalchemu",
+   "registered": false
+  },
+  {
+   "base": "sympy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "synpy",
+   "registered": true
+  },
+  {
+   "base": "tzlocal",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "txlocal",
+   "registered": false
+  },
+  {
+   "base": "tomlkit",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tomlikt",
+   "registered": false
+  },
+  {
+   "base": "httpcore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "httpcorre",
+   "registered": false
+  },
+  {
+   "base": "hatchling",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "hatchlingg",
+   "registered": false
+  },
+  {
+   "base": "pyasn1",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyssn1",
+   "registered": false
+  },
+  {
+   "base": "tiktoken",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "toktoken",
+   "registered": false
+  },
+  {
+   "base": "backoff",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "backofd",
+   "registered": false
+  },
+  {
+   "base": "pyjwt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyhwt",
+   "registered": false
+  },
+  {
+   "base": "psutil",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "psuti",
+   "registered": false
+  },
+  {
+   "base": "uvloop",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "uvlooop",
+   "registered": false
+  },
+  {
+   "base": "scipy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sscipy",
+   "registered": false
+  },
+  {
+   "base": "execnet",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rxecnet",
+   "registered": false
+  },
+  {
+   "base": "pydantic",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "oydantic",
+   "registered": false
+  },
+  {
+   "base": "threadpoolctl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "threadpoocltl",
+   "registered": false
+  },
+  {
+   "base": "pygments",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ppygments",
+   "registered": false
+  },
+  {
+   "base": "cloudpickle",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cloudpcikle",
+   "registered": false
+  },
+  {
+   "base": "xxhash",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "zxhash",
+   "registered": false
+  },
+  {
+   "base": "protobuf",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "proyobuf",
+   "registered": false
+  },
+  {
+   "base": "httpx2",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "httx2",
+   "registered": false
+  },
+  {
+   "base": "httpx2",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ttpx2",
+   "registered": false
+  },
+  {
+   "base": "sqlalchemy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "sqallchemy",
+   "registered": false
+  },
+  {
+   "base": "fastapi",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "fastapo",
+   "registered": false
+  },
+  {
+   "base": "mypy",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ypy",
+   "registered": true
+  },
+  {
+   "base": "wcwidth",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "wcwdth",
+   "registered": false
+  },
+  {
+   "base": "isodate",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "usodate",
+   "registered": false
+  },
+  {
+   "base": "botocore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "notocore",
+   "registered": false
+  },
+  {
+   "base": "markupsafe",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "amrkupsafe",
+   "registered": false
+  },
+  {
+   "base": "jsonpointer",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jsnpointer",
+   "registered": false
+  },
+  {
+   "base": "distro",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "fistro",
+   "registered": true
+  },
+  {
+   "base": "cffi",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "xffi",
+   "registered": false
+  },
+  {
+   "base": "msgpack",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "msgack",
+   "registered": false
+  },
+  {
+   "base": "itsdangerous",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "itsdangeroous",
+   "registered": false
+  },
+  {
+   "base": "mpmath",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mpmsth",
+   "registered": false
+  },
+  {
+   "base": "beautifulsoup4",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "beaurifulsoup4",
+   "registered": false
+  },
+  {
+   "base": "sniffio",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "snifdio",
+   "registered": false
+  },
+  {
+   "base": "aiobotocore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aiiobotocore",
+   "registered": false
+  },
+  {
+   "base": "asgiref",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "asgrief",
+   "registered": false
+  },
+  {
+   "base": "coverage",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "coverafe",
+   "registered": false
+  },
+  {
+   "base": "s3transfer",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "s3trasfer",
+   "registered": false
+  },
+  {
+   "base": "pandas",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "oandas",
+   "registered": false
+  },
+  {
+   "base": "deprecated",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "dperecated",
+   "registered": false
+  },
+  {
+   "base": "editables",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "editablws",
+   "registered": false
+  },
+  {
+   "base": "dill",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "dilll",
+   "registered": false
+  },
+  {
+   "base": "keyring",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "keuring",
+   "registered": false
+  },
+  {
+   "base": "langchain",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "langchani",
+   "registered": false
+  },
+  {
+   "base": "anyio",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "anyi",
+   "registered": false
+  },
+  {
+   "base": "editables",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "editqbles",
+   "registered": false
+  },
+  {
+   "base": "jsonschema",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "jsinschema",
+   "registered": false
+  },
+  {
+   "base": "jiter",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "iter",
+   "registered": true
+  },
+  {
+   "base": "aiobotocore",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aiobotocote",
+   "registered": false
+  },
+  {
+   "base": "starlette",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "stralette",
+   "registered": false
+  },
+  {
+   "base": "shellingham",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "shellinhham",
+   "registered": false
+  },
+  {
+   "base": "fonttools",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "fonttoools",
+   "registered": false
+  },
+  {
+   "base": "httpx2",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "httxp2",
+   "registered": false
+  },
+  {
+   "base": "tokenizers",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tokeizers",
+   "registered": false
+  },
+  {
+   "base": "ruff",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rufff",
+   "registered": false
+  },
+  {
+   "base": "anyio",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aynio",
+   "registered": false
+  },
+  {
+   "base": "deprecated",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "deprecaated",
+   "registered": false
+  },
+  {
+   "base": "virtualenv",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "virtaulenv",
+   "registered": false
+  },
+  {
+   "base": "sniffio",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aniffio",
+   "registered": false
+  },
+  {
+   "base": "alembic",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "allembic",
+   "registered": false
+  },
+  {
+   "base": "anthropic",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "amthropic",
+   "registered": false
+  },
+  {
+   "base": "cfgv",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cfv",
+   "registered": true
+  },
+  {
+   "base": "grpcio",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "grpcoo",
+   "registered": false
+  },
+  {
+   "base": "decorator",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "dwcorator",
+   "registered": false
+  },
+  {
+   "base": "toml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "ttoml",
+   "registered": false
+  },
+  {
+   "base": "exceptiongroup",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "exceptiongrooup",
+   "registered": false
+  },
+  {
+   "base": "tzdata",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tzdsta",
+   "registered": false
+  },
+  {
+   "base": "redis",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rediss",
+   "registered": false
+  },
+  {
+   "base": "beautifulsoup4",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "beeautifulsoup4",
+   "registered": false
+  },
+  {
+   "base": "starlette",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "stalrette",
+   "registered": false
+  },
+  {
+   "base": "pygments",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pygmenys",
+   "registered": false
+  },
+  {
+   "base": "httptools",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "httptool",
+   "registered": false
+  },
+  {
+   "base": "distro",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "distor",
+   "registered": false
+  },
+  {
+   "base": "cachetools",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "cachteools",
+   "registered": false
+  },
+  {
+   "base": "openai",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "opeai",
+   "registered": false
+  },
+  {
+   "base": "xlsxwriter",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "xlsxwriyer",
+   "registered": false
+  },
+  {
+   "base": "ruff",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tuff",
+   "registered": true
+  },
+  {
+   "base": "mpmath",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "mpmtah",
+   "registered": false
+  },
+  {
+   "base": "bcrypt",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "bcryp",
+   "registered": false
+  },
+  {
+   "base": "tiktoken",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tiktken",
+   "registered": false
+  },
+  {
+   "base": "pyyaml",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "puyaml",
+   "registered": false
+  },
+  {
+   "base": "pyopenssl",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "pyopenssk",
+   "registered": false
+  },
+  {
+   "base": "hpack",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "hpqck",
+   "registered": false
+  },
+  {
+   "base": "docker",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "docer",
+   "registered": false
+  },
+  {
+   "base": "hatchling",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "hatchilng",
+   "registered": false
+  },
+  {
+   "base": "propcache",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "propcahe",
+   "registered": false
+  },
+  {
+   "base": "langchain",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "langchan",
+   "registered": false
+  },
+  {
+   "base": "psutil",
+   "in_malware_feed": true,
+   "kind": "typo",
+   "name": "psuil",
+   "registered": false
+  },
+  {
+   "base": "referencing",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "referrncing",
+   "registered": false
+  },
+  {
+   "base": "zstandard",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "zstamdard",
+   "registered": false
+  },
+  {
+   "base": "rich",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "roch",
+   "registered": false
+  },
+  {
+   "base": "matplotlib",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "matplotlob",
+   "registered": false
+  },
+  {
+   "base": "fonttools",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "fomttools",
+   "registered": false
+  },
+  {
+   "base": "tomlkit",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tomlkt",
+   "registered": false
+  },
+  {
+   "base": "iniconfig",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "inniconfig",
+   "registered": false
+  },
+  {
+   "base": "filelock",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "filwlock",
+   "registered": false
+  },
+  {
+   "base": "aiosignal",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "aiosiggnal",
+   "registered": false
+  },
+  {
+   "base": "tenacity",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "tenaciy",
+   "registered": false
+  },
+  {
+   "base": "orjson",
+   "in_malware_feed": false,
+   "kind": "typo",
+   "name": "rojson",
+   "registered": false
+  }
+ ],
+ "seed": 20261104,
+ "set": "made_up_pool",
+ "snapshot_id": "8fd3fbe55c23",
+ "total": {
+  "candidates": 849,
+  "free": 807,
+  "free_but_in_malware_feed": 24,
+  "registered": 42,
+  "registered_and_in_malware_feed": 0
+ },
+ "what": "every candidate the made_up generator produced, whether PyPI had it registered when asked, and whether the pinned malware feed lists the name"
+}

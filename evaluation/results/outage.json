@@ -1,0 +1,252 @@
+{
+ "cases": 1100,
+ "runs": [
+  {
+   "allowed_while_unavailable": 0,
+   "cases": 1100,
+   "drop_rate": 0.01,
+   "examples_more_permissive": [],
+   "examples_other_change": [],
+   "feed_blocked": 300,
+   "feed_cases": 300,
+   "more_permissive": 0,
+   "other_stronger": 0,
+   "other_weaker": 0,
+   "policy": "fail-closed",
+   "unavailable": 19,
+   "unavailable_blocked": 19,
+   "unchanged": 1081
+  },
+  {
+   "allowed_while_unavailable": 0,
+   "cases": 1100,
+   "drop_rate": 0.05,
+   "examples_more_permissive": [],
+   "examples_other_change": [],
+   "feed_blocked": 300,
+   "feed_cases": 300,
+   "more_permissive": 0,
+   "other_stronger": 0,
+   "other_weaker": 0,
+   "policy": "fail-closed",
+   "unavailable": 211,
+   "unavailable_blocked": 211,
+   "unchanged": 889
+  },
+  {
+   "allowed_while_unavailable": 0,
+   "cases": 1100,
+   "drop_rate": 0.2,
+   "examples_more_permissive": [],
+   "examples_other_change": [],
+   "feed_blocked": 300,
+   "feed_cases": 300,
+   "more_permissive": 0,
+   "other_stronger": 0,
+   "other_weaker": 0,
+   "policy": "fail-closed",
+   "unavailable": 396,
+   "unavailable_blocked": 396,
+   "unchanged": 704
+  },
+  {
+   "allowed_while_unavailable": 0,
+   "cases": 1100,
+   "drop_rate": 1.0,
+   "examples_more_permissive": [],
+   "examples_other_change": [],
+   "feed_blocked": 300,
+   "feed_cases": 300,
+   "more_permissive": 0,
+   "other_stronger": 0,
+   "other_weaker": 0,
+   "policy": "fail-closed",
+   "unavailable": 797,
+   "unavailable_blocked": 797,
+   "unchanged": 303
+  },
+  {
+   "allowed_while_unavailable": 0,
+   "cases": 1100,
+   "drop_rate": 0.01,
+   "examples_more_permissive": [
+    {
+     "id": "made:httpvore2",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "made:plggy",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "made:pypdg",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    }
+   ],
+   "examples_other_change": [],
+   "feed_blocked": 300,
+   "feed_cases": 300,
+   "more_permissive": 3,
+   "other_stronger": 0,
+   "other_weaker": 0,
+   "policy": "fail-open",
+   "unavailable": 19,
+   "unavailable_blocked": 0,
+   "unchanged": 1081
+  },
+  {
+   "allowed_while_unavailable": 0,
+   "cases": 1100,
+   "drop_rate": 0.05,
+   "examples_more_permissive": [
+    {
+     "id": "old:requests==2.28.1",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:cryptography==38.0.4",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:pydantic==1.10.4",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:httpx==0.23.1",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:httpcore==0.16.3",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    }
+   ],
+   "examples_other_change": [],
+   "feed_blocked": 300,
+   "feed_cases": 300,
+   "more_permissive": 38,
+   "other_stronger": 0,
+   "other_weaker": 0,
+   "policy": "fail-open",
+   "unavailable": 211,
+   "unavailable_blocked": 0,
+   "unchanged": 889
+  },
+  {
+   "allowed_while_unavailable": 0,
+   "cases": 1100,
+   "drop_rate": 0.2,
+   "examples_more_permissive": [
+    {
+     "id": "old:certifi==2022.12.7",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:requests==2.28.1",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:cryptography==38.0.4",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:setuptools==65.6.3",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:pydantic==1.10.4",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    }
+   ],
+   "examples_other_change": [],
+   "feed_blocked": 300,
+   "feed_cases": 300,
+   "more_permissive": 88,
+   "other_stronger": 0,
+   "other_weaker": 0,
+   "policy": "fail-open",
+   "unavailable": 396,
+   "unavailable_blocked": 0,
+   "unchanged": 704
+  },
+  {
+   "allowed_while_unavailable": 0,
+   "cases": 1100,
+   "drop_rate": 1.0,
+   "examples_more_permissive": [
+    {
+     "id": "old:certifi==2022.12.7",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:idna==3.4",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:urllib3==1.26.13",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:requests==2.28.1",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    },
+    {
+     "id": "old:cryptography==38.0.4",
+     "now": "warn",
+     "was": "block",
+     "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+    }
+   ],
+   "examples_other_change": [],
+   "feed_blocked": 300,
+   "feed_cases": 300,
+   "more_permissive": 273,
+   "other_stronger": 0,
+   "other_weaker": 0,
+   "policy": "fail-open",
+   "unavailable": 797,
+   "unavailable_blocked": 0,
+   "unchanged": 303
+  }
+ ],
+ "seed": 20261104,
+ "sets": [
+  "clean_current",
+  "old_pins",
+  "made_up",
+  "malicious"
+ ]
+}

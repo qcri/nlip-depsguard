@@ -1,0 +1,27 @@
+{
+  "format": "text",
+  "subformat": "english",
+  "content": "vet npm:lodash==4.17.15",
+  "submessages": [
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "ecosystem": "npm",
+        "name": "lodash",
+        "version": "4.17.15"
+      },
+      "label": "install_request"
+    },
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "include": [
+          "cyclonedx"
+        ]
+      },
+      "label": "options"
+    }
+  ]
+}

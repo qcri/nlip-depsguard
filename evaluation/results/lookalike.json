@@ -1,0 +1,812 @@
+{
+ "legitimate_names": {
+  "by_kind": {
+   "deletion": 7,
+   "insertion": 9,
+   "separator": 1,
+   "substitution": 7
+  },
+  "ci95": [
+   0.00323,
+   0.00713
+  ],
+  "examples": [
+   {
+    "kind": "deletion",
+    "name": "pyyml",
+    "of": "pyyaml",
+    "rank": 12
+   },
+   {
+    "kind": "substitution",
+    "name": "pymantic",
+    "of": "pydantic",
+    "rank": 18
+   },
+   {
+    "kind": "insertion",
+    "name": "ipytest",
+    "of": "pytest",
+    "rank": 25
+   },
+   {
+    "kind": "insertion",
+    "name": "openapi",
+    "of": "openai",
+    "rank": 97
+   },
+   {
+    "kind": "substitution",
+    "name": "azlocal",
+    "of": "tzlocal",
+    "rank": 174
+   },
+   {
+    "kind": "substitution",
+    "name": "identity",
+    "of": "identify",
+    "rank": 209
+   },
+   {
+    "kind": "substitution",
+    "name": "cronitor",
+    "of": "croniter",
+    "rank": 303
+   },
+   {
+    "kind": "insertion",
+    "name": "ruamel-yaml-clibz",
+    "of": "ruamel-yaml-clib",
+    "rank": 376
+   },
+   {
+    "kind": "insertion",
+    "name": "aresponses",
+    "of": "responses",
+    "rank": 391
+   },
+   {
+    "kind": "insertion",
+    "name": "pkginfo2",
+    "of": "pkginfo",
+    "rank": 443
+   },
+   {
+    "kind": "substitution",
+    "name": "pylink",
+    "of": "pylint",
+    "rank": 534
+   },
+   {
+    "kind": "deletion",
+    "name": "ignore",
+    "of": "rignore",
+    "rank": 552
+   }
+  ],
+  "flagged": [
+   {
+    "kind": "insertion",
+    "name": "aresponses",
+    "of": "responses",
+    "rank": 391
+   },
+   {
+    "kind": "substitution",
+    "name": "azlocal",
+    "of": "tzlocal",
+    "rank": 174
+   },
+   {
+    "kind": "substitution",
+    "name": "cdflib",
+    "of": "rdflib",
+    "rank": 937
+   },
+   {
+    "kind": "substitution",
+    "name": "cronitor",
+    "of": "croniter",
+    "rank": 303
+   },
+   {
+    "kind": "deletion",
+    "name": "django-filer",
+    "of": "django-filter",
+    "rank": 966
+   },
+   {
+    "kind": "separator",
+    "name": "django-rest-framework",
+    "of": "djangorestframework",
+    "rank": 678
+   },
+   {
+    "kind": "insertion",
+    "name": "elasticsearch6",
+    "of": "elasticsearch",
+    "rank": 581
+   },
+   {
+    "kind": "insertion",
+    "name": "elasticsearch7",
+    "of": "elasticsearch",
+    "rank": 581
+   },
+   {
+    "kind": "deletion",
+    "name": "entrypoint",
+    "of": "entrypoints",
+    "rank": 591
+   },
+   {
+    "kind": "substitution",
+    "name": "identity",
+    "of": "identify",
+    "rank": 209
+   },
+   {
+    "kind": "deletion",
+    "name": "ignore",
+    "of": "rignore",
+    "rank": 552
+   },
+   {
+    "kind": "insertion",
+    "name": "ipytest",
+    "of": "pytest",
+    "rank": 25
+   },
+   {
+    "kind": "insertion",
+    "name": "oauth2-client",
+    "of": "oauth2client",
+    "rank": 700
+   },
+   {
+    "kind": "insertion",
+    "name": "openapi",
+    "of": "openai",
+    "rank": 97
+   },
+   {
+    "kind": "insertion",
+    "name": "pkginfo2",
+    "of": "pkginfo",
+    "rank": 443
+   },
+   {
+    "kind": "substitution",
+    "name": "pyceres",
+    "of": "pycares",
+    "rank": 919
+   },
+   {
+    "kind": "substitution",
+    "name": "pylink",
+    "of": "pylint",
+    "rank": 534
+   },
+   {
+    "kind": "substitution",
+    "name": "pymantic",
+    "of": "pydantic",
+    "rank": 18
+   },
+   {
+    "kind": "deletion",
+    "name": "pythena",
+    "of": "pyathena",
+    "rank": 920
+   },
+   {
+    "kind": "deletion",
+    "name": "pyyml",
+    "of": "pyyaml",
+    "rank": 12
+   },
+   {
+    "kind": "insertion",
+    "name": "ruamel-yaml-clibz",
+    "of": "ruamel-yaml-clib",
+    "rank": 376
+   },
+   {
+    "kind": "deletion",
+    "name": "storage",
+    "of": "storage3",
+    "rank": 641
+   },
+   {
+    "kind": "deletion",
+    "name": "tinyhtml",
+    "of": "tinyhtml5",
+    "rank": 587
+   },
+   {
+    "kind": "insertion",
+    "name": "unidiff2",
+    "of": "unidiff",
+    "rank": 650
+   }
+  ],
+  "k": 24,
+  "list_stops_at_rank": 10000,
+  "most_imitated": [
+   [
+    "elasticsearch",
+    2
+   ],
+   [
+    "croniter",
+    1
+   ],
+   [
+    "django-filter",
+    1
+   ],
+   [
+    "djangorestframework",
+    1
+   ],
+   [
+    "entrypoints",
+    1
+   ],
+   [
+    "identify",
+    1
+   ],
+   [
+    "oauth2client",
+    1
+   ],
+   [
+    "openai",
+    1
+   ],
+   [
+    "pkginfo",
+    1
+   ],
+   [
+    "pyathena",
+    1
+   ]
+  ],
+  "n": 5000,
+  "share": 0.0048
+ },
+ "malware_names": {
+  "by_kind": {
+   "deletion": 176,
+   "insertion": 278,
+   "substitution": 85,
+   "transposition": 155
+  },
+  "ci95": [
+   0.05402,
+   0.06241
+  ],
+  "established": 9,
+  "examples": [
+   {
+    "kind": "deletion",
+    "name": "pckaging",
+    "of": "packaging",
+    "rank": 2
+   },
+   {
+    "kind": "deletion",
+    "name": "typing-extension",
+    "of": "typing-extensions",
+    "rank": 3
+   },
+   {
+    "kind": "transposition",
+    "name": "ceritfi",
+    "of": "certifi",
+    "rank": 4
+   },
+   {
+    "kind": "insertion",
+    "name": "certiffi",
+    "of": "certifi",
+    "rank": 4
+   },
+   {
+    "kind": "insertion",
+    "name": "certifia",
+    "of": "certifi",
+    "rank": 4
+   },
+   {
+    "kind": "insertion",
+    "name": "certifii",
+    "of": "certifi",
+    "rank": 4
+   },
+   {
+    "kind": "insertion",
+    "name": "certifij",
+    "of": "certifi",
+    "rank": 4
+   },
+   {
+    "kind": "insertion",
+    "name": "certifiq",
+    "of": "certifi",
+    "rank": 4
+   },
+   {
+    "kind": "insertion",
+    "name": "certifiy",
+    "of": "certifi",
+    "rank": 4
+   },
+   {
+    "kind": "substitution",
+    "name": "certifo",
+    "of": "certifi",
+    "rank": 4
+   },
+   {
+    "kind": "substitution",
+    "name": "certufi",
+    "of": "certifi",
+    "rank": 4
+   },
+   {
+    "kind": "deletion",
+    "name": "rllib3",
+    "of": "urllib3",
+    "rank": 6
+   }
+  ],
+  "k": 694,
+  "most_imitated": [
+   [
+    "requests",
+    49
+   ],
+   [
+    "requests-toolbelt",
+    43
+   ],
+   [
+    "colorama",
+    42
+   ],
+   [
+    "websocket-client",
+    40
+   ],
+   [
+    "prompt-toolkit",
+    32
+   ],
+   [
+    "pycodestyle",
+    32
+   ],
+   [
+    "progressbar2",
+    31
+   ],
+   [
+    "scikit-learn",
+    30
+   ],
+   [
+    "pillow",
+    29
+   ],
+   [
+    "beautifulsoup4",
+    28
+   ]
+  ],
+  "n": 11950,
+  "names_in_feed": 11959,
+  "share": 0.05808
+ },
+ "name_pool": {
+  "by_kind": {
+   "composed": {
+    "candidates": 399,
+    "flagged": 0,
+    "free": 392,
+    "free_flagged": 0,
+    "registered": 7,
+    "registered_flagged": 0
+   },
+   "typo": {
+    "candidates": 450,
+    "flagged": 351,
+    "free": 415,
+    "free_flagged": 342,
+    "registered": 35,
+    "registered_flagged": 9,
+    "registered_not_flagged_because": {
+     "the name it slips has fewer than 6 characters": 26
+    }
+   }
+  },
+  "registered_and_flagged": [
+   {
+    "kind": "deletion",
+    "name": "crytography",
+    "of": "cryptography",
+    "rank": 9
+   },
+   {
+    "kind": "substitution",
+    "name": "fistro",
+    "of": "distro",
+    "rank": 106
+   },
+   {
+    "kind": "deletion",
+    "name": "linker",
+    "of": "blinker",
+    "rank": 171
+   },
+   {
+    "kind": "transposition",
+    "name": "pygemnts",
+    "of": "pygments",
+    "rank": 14
+   },
+   {
+    "kind": "deletion",
+    "name": "pytes",
+    "of": "pytest",
+    "rank": 25
+   },
+   {
+    "kind": "insertion",
+    "name": "pyyarrow",
+    "of": "pyarrow",
+    "rank": 78
+   },
+   {
+    "kind": "transposition",
+    "name": "sputil",
+    "of": "psutil",
+    "rank": 101
+   },
+   {
+    "kind": "substitution",
+    "name": "uniconfig",
+    "of": "iniconfig",
+    "rank": 26
+   },
+   {
+    "kind": "transposition",
+    "name": "ztdata",
+    "of": "tzdata",
+    "rank": 51
+   }
+  ]
+ },
+ "odds": {
+  "legitimate": {
+   "ci95": [
+    0.00323,
+    0.00713
+   ],
+   "k": 24,
+   "n": 5000,
+   "share": 0.0048
+  },
+  "list_stops_at_rank": 10000,
+  "malware": {
+   "ci95": [
+    0.05402,
+    0.06241
+   ],
+   "k": 694,
+   "n": 11951,
+   "share": 0.05807
+  },
+  "ratio": 12.1
+ },
+ "popular_names_count": 15000,
+ "popular_names_id": "511773fcf8af",
+ "sets": {
+  "clean_current": {
+   "established": 300,
+   "flagged": 0,
+   "kinds": {},
+   "names": 300
+  },
+  "made_up": {
+   "established": 0,
+   "flagged": 78,
+   "kinds": {
+    "deletion": 15,
+    "insertion": 17,
+    "substitution": 31,
+    "transposition": 15
+   },
+   "names": 200
+  },
+  "malicious": {
+   "established": 1,
+   "flagged": 11,
+   "kinds": {
+    "insertion": 5,
+    "substitution": 2,
+    "transposition": 4
+   },
+   "names": 300
+  },
+  "old_pins": {
+   "established": 300,
+   "flagged": 0,
+   "kinds": {},
+   "names": 300
+  },
+  "real_name_variants": {
+   "established": 100,
+   "flagged": 0,
+   "kinds": {},
+   "names": 100
+  }
+ },
+ "settings": {
+  "protected_names": 1000,
+  "shortest_protected_name": 6,
+  "warn_only": true
+ },
+ "settings_table": [
+  {
+   "default": false,
+   "legitimate": {
+    "ci95": [
+     0.00055,
+     0.00262
+    ],
+    "k": 6,
+    "n": 5000,
+    "share": 0.0012
+   },
+   "list_stops_at_rank": 10000,
+   "malware": {
+    "ci95": [
+     0.03968,
+     0.04697
+    ],
+    "k": 516,
+    "n": 11951,
+    "share": 0.04318
+   },
+   "min_length": 6,
+   "protected": 300
+  },
+  {
+   "default": true,
+   "legitimate": {
+    "ci95": [
+     0.00323,
+     0.00713
+    ],
+    "k": 24,
+    "n": 5000,
+    "share": 0.0048
+   },
+   "list_stops_at_rank": 10000,
+   "malware": {
+    "ci95": [
+     0.05402,
+     0.06241
+    ],
+    "k": 694,
+    "n": 11951,
+    "share": 0.05807
+   },
+   "min_length": 6,
+   "protected": 1000
+  },
+  {
+   "default": false,
+   "legitimate": {
+    "ci95": [
+     0.01074,
+     0.0172
+    ],
+    "k": 68,
+    "n": 5000,
+    "share": 0.0136
+   },
+   "list_stops_at_rank": 10000,
+   "malware": {
+    "ci95": [
+     0.06422,
+     0.07329
+    ],
+    "k": 820,
+    "n": 11951,
+    "share": 0.06861
+   },
+   "min_length": 6,
+   "protected": 3000
+  },
+  {
+   "default": false,
+   "legitimate": {
+    "ci95": [
+     0.00605,
+     0.0111
+    ],
+    "k": 41,
+    "n": 5000,
+    "share": 0.0082
+   },
+   "list_stops_at_rank": 10000,
+   "malware": {
+    "ci95": [
+     0.05749,
+     0.06612
+    ],
+    "k": 737,
+    "n": 11951,
+    "share": 0.06167
+   },
+   "min_length": 4,
+   "protected": 1000
+  },
+  {
+   "default": false,
+   "legitimate": {
+    "ci95": [
+     0.00504,
+     0.00972
+    ],
+    "k": 35,
+    "n": 5000,
+    "share": 0.007
+   },
+   "list_stops_at_rank": 10000,
+   "malware": {
+    "ci95": [
+     0.05669,
+     0.06526
+    ],
+    "k": 727,
+    "n": 11951,
+    "share": 0.06083
+   },
+   "min_length": 5,
+   "protected": 1000
+  },
+  {
+   "default": false,
+   "legitimate": {
+    "ci95": [
+     0.00243,
+     0.00593
+    ],
+    "k": 19,
+    "n": 5000,
+    "share": 0.0038
+   },
+   "list_stops_at_rank": 10000,
+   "malware": {
+    "ci95": [
+     0.04869,
+     0.05669
+    ],
+    "k": 628,
+    "n": 11951,
+    "share": 0.05255
+   },
+   "min_length": 7,
+   "protected": 1000
+  },
+  {
+   "default": false,
+   "legitimate": {
+    "ci95": [
+     0.00167,
+     0.00469
+    ],
+    "k": 14,
+    "n": 5000,
+    "share": 0.0028
+   },
+   "list_stops_at_rank": 10000,
+   "malware": {
+    "ci95": [
+     0.04337,
+     0.05097
+    ],
+    "k": 562,
+    "n": 11951,
+    "share": 0.04703
+   },
+   "min_length": 8,
+   "protected": 1000
+  },
+  {
+   "default": false,
+   "legitimate": {
+    "ci95": [
+     0.0053,
+     0.00797
+    ],
+    "k": 91,
+    "n": 14000,
+    "share": 0.0065
+   },
+   "list_stops_at_rank": 1000,
+   "malware": {
+    "ci95": [
+     0.05399,
+     0.06237
+    ],
+    "k": 694,
+    "n": 11958,
+    "share": 0.05804
+   },
+   "min_length": 6,
+   "protected": 1000
+  },
+  {
+   "default": false,
+   "legitimate": {
+    "ci95": [
+     0.0044,
+     0.00738
+    ],
+    "k": 57,
+    "n": 10000,
+    "share": 0.0057
+   },
+   "list_stops_at_rank": 5000,
+   "malware": {
+    "ci95": [
+     0.05401,
+     0.0624
+    ],
+    "k": 694,
+    "n": 11952,
+    "share": 0.05807
+   },
+   "min_length": 6,
+   "protected": 1000
+  }
+ ],
+ "shorter_names": [
+  {
+   "added_legitimate_names": 5,
+   "added_malware_names": 66,
+   "from_min_length": 8,
+   "malware_to_legitimate": 5.5,
+   "to_min_length": 7
+  },
+  {
+   "added_legitimate_names": 5,
+   "added_malware_names": 66,
+   "from_min_length": 7,
+   "malware_to_legitimate": 5.5,
+   "to_min_length": 6
+  },
+  {
+   "added_legitimate_names": 11,
+   "added_malware_names": 33,
+   "from_min_length": 6,
+   "malware_to_legitimate": 1.3,
+   "to_min_length": 5
+  },
+  {
+   "added_legitimate_names": 6,
+   "added_malware_names": 10,
+   "from_min_length": 5,
+   "malware_to_legitimate": 0.7,
+   "to_min_length": 4
+  }
+ ],
+ "snapshot_id": "8fd3fbe55c23",
+ "what": "the look-alike rule on the pinned list of popular names: what it flags among known squats, what it flags among legitimate projects, and how that moves with its settings (no network; see evaluation/lookalike_eval.py)"
+}

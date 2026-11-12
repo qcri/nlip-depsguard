@@ -1,0 +1,711 @@
+{
+ "built_utc": "2026-11-04T15:15:25Z",
+ "cases": [
+  {
+   "canonical": "googleapis-common-protos",
+   "ecosystem": "pypi",
+   "id": "variant:GOOGLEAPIS_COMMON_PROTOS",
+   "name": "GOOGLEAPIS_COMMON_PROTOS",
+   "version": null
+  },
+  {
+   "canonical": "pyarrow",
+   "ecosystem": "pypi",
+   "id": "variant:Pyarrow",
+   "name": "Pyarrow",
+   "version": null
+  },
+  {
+   "canonical": "tzdata",
+   "ecosystem": "pypi",
+   "id": "variant:Tzdata",
+   "name": "Tzdata",
+   "version": null
+  },
+  {
+   "canonical": "pre-commit",
+   "ecosystem": "pypi",
+   "id": "variant:Pre-Commit",
+   "name": "Pre-Commit",
+   "version": null
+  },
+  {
+   "canonical": "jiter",
+   "ecosystem": "pypi",
+   "id": "variant:JITER",
+   "name": "JITER",
+   "version": null
+  },
+  {
+   "canonical": "sentry-sdk",
+   "ecosystem": "pypi",
+   "id": "variant:Sentry-Sdk",
+   "name": "Sentry-Sdk",
+   "version": null
+  },
+  {
+   "canonical": "prompt-toolkit",
+   "ecosystem": "pypi",
+   "id": "variant:prompt_toolkit",
+   "name": "prompt_toolkit",
+   "version": null
+  },
+  {
+   "canonical": "greenlet",
+   "ecosystem": "pypi",
+   "id": "variant:Greenlet",
+   "name": "Greenlet",
+   "version": null
+  },
+  {
+   "canonical": "ptyprocess",
+   "ecosystem": "pypi",
+   "id": "variant:Ptyprocess",
+   "name": "Ptyprocess",
+   "version": null
+  },
+  {
+   "canonical": "isodate",
+   "ecosystem": "pypi",
+   "id": "variant:Isodate",
+   "name": "Isodate",
+   "version": null
+  },
+  {
+   "canonical": "scipy",
+   "ecosystem": "pypi",
+   "id": "variant:Scipy",
+   "name": "Scipy",
+   "version": null
+  },
+  {
+   "canonical": "python-json-logger",
+   "ecosystem": "pypi",
+   "id": "variant:python.json.logger",
+   "name": "python.json.logger",
+   "version": null
+  },
+  {
+   "canonical": "pygments",
+   "ecosystem": "pypi",
+   "id": "variant:PYGMENTS",
+   "name": "PYGMENTS",
+   "version": null
+  },
+  {
+   "canonical": "cloudpickle",
+   "ecosystem": "pypi",
+   "id": "variant:CLOUDPICKLE",
+   "name": "CLOUDPICKLE",
+   "version": null
+  },
+  {
+   "canonical": "networkx",
+   "ecosystem": "pypi",
+   "id": "variant:Networkx",
+   "name": "Networkx",
+   "version": null
+  },
+  {
+   "canonical": "zstandard",
+   "ecosystem": "pypi",
+   "id": "variant:ZSTANDARD",
+   "name": "ZSTANDARD",
+   "version": null
+  },
+  {
+   "canonical": "pytest",
+   "ecosystem": "pypi",
+   "id": "variant:Pytest",
+   "name": "Pytest",
+   "version": null
+  },
+  {
+   "canonical": "pytest-json-ctrf",
+   "ecosystem": "pypi",
+   "id": "variant:pytest.json.ctrf",
+   "name": "pytest.json.ctrf",
+   "version": null
+  },
+  {
+   "canonical": "python-dotenv",
+   "ecosystem": "pypi",
+   "id": "variant:PYTHON_DOTENV",
+   "name": "PYTHON_DOTENV",
+   "version": null
+  },
+  {
+   "canonical": "httplib2",
+   "ecosystem": "pypi",
+   "id": "variant:HTTPLIB2",
+   "name": "HTTPLIB2",
+   "version": null
+  },
+  {
+   "canonical": "grpcio-status",
+   "ecosystem": "pypi",
+   "id": "variant:grpcio.status",
+   "name": "grpcio.status",
+   "version": null
+  },
+  {
+   "canonical": "opentelemetry-util-http",
+   "ecosystem": "pypi",
+   "id": "variant:opentelemetry.util.http",
+   "name": "opentelemetry.util.http",
+   "version": null
+  },
+  {
+   "canonical": "pyasn1-modules",
+   "ecosystem": "pypi",
+   "id": "variant:PYASN1_MODULES",
+   "name": "PYASN1_MODULES",
+   "version": null
+  },
+  {
+   "canonical": "msal",
+   "ecosystem": "pypi",
+   "id": "variant:Msal",
+   "name": "Msal",
+   "version": null
+  },
+  {
+   "canonical": "rich",
+   "ecosystem": "pypi",
+   "id": "variant:Rich",
+   "name": "Rich",
+   "version": null
+  },
+  {
+   "canonical": "google-auth-oauthlib",
+   "ecosystem": "pypi",
+   "id": "variant:Google-Auth-Oauthlib",
+   "name": "Google-Auth-Oauthlib",
+   "version": null
+  },
+  {
+   "canonical": "matplotlib-inline",
+   "ecosystem": "pypi",
+   "id": "variant:matplotlib_inline",
+   "name": "matplotlib_inline",
+   "version": null
+  },
+  {
+   "canonical": "mpmath",
+   "ecosystem": "pypi",
+   "id": "variant:MPMATH",
+   "name": "MPMATH",
+   "version": null
+  },
+  {
+   "canonical": "annotated-types",
+   "ecosystem": "pypi",
+   "id": "variant:annotated.types",
+   "name": "annotated.types",
+   "version": null
+  },
+  {
+   "canonical": "markdown",
+   "ecosystem": "pypi",
+   "id": "variant:MARKDOWN",
+   "name": "MARKDOWN",
+   "version": null
+  },
+  {
+   "canonical": "aiofiles",
+   "ecosystem": "pypi",
+   "id": "variant:Aiofiles",
+   "name": "Aiofiles",
+   "version": null
+  },
+  {
+   "canonical": "h11",
+   "ecosystem": "pypi",
+   "id": "variant:H11",
+   "name": "H11",
+   "version": null
+  },
+  {
+   "canonical": "pexpect",
+   "ecosystem": "pypi",
+   "id": "variant:Pexpect",
+   "name": "Pexpect",
+   "version": null
+  },
+  {
+   "canonical": "toml",
+   "ecosystem": "pypi",
+   "id": "variant:TOML",
+   "name": "TOML",
+   "version": null
+  },
+  {
+   "canonical": "backoff",
+   "ecosystem": "pypi",
+   "id": "variant:Backoff",
+   "name": "Backoff",
+   "version": null
+  },
+  {
+   "canonical": "google-cloud-core",
+   "ecosystem": "pypi",
+   "id": "variant:GOOGLE_CLOUD_CORE",
+   "name": "GOOGLE_CLOUD_CORE",
+   "version": null
+  },
+  {
+   "canonical": "jupyter-core",
+   "ecosystem": "pypi",
+   "id": "variant:JUPYTER_CORE",
+   "name": "JUPYTER_CORE",
+   "version": null
+  },
+  {
+   "canonical": "colorama",
+   "ecosystem": "pypi",
+   "id": "variant:COLORAMA",
+   "name": "COLORAMA",
+   "version": null
+  },
+  {
+   "canonical": "markdown-it-py",
+   "ecosystem": "pypi",
+   "id": "variant:MARKDOWN_IT_PY",
+   "name": "MARKDOWN_IT_PY",
+   "version": null
+  },
+  {
+   "canonical": "pytest-asyncio",
+   "ecosystem": "pypi",
+   "id": "variant:pytest.asyncio",
+   "name": "pytest.asyncio",
+   "version": null
+  },
+  {
+   "canonical": "six",
+   "ecosystem": "pypi",
+   "id": "variant:SIX",
+   "name": "SIX",
+   "version": null
+  },
+  {
+   "canonical": "attrs",
+   "ecosystem": "pypi",
+   "id": "variant:ATTRS",
+   "name": "ATTRS",
+   "version": null
+  },
+  {
+   "canonical": "et-xmlfile",
+   "ecosystem": "pypi",
+   "id": "variant:et.xmlfile",
+   "name": "et.xmlfile",
+   "version": null
+  },
+  {
+   "canonical": "jinja2",
+   "ecosystem": "pypi",
+   "id": "variant:Jinja2",
+   "name": "Jinja2",
+   "version": null
+  },
+  {
+   "canonical": "xlsxwriter",
+   "ecosystem": "pypi",
+   "id": "variant:Xlsxwriter",
+   "name": "Xlsxwriter",
+   "version": null
+  },
+  {
+   "canonical": "python-multipart",
+   "ecosystem": "pypi",
+   "id": "variant:python_multipart",
+   "name": "python_multipart",
+   "version": null
+  },
+  {
+   "canonical": "chardet",
+   "ecosystem": "pypi",
+   "id": "variant:CHARDET",
+   "name": "CHARDET",
+   "version": null
+  },
+  {
+   "canonical": "psutil",
+   "ecosystem": "pypi",
+   "id": "variant:Psutil",
+   "name": "Psutil",
+   "version": null
+  },
+  {
+   "canonical": "pluggy",
+   "ecosystem": "pypi",
+   "id": "variant:PLUGGY",
+   "name": "PLUGGY",
+   "version": null
+  },
+  {
+   "canonical": "starlette",
+   "ecosystem": "pypi",
+   "id": "variant:Starlette",
+   "name": "Starlette",
+   "version": null
+  },
+  {
+   "canonical": "typer",
+   "ecosystem": "pypi",
+   "id": "variant:Typer",
+   "name": "Typer",
+   "version": null
+  },
+  {
+   "canonical": "opentelemetry-exporter-otlp-proto-common",
+   "ecosystem": "pypi",
+   "id": "variant:opentelemetry.exporter.otlp.proto.common",
+   "name": "opentelemetry.exporter.otlp.proto.common",
+   "version": null
+  },
+  {
+   "canonical": "paramiko",
+   "ecosystem": "pypi",
+   "id": "variant:PARAMIKO",
+   "name": "PARAMIKO",
+   "version": null
+  },
+  {
+   "canonical": "fastapi",
+   "ecosystem": "pypi",
+   "id": "variant:Fastapi",
+   "name": "Fastapi",
+   "version": null
+  },
+  {
+   "canonical": "more-itertools",
+   "ecosystem": "pypi",
+   "id": "variant:more.itertools",
+   "name": "more.itertools",
+   "version": null
+  },
+  {
+   "canonical": "decorator",
+   "ecosystem": "pypi",
+   "id": "variant:Decorator",
+   "name": "Decorator",
+   "version": null
+  },
+  {
+   "canonical": "onnxruntime",
+   "ecosystem": "pypi",
+   "id": "variant:Onnxruntime",
+   "name": "Onnxruntime",
+   "version": null
+  },
+  {
+   "canonical": "google-api-python-client",
+   "ecosystem": "pypi",
+   "id": "variant:GOOGLE_API_PYTHON_CLIENT",
+   "name": "GOOGLE_API_PYTHON_CLIENT",
+   "version": null
+  },
+  {
+   "canonical": "pyasn1",
+   "ecosystem": "pypi",
+   "id": "variant:PYASN1",
+   "name": "PYASN1",
+   "version": null
+  },
+  {
+   "canonical": "asttokens",
+   "ecosystem": "pypi",
+   "id": "variant:ASTTOKENS",
+   "name": "ASTTOKENS",
+   "version": null
+  },
+  {
+   "canonical": "threadpoolctl",
+   "ecosystem": "pypi",
+   "id": "variant:Threadpoolctl",
+   "name": "Threadpoolctl",
+   "version": null
+  },
+  {
+   "canonical": "execnet",
+   "ecosystem": "pypi",
+   "id": "variant:Execnet",
+   "name": "Execnet",
+   "version": null
+  },
+  {
+   "canonical": "jeepney",
+   "ecosystem": "pypi",
+   "id": "variant:Jeepney",
+   "name": "Jeepney",
+   "version": null
+  },
+  {
+   "canonical": "grpcio-tools",
+   "ecosystem": "pypi",
+   "id": "variant:grpcio.tools",
+   "name": "grpcio.tools",
+   "version": null
+  },
+  {
+   "canonical": "tornado",
+   "ecosystem": "pypi",
+   "id": "variant:TORNADO",
+   "name": "TORNADO",
+   "version": null
+  },
+  {
+   "canonical": "openpyxl",
+   "ecosystem": "pypi",
+   "id": "variant:Openpyxl",
+   "name": "Openpyxl",
+   "version": null
+  },
+  {
+   "canonical": "tqdm",
+   "ecosystem": "pypi",
+   "id": "variant:Tqdm",
+   "name": "Tqdm",
+   "version": null
+  },
+  {
+   "canonical": "nodeenv",
+   "ecosystem": "pypi",
+   "id": "variant:Nodeenv",
+   "name": "Nodeenv",
+   "version": null
+  },
+  {
+   "canonical": "kiwisolver",
+   "ecosystem": "pypi",
+   "id": "variant:KIWISOLVER",
+   "name": "KIWISOLVER",
+   "version": null
+  },
+  {
+   "canonical": "botocore",
+   "ecosystem": "pypi",
+   "id": "variant:BOTOCORE",
+   "name": "BOTOCORE",
+   "version": null
+  },
+  {
+   "canonical": "email-validator",
+   "ecosystem": "pypi",
+   "id": "variant:email.validator",
+   "name": "email.validator",
+   "version": null
+  },
+  {
+   "canonical": "jaraco-functools",
+   "ecosystem": "pypi",
+   "id": "variant:jaraco.functools",
+   "name": "jaraco.functools",
+   "version": null
+  },
+  {
+   "canonical": "mypy",
+   "ecosystem": "pypi",
+   "id": "variant:MYPY",
+   "name": "MYPY",
+   "version": null
+  },
+  {
+   "canonical": "tiktoken",
+   "ecosystem": "pypi",
+   "id": "variant:Tiktoken",
+   "name": "Tiktoken",
+   "version": null
+  },
+  {
+   "canonical": "psycopg-binary",
+   "ecosystem": "pypi",
+   "id": "variant:PSYCOPG_BINARY",
+   "name": "PSYCOPG_BINARY",
+   "version": null
+  },
+  {
+   "canonical": "referencing",
+   "ecosystem": "pypi",
+   "id": "variant:Referencing",
+   "name": "Referencing",
+   "version": null
+  },
+  {
+   "canonical": "pydantic-core",
+   "ecosystem": "pypi",
+   "id": "variant:pydantic.core",
+   "name": "pydantic.core",
+   "version": null
+  },
+  {
+   "canonical": "anyio",
+   "ecosystem": "pypi",
+   "id": "variant:Anyio",
+   "name": "Anyio",
+   "version": null
+  },
+  {
+   "canonical": "shellingham",
+   "ecosystem": "pypi",
+   "id": "variant:Shellingham",
+   "name": "Shellingham",
+   "version": null
+  },
+  {
+   "canonical": "pyyaml",
+   "ecosystem": "pypi",
+   "id": "variant:Pyyaml",
+   "name": "Pyyaml",
+   "version": null
+  },
+  {
+   "canonical": "pip",
+   "ecosystem": "pypi",
+   "id": "variant:PIP",
+   "name": "PIP",
+   "version": null
+  },
+  {
+   "canonical": "sqlparse",
+   "ecosystem": "pypi",
+   "id": "variant:Sqlparse",
+   "name": "Sqlparse",
+   "version": null
+  },
+  {
+   "canonical": "pydantic",
+   "ecosystem": "pypi",
+   "id": "variant:Pydantic",
+   "name": "Pydantic",
+   "version": null
+  },
+  {
+   "canonical": "mako",
+   "ecosystem": "pypi",
+   "id": "variant:Mako",
+   "name": "Mako",
+   "version": null
+  },
+  {
+   "canonical": "traitlets",
+   "ecosystem": "pypi",
+   "id": "variant:Traitlets",
+   "name": "Traitlets",
+   "version": null
+  },
+  {
+   "canonical": "uvloop",
+   "ecosystem": "pypi",
+   "id": "variant:Uvloop",
+   "name": "Uvloop",
+   "version": null
+  },
+  {
+   "canonical": "importlib-metadata",
+   "ecosystem": "pypi",
+   "id": "variant:Importlib-Metadata",
+   "name": "Importlib-Metadata",
+   "version": null
+  },
+  {
+   "canonical": "s3transfer",
+   "ecosystem": "pypi",
+   "id": "variant:S3Transfer",
+   "name": "S3Transfer",
+   "version": null
+  },
+  {
+   "canonical": "secretstorage",
+   "ecosystem": "pypi",
+   "id": "variant:Secretstorage",
+   "name": "Secretstorage",
+   "version": null
+  },
+  {
+   "canonical": "snowflake-connector-python",
+   "ecosystem": "pypi",
+   "id": "variant:SNOWFLAKE_CONNECTOR_PYTHON",
+   "name": "SNOWFLAKE_CONNECTOR_PYTHON",
+   "version": null
+  },
+  {
+   "canonical": "structlog",
+   "ecosystem": "pypi",
+   "id": "variant:STRUCTLOG",
+   "name": "STRUCTLOG",
+   "version": null
+  },
+  {
+   "canonical": "click",
+   "ecosystem": "pypi",
+   "id": "variant:CLICK",
+   "name": "CLICK",
+   "version": null
+  },
+  {
+   "canonical": "python-pptx",
+   "ecosystem": "pypi",
+   "id": "variant:PYTHON_PPTX",
+   "name": "PYTHON_PPTX",
+   "version": null
+  },
+  {
+   "canonical": "joserfc",
+   "ecosystem": "pypi",
+   "id": "variant:Joserfc",
+   "name": "Joserfc",
+   "version": null
+  },
+  {
+   "canonical": "watchdog",
+   "ecosystem": "pypi",
+   "id": "variant:Watchdog",
+   "name": "Watchdog",
+   "version": null
+  },
+  {
+   "canonical": "typing-extensions",
+   "ecosystem": "pypi",
+   "id": "variant:Typing-Extensions",
+   "name": "Typing-Extensions",
+   "version": null
+  },
+  {
+   "canonical": "gitdb",
+   "ecosystem": "pypi",
+   "id": "variant:GITDB",
+   "name": "GITDB",
+   "version": null
+  },
+  {
+   "canonical": "playwright",
+   "ecosystem": "pypi",
+   "id": "variant:Playwright",
+   "name": "Playwright",
+   "version": null
+  },
+  {
+   "canonical": "idna",
+   "ecosystem": "pypi",
+   "id": "variant:Idna",
+   "name": "Idna",
+   "version": null
+  },
+  {
+   "canonical": "build",
+   "ecosystem": "pypi",
+   "id": "variant:BUILD",
+   "name": "BUILD",
+   "version": null
+  }
+ ],
+ "count": 100,
+ "expected": "found",
+ "format": 1,
+ "seed": 20261104,
+ "set": "real_name_variants",
+ "what": "other spellings (case, '-', '_', '.') of popular project names; PEP 503 says they are the same project, so the guard must not call them unknown"
+}

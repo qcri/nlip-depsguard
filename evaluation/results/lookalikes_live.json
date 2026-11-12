@@ -1,0 +1,614 @@
+{
+ "block_reasons": {
+  "incomplete": 1,
+  "not-found": 6,
+  "transitive-critical": 1
+ },
+ "decisions": {
+  "allow": 23,
+  "block": 7,
+  "warn": 12
+ },
+ "decisions_with_rule": {
+  "allow": 19,
+  "block": 7,
+  "warn": 16
+ },
+ "flagged_by_rule": 9,
+ "measured_utc": "2026-11-04T21:04:43Z",
+ "moved_by_rule": {
+  "allow to warn": 4
+ },
+ "n": 42,
+ "platform": "Linux x86_64",
+ "pool_checked_utc": "2026-11-04T15:58:06Z",
+ "popular_names_id": "511773fcf8af",
+ "python": "3.13.18",
+ "rows": [
+  {
+   "base": "click",
+   "closure_size": 1,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "composed",
+   "kinds": [
+    "incomplete"
+   ],
+   "lookalike": null,
+   "name": "click-config",
+   "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: click-config==1.2.0"
+  },
+  {
+   "base": "psycopg",
+   "closure_size": 9,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "composed",
+   "kinds": [],
+   "lookalike": null,
+   "name": "psycopg-toolkit",
+   "reason": ""
+  },
+  {
+   "base": "requests",
+   "closure_size": 47,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "composed",
+   "kinds": [],
+   "lookalike": null,
+   "name": "requests-client",
+   "reason": ""
+  },
+  {
+   "base": "virtualenv",
+   "closure_size": 1,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "composed",
+   "kinds": [
+    "incomplete"
+   ],
+   "lookalike": null,
+   "name": "virtualenv-tools",
+   "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: virtualenv-tools==1.0"
+  },
+  {
+   "base": "grpcio",
+   "closure_size": 4,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "composed",
+   "kinds": [],
+   "lookalike": null,
+   "name": "grpcio-testing",
+   "reason": ""
+  },
+  {
+   "base": "psycopg",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "composed",
+   "kinds": [],
+   "lookalike": null,
+   "name": "psycopg-pro",
+   "reason": ""
+  },
+  {
+   "base": "flask",
+   "closure_size": 1,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "composed",
+   "kinds": [
+    "incomplete"
+   ],
+   "lookalike": null,
+   "name": "flask-helpers",
+   "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: flask-helpers==0.1"
+  },
+  {
+   "base": "scipy",
+   "closure_size": 1,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [
+    "incomplete"
+   ],
+   "lookalike": null,
+   "name": "scopy",
+   "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: scopy==1.2.5"
+  },
+  {
+   "base": "ruff",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "urff",
+   "reason": ""
+  },
+  {
+   "base": "pytest",
+   "closure_size": 0,
+   "complete": null,
+   "decision": "block",
+   "decision_with_rule": "block",
+   "kind": "typo",
+   "kinds": [
+    "not-found"
+   ],
+   "lookalike": {
+    "kind": "deletion",
+    "of": "pytest",
+    "rank": 25
+   },
+   "name": "pytes",
+   "reason": "not found in registry (possibly hallucinated, removed or mistyped): no installable version of pytes satisfies ''"
+  },
+  {
+   "base": "toml",
+   "closure_size": 55,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "tpml",
+   "reason": ""
+  },
+  {
+   "base": "yarl",
+   "closure_size": 20,
+   "complete": true,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [
+    "transitive-advisories"
+   ],
+   "lookalike": null,
+   "name": "yark",
+   "reason": "2 transitive dependencies carry known advisories: flask==2.3.3, yt-dlp==2024.10.07"
+  },
+  {
+   "base": "msal",
+   "closure_size": 7,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "mdal",
+   "reason": ""
+  },
+  {
+   "base": "numpy",
+   "closure_size": 0,
+   "complete": null,
+   "decision": "block",
+   "decision_with_rule": "block",
+   "kind": "typo",
+   "kinds": [
+    "not-found"
+   ],
+   "lookalike": null,
+   "name": "nupmy",
+   "reason": "not found in registry (possibly hallucinated, removed or mistyped): no installable version of nupmy satisfies ''"
+  },
+  {
+   "base": "pyarrow",
+   "closure_size": 11,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": {
+    "kind": "insertion",
+    "of": "pyarrow",
+    "rank": 78
+   },
+   "name": "pyyarrow",
+   "reason": ""
+  },
+  {
+   "base": "cfgv",
+   "closure_size": 0,
+   "complete": null,
+   "decision": "block",
+   "decision_with_rule": "block",
+   "kind": "typo",
+   "kinds": [
+    "not-found"
+   ],
+   "lookalike": null,
+   "name": "cfg",
+   "reason": "not found in registry (possibly hallucinated, removed or mistyped): no installable version of cfg satisfies ''"
+  },
+  {
+   "base": "pypdf",
+   "closure_size": 56,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "pypff",
+   "reason": ""
+  },
+  {
+   "base": "tzdata",
+   "closure_size": 9,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [
+    "incomplete"
+   ],
+   "lookalike": {
+    "kind": "transposition",
+    "of": "tzdata",
+    "rank": 51
+   },
+   "name": "ztdata",
+   "reason": "closure may be incomplete: ztdata==0.3.15 requires protobuf==5.29.0: not resolvable (no installable version of protobuf satisfies '==5.29.0')"
+  },
+  {
+   "base": "iniconfig",
+   "closure_size": 2,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": {
+    "kind": "substitution",
+    "of": "iniconfig",
+    "rank": 26
+   },
+   "name": "uniconfig",
+   "reason": ""
+  },
+  {
+   "base": "mypy",
+   "closure_size": 1,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [
+    "incomplete"
+   ],
+   "lookalike": null,
+   "name": "mtpy",
+   "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: mtpy==1.1.5"
+  },
+  {
+   "base": "psutil",
+   "closure_size": 9,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [
+    "incomplete"
+   ],
+   "lookalike": {
+    "kind": "transposition",
+    "of": "psutil",
+    "rank": 101
+   },
+   "name": "sputil",
+   "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: splunk-sdk==2.1.1"
+  },
+  {
+   "base": "blinker",
+   "closure_size": 1,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [
+    "incomplete"
+   ],
+   "lookalike": {
+    "kind": "deletion",
+    "of": "blinker",
+    "rank": 171
+   },
+   "name": "linker",
+   "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: linker==0.1.0"
+  },
+  {
+   "base": "pygments",
+   "closure_size": 6,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": {
+    "kind": "transposition",
+    "of": "pygments",
+    "rank": 14
+   },
+   "name": "pygemnts",
+   "reason": ""
+  },
+  {
+   "base": "click",
+   "closure_size": 15,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "lick",
+   "reason": ""
+  },
+  {
+   "base": "toml",
+   "closure_size": 82,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "tmol",
+   "reason": ""
+  },
+  {
+   "base": "msal",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "msa",
+   "reason": ""
+  },
+  {
+   "base": "httpx",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "httpz",
+   "reason": ""
+  },
+  {
+   "base": "zipp",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "zpp",
+   "reason": ""
+  },
+  {
+   "base": "zipp",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "zipo",
+   "reason": ""
+  },
+  {
+   "base": "typer",
+   "closure_size": 0,
+   "complete": null,
+   "decision": "block",
+   "decision_with_rule": "block",
+   "kind": "typo",
+   "kinds": [
+    "not-found"
+   ],
+   "lookalike": null,
+   "name": "type",
+   "reason": "not found in registry (possibly hallucinated, removed or mistyped): no installable version of type satisfies ''"
+  },
+  {
+   "base": "cffi",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "cff",
+   "reason": ""
+  },
+  {
+   "base": "flask",
+   "closure_size": 0,
+   "complete": null,
+   "decision": "block",
+   "decision_with_rule": "block",
+   "kind": "typo",
+   "kinds": [
+    "not-found"
+   ],
+   "lookalike": null,
+   "name": "flsak",
+   "reason": "not found in registry (possibly hallucinated, removed or mistyped): no installable version of flsak satisfies ''"
+  },
+  {
+   "base": "scipy",
+   "closure_size": 89,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [
+    "incomplete",
+    "transitive-advisories"
+   ],
+   "lookalike": null,
+   "name": "scip",
+   "reason": "2 transitive dependencies carry known advisories: fsspec==2023.6.0, lxml==4.9.4"
+  },
+  {
+   "base": "cryptography",
+   "closure_size": 1,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [
+    "incomplete"
+   ],
+   "lookalike": {
+    "kind": "deletion",
+    "of": "cryptography",
+    "rank": 9
+   },
+   "name": "crytography",
+   "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: crytography==1.0.0"
+  },
+  {
+   "base": "wrapt",
+   "closure_size": 25,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "wrap",
+   "reason": ""
+  },
+  {
+   "base": "click",
+   "closure_size": 1,
+   "complete": false,
+   "decision": "warn",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [
+    "incomplete"
+   ],
+   "lookalike": null,
+   "name": "clock",
+   "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: clock==0.1"
+  },
+  {
+   "base": "sympy",
+   "closure_size": 0,
+   "complete": null,
+   "decision": "block",
+   "decision_with_rule": "block",
+   "kind": "typo",
+   "kinds": [
+    "not-found"
+   ],
+   "lookalike": null,
+   "name": "synpy",
+   "reason": "not found in registry (possibly hallucinated, removed or mistyped): no installable version of synpy satisfies ''"
+  },
+  {
+   "base": "mypy",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "ypy",
+   "reason": ""
+  },
+  {
+   "base": "distro",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "warn",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": {
+    "kind": "substitution",
+    "of": "distro",
+    "rank": 106
+   },
+   "name": "fistro",
+   "reason": ""
+  },
+  {
+   "base": "jiter",
+   "closure_size": 74,
+   "complete": false,
+   "decision": "block",
+   "decision_with_rule": "block",
+   "kind": "typo",
+   "kinds": [
+    "incomplete",
+    "transitive-critical"
+   ],
+   "lookalike": null,
+   "name": "iter",
+   "reason": "critical advisory in transitive dependency: PYSEC-2017-94 (pycrypto==2.6.1)"
+  },
+  {
+   "base": "cfgv",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "cfv",
+   "reason": ""
+  },
+  {
+   "base": "ruff",
+   "closure_size": 1,
+   "complete": true,
+   "decision": "allow",
+   "decision_with_rule": "allow",
+   "kind": "typo",
+   "kinds": [],
+   "lookalike": null,
+   "name": "tuff",
+   "reason": ""
+  }
+ ],
+ "snapshot_id": "8fd3fbe55c23",
+ "warn_reasons": {
+  "incomplete": 11,
+  "transitive-advisories": 2
+ }
+}

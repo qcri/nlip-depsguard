@@ -1,0 +1,674 @@
+"""
+test_docs.py - the two documents say what the code does and what the committed results are.
+
+  docs/nlip-interface.md      the messages and fields of the NLIP interface
+  docs/ECMA-434-proposal.md   the proposed entry, with the evidence for each assertion
+  README.md                   the results table
+
+Three kinds of drift are caught:
+  * an example message that is not what the code makes now (docs/make_examples.py --check)
+  * a field in a real verdict that the interface document does not describe, or a message shown in the document that is not the example file
+  * a number quoted in a document that is not the number in evaluation/results/ (the documents quote results; they do not compute them)
+
+    python -m pytest -q tests/test_docs.py
+"""
+import inspect
+import json
+import os
+import re
+import shutil
+import stat
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
+EXAMPLES = DOCS / "examples"
+RES = ROOT / "evaluation" / "results"
+INTERFACE = (DOCS / "nlip-interface.md").read_text()
+PROPOSAL = (DOCS / "ECMA-434-proposal.md").read_text()
+README = (ROOT / "README.md").read_text()
+EVAL_README = ROOT / "evaluation" / "README.md"
+EVAL = re.sub(r"\s+", " ", EVAL_README.read_text()) if EVAL_README.exists() else ""       # line breaks in the document do not count
+FIXTURES = ROOT / "fixtures" / "live" / "live_check_report.json"
+
+
+def load(path: Path):
+    return json.loads(path.read_text())
+
+
+def verdict_of(response: dict) -> dict:
+    return next(s["content"] for s in response["submessages"] if s["label"] == "verdict")
+
+
+# ---- the examples and the messages shown in the interface document -----------------------------------------------------
+
+@pytest.mark.skipif(not FIXTURES.exists(), reason="fixtures/live (the recorded registry answers) is missing")
+def test_examples_are_what_the_code_makes_now():
+    p = subprocess.run([sys.executable, str(DOCS / "make_examples.py"), "--check"], capture_output=True, text=True,
+                       env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"})
+    assert p.returncode == 0, p.stdout + p.stderr
+
+
+def test_every_field_of_a_real_verdict_is_described_in_the_interface_document():
+    described = set(re.findall(r"`([A-Za-z_][A-Za-z0-9_]*)`", INTERFACE))
+    files = sorted(EXAMPLES.glob("*.response.json"))
+    assert files, "no example responses"
+    for f in files:
+        body = verdict_of(load(f))
+        seen = set(body)
+        for v in body["verdicts"]:
+            seen |= set(v) | set(v["request"]) | set(v["intel_data"])
+            for a in v["root_advisories"]:
+                seen |= set(a)
+            for t in v["transitive"]:
+                seen |= set(t)
+        missing = sorted(seen - described)
+        assert not missing, f"{f.name}: fields the interface document does not describe: {missing}"
+
+
+def test_the_labels_of_a_response_are_the_documented_ones():
+    for f in EXAMPLES.glob("*.response.json"):
+        labels = [s["label"] for s in load(f)["submessages"]]
+        assert labels[0] == "verdict" and set(labels) <= {"verdict", "cyclonedx"}, (f.name, labels)
+    for f in EXAMPLES.glob("*.request.json"):
+        labels = [s["label"] for s in load(f).get("submessages", [])]
+        assert set(labels) <= {"install_request", "options"}, (f.name, labels)
+    for label in ("install_request", "options", "verdict", "cyclonedx", "egress_guard"):
+        assert f"`{label}`" in INTERFACE
+
+
+def test_every_audit_setting_is_documented():
+    """The settings are read in auditlog.from_env; a variable added there without a line in the interface document fails here."""
+    source = (ROOT / "nlip_depsguard" / "auditlog.py").read_text()
+    names = set(re.findall(r"NLIP_GUARD_AUDIT\w*", source[source.index("def from_env"):source.index("# ---- checking a log")]))
+    assert names >= {"NLIP_GUARD_AUDIT", "NLIP_GUARD_AUDIT_KEY_FILE", "NLIP_GUARD_AUDIT_REQUIRED", "NLIP_GUARD_AUDIT_FSYNC"}, names
+    for name in sorted(names):
+        assert f"`{name}`" in INTERFACE, f"docs/nlip-interface.md should describe {name}"
+    assert "### The audit log" in INTERFACE and "`audit`" in INTERFACE and "auditlog.py" in README
+
+
+def test_every_access_setting_and_limit_is_documented_and_is_the_number_in_the_code():
+    """The settings are read in access.settings and nlip_clients.settings_from_env; the limits are constants in the code."""
+    from nlip_depsguard import access
+    from nlip_depsguard import guard
+    source = (ROOT / "nlip_depsguard" / "access.py").read_text()
+    names = set(re.findall(r"NLIP_GUARD_[A-Z_]+", source[source.index("def settings"):source.index("def install")]))
+    client = (ROOT / "nlip_depsguard" / "nlip_clients.py").read_text()
+    names |= set(re.findall(r"NLIP_GUARD_[A-Z_]+", client[client.index("def settings_from_env"):client.index("def http_args")]))
+    assert names >= {"NLIP_GUARD_TOKENS_FILE", "NLIP_GUARD_ALLOW_REMOTE_WITHOUT_TOKENS", "NLIP_GUARD_MAX_BODY", "NLIP_GUARD_RATE",
+                     "NLIP_GUARD_URL", "NLIP_GUARD_TOKEN", "NLIP_GUARD_TOKEN_FILE", "NLIP_GUARD_CA_FILE"}, names
+    for name in sorted(names):
+        assert f"`{name}`" in INTERFACE, f"docs/nlip-interface.md should describe {name}"
+    section = INTERFACE[INTERFACE.index("**Limits on what one message can cost.**"):INTERFACE.index("**In the caller.**")]
+    row = lambda what: next(line for line in section.splitlines() if line.startswith(f"| {what} |"))      # noqa: E731
+    assert f"{access.DEFAULT_MAX_BODY // 1024} KiB" in row("size of a message")
+    assert f"| {guard.MAX_REQUESTS} |" in row("install requests in one message")
+    assert f"{guard.MAX_COMMAND_CHARS:,} characters" in row("arguments of one install command")
+    assert f"| {guard.Intel.MAX_CLOSURE}, and 400 steps" in row("packages in one dependency tree")
+    deadline = inspect.signature(guard.Guard.__init__).parameters["deadline"].default
+    assert f"{deadline:g} seconds" in row("time for one decision")
+    assert f"| {access.DEFAULT_RATE} a minute" in row("how often one caller asks")
+    assert f"default {access.DEFAULT_MAX_BODY}" in INTERFACE and f"default {access.DEFAULT_RATE};" in INTERFACE
+    assert "access.py" in README and "NLIP_GUARD_TOKENS_FILE" in README and "7.2.5" in README
+
+
+# ---- the Claude Code hook --------------------------------------------------------------------------------------------------
+
+CLAUDE_CODE = (DOCS / "claude-code.md").read_text()
+
+
+def test_every_setting_of_the_claude_code_hook_is_documented_and_is_the_number_in_the_code():
+    from nlip_depsguard import claude_code_hook as hook
+    source = (ROOT / "nlip_depsguard" / "claude_code_hook.py").read_text()
+    names = set(re.findall(r"NLIP_GUARD_[A-Z_]+", source[source.index("def settings("):source.index("def post(")]))
+    assert names >= {"NLIP_GUARD_URL", "NLIP_GUARD_TOKEN", "NLIP_GUARD_TOKEN_FILE", "NLIP_GUARD_CA_FILE", "NLIP_GUARD_HOOK_TIMEOUT", "NLIP_GUARD_HOOK_WARN"}, names
+    for name in sorted(names):
+        assert f"`{name}`" in CLAUDE_CODE, f"docs/claude-code.md should describe {name}"
+    assert f"(default {hook.DEFAULT_WAIT:g})" in CLAUDE_CODE and f"wait {hook.SETTINGS_TIMEOUT} for the hook" in CLAUDE_CODE
+    assert f"({hook.DEFAULT_WAIT:g} s) is shorter than the one Claude Code is given ({hook.SETTINGS_TIMEOUT} s)" in CLAUDE_CODE
+    assert hook.DEFAULT_WAIT < hook.SETTINGS_TIMEOUT, "the hook must give up, and say why, before Claude Code gives up on it"
+
+
+def test_the_settings_shown_for_the_claude_code_hook_are_what_the_hook_prints():
+    from nlip_depsguard import claude_code_hook as hook
+    assert json_block_after(CLAUDE_CODE, "```json") == hook.settings_entry("/path/to/nlip-depsguard/nlip_depsguard/claude_code_hook.py")
+
+
+def test_every_end_to_end_test_is_named_in_the_claude_code_page_and_every_test_it_names_exists():
+    tests = re.findall(r"^def (test_\w+)\(", (ROOT / "tests" / "test_claude_code_e2e.py").read_text(), re.M)
+    assert tests
+    assert [t for t in tests if f"`{t}`" not in CLAUDE_CODE] == [], "docs/claude-code.md should say what each of these shows"
+    assert sorted(set(re.findall(r"`(test_\w+)`", CLAUDE_CODE)) - set(tests)) == [], "docs/claude-code.md names tests that are not there"
+
+
+def test_the_installs_the_claude_code_page_says_the_guard_reads_are_read_and_those_it_says_it_does_not_are_not():
+    from nlip_depsguard import claude_code_hook as hook
+    from nlip_depsguard import guard
+    read = ["pip install x", "python -m pip install x", "uv pip install x", "uv add x", "pipx install x", "poetry add x", "uvx x",
+            "uv tool install x", "uv run --with x python", "pipx run x", "npx x", "npm install x", "yarn add x", "pnpm add x", "bun add x",
+            "cargo add x", "cargo install x", "go get example.com/x", "go install example.com/x@latest", "conda install x", "uv sync", "npm ci",
+            "pip config set global.index-url https://example.com/simple"]
+    not_read = ["gem install x", "apt-get install x", "brew install x"]
+    assert all(guard.requests_from_text(c) for c in read), [c for c in read if not guard.requests_from_text(c)]
+    assert not any(guard.requests_from_text(c) for c in not_read), [c for c in not_read if guard.requests_from_text(c)]
+    # when the guard cannot be asked the hook looks wider: whatever the guard reads is held back; gem, apt and brew are not
+    assert all(hook.looks_like_install(c) for c in read) and not any(hook.looks_like_install(c) for c in not_read)
+    for text in ("`pip`, `python -m pip`, `uv pip`, `uv add`, `pipx install` and `poetry add`", "`uvx`, `uv tool install`, `uv run --with`, `pipx run`, `npx`",
+                 "`npm`, `yarn`, `pnpm` and `bun`", "`cargo add` and `cargo install`", "`go get` and `go install`",
+                 "`conda`, `mamba`, `micromamba` and `pixi`", "`gem`, `apt` and `brew`", "`pip config set global.index-url URL`"):
+        assert text in CLAUDE_CODE, text
+    assert "claude_code_hook.py" in README and "docs/claude-code.md" in README
+
+
+def json_block_after(text: str, marker: str) -> dict:
+    i = text.index(marker)
+    m = re.search(r"```json\n(.*?)```", text[i:], re.S)
+    assert m, f"no json block after {marker!r}"
+    return json.loads(m.group(1))
+
+
+def test_the_request_shown_in_the_interface_document_is_the_example_file():
+    shown = json_block_after(INTERFACE, "A request, complete")
+    assert shown == load(EXAMPLES / "requests-2.19.0-pinned.request.json")
+
+
+def test_the_response_shown_in_the_interface_document_agrees_with_the_example_file():
+    shown, real = json_block_after(INTERFACE, "Response for the request above, shortened"), \
+        load(EXAMPLES / "requests-2.19.0-pinned.response.json")
+    assert shown["content"].split(" [closure=")[0] == real["content"].split(" [closure=")[0]
+    assert [s["label"] for s in shown["submessages"]] == [s["label"] for s in real["submessages"]]
+    a, b = verdict_of(shown), verdict_of(real)
+    assert (a["decision"], a["applicable"]) == (b["decision"], b["applicable"])
+    x, y = a["verdicts"][0], b["verdicts"][0]
+    for key in ("decision", "request", "closure_size", "closure_complete", "notes", "closure", "intel", "cache", "http_calls"):
+        assert x[key] == y[key], key
+    assert x["reasons"][1] == y["reasons"][1] and x["reasons"][0].startswith(y["reasons"][0][:40])
+    assert x["transitive"][0] == y["transitive"][0]
+    assert {k: x["root_advisories"][0][k] for k in ("id", "aliases", "fixed_in", "severity", "malicious", "extrapolated")} == \
+        {k: y["root_advisories"][0][k] for k in ("id", "aliases", "fixed_in", "severity", "malicious", "extrapolated")}
+    assert x["intel_data"]["snapshot_id"] == y["intel_data"]["snapshot_id"] and x["intel_data"]["as_of"] == y["intel_data"]["as_of"]
+
+
+# ---- numbers --------------------------------------------------------------------------------------------------------------
+
+def spoken(values: list) -> str:
+    """[3, 38, 88, 273] -> "3, 38, 88 and 273"."""
+    return ", ".join(str(v) for v in values[:-1]) + f" and {values[-1]}"
+
+
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+
+
+def day(stamp: str, short: bool = False) -> str:
+    """'2026-11-04T21:04:43Z' -> '4 November 2026', or '4 Nov 2026' when short: the date of a dated run, as the documents write it."""
+    month = MONTHS[int(stamp[5:7]) - 1]
+    return f"{int(stamp[8:10])} {month[:3] if short else month} {stamp[:4]}"
+
+
+def facts() -> dict:
+    s, meta = load(RES / "summary.json"), load(RES / "meta.json")
+    live, look, walk = load(RES / "live_latency.json"), load(RES / "lookalikes_live.json"), load(RES / "walk_speed.json")
+    lk, ix = load(RES / "lookalike.json"), load(RES / "lookalike_index.json")
+    mw, lg, od, st, pt = lk["malware_names"], lk["legitimate_names"], lk["odds"], lk["settings"], lk["name_pool"]["by_kind"]["typo"]
+    now, was = look["decisions_with_rule"], look["decisions"]
+    step = {x["to_min_length"]: x for x in lk["shorter_names"]}
+    pool = load(ROOT / "evaluation" / "sets" / "made_up_pool.json")
+    sb, ext, cf, forms, al, th = s["sbom"], s["sbom"]["external"], s["closure_fidelity"], s["install_forms"], s["alerts"], s["threats"]
+    route = lambda r: f"{r.get('allow', 0)} allow, {r.get('warn', 0)} warn, {r.get('block', 0)} block"      # noqa: E731
+    runs = s["outage"]["runs"]
+    sizes = live["by_closure_size"]
+    ws, wa = walk["by_closure_size"], walk["all"]
+    seconds = lambda ms: f"{ms / 1000:.2f} s"      # noqa: E731
+    medians = [x["median_ms"] if "median_ms" in x else x["cold_ms"]["median"] for k, x in s["latency"].items() if k != "by_closure_size"]
+    kb = sb["sets"]
+    return {
+        "readme_decisions": f"replays {meta['rows']:,} recorded decisions",
+        "readme_closures": (f"{cf['clean_current']['exact']} of {cf['clean_current']['compared']} identical (newest releases); "
+                            f"{cf['old_pins']['exact']} of {cf['old_pins']['compared']} (old pins)"),
+        "readme_forms": f"{forms['total']} install-command forms an agent might write | all {forms['outcomes']['exact']} read as expected",
+        "readme_invented": f"Invented or mistyped names ({th['made_up']['n']}) | all {th['made_up']['routes']['guard']['block']} blocked",
+        "readme_malicious": (f"Known-malicious packages and releases ({th['malicious']['n']}: {th['malicious']['pinned']['n']} releases, "
+                             f"{th['malicious']['whole_package']['n']} whole packages) | all {th['malicious']['routes']['guard']['block']} blocked, also when a "
+                             f"simulated registry still lists them as clean (a plain existence check: "
+                             f"{th['malicious_simulated']['routes']['existence']['block']} of {th['malicious_simulated']['n']} then)"),
+        "readme_closure_gain": f"would miss {al['old_pins']['escalated_by_closure']} of the {al['old_pins']['alerts']} alerts",
+        "readme_fail_open": f"{spoken([r['more_permissive'] for r in runs if r['policy'] == 'fail-open'])} did (of {s['outage']['cases']:,} decisions)",
+        "readme_latency": (f"median {sizes['1']['median']:.0f} ms for a single package, "
+                           f"{sizes['16+']['median'] / 1000:.1f} s for 16 or more"),
+        "readme_walk": (f"in a simulation with {walk['delay_ms']} ms per request, the median for 16 or more packages fell from "
+                        f"{ws['16+']['sequential']['median'] / 1000:.1f} s to {seconds(ws['16+']['early']['median'])}"),
+        "readme_lookalikes": (f"In a live run on {day(look['measured_utc'])}, with the guard of that date, {now['allow']} of the {look['n']} registered "
+                              f"look-alikes in our name pool were allowed ({was['allow']} without that rule)"),
+        "readme_pool": (f"The name pool is {pool['total']['candidates']} names made up by fixed rules, {pool['total']['registered']} of which were "
+                        f"registered on PyPI on {day(pool['checked_utc'])}"),
+        "readme_lookalike_rule": (f"{100 * mw['share']:.1f}% of the {mw['n']:,} names the pinned malware feed lists are one slip from a top-{st['protected_names']:,} name, "
+                                  f"against {100 * lg['share']:.1f}% of {lg['n']:,} legitimate projects held out of the list ({od['ratio']} times as often); "
+                                  f"of the {ix['asked']:,} other names PyPI has registered, {ix['flagged']:,} (1 in {ix['one_in']}) are flagged"),
+        "decisions": f"{meta['rows']:,} of {meta['rows']:,} decisions identical",
+        "decisions_interface": f"{meta['rows']:,} decisions replayed from recordings are identical",
+        "documents_stable": f"{sb['total']['stable']:,} of {sb['total']['requests']:,} documents byte-identical",
+        "purls": f"{ext['purl_reference']['identical']:,} of {ext['purl_reference']['checked']:,} identifiers parse",
+        "schema_17": f"{ext['schema']['1.7']['valid']:,} of {ext['schema']['1.7']['checked']:,} valid against the official CycloneDX JSON schema",
+        "closures_now": f"{cf['clean_current']['exact']} of {cf['clean_current']['compared']} identical on newest releases",
+        "closures_old": f"{cf['old_pins']['exact']} of {cf['old_pins']['compared']} comparable old pins identical ({cf['old_pins']['oracle_failed']} pins",
+        "fail_open": f"{spoken([r['more_permissive'] for r in runs if r['policy'] == 'fail-open'])} weaker decisions out of {s['outage']['cases']:,}",
+        "forms": f"{forms['outcomes']['exact']} of {forms['total']} as expected, including all {forms['by_group']['uninspectable']['exact']} forms",
+        "forms_interface": f"{forms['outcomes']['exact']} of {forms['total']} read as expected, including all {forms['by_group']['uninspectable']['exact']} forms",
+        "clean": route(al["clean_current"]["routes"]["guard"]),
+        "old": route(al["old_pins"]["routes"]["guard"]),
+        "old_root_only": route(al["old_pins"]["routes"]["root_only"]),
+        "invented": f"| {th['made_up']['n']} | {th['made_up']['routes']['guard']['block']} block |",
+        "malicious_existence": f"(an existence check alone: {th['malicious']['routes']['existence']['block']})",
+        "simulated": (f"(PyPI's own advisory field alone: {th['malicious_simulated']['routes']['pypi_adv']['block']}; "
+                      f"an existence check alone: {th['malicious_simulated']['routes']['existence']['block']})"),
+        "lookalikes": (f"In the {look['n']} already-registered look-alike names of our pool, {now['allow']} got \"allow\", "
+                       f"{now['warn']} \"warn\" and {now['block']} \"block\" ({was['allow']}, {was['warn']} and {was['block']} without the look-alike rule"),
+        "lookalikes_interface": (f"Of the {look['n']} registered look-alikes in our name pool ({pool['total']['candidates']} names made up by fixed rules: "
+                                 f"`evaluation/sets/made_up_pool.json`), {now['allow']} were allowed in a live run on {day(look['measured_utc'])}, "
+                                 f"with the guard of that date ({was['allow']} without that rule"),
+        "lookalike_legit_interface": f"{lg['k']} of the next {lg['n']:,} most downloaded projects would be flagged",
+        "lookalike_missed_interface": (f"the {pt['registered'] - pt['registered_flagged']} of {pt['registered']} registered one-keystroke slips that it did not flag "
+                                       f"are all slips of names shorter than {st['shortest_protected_name']} characters"),
+        "lookalike_proposal": (f"of which {100 * mw['share']:.1f}% are flagged, and legitimate projects held out of the popular list, of which {100 * lg['share']:.1f}% are flagged, "
+                               f"so a feed name is flagged {od['ratio']} times as often. Over all names PyPI has registered, {ix['flagged']:,} of {ix['asked']:,} (1 in {ix['one_in']}) are flagged"),
+        "lookalike_proposal_pool": (f"of the {pt['registered']} registered one-keystroke slips in our pool it flags {pt['registered_flagged']}, and the "
+                                    f"{pt['registered'] - pt['registered_flagged']} it does not flag are all slips of names shorter than {st['shortest_protected_name']} characters"),
+        "pool": f"in our own pool of {pool['total']['candidates']} plausible invented names",
+        "pool_registered": f"{pool['total']['registered']} were already registered on PyPI",
+        "old_incomplete": f"{al['old_pins']['reasons']['incomplete']} of the {al['old_pins']['n']} old pins got that warning",
+        "latency_proposal": (f"{sizes['1']['median']:.0f} ms for a single-package closure, {sizes['2-5']['median']:.0f} ms for 2 to 5 packages, "
+                             f"{sizes['6-15']['median'] / 1000:.2f} s for 6 to 15 and {sizes['16+']['median'] / 1000:.2f} s for 16 or more ({sizes['16+']['n']} cases)"),
+        "latency_interface": (f"{sizes['1']['median']:.0f} ms for 1 package, {sizes['2-5']['median']:.0f} ms for 2 to 5, "
+                              f"{sizes['6-15']['median'] / 1000:.2f} s for 6 to 15, {sizes['16+']['median'] / 1000:.2f} s for 16 or more ({sizes['16+']['n']} cases)"),
+        "live_same": f"{live['same_as_replay']['same']} sampled decisions were the same as the replayed ones",
+        "walk": (f"in a simulation with {walk['delay_ms']} ms per request, 16 or more packages take "
+                 f"{seconds(ws['16+']['early']['median'])} instead of {seconds(ws['16+']['sequential']['median'])}"),
+        "bytes": (f"median {min(x['bytes_median'] for x in kb.values()) / 1000:.1f} to {max(x['bytes_median'] for x in kb.values()) / 1000:.1f} KB per set, "
+                  f"95th percentile up to {max(x['bytes_p95'] for x in kb.values()) / 1000:.1f} KB, largest {max(x['bytes_max'] for x in kb.values()) / 1000:.0f} KB"),
+        "replay_ms": f"{min(medians):.1f} to {max(medians):.1f} ms at the median",
+        "all_blocked": f"all {max(r['feed_blocked'] for r in runs)} known-malicious names stayed blocked",
+        # evaluation/README.md
+        "eval_decisions": f"checks that all {meta['rows']:,} decisions",
+        "eval_invented": f"{th['made_up']['routes']['guard']['block']} of {th['made_up']['n']} blocked. An existence check does the same",
+        "eval_malicious": (f"{th['malicious']['routes']['guard']['block']} of {th['malicious']['n']} blocked (the existence check misses "
+                           f"{th['malicious']['n'] - th['malicious']['routes']['existence']['block']} that PyPI still lists)"),
+        "eval_clean": route(al["clean_current"]["routes"]["guard"]),
+        "eval_old": route(al["old_pins"]["routes"]["guard"]),
+        "eval_closures": (f"current releases {cf['clean_current']['exact']} of {cf['clean_current']['compared']} identical; "
+                          f"old pins {cf['old_pins']['exact']} of {cf['old_pins']['compared']} identical"),
+        "eval_forms": f"{forms['outcomes']['exact']} of {forms['total']} exact, no install passed unnoticed",
+        "eval_fail_open": f"{spoken([r['more_permissive'] for r in runs if r['policy'] == 'fail-open'])} decisions become weaker",
+        "eval_lookalikes": f"without the rule the guard allowed {was['allow']}, warned on {was['warn']} and blocked {was['block']}",
+        "eval_lookalikes_with": f"with it, {now['allow']}, {now['warn']} and {now['block']}",
+        "eval_lookalike_rates": (f"{100 * mw['share']:.1f}% of the {mw['n']:,} names the malware feed lists are flagged, against {100 * lg['share']:.1f}% of {lg['n']:,} "
+                                 f"legitimate projects held out of the list of popular names: {od['ratio']} times as often. Of the {ix['asked']:,} other registered PyPI names, "
+                                 f"{ix['flagged']:,} (1 in {ix['one_in']}) are flagged. In the name pool, {pt['registered_flagged']} of the {pt['registered']} registered "
+                                 f"one-keystroke slips; the {pt['registered'] - pt['registered_flagged']} it misses are all slips of names shorter than {st['shortest_protected_name']} characters"),
+        "eval_lookalike_bullet": (f"({100 * mw['share']:.1f}% are flagged; the other {100 - 100 * mw['share']:.0f}% are not one slip from a protected name"),
+        "eval_lookalike_bullet_legit": f"({100 * lg['share']:.1f}% are flagged)",
+        "eval_lookalike_bullet_index": f"{ix['flagged']:,} of the {ix['asked']:,} registered names outside the list are flagged (1 in {ix['one_in']}",
+        "eval_lookalike_bullet_pool": (f"{pt['registered_flagged']} of the {pt['registered']} registered one-keystroke slips are flagged and the other "
+                                       f"{pt['registered'] - pt['registered_flagged']} are all slips of names shorter than {st['shortest_protected_name']} characters"),
+        "eval_lookalike_step": f"adds {step[5]['added_malware_names']} feed names and {step[5]['added_legitimate_names']} legitimate ones",
+        "eval_lookalike_odds": f"a feed name is then only {step[5]['malware_to_legitimate']} times as likely to be flagged as a legitimate one",
+        "eval_pool": (f"the name pool ({pool['total']['candidates']} names made up by fixed rules, `sets/made_up_pool.json`; "
+                      f"{pool['total']['registered']} were registered on PyPI on {day(pool['checked_utc'], short=True)})"),
+        "eval_malicious_kinds": (f"guard {th['malicious_simulated']['routes']['guard']['block']} of {th['malicious_simulated']['n']} (matched from the local "
+                                 f"snapshot before any registry lookup: the {th['malicious']['whole_package']['n']} whole packages by name, the "
+                                 f"{th['malicious']['pinned']['n']} releases by name and version); existence check "
+                                 f"{th['malicious_simulated']['routes']['existence']['block']} of {th['malicious_simulated']['n']}; PyPI's advisory field "
+                                 f"{th['malicious_simulated']['routes']['pypi_adv']['block']} of {th['malicious_simulated']['n']}"),
+        "eval_live": (f"median {sizes['1']['median']:.0f} ms for a single-package closure, {seconds(sizes['6-15']['median'])} for 6 to 15 "
+                      f"packages, {seconds(sizes['16+']['median'])} for 16 or more (max {sizes['16+']['max'] / 1000:.1f} s)"),
+        "eval_walk_total": (f"the {walk['cases']} closures with two or more packages take {wa['early']['total'] / 1000:.1f} s in total "
+                            f"instead of {wa['sequential']['total'] / 1000:.1f} s ({wa['speedup']:.2f}x)"),
+        "eval_walk_median": (f"2 to 5 packages {ws['2-5']['sequential']['median']:.0f} ms both ways, "
+                             f"6 to 15 packages {ws['6-15']['sequential']['median']:.0f} ms to {ws['6-15']['early']['median']:.0f} ms, "
+                             f"16 or more {seconds(ws['16+']['sequential']['median'])} to {seconds(ws['16+']['early']['median'])}"),
+        "eval_walk_same": f"All {walk['cases']} give the same decision, closure, notes and number of requests both ways",
+        "eval_bom_identifiers": f"{ext['purl_reference']['checked']:,} identifiers, all accepted by the reference parser",
+        "eval_bom_content": (f"lists exactly the verdict's closure and advisories ({sb['total']['closure_match']:,} of "
+                             f"{sb['total']['requests']:,})"),
+        "eval_bom_schema": (f"{ext['schema']['1.6']['valid']:,} of {ext['schema']['1.6']['checked']:,} valid against the official schemas "
+                            f"for version 1.6 and for 1.7"),
+        "eval_bom_stable": f"{sb['total']['stable']:,} of {sb['total']['requests']:,} byte-identical on the second run",
+        "eval_bom_edges": f"{sb['total']['multi']} closures have two or more packages ({sb['total']['edges']:,} dependency edges in all)",
+        "eval_forms_added": f"`install_forms.py`: {forms['total']} forms, {forms['added_after_review']} of them added after the review",
+        "eval_forms_table": f"The {forms['total']}-form table was extended",
+        "eval_forms_file": f"the {forms['total']} install-command forms and their scoring",
+        "eval_silent": f"The {forms['by_group']['silent']['exact']} commands of the table that are not installs stay silent",
+        "eval_uv_match": (f"It matched uv on {cf['clean_current']['exact'] + cf['old_pins']['exact']} of the "
+                          f"{cf['clean_current']['compared'] + cf['old_pins']['compared']} closures uv could resolve "
+                          f"({cf['clean_current']['exact']} of {cf['clean_current']['compared']} newest releases, "
+                          f"{cf['old_pins']['exact']} of {cf['old_pins']['compared']} old pins)"),
+        "forms_added": f"{forms['total']} install-command forms an agent might write, each with the expected outcome",
+        "forms_added_proposal": f"{forms['added_after_review']} of them were added after the review of our code on 10 November 2026",
+        "forms_added_interface": f"{forms['added_after_review']} of the {forms['total']} forms were added after the review",
+        "boms_multi": f"{sb['total']['requests']:,} documents, {sb['total']['multi']} of them with two or more packages",
+    }
+
+
+PROPOSAL_KEYS = ["decisions", "documents_stable", "purls", "schema_17", "closures_now", "closures_old", "fail_open", "forms",
+                 "clean", "old", "old_root_only", "invented", "malicious_existence", "simulated", "lookalikes", "pool",
+                 "pool_registered", "old_incomplete", "latency_proposal", "walk", "lookalike_proposal", "lookalike_proposal_pool",
+                 "forms_added", "forms_added_proposal", "boms_multi"]
+INTERFACE_KEYS = ["decisions_interface", "forms_interface", "lookalikes_interface", "latency_interface", "live_same", "bytes", "replay_ms",
+                  "all_blocked", "walk", "lookalike_legit_interface", "lookalike_missed_interface", "forms_added_interface"]
+
+
+README_KEYS = ["readme_decisions", "readme_closures", "readme_forms", "readme_invented", "readme_malicious", "readme_closure_gain",
+               "readme_fail_open", "readme_latency", "readme_walk", "readme_lookalikes", "readme_pool", "readme_lookalike_rule", "clean", "old"]
+
+
+EVAL_KEYS = ["eval_decisions", "eval_invented", "eval_malicious", "eval_clean", "eval_old", "eval_closures", "eval_forms",
+             "eval_fail_open", "eval_lookalikes", "eval_lookalikes_with", "eval_lookalike_rates", "eval_lookalike_bullet",
+             "eval_lookalike_bullet_legit", "eval_lookalike_bullet_index", "eval_lookalike_bullet_pool", "eval_lookalike_step",
+             "eval_live", "eval_walk_total", "eval_walk_median", "eval_walk_same",
+             "eval_bom_identifiers", "eval_bom_content", "eval_bom_schema", "eval_bom_stable", "bytes", "eval_bom_edges",
+             "eval_forms_added", "eval_forms_table", "eval_forms_file", "eval_silent", "eval_uv_match", "eval_lookalike_odds", "eval_pool",
+             "eval_malicious_kinds"]
+
+
+@pytest.mark.skipif(not EVAL, reason="evaluation/README.md is not in this copy")
+@pytest.mark.parametrize("key", EVAL_KEYS)
+def test_a_number_quoted_in_the_evaluation_readme_is_the_committed_result(key):
+    phrase = facts()[key]
+    assert phrase in EVAL, f"evaluation/README.md should say {phrase!r} (from evaluation/results)"
+
+
+@pytest.mark.skipif(not EVAL, reason="evaluation/README.md is not in this copy")
+def test_the_evaluation_readme_claims_that_hold_for_every_row_hold_for_every_row():
+    """The README says "all" for the identifiers, the schema checks and the repeat run: the counts must really be equal."""
+    ext, tot = load(RES / "sbom.json")["external"], load(RES / "sbom.json")["total"]
+    assert ext["purl_reference"]["identical"] == ext["purl_reference"]["checked"]
+    assert ext["schema"]["1.6"]["valid"] == ext["schema"]["1.6"]["checked"] == ext["schema"]["1.7"]["valid"] == ext["schema"]["1.7"]["checked"]
+    assert tot["advisories_match"] == tot["closure_match"] == tot["structure_ok"] == tot["stable"] == tot["requests"]
+
+
+@pytest.mark.skipif(not EVAL, reason="evaluation/README.md is not in this copy")
+def test_the_walk_speed_claims_that_say_the_same_both_ways_hold_in_every_row():
+    """"Same decision, closure, notes and number of requests both ways" is a count over all closures; "250 ms both ways" is a median."""
+    walk = load(RES / "walk_speed.json")
+    assert walk["identical"] == walk["cases"] == sum(v["sequential"]["n"] for v in walk["by_closure_size"].values())
+    two_to_five = walk["by_closure_size"]["2-5"]
+    assert two_to_five["sequential"]["median"] == two_to_five["early"]["median"]
+    for v in walk["by_closure_size"].values():          # fetching early never makes a closure slower
+        assert v["early"]["total"] <= v["sequential"]["total"] and v["early"]["max"] <= v["sequential"]["max"]
+
+
+def test_the_look_alike_claims_that_say_all_hold_for_all():
+    """"All 26 are slips of names shorter than 6 characters" and "none of the flagged names is in the feed" are counts over the results,
+    and the rule is part of the guard routes of the committed evaluation and of no baseline."""
+    lk, ix = load(RES / "lookalike.json"), load(RES / "lookalike_index.json")
+    typo = lk["name_pool"]["by_kind"]["typo"]
+    causes = typo["registered_not_flagged_because"]
+    assert list(causes.values()) == [typo["registered"] - typo["registered_flagged"]], causes
+    assert "fewer than %d characters" % lk["settings"]["shortest_protected_name"] in next(iter(causes)), causes
+    assert ix["flagged_names_in_malware_feed"] == 0, "the documents say that none of the flagged names is in the feed"
+    meta = load(RES / "meta.json")
+    assert meta["popular_names"]["id"] == lk["popular_names_id"] == ix["popular_names_id"] == load(RES / "lookalikes_live.json")["popular_names_id"]
+    assert meta["policy"]["warn_lookalike"] is True
+    assert meta["policy"]["lookalike_top"] == lk["settings"]["protected_names"] and meta["policy"]["lookalike_min_length"] == lk["settings"]["shortest_protected_name"]
+
+
+@pytest.mark.parametrize("key", README_KEYS)
+def test_a_number_quoted_in_the_readme_is_the_committed_result(key):
+    phrase = facts()[key]
+    assert phrase in README, f"README.md should say {phrase!r} (from evaluation/results)"
+
+
+@pytest.mark.parametrize("key", PROPOSAL_KEYS)
+def test_a_number_quoted_in_the_proposal_is_the_committed_result(key):
+    phrase = facts()[key]
+    assert phrase in PROPOSAL, f"docs/ECMA-434-proposal.md should say {phrase!r} (from evaluation/results)"
+
+
+@pytest.mark.parametrize("key", INTERFACE_KEYS)
+def test_a_number_quoted_in_the_interface_document_is_the_committed_result(key):
+    phrase = facts()[key]
+    assert phrase in INTERFACE, f"docs/nlip-interface.md should say {phrase!r} (from evaluation/results)"
+
+
+# ---- the one command the README names ----------------------------------------------------------------------------------------
+
+MAKEFILE = ROOT / "Makefile"
+needs_make = pytest.mark.skipif(shutil.which("make") is None, reason="make is not installed")
+DOCKER_BUILD = "docker build -t nlip-depsguard ."
+DOCKER_RUN = "docker run --rm --network none nlip-depsguard"
+
+
+def run_make(*args):
+    """make as a stand-alone command.  When the suite is itself run by `make reproduce`, the environment carries make's recursion
+    flags, and a nested make would print "Entering directory" lines around what it is asked to show."""
+    env = {k: v for k, v in os.environ.items() if k not in ("MAKELEVEL", "MAKEFLAGS", "MFLAGS")}
+    return subprocess.run(["make", "--no-print-directory", *args], cwd=ROOT, capture_output=True, text=True, env=env)
+
+
+def install_arguments() -> str:
+    """What every route installs: the Makefile's INSTALL line, which the README, the Dockerfile and the proposal must repeat."""
+    return re.search(r"^INSTALL\s*=\s*(.+)$", MAKEFILE.read_text(), re.M).group(1).strip()
+
+
+def test_the_make_commands_the_readme_names_are_in_the_makefile_and_use_files_that_exist():
+    assert MAKEFILE.exists(), "README.md names `make reproduce`, which needs the Makefile"
+    body = MAKEFILE.read_text()
+    targets = set(re.findall(r"^([A-Za-z][A-Za-z0-9_-]*):(?!=)", body, re.M))
+    named = set(re.findall(r"\bmake ([a-z][a-z-]*)\b", README))
+    helped = set(re.findall(r"\bmake ([a-z][a-z-]*) ", "\n".join(l for l in body.splitlines() if "@echo" in l)))
+    assert "reproduce" in named and named <= targets and helped == targets - {"help"}, (named, helped, targets)
+    for text, path in (("requirements.txt", "requirements.txt"), ("requirements-validate.txt", "requirements-validate.txt"), ("constraints.txt", "constraints.txt"),
+                       ("Dockerfile", "Dockerfile"), ("evaluation/reproduce.py", "evaluation/reproduce.py"), ("nlip_depsguard/claude_code_hook.py", "nlip_depsguard/claude_code_hook.py"),
+                       ("nlip_depsguard.guard_server:app", "nlip_depsguard/guard_server.py")):
+        assert text in body and (ROOT / path).exists(), text
+    assert "evaluation/reproduce.py --tests" in README and f"pip install {install_arguments()}" in README, "the same commands, by hand, for a system without make"
+
+
+@needs_make
+def test_make_reproduce_sets_up_an_environment_replays_the_results_and_then_runs_the_tests(tmp_path):
+    """A dry run (nothing is made or run): the environment, the install of both requirement files, the eight checks and then the suite."""
+    p = run_make("-n", "reproduce", f"VENV={tmp_path / 'venv'}")
+    assert p.returncode == 0, p.stderr
+    lines = [line for line in p.stdout.splitlines() if line.strip()]
+    assert any("-m venv" in line for line in lines)
+    assert any("pip install" in line and "-c constraints.txt" in line and "requirements.txt" in line and "requirements-validate.txt" in line and "pytest" in line for line in lines)
+    assert lines[-1].endswith("evaluation/reproduce.py --tests"), lines[-1]
+    assert not (tmp_path / "venv").exists(), "a dry run makes nothing"
+    h = run_make("-s", "help")
+    assert h.returncode == 0 and all(f"make {t} " in h.stdout for t in ("docker", "reproduce", "reproduce-uv", "test", "serve", "hook", "constraints", "clean")), h.stdout
+
+
+@needs_make
+@pytest.mark.skipif(os.name != "posix", reason="a shell script stands in for an old Python")
+def test_make_reproduce_says_what_to_do_when_the_python_is_too_old(tmp_path):
+    old = tmp_path / "python3.9"
+    old.write_text(f"#!/bin/sh\nexec {sys.executable} -c 'import sys; sys.version_info = (3, 9, 6); exec(sys.argv[1])' \"$2\"\n")
+    old.chmod(old.stat().st_mode | stat.S_IEXEC)
+    p = run_make("reproduce", f"PYTHON={old}", f"VENV={tmp_path / 'venv'}")
+    assert p.returncode != 0 and "Python 3.10 or newer is needed" in p.stderr and "make reproduce PYTHON=python3.12" in p.stderr, p.stderr
+    assert "make docker" in p.stderr and "make reproduce-uv" in p.stderr, "the message names the two routes that need no Python of the machine's"
+    assert not (tmp_path / "venv").exists(), "nothing is made with a Python that is too old"
+
+
+
+# ---- the container, the pinned packages and the other ways to get an environment -----------------------------------------------
+
+DOCKERFILE = ROOT / "Dockerfile"
+
+
+def requirement_lines(path: Path) -> list:
+    return [line for line in (raw.split("#")[0].strip() for raw in path.read_text().splitlines()) if line]
+
+
+def test_the_docker_commands_are_the_same_in_the_readme_the_dockerfile_and_the_other_documents():
+    for name, text in (("README.md", README), ("the Dockerfile", DOCKERFILE.read_text()), ("the proposal", PROPOSAL), ("the evaluation README", EVAL_README.read_text())):
+        assert DOCKER_BUILD in text and DOCKER_RUN in text, name
+    assert "--network none" in README and "make docker" in README
+
+
+@needs_make
+def test_make_docker_builds_the_image_and_runs_it_with_no_network():
+    p = run_make("-n", "docker")
+    assert p.returncode == 0, p.stderr
+    assert p.stdout.splitlines()[:2] == [DOCKER_BUILD, DOCKER_RUN], p.stdout
+
+
+@needs_make
+def test_make_reproduce_uv_takes_a_python_that_uv_fetches_and_the_pinned_packages(tmp_path):
+    p = run_make("-n", "reproduce-uv", f"UVVENV={tmp_path / 'venv'}")
+    assert p.returncode == 0, p.stderr
+    lines = [line for line in p.stdout.splitlines() if line.strip()]
+    assert any(line.startswith("uv venv") and "--managed-python" in line and "--python 3.13" in line for line in lines), "a Python that uv fetches, not the machine's own"
+    assert any(line.startswith("uv pip install") and install_arguments() in line for line in lines)
+    assert lines[-1].endswith("evaluation/reproduce.py --tests"), lines[-1]
+    assert "make reproduce-uv" in README
+    assert not (tmp_path / "venv").exists(), "a dry run makes nothing"
+
+
+def test_the_dockerfile_is_one_recent_python_with_the_pinned_packages_and_runs_the_reproduction():
+    text = DOCKERFILE.read_text()
+    bases = re.findall(r"^FROM\s+(\S+)\s*$", text, re.M)
+    assert len(bases) == 1, "one stage: nothing is copied in from another image"
+    m = re.fullmatch(r"python:(\d+)\.(\d+)-slim", bases[0])
+    assert m and (int(m.group(1)), int(m.group(2))) >= (3, 13), f"{bases[0]}: a recent Python (3.13 or newer), named by its minor release"
+    copies = re.findall(r"^COPY\s+(.+)$", text, re.M)
+    assert len(copies) == 2 and copies[1] == ". .", copies
+    brought = copies[0].split()[:-1]
+    assert sorted(brought) == ["constraints.txt", "requirements-validate.txt", "requirements.txt"] and all((ROOT / name).exists() for name in brought)
+    assert text.index("COPY " + copies[0]) < text.index("RUN pip install") < text.index("COPY . ."), "install first, so the layer is reused when only code changes"
+    assert f"RUN pip install {install_arguments()}\n" in text, "the same packages at the same versions as every other route"
+    assert "PYTHONDONTWRITEBYTECODE=1" in text, "reproduce.py promises to write nothing"
+    assert json.loads(re.search(r"^CMD\s+(\[.*\])\s*$", text, re.M).group(1)) == ["python", "evaluation/reproduce.py", "--tests"]
+
+
+def dockerignore_lines() -> list:
+    return [line.strip() for line in (ROOT / ".dockerignore").read_text().splitlines() if line.strip() and not line.startswith("#")]
+
+
+def test_the_dockerignore_leaves_out_what_nothing_reads_and_nothing_else():
+    import fnmatch
+    patterns = dockerignore_lines()
+    assert {".git", ".venv", "__pycache__", ".pytest_cache"} <= set(patterns), patterns
+    junk = {".git", ".venv", ".venv-uv", ".pytest_cache", "__pycache__"}
+    for folder, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in junk and not d.endswith(".egg-info")]
+        for name in files:
+            if name in (".DS_Store", ".git") or name.endswith(".pyc"):        # in a git worktree, .git is a file, not a folder
+                continue
+            rel = (Path(folder) / name).relative_to(ROOT).as_posix()
+            hit = [p for p in patterns if fnmatch.fnmatch(rel, p) or fnmatch.fnmatch(name, p)]
+            assert not hit, f"{rel} would be left out of the image by {hit}, and something may read it"
+
+
+def docker_leaves_out(lines: list, path: str) -> bool:
+    """Whether `docker build` leaves `path` (relative to the build folder, with /) out of the image, by Docker's rules for a
+    .dockerignore (https://docs.docker.com/build/concepts/context/, read on 11 Nov 2026): a line is matched from the top of
+    the build folder, * and ? never match a /, ** matches any number of folders (none too), a line that matches a folder
+    leaves out everything in it, and a later line that starts with ! takes a path back in."""
+    def compiled(line: str):
+        text, out, i = line.strip("/"), "", 0
+        assert not set(text) & set("[]\\"), f"{line}: character classes and escapes are not handled here"
+        while i < len(text):
+            if text.startswith("**", i):
+                i += 3 if text.startswith("**/", i) else 2
+                out += "(?:.*/)?" if i < len(text) else ".*"
+            else:
+                out += {"*": "[^/]*", "?": "[^/]"}.get(text[i], re.escape(text[i]))
+                i += 1
+        return re.compile(out)
+    parts = path.split("/")
+    left_out = False
+    for line in lines:
+        back_in = line.startswith("!")
+        rule = compiled(line[1:] if back_in else line)
+        if any(rule.fullmatch("/".join(parts[:n])) for n in range(1, len(parts) + 1)):
+            left_out = not back_in
+    return left_out
+
+
+def test_the_dockerignore_leaves_out_python_caches_and_ds_store_files_in_every_folder():
+    """Docker matches `__pycache__` only at the top of the build folder, so an image built from a working folder would also get
+    evaluation/__pycache__.  The matcher is checked first against the examples on Docker's page."""
+    docker_examples = [(["*/temp*"], "somedir/temporary.txt", True), (["*/temp*"], "somedir/temp/a.txt", True),
+                       (["*/temp*"], "temporary.txt", False), (["*/*/temp*"], "somedir/subdir/temporary.txt", True),
+                       (["*/*/temp*"], "somedir/temporary.txt", False), (["temp?"], "tempa", True), (["temp?"], "somedir/tempa", False),
+                       (["**/*.go"], "a/b/c.go", True), (["**/*.go"], "c.go", True), (["*.md", "!README.md"], "CHANGES.md", True),
+                       (["*.md", "!README.md"], "README.md", False), (["*.md"], "docs/CHANGES.md", False)]
+    for lines, path, left_out in docker_examples:
+        assert docker_leaves_out(lines, path) is left_out, (lines, path, left_out)
+    for path in ("__pycache__/guard.cpython-313.pyc", "evaluation/__pycache__/analyze.cpython-310.pyc", "stray.pyc",
+                 "evaluation/stray.pyc", ".DS_Store", "evaluation/.DS_Store", "fixtures/live/.DS_Store"):
+        assert docker_leaves_out(dockerignore_lines(), path), f"{path} would go into an image built from a working folder"
+
+
+def test_the_constraints_pin_every_requirement_to_a_version_the_requirements_allow():
+    from packaging.requirements import Requirement
+    from packaging.utils import canonicalize_name
+    pins: dict = {}
+    for line in requirement_lines(ROOT / "constraints.txt"):
+        req = Requirement(line)
+        specs = list(req.specifier)
+        assert len(specs) == 1 and specs[0].operator == "==" and "*" not in specs[0].version, f"{line}: one exact version"
+        pins.setdefault(canonicalize_name(req.name), []).append(specs[0].version)
+    wanted = [Requirement(line) for name in ("requirements.txt", "requirements-validate.txt") for line in requirement_lines(ROOT / name)] + [Requirement("pytest")]
+    for req in wanted:
+        versions = pins.get(canonicalize_name(req.name))
+        assert versions, f"{req.name} is not pinned in constraints.txt"
+        assert all(req.specifier.contains(v, prereleases=True) for v in versions), (str(req), versions)
+    assert "make constraints" in (ROOT / "constraints.txt").read_text().splitlines()[1], "the header says how the file is made again"
+    assert re.search(r"^constraints:\n\t.*requirements\.txt requirements-validate\.txt.*--universal --python-version 3\.10", MAKEFILE.read_text(), re.M)
+
+
+# ---- the licence ---------------------------------------------------------------------------------------------------------------
+
+def test_the_licence_is_mit_the_readme_says_so_and_the_apache_text_it_ships_is_the_canonical_one():
+    import hashlib
+    text = (ROOT / "LICENSE").read_text()
+    assert text.startswith("MIT License\n") and re.search(r"^Copyright \(c\) 20\d\d .+$", text, re.M)
+    assert "Permission is hereby granted, free of charge" in text and 'THE SOFTWARE IS PROVIDED "AS IS"' in text
+    assert re.search(r"^Licence: MIT, see \[LICENSE\]\(LICENSE\)", README, re.M) and "not chosen" not in README
+    apache = (ROOT / "LICENSES" / "Apache-2.0.txt").read_bytes()
+    assert hashlib.sha256(apache).hexdigest() == "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30", "the canonical text of the Apache License 2.0, unchanged"
+    assert "LICENSES/Apache-2.0.txt" in README and "creativecommons.org/licenses/by/4.0" in README
+
+
+def test_no_checkout_changes_line_endings_because_the_reproduction_compares_bytes():
+    attributes = (ROOT / ".gitattributes").read_text()
+    assert "* text=auto eol=lf" in attributes and "*.gz binary" in attributes and "*.pdf binary" in attributes
+    for folder, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in {".git", ".venv", ".venv-uv", ".pytest_cache", "__pycache__"}]
+        for name in files:
+            if name.endswith((".gz", ".pdf", ".pyc", ".tgz", ".zip")) or name == ".DS_Store":
+                continue
+            assert b"\r" not in (Path(folder) / name).read_bytes(), f"{name} has a carriage return"
+
+
+# ---- the code ------------------------------------------------------------------------------------------------------------------
+
+def python_files():
+    for folder, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in {".git", ".venv", ".venv-uv", "venv", ".pytest_cache", "__pycache__"}]
+        yield from (Path(folder) / name for name in sorted(files) if name.endswith(".py"))
+
+
+def test_no_python_file_imports_a_name_it_never_uses():
+    """An import that nothing reads makes a file look as if it needs that module.  Checked with ast, so no extra tool is needed."""
+    import ast
+    unused = []
+    for path in python_files():
+        tree = ast.parse(path.read_bytes(), filename=str(path))
+        read = {node.id for node in ast.walk(tree) if isinstance(node, ast.Name) and not isinstance(node.ctx, ast.Store)}
+        for node in ast.walk(tree):
+            if isinstance(node, (ast.Import, ast.ImportFrom)) and getattr(node, "module", None) != "__future__":
+                bound = [alias.asname or alias.name.split(".")[0] for alias in node.names]
+                unused += [f"{path.relative_to(ROOT).as_posix()}:{node.lineno} {name}" for name in bound if name != "*" and name not in read]
+    assert not unused, unused
+
+
+def test_every_user_agent_the_code_sends_names_this_project_and_no_web_address():
+    """Registries and GitHub see the User-Agent header of every request.  It names this project only, not another repository."""
+    sent = [ua for path in python_files() for ua in re.findall(r'"User-Agent":\s*"([^"]*)"', path.read_text(encoding="utf-8"))]
+    assert len(sent) >= 5 and all(ua.startswith("nlip-depsguard") and "://" not in ua for ua in sent), sent

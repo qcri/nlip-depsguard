@@ -1,0 +1,2 @@
+# only needed to rebuild the snapshot (snapshot.py build / reproduce); the PyPA records are YAML
+pyyaml>=6

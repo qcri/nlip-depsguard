@@ -1,0 +1,27 @@
+{
+  "format": "text",
+  "subformat": "english",
+  "content": "vet pypi:requests==2.19.0",
+  "submessages": [
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "ecosystem": "pypi",
+        "name": "requests",
+        "version": "2.19.0"
+      },
+      "label": "install_request"
+    },
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "include": [
+          "cyclonedx"
+        ]
+      },
+      "label": "options"
+    }
+  ]
+}

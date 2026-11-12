@@ -1,0 +1,7 @@
+# The same bytes on every system: the reproduction compares committed files byte for byte, so no checkout may change line endings.
+* text=auto eol=lf
+*.gz binary
+*.tgz binary
+*.zip binary
+*.pdf binary
+LICENSES/* -text

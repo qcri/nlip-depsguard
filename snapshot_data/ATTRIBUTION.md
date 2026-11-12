@@ -1,0 +1,11 @@
+# Attribution
+
+`pypi.json.gz` is a trimmed, merged and normalized copy of PyPI-related records from the sources below, pinned at the commits shown. Changes: only the fields the guard needs were kept (ids, aliases, summary cut to 160 characters, affected ranges and versions, severity label), withdrawn records were dropped, and a missing severity was filled from another record of the same vulnerability where one exists.
+
+- PyPA Advisory Database (PYSEC records): https://github.com/pypa/advisory-database at commit `4c48a5a8672f9ea2d1830ec4b3577f6f1f1469f6`. Licence: CC-BY-4.0.
+- GitHub Advisory Database, reviewed advisories (GHSA records): https://github.com/github/advisory-database at commit `5a8dd89b6453009207b5f516fb374ad601bcc6ac`. Licence: CC-BY-4.0.
+- OpenSSF Malicious Packages (MAL records): https://github.com/ossf/malicious-packages at commit `65d7c0b05e1069e74e09136ec74ac3530ebad741`. Licence: Apache-2.0.
+
+CC-BY-4.0 data requires credit to the original authors, which this file gives; Apache-2.0 data comes with the licence text at https://www.apache.org/licenses/LICENSE-2.0.
+
+`popular_pypi.json.gz` is not advisory data. It holds the names of the 15,000 most downloaded PyPI projects of October 2026, in rank order, and nothing else (the download counts of the source are not kept). It is made from the monthly list kept by Hugo van Kemenade at https://github.com/hugovk/top-pypi-packages, file `top-pypi-packages.min.json` at commit `29c0d4c38c28c0e6b99e73fa09cb91a2323ca51b`, dated 2026-11-01 (its `last_update`). The source's README at that commit says that it "fetches last month's download counts from the public ClickHouse PyPI dataset" (read on 12 November 2026), so the counts are those of October 2026. The `ranked_by` field inside our file, which `python -m nlip_depsguard.lookalike reproduce` writes again, still says "downloads in the last 30 days"; read it as the calendar month before `last_update`. The repository states no licence at that commit. What is used is a list of public project names and their order, which are facts about PyPI, and credit goes to the source. `python -m nlip_depsguard.lookalike reproduce` builds the file again from the pinned commit and compares it (needs network access).

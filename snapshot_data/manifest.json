@@ -1,0 +1,65 @@
+{
+  "as_of": "2026-11-04T10:50:15Z",
+  "built_by": "snapshot.py",
+  "counts": {
+    "entries": 27240,
+    "entries_without_ranges_or_versions": 11,
+    "malware": 11998,
+    "malware_whole_package": 6406,
+    "packages": 13593,
+    "ranges_with_unparseable_versions": 42,
+    "severity_filled_from_alias": 3093,
+    "severity_of_vulns": {
+      "CRITICAL": 1712,
+      "HIGH": 5803,
+      "LOW": 1348,
+      "MEDIUM": 6197,
+      "NONE": 8,
+      "none": 174
+    },
+    "severity_source_of_vulns": {
+      "alias": 3092,
+      "cvss3": 4316,
+      "label": 7660,
+      "none": 174
+    },
+    "vuln": 15242,
+    "withdrawn_skipped": 522
+  },
+  "data_file": "pypi.json.gz",
+  "data_sha256": "8fd3fbe55c23797bd9acd19ff3085a4962ccab5449286859558b6d96aa7ddf67",
+  "ecosystems": [
+    "PyPI"
+  ],
+  "schema": 1,
+  "snapshot_id": "8fd3fbe55c23",
+  "sources": {
+    "ghsa": {
+      "commit": "5a8dd89b6453009207b5f516fb374ad601bcc6ac",
+      "commit_date": "2026-11-04T09:41:56+00:00",
+      "entries_used": 7664,
+      "license": "CC-BY-4.0",
+      "path": "advisories/github-reviewed",
+      "records_read": 6825,
+      "repo": "https://github.com/github/advisory-database"
+    },
+    "mal": {
+      "commit": "65d7c0b05e1069e74e09136ec74ac3530ebad741",
+      "commit_date": "2026-11-04T08:53:50+00:00",
+      "entries_used": 11956,
+      "license": "Apache-2.0",
+      "path": "osv/malicious/pypi",
+      "records_read": 11956,
+      "repo": "https://github.com/ossf/malicious-packages"
+    },
+    "pypa": {
+      "commit": "4c48a5a8672f9ea2d1830ec4b3577f6f1f1469f6",
+      "commit_date": "2026-11-04T10:50:15+00:00",
+      "entries_used": 7620,
+      "license": "CC-BY-4.0",
+      "path": "vulns",
+      "records_read": 7903,
+      "repo": "https://github.com/pypa/advisory-database"
+    }
+  }
+}

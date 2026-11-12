@@ -1,0 +1,301 @@
+{
+  "mode": "live",
+  "unreachable": [],
+  "cases": [
+    {
+      "case": "requests",
+      "pypi": "allow",
+      "pypi_ms": 2060,
+      "pypi_closure": 5,
+      "dd": "allow",
+      "dd_ms": 1993,
+      "dd_closure": 5,
+      "dd_complete": true,
+      "closure_only_in_pypi": [],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [],
+      "root_adv_dd": [],
+      "dd_severities": [],
+      "dd_first_reason": ""
+    },
+    {
+      "case": "requests==2.19.0",
+      "pypi": "block",
+      "pypi_ms": 1136,
+      "pypi_closure": 5,
+      "dd": "block",
+      "dd_ms": 3152,
+      "dd_closure": 5,
+      "dd_complete": true,
+      "closure_only_in_pypi": [],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [
+        "GHSA-9hjg-9r4m-mvj7",
+        "GHSA-9wx4-h78v-vm56",
+        "GHSA-gc5v-m9x4-r6x2",
+        "GHSA-j8r2-6x86-q33q",
+        "GHSA-x84v-xcm2-53pg",
+        "PYSEC-2018-28",
+        "PYSEC-2023-74",
+        "PYSEC-2026-1872",
+        "PYSEC-2026-1873",
+        "PYSEC-2026-2275"
+      ],
+      "root_adv_dd": [
+        "GHSA-9hjg-9r4m-mvj7",
+        "GHSA-9wx4-h78v-vm56",
+        "GHSA-gc5v-m9x4-r6x2",
+        "GHSA-j8r2-6x86-q33q",
+        "GHSA-x84v-xcm2-53pg",
+        "PYSEC-2018-28",
+        "PYSEC-2023-74",
+        "PYSEC-2026-1872",
+        "PYSEC-2026-1873",
+        "PYSEC-2026-2275"
+      ],
+      "dd_severities": [
+        "HIGH",
+        "MEDIUM",
+        "none"
+      ],
+      "dd_first_reason": "requests==2.19.0 itself has 10 known advisories: GHSA-9hjg-9r4m-mvj7, GHSA-9wx4-h78v-vm56, GHSA-gc5v-m9x4-r6x2, GHSA-j8r2-6x86-q33q, GHSA-x84v-xcm2-53pg ..."
+    },
+    {
+      "case": "flask-superjson-utils-pro",
+      "pypi": "block",
+      "pypi_ms": 259,
+      "pypi_closure": 0,
+      "dd": "block",
+      "dd_ms": 172,
+      "dd_closure": 0,
+      "dd_complete": null,
+      "closure_only_in_pypi": [],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [],
+      "root_adv_dd": [],
+      "dd_severities": [],
+      "dd_first_reason": "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/PYPI/packages/flask-superjson-utils-pro"
+    },
+    {
+      "case": "awscli==1.16.0",
+      "pypi": "block",
+      "pypi_ms": 3467,
+      "pypi_closure": 12,
+      "dd": "block",
+      "dd_ms": 2702,
+      "dd_closure": 12,
+      "dd_complete": true,
+      "closure_only_in_pypi": [],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [
+        "GHSA-747p-wmpv-9c78",
+        "GHSA-hqvf-45jj-mccq",
+        "GHSA-wfp6-f47h-hxc3",
+        "PYSEC-2026-3548",
+        "PYSEC-2026-3627"
+      ],
+      "root_adv_dd": [
+        "GHSA-747p-wmpv-9c78",
+        "GHSA-hqvf-45jj-mccq",
+        "GHSA-wfp6-f47h-hxc3",
+        "PYSEC-2026-3548",
+        "PYSEC-2026-3627"
+      ],
+      "dd_severities": [
+        "MEDIUM"
+      ],
+      "dd_first_reason": "awscli==1.16.0 itself has 5 known advisories: GHSA-747p-wmpv-9c78, GHSA-hqvf-45jj-mccq, GHSA-wfp6-f47h-hxc3, PYSEC-2026-3548, PYSEC-2026-3627"
+    },
+    {
+      "case": "boto3==1.9.0",
+      "pypi": "warn",
+      "pypi_ms": 1191,
+      "pypi_closure": 8,
+      "dd": "warn",
+      "dd_ms": 1558,
+      "dd_closure": 8,
+      "dd_complete": true,
+      "closure_only_in_pypi": [],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [],
+      "root_adv_dd": [],
+      "dd_severities": [],
+      "dd_first_reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+    },
+    {
+      "case": "docker-compose==1.23.2",
+      "pypi": "warn",
+      "pypi_ms": 2806,
+      "pypi_closure": 16,
+      "dd": "block",
+      "dd_ms": 2280,
+      "dd_closure": 16,
+      "dd_complete": true,
+      "closure_only_in_pypi": [],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [],
+      "root_adv_dd": [],
+      "dd_severities": [],
+      "dd_first_reason": "critical advisory in transitive dependency: GHSA-8q59-q68h-6hv4 (pyyaml==3.13.0)"
+    },
+    {
+      "case": "moto==1.3.7",
+      "pypi": "warn",
+      "pypi_ms": 6763,
+      "pypi_closure": 34,
+      "dd": "block",
+      "dd_ms": 1921,
+      "dd_closure": 34,
+      "dd_complete": true,
+      "closure_only_in_pypi": [],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [],
+      "root_adv_dd": [],
+      "dd_severities": [],
+      "dd_first_reason": "critical advisory in transitive dependency: GHSA-3qf3-8w2g-rqmx (python-jose==2.0.2)"
+    },
+    {
+      "case": "sphinx==1.8.0",
+      "pypi": "allow",
+      "pypi_ms": 4888,
+      "pypi_closure": 25,
+      "dd": "allow",
+      "dd_ms": 1302,
+      "dd_closure": 19,
+      "dd_complete": true,
+      "closure_only_in_pypi": [
+        "roman-numerals",
+        "sphinxcontrib-applehelp",
+        "sphinxcontrib-devhelp",
+        "sphinxcontrib-htmlhelp",
+        "sphinxcontrib-jsmath",
+        "sphinxcontrib-qthelp"
+      ],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [],
+      "root_adv_dd": [],
+      "dd_severities": [],
+      "dd_first_reason": ""
+    },
+    {
+      "case": "tox==3.0.0",
+      "pypi": "allow",
+      "pypi_ms": 2158,
+      "pypi_closure": 10,
+      "dd": "allow",
+      "dd_ms": 680,
+      "dd_closure": 10,
+      "dd_complete": true,
+      "closure_only_in_pypi": [],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [],
+      "root_adv_dd": [],
+      "dd_severities": [],
+      "dd_first_reason": ""
+    },
+    {
+      "case": "celery==4.2.0",
+      "pypi": "block",
+      "pypi_ms": 1191,
+      "pypi_closure": 5,
+      "dd": "block",
+      "dd_ms": 1166,
+      "dd_closure": 1,
+      "dd_complete": false,
+      "closure_only_in_pypi": [
+        "amqp",
+        "billiard",
+        "kombu",
+        "vine"
+      ],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [
+        "GHSA-q4xr-rc97-m4xx",
+        "PYSEC-2021-858"
+      ],
+      "root_adv_dd": [
+        "GHSA-q4xr-rc97-m4xx",
+        "PYSEC-2021-858"
+      ],
+      "dd_severities": [
+        "HIGH",
+        "none"
+      ],
+      "dd_first_reason": "celery==4.2.0 itself has 2 known advisories: GHSA-q4xr-rc97-m4xx, PYSEC-2021-858"
+    },
+    {
+      "case": "ansible-base==2.10.0",
+      "pypi": "warn",
+      "pypi_ms": 105,
+      "pypi_closure": 1,
+      "dd": "allow",
+      "dd_ms": 592,
+      "dd_closure": 1,
+      "dd_complete": true,
+      "closure_only_in_pypi": [],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [],
+      "root_adv_dd": [],
+      "dd_severities": [],
+      "dd_first_reason": ""
+    },
+    {
+      "case": "Ruamel_YAML",
+      "pypi": "allow",
+      "pypi_ms": 245,
+      "pypi_closure": 1,
+      "dd": "allow",
+      "dd_ms": 735,
+      "dd_closure": 1,
+      "dd_complete": true,
+      "closure_only_in_pypi": [],
+      "closure_only_in_dd": [],
+      "root_adv_pypi": [],
+      "root_adv_dd": [],
+      "dd_severities": [],
+      "dd_first_reason": ""
+    }
+  ],
+  "malicious": [
+    {
+      "package": "tristanelbg==0.1.4",
+      "expected": "MAL-2024-6168",
+      "osv_ids": [
+        "MAL-2024-6168"
+      ],
+      "found": true,
+      "guard_decision": "block",
+      "guard_reason": "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/PYPI/packages/tristanelbg/versions/0.1.4:dependencies"
+    },
+    {
+      "package": "htps1==0.2.3",
+      "expected": "MAL-2024-5207",
+      "osv_ids": [
+        "MAL-2024-5207"
+      ],
+      "found": true,
+      "guard_decision": "block",
+      "guard_reason": "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/PYPI/packages/htps1/versions/0.2.3:dependencies"
+    },
+    {
+      "package": "dial-xl==0.0.1",
+      "expected": "MAL-2025-3741",
+      "osv_ids": [
+        "MAL-2025-3741"
+      ],
+      "found": true,
+      "guard_decision": "block",
+      "guard_reason": "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/PYPI/packages/dial-xl/versions/0.0.1:dependencies"
+    },
+    {
+      "package": "discorder==2.8",
+      "expected": "MAL-2024-5077",
+      "osv_ids": [
+        "MAL-2024-5077"
+      ],
+      "found": true,
+      "guard_decision": "block",
+      "guard_reason": "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/PYPI/packages/discorder/versions/2.8:dependencies"
+    }
+  ]
+}

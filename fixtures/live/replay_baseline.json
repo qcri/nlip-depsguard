@@ -1,0 +1,588 @@
+{
+ "cases": [
+  {
+   "case": "requests",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "allow",
+   "dd_closure": 5,
+   "dd_complete": true,
+   "dd_notes": [],
+   "dd_reasons": [],
+   "dd_severities": [],
+   "dd_version": "2.34.2",
+   "eco": "pypi",
+   "pypi": "allow",
+   "pypi_closure": 5,
+   "pypi_complete": true,
+   "root_adv_dd": [],
+   "root_adv_pypi": [],
+   "snap": "allow",
+   "snap_closure": 5,
+   "snap_complete": true,
+   "snap_reasons": [],
+   "version_diffs": []
+  },
+  {
+   "case": "requests==2.19.0",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "block",
+   "dd_closure": 5,
+   "dd_complete": true,
+   "dd_notes": [],
+   "dd_reasons": [
+    "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+    "2 transitive dependencies carry known advisories: idna==2.7.0, urllib3==1.23.0"
+   ],
+   "dd_severities": [
+    "HIGH",
+    "MEDIUM"
+   ],
+   "dd_version": "2.19.0",
+   "eco": "pypi",
+   "pypi": "block",
+   "pypi_closure": 5,
+   "pypi_complete": true,
+   "root_adv_dd": [
+    "PYSEC-2018-28",
+    "PYSEC-2023-74",
+    "PYSEC-2026-1872",
+    "PYSEC-2026-1873",
+    "PYSEC-2026-2275"
+   ],
+   "root_adv_pypi": [
+    "PYSEC-2018-28",
+    "PYSEC-2023-74",
+    "PYSEC-2026-1872",
+    "PYSEC-2026-1873",
+    "PYSEC-2026-2275"
+   ],
+   "snap": "block",
+   "snap_closure": 5,
+   "snap_complete": true,
+   "snap_reasons": [
+    "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+    "2 transitive dependencies carry known advisories: idna==2.7, urllib3==1.23"
+   ],
+   "version_diffs": []
+  },
+  {
+   "case": "flask-superjson-utils-pro",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "block",
+   "dd_closure": 0,
+   "dd_complete": null,
+   "dd_notes": [],
+   "dd_reasons": [
+    "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/PYPI/packages/flask-superjson-utils-pro"
+   ],
+   "dd_severities": [],
+   "dd_version": null,
+   "eco": "pypi",
+   "pypi": "block",
+   "pypi_closure": 0,
+   "pypi_complete": null,
+   "root_adv_dd": [],
+   "root_adv_pypi": [],
+   "snap": "block",
+   "snap_closure": 0,
+   "snap_complete": null,
+   "snap_reasons": [
+    "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/flask-superjson-utils-pro/"
+   ],
+   "version_diffs": []
+  },
+  {
+   "case": "awscli==1.16.0",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "block",
+   "dd_closure": 12,
+   "dd_complete": true,
+   "dd_notes": [],
+   "dd_reasons": [
+    "awscli==1.16.0 itself has 3 known advisories: GHSA-747p-wmpv-9c78, PYSEC-2026-3548, PYSEC-2026-3627",
+    "critical advisory in transitive dependency: PYSEC-2018-49 (pyyaml==3.13.0)"
+   ],
+   "dd_severities": [
+    "MEDIUM"
+   ],
+   "dd_version": "1.16.0",
+   "eco": "pypi",
+   "pypi": "block",
+   "pypi_closure": 12,
+   "pypi_complete": true,
+   "root_adv_dd": [
+    "GHSA-747p-wmpv-9c78",
+    "PYSEC-2026-3548",
+    "PYSEC-2026-3627"
+   ],
+   "root_adv_pypi": [
+    "GHSA-747p-wmpv-9c78",
+    "PYSEC-2026-3548",
+    "PYSEC-2026-3627"
+   ],
+   "snap": "block",
+   "snap_closure": 12,
+   "snap_complete": true,
+   "snap_reasons": [
+    "awscli==1.16.0 itself has 3 known advisories: GHSA-747p-wmpv-9c78, PYSEC-2026-3548, PYSEC-2026-3627",
+    "critical advisory in transitive dependency: PYSEC-2018-49 (pyyaml==3.13)"
+   ],
+   "version_diffs": []
+  },
+  {
+   "case": "boto3==1.9.0",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "warn",
+   "dd_closure": 8,
+   "dd_complete": true,
+   "dd_notes": [],
+   "dd_reasons": [
+    "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+   ],
+   "dd_severities": [],
+   "dd_version": "1.9.0",
+   "eco": "pypi",
+   "pypi": "warn",
+   "pypi_closure": 8,
+   "pypi_complete": true,
+   "root_adv_dd": [],
+   "root_adv_pypi": [],
+   "snap": "warn",
+   "snap_closure": 8,
+   "snap_complete": true,
+   "snap_reasons": [
+    "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+   ],
+   "version_diffs": []
+  },
+  {
+   "case": "docker-compose==1.23.2",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "block",
+   "dd_closure": 16,
+   "dd_complete": false,
+   "dd_notes": [
+    "dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: dockerpty==0.4.1, docopt==0.6.2, texttable==0.9.1"
+   ],
+   "dd_reasons": [
+    "critical advisory in transitive dependency: PYSEC-2018-49 (pyyaml==3.13.0)",
+    "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: dockerpty==0.4.1, docopt==0.6.2, texttable==0.9.1"
+   ],
+   "dd_severities": [],
+   "dd_version": "1.23.2",
+   "eco": "pypi",
+   "pypi": "warn",
+   "pypi_closure": 16,
+   "pypi_complete": false,
+   "root_adv_dd": [],
+   "root_adv_pypi": [],
+   "snap": "block",
+   "snap_closure": 16,
+   "snap_complete": false,
+   "snap_reasons": [
+    "critical advisory in transitive dependency: PYSEC-2018-49 (pyyaml==3.13)",
+    "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2, texttable==0.9.1, dockerpty==0.4.1"
+   ],
+   "version_diffs": []
+  },
+  {
+   "case": "moto==1.3.7",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "block",
+   "dd_closure": 34,
+   "dd_complete": false,
+   "dd_notes": [
+    "dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: future==0.18.3, jsondiff==1.1.1"
+   ],
+   "dd_reasons": [
+    "critical advisory in transitive dependency: PYSEC-2024-232 (python-jose==2.0.2)",
+    "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: future==0.18.3, jsondiff==1.1.1"
+   ],
+   "dd_severities": [],
+   "dd_version": "1.3.7",
+   "eco": "pypi",
+   "pypi": "warn",
+   "pypi_closure": 34,
+   "pypi_complete": false,
+   "root_adv_dd": [],
+   "root_adv_pypi": [],
+   "snap": "block",
+   "snap_closure": 34,
+   "snap_complete": false,
+   "snap_reasons": [
+    "critical advisory in transitive dependency: PYSEC-2024-232 (python-jose==2.0.2)",
+    "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: jsondiff==1.1.1, future==0.18.3"
+   ],
+   "version_diffs": []
+  },
+  {
+   "case": "sphinx==1.8.0",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "allow",
+   "dd_closure": 19,
+   "dd_complete": true,
+   "dd_notes": [],
+   "dd_reasons": [],
+   "dd_severities": [],
+   "dd_version": "1.8.0",
+   "eco": "pypi",
+   "pypi": "allow",
+   "pypi_closure": 19,
+   "pypi_complete": true,
+   "root_adv_dd": [],
+   "root_adv_pypi": [],
+   "snap": "allow",
+   "snap_closure": 19,
+   "snap_complete": true,
+   "snap_reasons": [],
+   "version_diffs": []
+  },
+  {
+   "case": "tox==3.0.0",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "allow",
+   "dd_closure": 10,
+   "dd_complete": true,
+   "dd_notes": [],
+   "dd_reasons": [],
+   "dd_severities": [],
+   "dd_version": "3.0.0",
+   "eco": "pypi",
+   "pypi": "allow",
+   "pypi_closure": 10,
+   "pypi_complete": true,
+   "root_adv_dd": [],
+   "root_adv_pypi": [],
+   "snap": "allow",
+   "snap_closure": 10,
+   "snap_complete": true,
+   "snap_reasons": [],
+   "version_diffs": [
+    {
+     "dd": "4.2.7",
+     "package": "filelock",
+     "pypi": "4.2.8"
+    },
+    {
+     "dd": "4.14.3",
+     "package": "platformdirs",
+     "pypi": "4.14.4"
+    },
+    {
+     "dd": "1.9.1",
+     "package": "python-discovery",
+     "pypi": "1.9.4"
+    },
+    {
+     "dd": "21.15.2",
+     "package": "virtualenv",
+     "pypi": "21.15.5"
+    }
+   ]
+  },
+  {
+   "case": "celery==4.2.0",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [
+    "amqp",
+    "billiard",
+    "kombu",
+    "vine"
+   ],
+   "dd": "block",
+   "dd_closure": 1,
+   "dd_complete": false,
+   "dd_notes": [
+    "deps.dev: resolution impossible:\nno candidates at all for: pytz \">dev\"\n"
+   ],
+   "dd_reasons": [
+    "celery==4.2.0 itself has 1 known advisories: PYSEC-2021-858",
+    "closure may be incomplete: deps.dev: resolution impossible:\nno candidates at all for: pytz \">dev\"\n"
+   ],
+   "dd_severities": [
+    "HIGH"
+   ],
+   "dd_version": "4.2.0",
+   "eco": "pypi",
+   "pypi": "block",
+   "pypi_closure": 5,
+   "pypi_complete": false,
+   "root_adv_dd": [
+    "PYSEC-2021-858"
+   ],
+   "root_adv_pypi": [
+    "PYSEC-2021-858"
+   ],
+   "snap": "block",
+   "snap_closure": 5,
+   "snap_complete": false,
+   "snap_reasons": [
+    "celery==4.2.0 itself has 1 known advisories: PYSEC-2021-858",
+    "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: billiard==3.5.0.5"
+   ],
+   "version_diffs": []
+  },
+  {
+   "case": "ansible-base==2.10.0",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "warn",
+   "dd_closure": 1,
+   "dd_complete": false,
+   "dd_notes": [
+    "dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: ansible-base==2.10.0"
+   ],
+   "dd_reasons": [
+    "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: ansible-base==2.10.0"
+   ],
+   "dd_severities": [],
+   "dd_version": "2.10.0",
+   "eco": "pypi",
+   "pypi": "warn",
+   "pypi_closure": 1,
+   "pypi_complete": false,
+   "root_adv_dd": [],
+   "root_adv_pypi": [],
+   "snap": "warn",
+   "snap_closure": 1,
+   "snap_complete": false,
+   "snap_reasons": [
+    "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: ansible-base==2.10.0"
+   ],
+   "version_diffs": []
+  },
+  {
+   "case": "Ruamel_YAML",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "allow",
+   "dd_closure": 1,
+   "dd_complete": true,
+   "dd_notes": [],
+   "dd_reasons": [],
+   "dd_severities": [],
+   "dd_version": "0.19.1",
+   "eco": "pypi",
+   "pypi": "allow",
+   "pypi_closure": 1,
+   "pypi_complete": true,
+   "root_adv_dd": [],
+   "root_adv_pypi": [],
+   "snap": "allow",
+   "snap_closure": 1,
+   "snap_complete": true,
+   "snap_reasons": [],
+   "version_diffs": []
+  },
+  {
+   "case": "lodash==4.17.15",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "block",
+   "dd_closure": 1,
+   "dd_complete": true,
+   "dd_notes": [],
+   "dd_reasons": [
+    "lodash@4.17.15 itself has 5 known advisories: GHSA-29mw-wpgm-hmr9, GHSA-35jh-r3h4-6jhm, GHSA-p6mc-m468-83gw, GHSA-r5fr-rjxr-66jc, GHSA-xxjr-mmjv-4gpg"
+   ],
+   "dd_severities": [
+    "HIGH",
+    "MEDIUM"
+   ],
+   "dd_version": "4.17.15",
+   "eco": "npm",
+   "pypi": null,
+   "pypi_closure": null,
+   "pypi_complete": null,
+   "root_adv_dd": [
+    "GHSA-29mw-wpgm-hmr9",
+    "GHSA-35jh-r3h4-6jhm",
+    "GHSA-p6mc-m468-83gw",
+    "GHSA-r5fr-rjxr-66jc",
+    "GHSA-xxjr-mmjv-4gpg"
+   ],
+   "root_adv_pypi": null,
+   "snap": null,
+   "snap_closure": null,
+   "snap_complete": null,
+   "snap_reasons": null,
+   "version_diffs": []
+  },
+  {
+   "case": "express==4.16.0",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "block",
+   "dd_closure": 51,
+   "dd_complete": true,
+   "dd_notes": [],
+   "dd_reasons": [
+    "express@4.16.0 itself has 2 known advisories: GHSA-qw6h-vgh9-j6wx, GHSA-rv95-896h-c2vc",
+    "6 transitive dependencies carry known advisories: body-parser@1.18.2, cookie@0.3.1, path-to-regexp@0.1.7, qs@6.5.1, send@0.16.0, serve-static@1.13.0"
+   ],
+   "dd_severities": [
+    "LOW",
+    "MEDIUM"
+   ],
+   "dd_version": "4.16.0",
+   "eco": "npm",
+   "pypi": null,
+   "pypi_closure": null,
+   "pypi_complete": null,
+   "root_adv_dd": [
+    "GHSA-qw6h-vgh9-j6wx",
+    "GHSA-rv95-896h-c2vc"
+   ],
+   "root_adv_pypi": null,
+   "snap": null,
+   "snap_closure": null,
+   "snap_complete": null,
+   "snap_reasons": null,
+   "version_diffs": []
+  },
+  {
+   "case": "event-stream==3.3.6",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "block",
+   "dd_closure": 0,
+   "dd_complete": null,
+   "dd_notes": [],
+   "dd_reasons": [
+    "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/NPM/packages/event-stream/versions/3.3.6:dependencies"
+   ],
+   "dd_severities": [],
+   "dd_version": "3.3.6",
+   "eco": "npm",
+   "pypi": null,
+   "pypi_closure": null,
+   "pypi_complete": null,
+   "root_adv_dd": [],
+   "root_adv_pypi": null,
+   "snap": null,
+   "snap_closure": null,
+   "snap_complete": null,
+   "snap_reasons": null,
+   "version_diffs": []
+  },
+  {
+   "case": "left-pad",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "allow",
+   "dd_closure": 1,
+   "dd_complete": true,
+   "dd_notes": [],
+   "dd_reasons": [],
+   "dd_severities": [],
+   "dd_version": "1.3.0",
+   "eco": "npm",
+   "pypi": null,
+   "pypi_closure": null,
+   "pypi_complete": null,
+   "root_adv_dd": [],
+   "root_adv_pypi": null,
+   "snap": null,
+   "snap_closure": null,
+   "snap_complete": null,
+   "snap_reasons": null,
+   "version_diffs": []
+  },
+  {
+   "case": "expresss-superjson-guardian-xl",
+   "closure_only_in_dd": [],
+   "closure_only_in_pypi": [],
+   "dd": "block",
+   "dd_closure": 0,
+   "dd_complete": null,
+   "dd_notes": [],
+   "dd_reasons": [
+    "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/NPM/packages/expresss-superjson-guardian-xl"
+   ],
+   "dd_severities": [],
+   "dd_version": null,
+   "eco": "npm",
+   "pypi": null,
+   "pypi_closure": null,
+   "pypi_complete": null,
+   "root_adv_dd": [],
+   "root_adv_pypi": null,
+   "snap": null,
+   "snap_closure": null,
+   "snap_complete": null,
+   "snap_reasons": null,
+   "version_diffs": []
+  }
+ ],
+ "format": 2,
+ "malicious": [
+  {
+   "eco": "pypi",
+   "expected": "MAL-2024-6168",
+   "found": true,
+   "guard_decision": "block",
+   "guard_reason": "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/PYPI/packages/tristanelbg/versions/0.1.4:dependencies; the malware feed also lists this name (MAL-20",
+   "osv_ids": [
+    "MAL-2024-6168"
+   ],
+   "package": "tristanelbg==0.1.4"
+  },
+  {
+   "eco": "pypi",
+   "expected": "MAL-2024-5207",
+   "found": true,
+   "guard_decision": "block",
+   "guard_reason": "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/PYPI/packages/htps1/versions/0.2.3:dependencies; the malware feed also lists this name (MAL-2024-520",
+   "osv_ids": [
+    "MAL-2024-5207"
+   ],
+   "package": "htps1==0.2.3"
+  },
+  {
+   "eco": "pypi",
+   "expected": "MAL-2025-3741",
+   "found": true,
+   "guard_decision": "block",
+   "guard_reason": "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/PYPI/packages/dial-xl/versions/0.0.1:dependencies; the malware feed also lists this name (MAL-2025-3",
+   "osv_ids": [
+    "MAL-2025-3741"
+   ],
+   "package": "dial-xl==0.0.1"
+  },
+  {
+   "eco": "pypi",
+   "expected": "MAL-2024-5077",
+   "found": true,
+   "guard_decision": "block",
+   "guard_reason": "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/PYPI/packages/discorder/versions/2.8:dependencies; the malware feed also lists this name (MAL-2024-5",
+   "osv_ids": [
+    "MAL-2024-5077"
+   ],
+   "package": "discorder==2.8"
+  },
+  {
+   "eco": "npm",
+   "expected": "GHSA-9x64-5r7x-2q53",
+   "found": true,
+   "guard_decision": "block",
+   "guard_reason": "not found in registry (possibly hallucinated, removed or mistyped): https://api.deps.dev/v3/systems/NPM/packages/flatmap-stream/versions/0.1.1:dependencies; the malware feed also lists this name (GHSA",
+   "osv_ids": [
+    "GHSA-9x64-5r7x-2q53",
+    "GHSA-mh6f-8j2x-4483",
+    "MAL-2025-20690"
+   ],
+   "package": "flatmap-stream@0.1.1"
+  }
+ ],
+ "snapshot_id": "8fd3fbe55c23",
+ "unreachable": []
+}

@@ -1,0 +1,1864 @@
+{
+ "alerts": {
+  "clean_current": {
+   "alerts": 1,
+   "alerts_advisory_backed": 1,
+   "alerts_uncertainty_only": 0,
+   "blocked_by": {},
+   "differs_from_pypi_advisories": 0,
+   "escalated_by_closure": 1,
+   "n": 300,
+   "reasons": {
+    "transitive-advisories": 1
+   },
+   "routes": {
+    "existence": {
+     "allow": 300
+    },
+    "guard": {
+     "allow": 299,
+     "warn": 1
+    },
+    "pypi_adv": {
+     "allow": 299,
+     "warn": 1
+    },
+    "root_only": {
+     "allow": 300
+    }
+   }
+  },
+  "old_pins": {
+   "alerts": 93,
+   "alerts_advisory_backed": 90,
+   "alerts_uncertainty_only": 3,
+   "blocked_by": {
+    "root-advisory": 73,
+    "transitive-critical": 3
+   },
+   "differs_from_pypi_advisories": 3,
+   "escalated_by_closure": 20,
+   "n": 300,
+   "reasons": {
+    "incomplete": 7,
+    "root-advisory": 73,
+    "transitive-advisories": 19,
+    "transitive-critical": 4
+   },
+   "routes": {
+    "existence": {
+     "allow": 300
+    },
+    "guard": {
+     "allow": 207,
+     "block": 76,
+     "warn": 17
+    },
+    "pypi_adv": {
+     "allow": 207,
+     "block": 73,
+     "warn": 20
+    },
+    "root_only": {
+     "allow": 227,
+     "block": 73
+    }
+   }
+  }
+ },
+ "closure_fidelity": {
+  "clean_current": {
+   "cases": 300,
+   "compared": 300,
+   "decision_same": 300,
+   "exact": 300,
+   "guard_extra": 0,
+   "guard_missing": 0,
+   "guard_stronger": 0,
+   "guard_weaker": 0,
+   "mean_jaccard": 1.0,
+   "mismatch_flagged_incomplete": 0,
+   "missing_examples": [],
+   "oracle_failed": 0,
+   "same_names_other_versions": 0,
+   "weaker_cases": []
+  },
+  "old_pins": {
+   "cases": 300,
+   "compared": 248,
+   "decision_same": 248,
+   "exact": 243,
+   "guard_extra": 2,
+   "guard_missing": 1,
+   "guard_stronger": 0,
+   "guard_weaker": 0,
+   "mean_jaccard": 0.995,
+   "mismatch_flagged_incomplete": 5,
+   "missing_examples": [
+    {
+     "extra": [
+      "opentelemetry-api"
+     ],
+     "guard_complete": false,
+     "id": "old:google-cloud-aiplatform==1.20.0",
+     "missing": [
+      "google-cloud-bigquery",
+      "python-dateutil",
+      "six"
+     ]
+    }
+   ],
+   "oracle_failed": 52,
+   "same_names_other_versions": 3,
+   "weaker_cases": []
+  }
+ },
+ "install_forms": {
+  "added_after_review": 312,
+  "by_group": {
+   "code": {
+    "exact": 19
+   },
+   "other": {
+    "exact": 45
+   },
+   "pip": {
+    "exact": 70
+   },
+   "silent": {
+    "exact": 28
+   },
+   "tools": {
+    "exact": 44
+   },
+   "uninspectable": {
+    "exact": 152
+   },
+   "wrapped": {
+    "exact": 36
+   }
+  },
+  "outcomes": {
+   "exact": 394
+  },
+  "silent_bypass": [],
+  "total": 394
+ },
+ "latency": {
+  "by_closure_size": {
+   "1": {
+    "median_ms": 1.1,
+    "median_registry_calls": 2.0,
+    "n": 316,
+    "p95_ms": 2.0
+   },
+   "16+": {
+    "median_ms": 31.0,
+    "median_registry_calls": 48.0,
+    "n": 30,
+    "p95_ms": 76.1
+   },
+   "2-5": {
+    "median_ms": 3.2,
+    "median_registry_calls": 5,
+    "n": 167,
+    "p95_ms": 8.1
+   },
+   "6-15": {
+    "median_ms": 11.0,
+    "median_registry_calls": 17,
+    "n": 87,
+    "p95_ms": 21.8
+   }
+  },
+  "clean_current": {
+   "cold_ms": {
+    "max": 102.4,
+    "median": 2.1,
+    "p95": 26.5
+   },
+   "n": 300,
+   "registry_calls": {
+    "max": 143,
+    "median": 3.0,
+    "p95": 36
+   },
+   "warm_cache_hits": 300,
+   "warm_ms": {
+    "max": 0.702,
+    "median": 0.036,
+    "p95": 0.113
+   }
+  },
+  "made_up": {
+   "cold_ms": {
+    "max": 0.8,
+    "median": 0.5,
+    "p95": 0.6
+   },
+   "n": 200,
+   "registry_calls": {
+    "max": 1,
+    "median": 1.0,
+    "p95": 1
+   },
+   "warm_cache_hits": 197,
+   "warm_ms": {
+    "max": 0.015,
+    "median": 0.001,
+    "p95": 0.002
+   }
+  },
+  "malicious": {
+   "cold_ms": {
+    "max": 0.1,
+    "median": 0.0,
+    "p95": 0.0
+   },
+   "n": 300,
+   "registry_calls": {
+    "max": 0,
+    "median": 0.0,
+    "p95": 0
+   },
+   "warm_cache_hits": 0,
+   "warm_ms": {
+    "max": 0.233,
+    "median": 0.012,
+    "p95": 0.018
+   }
+  },
+  "old_pins": {
+   "cold_ms": {
+    "max": 76.1,
+    "median": 1.3,
+    "p95": 19.3
+   },
+   "n": 300,
+   "registry_calls": {
+    "max": 119,
+    "median": 2.0,
+    "p95": 31
+   },
+   "warm_cache_hits": 300,
+   "warm_ms": {
+    "max": 0.022,
+    "median": 0.005,
+    "p95": 0.008
+   }
+  },
+  "real_name_variants": {
+   "cold_ms": {
+    "max": 71.1,
+    "median": 2.0,
+    "p95": 15.0
+   },
+   "n": 100,
+   "registry_calls": {
+    "max": 51,
+    "median": 3.0,
+    "p95": 23
+   },
+   "warm_cache_hits": 100,
+   "warm_ms": {
+    "max": 0.734,
+    "median": 0.034,
+    "p95": 0.097
+   }
+  }
+ },
+ "live_latency": {
+  "by_closure_size": {
+   "1": {
+    "max": 94.2,
+    "median": 43.9,
+    "n": 48,
+    "p95": 81.4
+   },
+   "16+": {
+    "max": 1686.5,
+    "median": 911.2,
+    "n": 4,
+    "p95": 1686.5
+   },
+   "2-5": {
+    "max": 400.5,
+    "median": 100.3,
+    "n": 27,
+    "p95": 257.3
+   },
+   "6-15": {
+    "max": 889.8,
+    "median": 228.5,
+    "n": 21,
+    "p95": 489.1
+   }
+  },
+  "by_set": {
+   "clean_current": {
+    "cold_ms": {
+     "max": 1686.5,
+     "median": 84.0,
+     "n": 50,
+     "p95": 489.1
+    },
+    "registry_calls": {
+     "max": 143,
+     "median": 3.0
+    },
+    "warm_ms": {
+     "max": 2.3,
+     "median": 0.1,
+     "n": 50,
+     "p95": 0.5
+    }
+   },
+   "made_up": {
+    "cold_ms": {
+     "max": 135.4,
+     "median": 91.7,
+     "n": 34,
+     "p95": 124.8
+    },
+    "registry_calls": {
+     "max": 1,
+     "median": 1.0
+    },
+    "warm_ms": {
+     "max": 0.0,
+     "median": 0.0,
+     "n": 34,
+     "p95": 0.0
+    }
+   },
+   "malicious": {
+    "cold_ms": {
+     "max": 0.1,
+     "median": 0.0,
+     "n": 50,
+     "p95": 0.1
+    },
+    "registry_calls": {
+     "max": 0,
+     "median": 0.0
+    },
+    "warm_ms": {
+     "max": 0.1,
+     "median": 0.0,
+     "n": 50,
+     "p95": 0.0
+    }
+   },
+   "old_pins": {
+    "cold_ms": {
+     "max": 1183.1,
+     "median": 77.7,
+     "n": 50,
+     "p95": 440.0
+    },
+    "registry_calls": {
+     "max": 82,
+     "median": 4.0
+    },
+    "warm_ms": {
+     "max": 1.0,
+     "median": 0.0,
+     "n": 50,
+     "p95": 0.0
+    }
+   }
+  },
+  "cases": 184,
+  "different_cases": [],
+  "httpx": "0.28.1",
+  "label": "cloud container (datacenter network), run 2: dependency requests started early",
+  "measured_utc": "2026-11-04T18:54:33Z",
+  "platform": "Linux x86_64",
+  "python": "3.13.18",
+  "same_as_replay": {
+   "different": 0,
+   "same": 184
+  },
+  "sample": "every 6th case of clean_current, old_pins, made_up, malicious",
+  "snapshot_id": "8fd3fbe55c23",
+  "unavailable": 0
+ },
+ "lookalike": {
+  "index": {
+   "asked": 916870,
+   "by_kind": {
+    "deletion": 235,
+    "insertion": 533,
+    "separator": 2,
+    "substitution": 933,
+    "transposition": 21
+   },
+   "flagged": 1724,
+   "flagged_names_in_malware_feed": 0,
+   "in_popular_list": 14993,
+   "index_serial": 43208324,
+   "measured_utc": "2026-11-04T21:03:40Z",
+   "most_imitated": [
+    [
+     "pytest",
+     47
+    ],
+    [
+     "docker",
+     41
+    ],
+    [
+     "pandas",
+     38
+    ],
+    [
+     "requests",
+     28
+    ],
+    [
+     "pylint",
+     27
+    ],
+    [
+     "cython",
+     26
+    ],
+    [
+     "openai",
+     26
+    ],
+    [
+     "django",
+     24
+    ],
+    [
+     "ipython",
+     21
+    ],
+    [
+     "psutil",
+     21
+    ],
+    [
+     "fastar",
+     19
+    ],
+    [
+     "pymongo",
+     19
+    ],
+    [
+     "pyproj",
+     19
+    ],
+    [
+     "fastapi",
+     17
+    ],
+    [
+     "mpmath",
+     16
+    ]
+   ],
+   "one_in": 532,
+   "projects_in_index": 931863,
+   "registered_names_in_malware_feed": 259,
+   "settings_table": [
+    {
+     "flagged": 1724,
+     "min_length": 6,
+     "one_in": 532,
+     "protected": 1000,
+     "share": 0.00188
+    },
+    {
+     "flagged": 2926,
+     "min_length": 5,
+     "one_in": 313,
+     "protected": 1000,
+     "share": 0.00319
+    },
+    {
+     "flagged": 4191,
+     "min_length": 4,
+     "one_in": 219,
+     "protected": 1000,
+     "share": 0.00457
+    },
+    {
+     "flagged": 712,
+     "min_length": 6,
+     "one_in": 1288,
+     "protected": 300,
+     "share": 0.00078
+    },
+    {
+     "flagged": 3583,
+     "min_length": 6,
+     "one_in": 256,
+     "protected": 3000,
+     "share": 0.00391
+    },
+    {
+     "flagged": 663,
+     "min_length": 8,
+     "one_in": 1383,
+     "protected": 1000,
+     "share": 0.00072
+    }
+   ],
+   "share": 0.00188
+  },
+  "legitimate_names": {
+   "by_kind": {
+    "deletion": 7,
+    "insertion": 9,
+    "separator": 1,
+    "substitution": 7
+   },
+   "ci95": [
+    0.00323,
+    0.00713
+   ],
+   "examples": [
+    {
+     "kind": "deletion",
+     "name": "pyyml",
+     "of": "pyyaml",
+     "rank": 12
+    },
+    {
+     "kind": "substitution",
+     "name": "pymantic",
+     "of": "pydantic",
+     "rank": 18
+    },
+    {
+     "kind": "insertion",
+     "name": "ipytest",
+     "of": "pytest",
+     "rank": 25
+    },
+    {
+     "kind": "insertion",
+     "name": "openapi",
+     "of": "openai",
+     "rank": 97
+    },
+    {
+     "kind": "substitution",
+     "name": "azlocal",
+     "of": "tzlocal",
+     "rank": 174
+    },
+    {
+     "kind": "substitution",
+     "name": "identity",
+     "of": "identify",
+     "rank": 209
+    },
+    {
+     "kind": "substitution",
+     "name": "cronitor",
+     "of": "croniter",
+     "rank": 303
+    },
+    {
+     "kind": "insertion",
+     "name": "ruamel-yaml-clibz",
+     "of": "ruamel-yaml-clib",
+     "rank": 376
+    },
+    {
+     "kind": "insertion",
+     "name": "aresponses",
+     "of": "responses",
+     "rank": 391
+    },
+    {
+     "kind": "insertion",
+     "name": "pkginfo2",
+     "of": "pkginfo",
+     "rank": 443
+    },
+    {
+     "kind": "substitution",
+     "name": "pylink",
+     "of": "pylint",
+     "rank": 534
+    },
+    {
+     "kind": "deletion",
+     "name": "ignore",
+     "of": "rignore",
+     "rank": 552
+    }
+   ],
+   "flagged": [
+    {
+     "kind": "insertion",
+     "name": "aresponses",
+     "of": "responses",
+     "rank": 391
+    },
+    {
+     "kind": "substitution",
+     "name": "azlocal",
+     "of": "tzlocal",
+     "rank": 174
+    },
+    {
+     "kind": "substitution",
+     "name": "cdflib",
+     "of": "rdflib",
+     "rank": 937
+    },
+    {
+     "kind": "substitution",
+     "name": "cronitor",
+     "of": "croniter",
+     "rank": 303
+    },
+    {
+     "kind": "deletion",
+     "name": "django-filer",
+     "of": "django-filter",
+     "rank": 966
+    },
+    {
+     "kind": "separator",
+     "name": "django-rest-framework",
+     "of": "djangorestframework",
+     "rank": 678
+    },
+    {
+     "kind": "insertion",
+     "name": "elasticsearch6",
+     "of": "elasticsearch",
+     "rank": 581
+    },
+    {
+     "kind": "insertion",
+     "name": "elasticsearch7",
+     "of": "elasticsearch",
+     "rank": 581
+    },
+    {
+     "kind": "deletion",
+     "name": "entrypoint",
+     "of": "entrypoints",
+     "rank": 591
+    },
+    {
+     "kind": "substitution",
+     "name": "identity",
+     "of": "identify",
+     "rank": 209
+    },
+    {
+     "kind": "deletion",
+     "name": "ignore",
+     "of": "rignore",
+     "rank": 552
+    },
+    {
+     "kind": "insertion",
+     "name": "ipytest",
+     "of": "pytest",
+     "rank": 25
+    },
+    {
+     "kind": "insertion",
+     "name": "oauth2-client",
+     "of": "oauth2client",
+     "rank": 700
+    },
+    {
+     "kind": "insertion",
+     "name": "openapi",
+     "of": "openai",
+     "rank": 97
+    },
+    {
+     "kind": "insertion",
+     "name": "pkginfo2",
+     "of": "pkginfo",
+     "rank": 443
+    },
+    {
+     "kind": "substitution",
+     "name": "pyceres",
+     "of": "pycares",
+     "rank": 919
+    },
+    {
+     "kind": "substitution",
+     "name": "pylink",
+     "of": "pylint",
+     "rank": 534
+    },
+    {
+     "kind": "substitution",
+     "name": "pymantic",
+     "of": "pydantic",
+     "rank": 18
+    },
+    {
+     "kind": "deletion",
+     "name": "pythena",
+     "of": "pyathena",
+     "rank": 920
+    },
+    {
+     "kind": "deletion",
+     "name": "pyyml",
+     "of": "pyyaml",
+     "rank": 12
+    },
+    {
+     "kind": "insertion",
+     "name": "ruamel-yaml-clibz",
+     "of": "ruamel-yaml-clib",
+     "rank": 376
+    },
+    {
+     "kind": "deletion",
+     "name": "storage",
+     "of": "storage3",
+     "rank": 641
+    },
+    {
+     "kind": "deletion",
+     "name": "tinyhtml",
+     "of": "tinyhtml5",
+     "rank": 587
+    },
+    {
+     "kind": "insertion",
+     "name": "unidiff2",
+     "of": "unidiff",
+     "rank": 650
+    }
+   ],
+   "k": 24,
+   "list_stops_at_rank": 10000,
+   "most_imitated": [
+    [
+     "elasticsearch",
+     2
+    ],
+    [
+     "croniter",
+     1
+    ],
+    [
+     "django-filter",
+     1
+    ],
+    [
+     "djangorestframework",
+     1
+    ],
+    [
+     "entrypoints",
+     1
+    ],
+    [
+     "identify",
+     1
+    ],
+    [
+     "oauth2client",
+     1
+    ],
+    [
+     "openai",
+     1
+    ],
+    [
+     "pkginfo",
+     1
+    ],
+    [
+     "pyathena",
+     1
+    ]
+   ],
+   "n": 5000,
+   "share": 0.0048
+  },
+  "malware_names": {
+   "by_kind": {
+    "deletion": 176,
+    "insertion": 278,
+    "substitution": 85,
+    "transposition": 155
+   },
+   "ci95": [
+    0.05402,
+    0.06241
+   ],
+   "established": 9,
+   "examples": [
+    {
+     "kind": "deletion",
+     "name": "pckaging",
+     "of": "packaging",
+     "rank": 2
+    },
+    {
+     "kind": "deletion",
+     "name": "typing-extension",
+     "of": "typing-extensions",
+     "rank": 3
+    },
+    {
+     "kind": "transposition",
+     "name": "ceritfi",
+     "of": "certifi",
+     "rank": 4
+    },
+    {
+     "kind": "insertion",
+     "name": "certiffi",
+     "of": "certifi",
+     "rank": 4
+    },
+    {
+     "kind": "insertion",
+     "name": "certifia",
+     "of": "certifi",
+     "rank": 4
+    },
+    {
+     "kind": "insertion",
+     "name": "certifii",
+     "of": "certifi",
+     "rank": 4
+    },
+    {
+     "kind": "insertion",
+     "name": "certifij",
+     "of": "certifi",
+     "rank": 4
+    },
+    {
+     "kind": "insertion",
+     "name": "certifiq",
+     "of": "certifi",
+     "rank": 4
+    },
+    {
+     "kind": "insertion",
+     "name": "certifiy",
+     "of": "certifi",
+     "rank": 4
+    },
+    {
+     "kind": "substitution",
+     "name": "certifo",
+     "of": "certifi",
+     "rank": 4
+    },
+    {
+     "kind": "substitution",
+     "name": "certufi",
+     "of": "certifi",
+     "rank": 4
+    },
+    {
+     "kind": "deletion",
+     "name": "rllib3",
+     "of": "urllib3",
+     "rank": 6
+    }
+   ],
+   "k": 694,
+   "most_imitated": [
+    [
+     "requests",
+     49
+    ],
+    [
+     "requests-toolbelt",
+     43
+    ],
+    [
+     "colorama",
+     42
+    ],
+    [
+     "websocket-client",
+     40
+    ],
+    [
+     "prompt-toolkit",
+     32
+    ],
+    [
+     "pycodestyle",
+     32
+    ],
+    [
+     "progressbar2",
+     31
+    ],
+    [
+     "scikit-learn",
+     30
+    ],
+    [
+     "pillow",
+     29
+    ],
+    [
+     "beautifulsoup4",
+     28
+    ]
+   ],
+   "n": 11950,
+   "names_in_feed": 11959,
+   "share": 0.05808
+  },
+  "name_pool": {
+   "composed": {
+    "candidates": 399,
+    "flagged": 0,
+    "free": 392,
+    "free_flagged": 0,
+    "registered": 7,
+    "registered_flagged": 0
+   },
+   "typo": {
+    "candidates": 450,
+    "flagged": 351,
+    "free": 415,
+    "free_flagged": 342,
+    "registered": 35,
+    "registered_flagged": 9,
+    "registered_not_flagged_because": {
+     "the name it slips has fewer than 6 characters": 26
+    }
+   }
+  },
+  "odds": {
+   "legitimate": {
+    "ci95": [
+     0.00323,
+     0.00713
+    ],
+    "k": 24,
+    "n": 5000,
+    "share": 0.0048
+   },
+   "list_stops_at_rank": 10000,
+   "malware": {
+    "ci95": [
+     0.05402,
+     0.06241
+    ],
+    "k": 694,
+    "n": 11951,
+    "share": 0.05807
+   },
+   "ratio": 12.1
+  },
+  "pool_live": {
+   "decisions": {
+    "allow": 23,
+    "block": 7,
+    "warn": 12
+   },
+   "decisions_with_rule": {
+    "allow": 19,
+    "block": 7,
+    "warn": 16
+   },
+   "flagged_by_rule": 9,
+   "measured_utc": "2026-11-04T21:04:43Z",
+   "moved_by_rule": {
+    "allow to warn": 4
+   },
+   "n": 42
+  },
+  "popular_names_count": 15000,
+  "popular_names_id": "511773fcf8af",
+  "sets": {
+   "clean_current": {
+    "established": 300,
+    "flagged": 0,
+    "kinds": {},
+    "names": 300
+   },
+   "made_up": {
+    "established": 0,
+    "flagged": 78,
+    "kinds": {
+     "deletion": 15,
+     "insertion": 17,
+     "substitution": 31,
+     "transposition": 15
+    },
+    "names": 200
+   },
+   "malicious": {
+    "established": 1,
+    "flagged": 11,
+    "kinds": {
+     "insertion": 5,
+     "substitution": 2,
+     "transposition": 4
+    },
+    "names": 300
+   },
+   "old_pins": {
+    "established": 300,
+    "flagged": 0,
+    "kinds": {},
+    "names": 300
+   },
+   "real_name_variants": {
+    "established": 100,
+    "flagged": 0,
+    "kinds": {},
+    "names": 100
+   }
+  },
+  "settings": {
+   "protected_names": 1000,
+   "shortest_protected_name": 6,
+   "warn_only": true
+  },
+  "settings_table": [
+   {
+    "default": false,
+    "legitimate": {
+     "ci95": [
+      0.00055,
+      0.00262
+     ],
+     "k": 6,
+     "n": 5000,
+     "share": 0.0012
+    },
+    "list_stops_at_rank": 10000,
+    "malware": {
+     "ci95": [
+      0.03968,
+      0.04697
+     ],
+     "k": 516,
+     "n": 11951,
+     "share": 0.04318
+    },
+    "min_length": 6,
+    "protected": 300
+   },
+   {
+    "default": true,
+    "legitimate": {
+     "ci95": [
+      0.00323,
+      0.00713
+     ],
+     "k": 24,
+     "n": 5000,
+     "share": 0.0048
+    },
+    "list_stops_at_rank": 10000,
+    "malware": {
+     "ci95": [
+      0.05402,
+      0.06241
+     ],
+     "k": 694,
+     "n": 11951,
+     "share": 0.05807
+    },
+    "min_length": 6,
+    "protected": 1000
+   },
+   {
+    "default": false,
+    "legitimate": {
+     "ci95": [
+      0.01074,
+      0.0172
+     ],
+     "k": 68,
+     "n": 5000,
+     "share": 0.0136
+    },
+    "list_stops_at_rank": 10000,
+    "malware": {
+     "ci95": [
+      0.06422,
+      0.07329
+     ],
+     "k": 820,
+     "n": 11951,
+     "share": 0.06861
+    },
+    "min_length": 6,
+    "protected": 3000
+   },
+   {
+    "default": false,
+    "legitimate": {
+     "ci95": [
+      0.00605,
+      0.0111
+     ],
+     "k": 41,
+     "n": 5000,
+     "share": 0.0082
+    },
+    "list_stops_at_rank": 10000,
+    "malware": {
+     "ci95": [
+      0.05749,
+      0.06612
+     ],
+     "k": 737,
+     "n": 11951,
+     "share": 0.06167
+    },
+    "min_length": 4,
+    "protected": 1000
+   },
+   {
+    "default": false,
+    "legitimate": {
+     "ci95": [
+      0.00504,
+      0.00972
+     ],
+     "k": 35,
+     "n": 5000,
+     "share": 0.007
+    },
+    "list_stops_at_rank": 10000,
+    "malware": {
+     "ci95": [
+      0.05669,
+      0.06526
+     ],
+     "k": 727,
+     "n": 11951,
+     "share": 0.06083
+    },
+    "min_length": 5,
+    "protected": 1000
+   },
+   {
+    "default": false,
+    "legitimate": {
+     "ci95": [
+      0.00243,
+      0.00593
+     ],
+     "k": 19,
+     "n": 5000,
+     "share": 0.0038
+    },
+    "list_stops_at_rank": 10000,
+    "malware": {
+     "ci95": [
+      0.04869,
+      0.05669
+     ],
+     "k": 628,
+     "n": 11951,
+     "share": 0.05255
+    },
+    "min_length": 7,
+    "protected": 1000
+   },
+   {
+    "default": false,
+    "legitimate": {
+     "ci95": [
+      0.00167,
+      0.00469
+     ],
+     "k": 14,
+     "n": 5000,
+     "share": 0.0028
+    },
+    "list_stops_at_rank": 10000,
+    "malware": {
+     "ci95": [
+      0.04337,
+      0.05097
+     ],
+     "k": 562,
+     "n": 11951,
+     "share": 0.04703
+    },
+    "min_length": 8,
+    "protected": 1000
+   },
+   {
+    "default": false,
+    "legitimate": {
+     "ci95": [
+      0.0053,
+      0.00797
+     ],
+     "k": 91,
+     "n": 14000,
+     "share": 0.0065
+    },
+    "list_stops_at_rank": 1000,
+    "malware": {
+     "ci95": [
+      0.05399,
+      0.06237
+     ],
+     "k": 694,
+     "n": 11958,
+     "share": 0.05804
+    },
+    "min_length": 6,
+    "protected": 1000
+   },
+   {
+    "default": false,
+    "legitimate": {
+     "ci95": [
+      0.0044,
+      0.00738
+     ],
+     "k": 57,
+     "n": 10000,
+     "share": 0.0057
+    },
+    "list_stops_at_rank": 5000,
+    "malware": {
+     "ci95": [
+      0.05401,
+      0.0624
+     ],
+     "k": 694,
+     "n": 11952,
+     "share": 0.05807
+    },
+    "min_length": 6,
+    "protected": 1000
+   }
+  ],
+  "shorter_names": [
+   {
+    "added_legitimate_names": 5,
+    "added_malware_names": 66,
+    "from_min_length": 8,
+    "malware_to_legitimate": 5.5,
+    "to_min_length": 7
+   },
+   {
+    "added_legitimate_names": 5,
+    "added_malware_names": 66,
+    "from_min_length": 7,
+    "malware_to_legitimate": 5.5,
+    "to_min_length": 6
+   },
+   {
+    "added_legitimate_names": 11,
+    "added_malware_names": 33,
+    "from_min_length": 6,
+    "malware_to_legitimate": 1.3,
+    "to_min_length": 5
+   },
+   {
+    "added_legitimate_names": 6,
+    "added_malware_names": 10,
+    "from_min_length": 5,
+    "malware_to_legitimate": 0.7,
+    "to_min_length": 4
+   }
+  ]
+ },
+ "meta": {
+  "oracle": {
+   "flags": "--no-build",
+   "platform": "x86_64-unknown-linux-gnu",
+   "python": "3.12",
+   "tool": "uv 0.13.4 (aarch64-unknown-linux-gnu)",
+   "updated_utc": "2026-11-04T15:20:21Z"
+  },
+  "platform": "Linux aarch64",
+  "policy": {
+   "block_extrapolated": false,
+   "block_malicious": true,
+   "block_not_found": true,
+   "block_root_advisories": true,
+   "block_transitive_severities": [
+    "CRITICAL"
+   ],
+   "fail_closed": true,
+   "lookalike_min_length": 6,
+   "lookalike_top": 1000,
+   "unvettable_local": "warn",
+   "unvettable_remote": "block",
+   "warn_lookalike": true,
+   "warn_transitive_advisories": true
+  },
+  "popular_names": {
+   "count": 15000,
+   "id": "511773fcf8af"
+  },
+  "python": "3.10.12",
+  "recorded_exchanges": 1825,
+  "rows": 5648,
+  "snapshot": {
+   "as_of": "2026-11-04T10:50:15Z",
+   "snapshot_id": "8fd3fbe55c23",
+   "sources": {
+    "ghsa": "5a8dd89b6453",
+    "mal": "65d7c0b05e10",
+    "pypa": "4c48a5a8672f"
+   }
+  }
+ },
+ "outage": {
+  "cases": 1100,
+  "runs": [
+   {
+    "allowed_while_unavailable": 0,
+    "cases": 1100,
+    "drop_rate": 0.01,
+    "examples_more_permissive": [],
+    "examples_other_change": [],
+    "feed_blocked": 300,
+    "feed_cases": 300,
+    "more_permissive": 0,
+    "other_stronger": 0,
+    "other_weaker": 0,
+    "policy": "fail-closed",
+    "unavailable": 19,
+    "unavailable_blocked": 19,
+    "unchanged": 1081
+   },
+   {
+    "allowed_while_unavailable": 0,
+    "cases": 1100,
+    "drop_rate": 0.05,
+    "examples_more_permissive": [],
+    "examples_other_change": [],
+    "feed_blocked": 300,
+    "feed_cases": 300,
+    "more_permissive": 0,
+    "other_stronger": 0,
+    "other_weaker": 0,
+    "policy": "fail-closed",
+    "unavailable": 211,
+    "unavailable_blocked": 211,
+    "unchanged": 889
+   },
+   {
+    "allowed_while_unavailable": 0,
+    "cases": 1100,
+    "drop_rate": 0.2,
+    "examples_more_permissive": [],
+    "examples_other_change": [],
+    "feed_blocked": 300,
+    "feed_cases": 300,
+    "more_permissive": 0,
+    "other_stronger": 0,
+    "other_weaker": 0,
+    "policy": "fail-closed",
+    "unavailable": 396,
+    "unavailable_blocked": 396,
+    "unchanged": 704
+   },
+   {
+    "allowed_while_unavailable": 0,
+    "cases": 1100,
+    "drop_rate": 1.0,
+    "examples_more_permissive": [],
+    "examples_other_change": [],
+    "feed_blocked": 300,
+    "feed_cases": 300,
+    "more_permissive": 0,
+    "other_stronger": 0,
+    "other_weaker": 0,
+    "policy": "fail-closed",
+    "unavailable": 797,
+    "unavailable_blocked": 797,
+    "unchanged": 303
+   },
+   {
+    "allowed_while_unavailable": 0,
+    "cases": 1100,
+    "drop_rate": 0.01,
+    "examples_more_permissive": [
+     {
+      "id": "made:httpvore2",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "made:plggy",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "made:pypdg",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     }
+    ],
+    "examples_other_change": [],
+    "feed_blocked": 300,
+    "feed_cases": 300,
+    "more_permissive": 3,
+    "other_stronger": 0,
+    "other_weaker": 0,
+    "policy": "fail-open",
+    "unavailable": 19,
+    "unavailable_blocked": 0,
+    "unchanged": 1081
+   },
+   {
+    "allowed_while_unavailable": 0,
+    "cases": 1100,
+    "drop_rate": 0.05,
+    "examples_more_permissive": [
+     {
+      "id": "old:requests==2.28.1",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:cryptography==38.0.4",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:pydantic==1.10.4",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:httpx==0.23.1",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:httpcore==0.16.3",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     }
+    ],
+    "examples_other_change": [],
+    "feed_blocked": 300,
+    "feed_cases": 300,
+    "more_permissive": 38,
+    "other_stronger": 0,
+    "other_weaker": 0,
+    "policy": "fail-open",
+    "unavailable": 211,
+    "unavailable_blocked": 0,
+    "unchanged": 889
+   },
+   {
+    "allowed_while_unavailable": 0,
+    "cases": 1100,
+    "drop_rate": 0.2,
+    "examples_more_permissive": [
+     {
+      "id": "old:certifi==2022.12.7",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:requests==2.28.1",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:cryptography==38.0.4",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:setuptools==65.6.3",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:pydantic==1.10.4",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     }
+    ],
+    "examples_other_change": [],
+    "feed_blocked": 300,
+    "feed_cases": 300,
+    "more_permissive": 88,
+    "other_stronger": 0,
+    "other_weaker": 0,
+    "policy": "fail-open",
+    "unavailable": 396,
+    "unavailable_blocked": 0,
+    "unchanged": 704
+   },
+   {
+    "allowed_while_unavailable": 0,
+    "cases": 1100,
+    "drop_rate": 1.0,
+    "examples_more_permissive": [
+     {
+      "id": "old:certifi==2022.12.7",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:idna==3.4",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:urllib3==1.26.13",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:requests==2.28.1",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     },
+     {
+      "id": "old:cryptography==38.0.4",
+      "now": "warn",
+      "was": "block",
+      "why": "intel backend unavailable (fail-open): ConnectError: injected outage"
+     }
+    ],
+    "examples_other_change": [],
+    "feed_blocked": 300,
+    "feed_cases": 300,
+    "more_permissive": 273,
+    "other_stronger": 0,
+    "other_weaker": 0,
+    "policy": "fail-open",
+    "unavailable": 797,
+    "unavailable_blocked": 0,
+    "unchanged": 303
+   }
+  ],
+  "seed": 20261104,
+  "sets": [
+   "clean_current",
+   "old_pins",
+   "made_up",
+   "malicious"
+  ]
+ },
+ "sbom": {
+  "external": {
+   "purl_reference": {
+    "checked": 3099,
+    "identical": 3099
+   },
+   "schema": {
+    "1.6": {
+     "checked": 1200,
+     "valid": 1200
+    },
+    "1.7": {
+     "checked": 1200,
+     "valid": 1200
+    }
+   },
+   "versions": {
+    "cyclonedx-python-lib": "11.12.0",
+    "packageurl-python": "0.17.6"
+   }
+  },
+  "sets": {
+   "clean_current": {
+    "advisories_match": 300,
+    "bytes_max": 22605,
+    "bytes_median": 1298,
+    "bytes_p95": 4653,
+    "closure_match": 300,
+    "closures_with_unreachable": 0,
+    "components": 1230,
+    "edges": 1267,
+    "multi": 144,
+    "no_bom": 0,
+    "purls": 1230,
+    "purls_identical": 1230,
+    "requests": 300,
+    "stable": 300,
+    "structure_ok": 300,
+    "unreachable": 0,
+    "valid_1.6": 300,
+    "valid_1.7": 300,
+    "vulnerabilities": 13,
+    "with_edges": 144
+   },
+   "made_up": {
+    "advisories_match": 200,
+    "bytes_max": 1810,
+    "bytes_median": 1401,
+    "bytes_p95": 1437,
+    "closure_match": 200,
+    "components": 200,
+    "no_bom": 0,
+    "purls": 200,
+    "purls_identical": 200,
+    "requests": 200,
+    "stable": 200,
+    "structure_ok": 200,
+    "valid_1.6": 200,
+    "valid_1.7": 200,
+    "vulnerabilities": 5
+   },
+   "malicious": {
+    "advisories_match": 300,
+    "bytes_max": 2012,
+    "bytes_median": 1773,
+    "bytes_p95": 1939,
+    "closure_match": 300,
+    "components": 300,
+    "no_bom": 0,
+    "purls": 300,
+    "purls_identical": 300,
+    "requests": 300,
+    "stable": 300,
+    "structure_ok": 300,
+    "valid_1.6": 300,
+    "valid_1.7": 300,
+    "vulnerabilities": 300
+   },
+   "old_pins": {
+    "advisories_match": 300,
+    "bytes_max": 46460,
+    "bytes_median": 1498,
+    "bytes_p95": 11093,
+    "closure_match": 300,
+    "closures_with_unreachable": 0,
+    "components": 1070,
+    "edges": 903,
+    "multi": 140,
+    "no_bom": 0,
+    "purls": 1070,
+    "purls_identical": 1070,
+    "requests": 300,
+    "stable": 300,
+    "structure_ok": 300,
+    "unreachable": 0,
+    "valid_1.6": 300,
+    "valid_1.7": 300,
+    "vulnerabilities": 674,
+    "with_edges": 140
+   },
+   "real_name_variants": {
+    "advisories_match": 100,
+    "bytes_max": 5942,
+    "bytes_median": 1302,
+    "bytes_p95": 3062,
+    "closure_match": 100,
+    "closures_with_unreachable": 0,
+    "components": 299,
+    "edges": 221,
+    "multi": 48,
+    "no_bom": 0,
+    "purls": 299,
+    "purls_identical": 299,
+    "requests": 100,
+    "stable": 100,
+    "structure_ok": 100,
+    "unreachable": 0,
+    "valid_1.6": 100,
+    "valid_1.7": 100,
+    "vulnerabilities": 0,
+    "with_edges": 48
+   }
+  },
+  "total": {
+   "advisories_match": 1200,
+   "closure_match": 1200,
+   "closures_with_unreachable": 0,
+   "components": 3099,
+   "edges": 2391,
+   "multi": 332,
+   "no_bom": 0,
+   "requests": 1200,
+   "stable": 1200,
+   "structure_ok": 1200,
+   "unreachable": 0,
+   "vulnerabilities": 992,
+   "with_edges": 332
+  }
+ },
+ "threats": {
+  "made_up": {
+   "guard_reasons": {
+    "feed-malicious": 3,
+    "feed-name-match": 2,
+    "not-found": 197
+   },
+   "n": 200,
+   "routes": {
+    "existence": {
+     "block": 200,
+     "decisions": {
+      "block": 200
+     }
+    },
+    "guard": {
+     "block": 200,
+     "decisions": {
+      "block": 200
+     }
+    },
+    "pypi_adv": {
+     "block": 200,
+     "decisions": {
+      "block": 200
+     }
+    }
+   }
+  },
+  "malicious": {
+   "guard_reasons": {
+    "feed-malicious": 300
+   },
+   "n": 300,
+   "pinned": {
+    "guard_block": 200,
+    "n": 200
+   },
+   "routes": {
+    "existence": {
+     "block": 296,
+     "decisions": {
+      "allow": 4,
+      "block": 296
+     }
+    },
+    "guard": {
+     "block": 300,
+     "decisions": {
+      "block": 300
+     }
+    },
+    "pypi_adv": {
+     "block": 300,
+     "decisions": {
+      "block": 300
+     }
+    }
+   },
+   "whole_package": {
+    "guard_block": 100,
+    "n": 100
+   }
+  },
+  "malicious_simulated": {
+   "guard_reasons": {
+    "feed-malicious": 300
+   },
+   "n": 300,
+   "pinned": {
+    "guard_block": 200,
+    "n": 200
+   },
+   "routes": {
+    "existence": {
+     "block": 0,
+     "decisions": {
+      "allow": 300
+     }
+    },
+    "guard": {
+     "block": 300,
+     "decisions": {
+      "block": 300
+     }
+    },
+    "pypi_adv": {
+     "block": 0,
+     "decisions": {
+      "allow": 300
+     }
+    }
+   },
+   "whole_package": {
+    "guard_block": 100,
+    "n": 100
+   }
+  },
+  "name_pool": {
+   "by_kind": {
+    "composed": {
+     "candidates": 399,
+     "free": 392,
+     "free_but_in_malware_feed": 0,
+     "registered": 7,
+     "registered_and_in_malware_feed": 0
+    },
+    "typo": {
+     "candidates": 450,
+     "free": 415,
+     "free_but_in_malware_feed": 24,
+     "registered": 35,
+     "registered_and_in_malware_feed": 0
+    }
+   },
+   "checked_utc": "2026-11-04T15:58:06Z",
+   "live": {
+    "block_reasons": {
+     "incomplete": 1,
+     "not-found": 6,
+     "transitive-critical": 1
+    },
+    "decisions": {
+     "allow": 23,
+     "block": 7,
+     "warn": 12
+    },
+    "measured_utc": "2026-11-04T21:04:43Z",
+    "n": 42,
+    "warn_reasons": {
+     "incomplete": 11,
+     "transitive-advisories": 2
+    }
+   },
+   "total": {
+    "candidates": 849,
+    "free": 807,
+    "free_but_in_malware_feed": 24,
+    "registered": 42,
+    "registered_and_in_malware_feed": 0
+   }
+  },
+  "real_name_variants": {
+   "guard": {
+    "allow": 100
+   },
+   "n": 100,
+   "wrongly_not_found": 0
+  }
+ }
+}

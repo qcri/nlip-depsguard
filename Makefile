@@ -1,0 +1,91 @@
+# One command for a reviewer:  make docker
+#
+# It builds a container on Python 3.13 (the Dockerfile), installs the packages of requirements*.txt at the exact versions of
+# constraints.txt and, inside it with no network, replays every committed result and runs the whole test suite.  Nothing of the
+# machine's own Python is used, which is what makes the results the same everywhere.  Only Docker is needed.
+#
+# Without Docker, on Linux or macOS (on another system run the commands of the README's quick start by hand):
+#
+#   make reproduce        makes .venv with this machine's Python (3.10 or newer), installs the same packages at the same versions,
+#                         replays every committed result and runs the tests
+#   make reproduce-uv     the same in .venv-uv, with a Python 3.13 that uv fetches itself: it needs uv, not a Python
+#
+# The install is the only step that needs the network; nothing in the repository is changed.
+#
+#   make reproduce PYTHON=python3.12      to choose the Python that makes the environment
+#
+# The end-to-end tests of the Claude Code hook need the `claude` command, so `make docker` skips them.  Without Claude Code:
+#
+#   make docker-claude-code               the image of `make docker` with Claude Code 2.1.318 added (Dockerfile.claude-code); in it,
+#                                         with no network, those tests run
+
+PYTHON ?= python3
+VENV   ?= .venv
+PY      = $(VENV)/bin/python
+UVPY   ?= 3.13
+UVVENV ?= .venv-uv
+IMAGE  ?= nlip-depsguard
+INSTALL = -c constraints.txt -r requirements.txt -r requirements-validate.txt pytest
+
+.PHONY: help docker docker-claude-code reproduce reproduce-uv test serve hook constraints clean
+.DEFAULT_GOAL := help
+
+help:
+	@echo "make docker              build a container on Python 3.13 and, in it with no network, replay every committed result and run the tests (needs Docker only)"
+	@echo "make reproduce           the same without Docker: .venv from this machine's Python (3.10 or newer), then replay everything and run the tests (about three minutes)"
+	@echo "make reproduce-uv        the same in .venv-uv with a Python 3.13 that uv fetches itself (needs uv, not a Python)"
+	@echo "make test                the test suite only (after make reproduce, or any other set-up)"
+	@echo "make serve               the NLIP service on 127.0.0.1:8765, deciding from the pinned advisory snapshot"
+	@echo "make hook                print the entry that puts the guard in front of Claude Code's shell"
+	@echo "make docker-claude-code  the container of make docker with Claude Code 2.1.318 added; in it, with no network, run the end-to-end tests of the hook (needs Docker only)"
+	@echo "make constraints         for maintainers: pin the version of every package again (needs uv and the network)"
+	@echo "make clean               remove the environments and the caches"
+
+docker:
+	docker build -t $(IMAGE) .
+	docker run --rm --network none $(IMAGE)
+
+docker-claude-code:
+	docker build -t $(IMAGE) .
+	docker build -t $(IMAGE)-claude-code -f Dockerfile.claude-code --build-arg BASE=$(IMAGE) .
+	docker run --rm --network none $(IMAGE)-claude-code
+
+$(VENV)/.installed: requirements.txt requirements-validate.txt constraints.txt
+	@$(PYTHON) -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10 or newer is needed; use make docker or make reproduce-uv (neither needs a Python), or try: make reproduce PYTHON=python3.12")'
+	$(PYTHON) -m venv $(VENV)
+	$(PY) -m pip install --quiet --disable-pip-version-check $(INSTALL)
+	@touch $@
+
+reproduce: $(VENV)/.installed
+	$(PY) evaluation/reproduce.py --tests
+
+$(UVVENV)/.installed: requirements.txt requirements-validate.txt constraints.txt
+	uv venv --allow-existing --managed-python --python $(UVPY) $(UVVENV)
+	uv pip install --python $(UVVENV)/bin/python $(INSTALL)
+	@touch $@
+
+reproduce-uv: $(UVVENV)/.installed
+	$(UVVENV)/bin/python evaluation/reproduce.py --tests
+
+test: $(VENV)/.installed
+	$(PY) -m pytest -q
+
+# make serve keeps the guard's hash-chained record of every decision (auditlog.py) outside the repository, so that it never ends up in
+# a commit or in the image: in $XDG_STATE_HOME/nlip-depsguard/, or ~/.local/state/nlip-depsguard/ when that is not set (or not an
+# absolute path, which the XDG Base Directory specification says to ignore).
+#   make serve NLIP_GUARD_AUDIT=/path/audit.jsonl      another file (an exported NLIP_GUARD_AUDIT is used too)
+#   make serve NLIP_GUARD_AUDIT=                       no record
+serve: NLIP_GUARD_AUDIT ?= $(or $(filter /%,$(XDG_STATE_HOME)),$(HOME)/.local/state)/nlip-depsguard/audit.jsonl
+serve: $(VENV)/.installed
+	@[ -z "$(NLIP_GUARD_AUDIT)" ] || mkdir -p -m 700 "$$(dirname "$(NLIP_GUARD_AUDIT)")"
+	NLIP_GUARD_BACKEND=snapshot NLIP_GUARD_AUDIT="$(NLIP_GUARD_AUDIT)" $(PY) -m uvicorn nlip_depsguard.guard_server:app --host 127.0.0.1 --port 8765
+
+hook: $(VENV)/.installed
+	$(PY) -I nlip_depsguard/claude_code_hook.py --print-settings
+
+constraints:
+	printf 'pytest\n' | uv pip compile - requirements.txt requirements-validate.txt --universal --python-version 3.10 --no-annotate --custom-compile-command "make constraints" -o constraints.txt
+
+clean:
+	rm -rf $(VENV) $(UVVENV) .pytest_cache
+	find . -name __pycache__ -type d -prune -exec rm -rf {} +

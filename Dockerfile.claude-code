@@ -1,0 +1,35 @@
+# The end-to-end tests of the Claude Code hook (tests/test_claude_code_e2e.py), for a reviewer who does not have Claude Code: the project's
+# image (the Dockerfile next to this one) with Node.js and Claude Code 2.1.318 added, the version the tests were written against.
+#
+#   make docker-claude-code
+#
+# runs these three commands:
+#
+#   docker build -t nlip-depsguard .
+#   docker build -t nlip-depsguard-claude-code -f Dockerfile.claude-code --build-arg BASE=nlip-depsguard .
+#   docker run --rm --network none nlip-depsguard-claude-code
+#
+# This image adds no code of its own: the code it tests is the base image's.  Build the base again first (the first command), or the
+# tests run against the code that image was built from.
+#
+# The build needs the network: Debian's nodejs and npm packages, and Claude Code from the npm registry.  The run needs none.  The model
+# is a stand-in on a loopback port, so no account or key is used, and --network none shows that nothing is fetched.  The guard runs in
+# snapshot mode, on a small snapshot that the tests make up and a fake registry (the test file says how).
+#
+# npm warns that Claude Code 2.1.318 asks for Node.js 22 or newer, and Debian's is older.  Node.js only runs the install, which puts a
+# native `claude` program in place; the tests run that program, not Node.js.  The image is large, mostly Debian's npm and that program.
+#
+# The tests run as an ordinary user, not root.  The code stays owned by root, so nothing the tests run can change it.
+ARG BASE=nlip-depsguard
+FROM ${BASE}
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends nodejs npm ca-certificates \
+ && rm -rf /var/lib/apt/lists/* \
+ && npm install -g --no-fund --no-audit @anthropic-ai/claude-code@2.1.318 \
+ && node --version && claude --version
+
+RUN useradd -m tester
+USER tester
+
+CMD ["python", "-m", "pytest", "-v", "-p", "no:cacheprovider", "-rs", "tests/test_claude_code_e2e.py"]

@@ -1,0 +1,2413 @@
+{
+ "built_utc": "2026-11-04T15:16:24Z",
+ "cases": [
+  {
+   "ecosystem": "pypi",
+   "id": "old:boto3==1.26.41",
+   "name": "boto3",
+   "rank": 1,
+   "released": "2022-12-30",
+   "version": "1.26.41"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:packaging==22.0",
+   "name": "packaging",
+   "rank": 2,
+   "released": "2022-12-07",
+   "version": "22.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:typing-extensions==4.4.0",
+   "name": "typing-extensions",
+   "rank": 3,
+   "released": "2022-10-06",
+   "version": "4.4.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:certifi==2022.12.7",
+   "name": "certifi",
+   "rank": 4,
+   "released": "2022-12-07",
+   "version": "2022.12.7"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:idna==3.4",
+   "name": "idna",
+   "rank": 5,
+   "released": "2022-09-14",
+   "version": "3.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:urllib3==1.26.13",
+   "name": "urllib3",
+   "rank": 6,
+   "released": "2022-11-23",
+   "version": "1.26.13"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:charset-normalizer==3.0.1",
+   "name": "charset-normalizer",
+   "rank": 7,
+   "released": "2022-11-18",
+   "version": "3.0.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:requests==2.28.1",
+   "name": "requests",
+   "rank": 8,
+   "released": "2022-06-29",
+   "version": "2.28.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:cryptography==38.0.4",
+   "name": "cryptography",
+   "rank": 9,
+   "released": "2022-11-27",
+   "version": "38.0.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:cffi==1.15.1",
+   "name": "cffi",
+   "rank": 10,
+   "released": "2022-06-30",
+   "version": "1.15.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pluggy==1.0.0",
+   "name": "pluggy",
+   "rank": 11,
+   "released": "2021-08-25",
+   "version": "1.0.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pyyaml==6.0",
+   "name": "pyyaml",
+   "rank": 12,
+   "released": "2021-10-13",
+   "version": "6.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pycparser==2.21",
+   "name": "pycparser",
+   "rank": 13,
+   "released": "2021-11-06",
+   "version": "2.21"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pygments==2.13.0",
+   "name": "pygments",
+   "rank": 14,
+   "released": "2022-08-15",
+   "version": "2.13.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:python-dateutil==2.8.2",
+   "name": "python-dateutil",
+   "rank": 15,
+   "released": "2021-07-14",
+   "version": "2.8.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:six==1.16.0",
+   "name": "six",
+   "rank": 16,
+   "released": "2021-05-05",
+   "version": "1.16.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:setuptools==65.6.3",
+   "name": "setuptools",
+   "rank": 17,
+   "released": "2022-11-24",
+   "version": "65.6.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pydantic==1.10.4",
+   "name": "pydantic",
+   "rank": 18,
+   "released": "2022-12-30",
+   "version": "1.10.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pydantic-core==0.7.1",
+   "name": "pydantic-core",
+   "rank": 19,
+   "released": "2022-11-07",
+   "version": "0.7.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:click==8.1.3",
+   "name": "click",
+   "rank": 20,
+   "released": "2022-04-28",
+   "version": "8.1.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:numpy==1.24.1",
+   "name": "numpy",
+   "rank": 21,
+   "released": "2022-12-26",
+   "version": "1.24.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:botocore==1.29.41",
+   "name": "botocore",
+   "rank": 22,
+   "released": "2022-12-30",
+   "version": "1.29.41"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:anyio==3.6.2",
+   "name": "anyio",
+   "rank": 23,
+   "released": "2022-10-19",
+   "version": "3.6.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:annotated-types==0.4.0",
+   "name": "annotated-types",
+   "rank": 24,
+   "released": "2022-10-12",
+   "version": "0.4.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pytest==7.2.0",
+   "name": "pytest",
+   "rank": 25,
+   "released": "2022-10-25",
+   "version": "7.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:iniconfig==1.1.1",
+   "name": "iniconfig",
+   "rank": 26,
+   "released": "2020-10-14",
+   "version": "1.1.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:h11==0.14.0",
+   "name": "h11",
+   "rank": 28,
+   "released": "2022-09-25",
+   "version": "0.14.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:attrs==22.2.0",
+   "name": "attrs",
+   "rank": 29,
+   "released": "2022-12-21",
+   "version": "22.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:markupsafe==2.1.1",
+   "name": "markupsafe",
+   "rank": 30,
+   "released": "2022-03-15",
+   "version": "2.1.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:httpx==0.23.1",
+   "name": "httpx",
+   "rank": 31,
+   "released": "2022-11-18",
+   "version": "0.23.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:httpcore==0.16.3",
+   "name": "httpcore",
+   "rank": 32,
+   "released": "2022-12-20",
+   "version": "0.16.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:s3transfer==0.6.0",
+   "name": "s3transfer",
+   "rank": 33,
+   "released": "2022-05-31",
+   "version": "0.6.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:protobuf==4.21.12",
+   "name": "protobuf",
+   "rank": 34,
+   "released": "2022-12-14",
+   "version": "4.21.12"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:python-dotenv==0.21.0",
+   "name": "python-dotenv",
+   "rank": 35,
+   "released": "2022-09-03",
+   "version": "0.21.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pyjwt==2.6.0",
+   "name": "pyjwt",
+   "rank": 36,
+   "released": "2022-10-20",
+   "version": "2.6.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jinja2==3.1.2",
+   "name": "jinja2",
+   "rank": 37,
+   "released": "2022-04-28",
+   "version": "3.1.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pandas==1.5.2",
+   "name": "pandas",
+   "rank": 38,
+   "released": "2022-11-23",
+   "version": "1.5.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:aiobotocore==2.4.2",
+   "name": "aiobotocore",
+   "rank": 39,
+   "released": "2022-12-22",
+   "version": "2.4.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:starlette==0.23.1",
+   "name": "starlette",
+   "rank": 40,
+   "released": "2022-12-09",
+   "version": "0.23.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:opentelemetry-api==1.15.0",
+   "name": "opentelemetry-api",
+   "rank": 41,
+   "released": "2022-12-09",
+   "version": "1.15.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:platformdirs==2.6.2",
+   "name": "platformdirs",
+   "rank": 42,
+   "released": "2022-12-28",
+   "version": "2.6.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pillow==9.3.0",
+   "name": "pillow",
+   "rank": 43,
+   "released": "2022-10-29",
+   "version": "9.3.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:uvicorn==0.20.0",
+   "name": "uvicorn",
+   "rank": 44,
+   "released": "2022-11-20",
+   "version": "0.20.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pathspec==0.10.3",
+   "name": "pathspec",
+   "rank": 45,
+   "released": "2022-12-10",
+   "version": "0.10.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:fsspec==2022.11.0",
+   "name": "fsspec",
+   "rank": 47,
+   "released": "2022-11-10",
+   "version": "2022.11.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jsonschema==4.17.3",
+   "name": "jsonschema",
+   "rank": 48,
+   "released": "2022-11-29",
+   "version": "4.17.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:filelock==3.9.0",
+   "name": "filelock",
+   "rank": 49,
+   "released": "2022-12-28",
+   "version": "3.9.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jmespath==1.0.1",
+   "name": "jmespath",
+   "rank": 50,
+   "released": "2022-06-17",
+   "version": "1.0.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tzdata==2022.7",
+   "name": "tzdata",
+   "rank": 51,
+   "released": "2022-11-30",
+   "version": "2022.7"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:referencing==0.8.11",
+   "name": "referencing",
+   "rank": 52,
+   "released": "2022-12-29",
+   "version": "0.8.11"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tomlkit==0.11.6",
+   "name": "tomlkit",
+   "rank": 53,
+   "released": "2022-10-27",
+   "version": "0.11.6"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jsonschema-specifications==2022.12.3",
+   "name": "jsonschema-specifications",
+   "rank": 54,
+   "released": "2022-12-28",
+   "version": "2022.12.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:multidict==6.0.4",
+   "name": "multidict",
+   "rank": 55,
+   "released": "2022-12-24",
+   "version": "6.0.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:markdown-it-py==2.1.0",
+   "name": "markdown-it-py",
+   "rank": 56,
+   "released": "2022-04-16",
+   "version": "2.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:rich==13.0.0",
+   "name": "rich",
+   "rank": 57,
+   "released": "2022-12-30",
+   "version": "13.0.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:aiohttp==3.8.3",
+   "name": "aiohttp",
+   "rank": 58,
+   "released": "2022-09-21",
+   "version": "3.8.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:yarl==1.8.2",
+   "name": "yarl",
+   "rank": 59,
+   "released": "2022-12-03",
+   "version": "1.8.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:mdurl==0.1.2",
+   "name": "mdurl",
+   "rank": 60,
+   "released": "2022-08-14",
+   "version": "0.1.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pip==22.3.1",
+   "name": "pip",
+   "rank": 62,
+   "released": "2022-11-05",
+   "version": "22.3.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:websockets==10.4",
+   "name": "websockets",
+   "rank": 64,
+   "released": "2022-10-25",
+   "version": "10.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:fastapi==0.88.0",
+   "name": "fastapi",
+   "rank": 65,
+   "released": "2022-11-27",
+   "version": "0.88.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:googleapis-common-protos==1.57.0",
+   "name": "googleapis-common-protos",
+   "rank": 66,
+   "released": "2022-11-15",
+   "version": "1.57.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pytz==2022.7",
+   "name": "pytz",
+   "rank": 67,
+   "released": "2022-12-18",
+   "version": "2022.7"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:frozenlist==1.3.3",
+   "name": "frozenlist",
+   "rank": 68,
+   "released": "2022-11-08",
+   "version": "1.3.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tqdm==4.64.1",
+   "name": "tqdm",
+   "rank": 69,
+   "released": "2022-09-03",
+   "version": "4.64.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pyasn1==0.4.8",
+   "name": "pyasn1",
+   "rank": 70,
+   "released": "2019-11-16",
+   "version": "0.4.8"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:aiosignal==1.3.1",
+   "name": "aiosignal",
+   "rank": 71,
+   "released": "2022-11-08",
+   "version": "1.3.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:sniffio==1.3.0",
+   "name": "sniffio",
+   "rank": 73,
+   "released": "2022-09-01",
+   "version": "1.3.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pydantic-settings==0.2.5",
+   "name": "pydantic-settings",
+   "rank": 74,
+   "released": "2020-06-03",
+   "version": "0.2.5"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:wrapt==1.14.1",
+   "name": "wrapt",
+   "rank": 75,
+   "released": "2022-05-02",
+   "version": "1.14.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:python-multipart==0.0.4",
+   "name": "python-multipart",
+   "rank": 76,
+   "released": "2017-05-20",
+   "version": "0.0.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-auth==2.15.0",
+   "name": "google-auth",
+   "rank": 77,
+   "released": "2022-12-01",
+   "version": "2.15.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pyarrow==10.0.1",
+   "name": "pyarrow",
+   "rank": 78,
+   "released": "2022-11-22",
+   "version": "10.0.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:trove-classifiers==2022.12.22",
+   "name": "trove-classifiers",
+   "rank": 79,
+   "released": "2022-12-22",
+   "version": "2022.12.22"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:zipp==3.11.0",
+   "name": "zipp",
+   "rank": 80,
+   "released": "2022-11-25",
+   "version": "3.11.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:lxml==4.9.2",
+   "name": "lxml",
+   "rank": 81,
+   "released": "2022-12-13",
+   "version": "4.9.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tenacity==8.1.0",
+   "name": "tenacity",
+   "rank": 82,
+   "released": "2022-09-21",
+   "version": "8.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:importlib-metadata==5.2.0",
+   "name": "importlib-metadata",
+   "rank": 83,
+   "released": "2022-12-18",
+   "version": "5.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pyasn1-modules==0.2.8",
+   "name": "pyasn1-modules",
+   "rank": 84,
+   "released": "2020-01-09",
+   "version": "0.2.8"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:ruff==0.0.205",
+   "name": "ruff",
+   "rank": 85,
+   "released": "2022-12-31",
+   "version": "0.0.205"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:sqlalchemy==1.4.45",
+   "name": "sqlalchemy",
+   "rank": 86,
+   "released": "2022-12-10",
+   "version": "1.4.45"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:greenlet==2.0.1",
+   "name": "greenlet",
+   "rank": 88,
+   "released": "2022-11-07",
+   "version": "2.0.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:hatchling==1.12.1",
+   "name": "hatchling",
+   "rank": 89,
+   "released": "2022-12-31",
+   "version": "1.12.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:wheel==0.38.4",
+   "name": "wheel",
+   "rank": 90,
+   "released": "2022-11-09",
+   "version": "0.38.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pyparsing==3.0.9",
+   "name": "pyparsing",
+   "rank": 91,
+   "released": "2022-05-10",
+   "version": "3.0.9"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:grpcio==1.51.1",
+   "name": "grpcio",
+   "rank": 92,
+   "released": "2022-11-29",
+   "version": "1.51.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:regex==2022.10.31",
+   "name": "regex",
+   "rank": 93,
+   "released": "2022-10-31",
+   "version": "2022.10.31"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:truststore==0.5.0",
+   "name": "truststore",
+   "rank": 94,
+   "released": "2022-08-19",
+   "version": "0.5.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:scipy==1.9.3",
+   "name": "scipy",
+   "rank": 95,
+   "released": "2022-10-20",
+   "version": "1.9.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:grpcio-status==1.51.1",
+   "name": "grpcio-status",
+   "rank": 96,
+   "released": "2022-11-29",
+   "version": "1.51.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:watchfiles==0.18.1",
+   "name": "watchfiles",
+   "rank": 99,
+   "released": "2022-11-07",
+   "version": "0.18.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:psutil==5.9.4",
+   "name": "psutil",
+   "rank": 101,
+   "released": "2022-11-07",
+   "version": "5.9.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-api-core==2.11.0",
+   "name": "google-api-core",
+   "rank": 102,
+   "released": "2022-12-01",
+   "version": "2.11.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:openpyxl==3.0.10",
+   "name": "openpyxl",
+   "rank": 103,
+   "released": "2022-05-19",
+   "version": "3.0.10"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:et-xmlfile==1.1.0",
+   "name": "et-xmlfile",
+   "rank": 104,
+   "released": "2021-04-26",
+   "version": "1.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:soupsieve==2.3.2.post1",
+   "name": "soupsieve",
+   "rank": 105,
+   "released": "2022-04-14",
+   "version": "2.3.2.post1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:distro==1.8.0",
+   "name": "distro",
+   "rank": 106,
+   "released": "2022-10-10",
+   "version": "1.8.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:coverage==7.0.1",
+   "name": "coverage",
+   "rank": 108,
+   "released": "2022-12-23",
+   "version": "7.0.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:opentelemetry-sdk==1.15.0",
+   "name": "opentelemetry-sdk",
+   "rank": 109,
+   "released": "2022-12-09",
+   "version": "1.15.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:beautifulsoup4==4.11.1",
+   "name": "beautifulsoup4",
+   "rank": 110,
+   "released": "2022-04-08",
+   "version": "4.11.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:shellingham==1.4.0",
+   "name": "shellingham",
+   "rank": 111,
+   "released": "2021-02-01",
+   "version": "1.4.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:sse-starlette==1.2.1",
+   "name": "sse-starlette",
+   "rank": 112,
+   "released": "2022-11-15",
+   "version": "1.2.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:s3fs==2022.11.0",
+   "name": "s3fs",
+   "rank": 113,
+   "released": "2022-11-10",
+   "version": "2022.11.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:mypy-extensions==0.4.3",
+   "name": "mypy-extensions",
+   "rank": 114,
+   "released": "2019-10-17",
+   "version": "0.4.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:typer==0.7.0",
+   "name": "typer",
+   "rank": 115,
+   "released": "2022-11-05",
+   "version": "0.7.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:proto-plus==1.22.1",
+   "name": "proto-plus",
+   "rank": 117,
+   "released": "2022-08-30",
+   "version": "1.22.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:colorama==0.4.6",
+   "name": "colorama",
+   "rank": 118,
+   "released": "2022-10-25",
+   "version": "0.4.6"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:wcwidth==0.2.5",
+   "name": "wcwidth",
+   "rank": 119,
+   "released": "2020-06-23",
+   "version": "0.2.5"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:uvloop==0.17.0",
+   "name": "uvloop",
+   "rank": 120,
+   "released": "2022-09-14",
+   "version": "0.17.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:huggingface-hub==0.11.1",
+   "name": "huggingface-hub",
+   "rank": 121,
+   "released": "2022-11-28",
+   "version": "0.11.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:dnspython==2.2.1",
+   "name": "dnspython",
+   "rank": 122,
+   "released": "2022-03-06",
+   "version": "2.2.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:requests-oauthlib==1.3.1",
+   "name": "requests-oauthlib",
+   "rank": 123,
+   "released": "2022-01-29",
+   "version": "1.3.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:httptools==0.5.0",
+   "name": "httptools",
+   "rank": 124,
+   "released": "2022-09-13",
+   "version": "0.5.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tomli==2.0.1",
+   "name": "tomli",
+   "rank": 125,
+   "released": "2022-02-08",
+   "version": "2.0.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pytest-asyncio==0.20.3",
+   "name": "pytest-asyncio",
+   "rank": 126,
+   "released": "2022-12-08",
+   "version": "0.20.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:cachetools==5.2.0",
+   "name": "cachetools",
+   "rank": 127,
+   "released": "2022-05-29",
+   "version": "5.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:opentelemetry-proto==1.15.0",
+   "name": "opentelemetry-proto",
+   "rank": 128,
+   "released": "2022-12-09",
+   "version": "1.15.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:docstring-parser==0.15",
+   "name": "docstring-parser",
+   "rank": 129,
+   "released": "2022-09-05",
+   "version": "0.15"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:editables==0.3",
+   "name": "editables",
+   "rank": 130,
+   "released": "2022-04-10",
+   "version": "0.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:oauthlib==3.2.2",
+   "name": "oauthlib",
+   "rank": 131,
+   "released": "2022-10-17",
+   "version": "3.2.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:werkzeug==2.2.2",
+   "name": "werkzeug",
+   "rank": 132,
+   "released": "2022-08-08",
+   "version": "2.2.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:more-itertools==9.0.0",
+   "name": "more-itertools",
+   "rank": 133,
+   "released": "2022-10-18",
+   "version": "9.0.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:virtualenv==20.17.1",
+   "name": "virtualenv",
+   "rank": 134,
+   "released": "2022-12-05",
+   "version": "20.17.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:defusedxml==0.7.1",
+   "name": "defusedxml",
+   "rank": 135,
+   "released": "2021-03-08",
+   "version": "0.7.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:sortedcontainers==2.4.0",
+   "name": "sortedcontainers",
+   "rank": 136,
+   "released": "2021-05-16",
+   "version": "2.4.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:networkx==2.8.8",
+   "name": "networkx",
+   "rank": 138,
+   "released": "2022-11-01",
+   "version": "2.8.8"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pytest-cov==4.0.0",
+   "name": "pytest-cov",
+   "rank": 139,
+   "released": "2022-09-28",
+   "version": "4.0.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:redis==4.4.0",
+   "name": "redis",
+   "rank": 140,
+   "released": "2022-12-04",
+   "version": "4.4.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:distlib==0.3.6",
+   "name": "distlib",
+   "rank": 141,
+   "released": "2022-08-26",
+   "version": "0.3.6"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:exceptiongroup==1.1.0",
+   "name": "exceptiongroup",
+   "rank": 142,
+   "released": "2022-12-23",
+   "version": "1.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:fonttools==4.38.0",
+   "name": "fonttools",
+   "rank": 144,
+   "released": "2022-10-21",
+   "version": "4.38.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:msgpack==1.0.4",
+   "name": "msgpack",
+   "rank": 145,
+   "released": "2022-06-03",
+   "version": "1.0.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:psycopg2-binary==2.9.5",
+   "name": "psycopg2-binary",
+   "rank": 146,
+   "released": "2022-10-25",
+   "version": "2.9.5"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:itsdangerous==2.1.2",
+   "name": "itsdangerous",
+   "rank": 147,
+   "released": "2022-03-24",
+   "version": "2.1.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:opentelemetry-exporter-otlp-proto-http==1.15.0",
+   "name": "opentelemetry-exporter-otlp-proto-http",
+   "rank": 148,
+   "released": "2022-12-09",
+   "version": "1.15.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:mako==1.2.4",
+   "name": "mako",
+   "rank": 149,
+   "released": "2022-11-15",
+   "version": "1.2.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:alembic==1.9.1",
+   "name": "alembic",
+   "rank": 150,
+   "released": "2022-12-23",
+   "version": "1.9.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:requests-toolbelt==0.10.1",
+   "name": "requests-toolbelt",
+   "rank": 151,
+   "released": "2022-10-25",
+   "version": "0.10.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:orjson==3.8.3",
+   "name": "orjson",
+   "rank": 152,
+   "released": "2022-12-02",
+   "version": "3.8.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:prompt-toolkit==3.0.36",
+   "name": "prompt-toolkit",
+   "rank": 153,
+   "released": "2022-12-06",
+   "version": "3.0.36"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tiktoken==0.1.1",
+   "name": "tiktoken",
+   "rank": 154,
+   "released": "2022-12-15",
+   "version": "0.1.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:scikit-learn==1.2.0",
+   "name": "scikit-learn",
+   "rank": 155,
+   "released": "2022-12-08",
+   "version": "1.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tokenizers==0.13.2",
+   "name": "tokenizers",
+   "rank": 156,
+   "released": "2022-11-07",
+   "version": "0.13.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:rsa==4.9",
+   "name": "rsa",
+   "rank": 157,
+   "released": "2022-07-20",
+   "version": "4.9"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:cloudpickle==2.2.0",
+   "name": "cloudpickle",
+   "rank": 158,
+   "released": "2022-09-07",
+   "version": "2.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:threadpoolctl==3.1.0",
+   "name": "threadpoolctl",
+   "rank": 159,
+   "released": "2022-01-31",
+   "version": "3.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:mypy==0.991",
+   "name": "mypy",
+   "rank": 160,
+   "released": "2022-11-14",
+   "version": "0.991"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:isodate==0.6.1",
+   "name": "isodate",
+   "rank": 161,
+   "released": "2021-12-13",
+   "version": "0.6.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:flask==2.2.2",
+   "name": "flask",
+   "rank": 162,
+   "released": "2022-08-08",
+   "version": "2.2.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:email-validator==1.3.0",
+   "name": "email-validator",
+   "rank": 163,
+   "released": "2022-09-18",
+   "version": "1.3.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:nodeenv==1.7.0",
+   "name": "nodeenv",
+   "rank": 165,
+   "released": "2022-06-25",
+   "version": "1.7.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pyopenssl==22.1.0",
+   "name": "pyopenssl",
+   "rank": 166,
+   "released": "2022-09-25",
+   "version": "22.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:joblib==1.2.0",
+   "name": "joblib",
+   "rank": 169,
+   "released": "2022-09-16",
+   "version": "1.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:psycopg==3.1.7",
+   "name": "psycopg",
+   "rank": 170,
+   "released": "2022-12-20",
+   "version": "3.1.7"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:blinker==1.5",
+   "name": "blinker",
+   "rank": 171,
+   "released": "2022-07-17",
+   "version": "1.5"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:matplotlib==3.6.2",
+   "name": "matplotlib",
+   "rank": 172,
+   "released": "2022-11-03",
+   "version": "3.6.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:zstandard==0.19.0",
+   "name": "zstandard",
+   "rank": 173,
+   "released": "2022-10-30",
+   "version": "0.19.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tzlocal==4.2",
+   "name": "tzlocal",
+   "rank": 174,
+   "released": "2022-04-02",
+   "version": "4.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:execnet==1.9.0",
+   "name": "execnet",
+   "rank": 175,
+   "released": "2021-06-13",
+   "version": "1.9.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pytest-xdist==3.1.0",
+   "name": "pytest-xdist",
+   "rank": 176,
+   "released": "2022-12-03",
+   "version": "3.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:h2==4.1.0",
+   "name": "h2",
+   "rank": 177,
+   "released": "2021-10-05",
+   "version": "4.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-cloud-core==2.3.2",
+   "name": "google-cloud-core",
+   "rank": 178,
+   "released": "2022-07-18",
+   "version": "2.3.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:hpack==4.0.0",
+   "name": "hpack",
+   "rank": 179,
+   "released": "2020-08-30",
+   "version": "4.0.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:websocket-client==1.4.2",
+   "name": "websocket-client",
+   "rank": 180,
+   "released": "2022-11-04",
+   "version": "1.4.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:psycopg-binary==3.1.6",
+   "name": "psycopg-binary",
+   "rank": 181,
+   "released": "2022-12-15",
+   "version": "3.1.6"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:hyperframe==6.0.1",
+   "name": "hyperframe",
+   "rank": 182,
+   "released": "2021-04-17",
+   "version": "6.0.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tabulate==0.9.0",
+   "name": "tabulate",
+   "rank": 183,
+   "released": "2022-10-06",
+   "version": "0.9.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pynacl==1.5.0",
+   "name": "pynacl",
+   "rank": 184,
+   "released": "2022-01-07",
+   "version": "1.5.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:azure-core==1.26.1",
+   "name": "azure-core",
+   "rank": 185,
+   "released": "2022-11-03",
+   "version": "1.26.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:kiwisolver==1.4.4",
+   "name": "kiwisolver",
+   "rank": 186,
+   "released": "2022-07-15",
+   "version": "1.4.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pypdf==3.2.0",
+   "name": "pypdf",
+   "rank": 187,
+   "released": "2022-12-31",
+   "version": "3.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:ruamel-yaml==0.17.21",
+   "name": "ruamel-yaml",
+   "rank": 188,
+   "released": "2022-02-12",
+   "version": "0.17.21"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:bcrypt==4.0.1",
+   "name": "bcrypt",
+   "rank": 189,
+   "released": "2022-10-09",
+   "version": "4.0.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-cloud-storage==2.7.0",
+   "name": "google-cloud-storage",
+   "rank": 191,
+   "released": "2022-12-07",
+   "version": "2.7.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-cloud-bigquery==3.4.1",
+   "name": "google-cloud-bigquery",
+   "rank": 192,
+   "released": "2022-12-12",
+   "version": "3.4.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:chardet==5.1.0",
+   "name": "chardet",
+   "rank": 193,
+   "released": "2022-12-01",
+   "version": "5.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:msal==1.20.0",
+   "name": "msal",
+   "rank": 194,
+   "released": "2022-10-07",
+   "version": "1.20.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-crc32c==1.5.0",
+   "name": "google-crc32c",
+   "rank": 195,
+   "released": "2022-09-01",
+   "version": "1.5.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:contourpy==1.0.6",
+   "name": "contourpy",
+   "rank": 196,
+   "released": "2022-10-30",
+   "version": "1.0.6"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:cycler==0.11.0",
+   "name": "cycler",
+   "rank": 197,
+   "released": "2021-10-29",
+   "version": "0.11.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:langchain==0.0.53",
+   "name": "langchain",
+   "rank": 198,
+   "released": "2022-12-30",
+   "version": "0.0.53"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:prometheus-client==0.15.0",
+   "name": "prometheus-client",
+   "rank": 199,
+   "released": "2022-10-13",
+   "version": "0.15.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:dill==0.3.6",
+   "name": "dill",
+   "rank": 200,
+   "released": "2022-10-23",
+   "version": "0.3.6"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-resumable-media==2.4.0",
+   "name": "google-resumable-media",
+   "rank": 202,
+   "released": "2022-09-29",
+   "version": "2.4.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:xxhash==3.2.0",
+   "name": "xxhash",
+   "rank": 204,
+   "released": "2022-12-28",
+   "version": "3.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:keyring==23.13.1",
+   "name": "keyring",
+   "rank": 205,
+   "released": "2022-12-18",
+   "version": "23.13.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:xlsxwriter==3.0.5",
+   "name": "xlsxwriter",
+   "rank": 206,
+   "released": "2022-12-31",
+   "version": "3.0.5"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:decorator==5.1.1",
+   "name": "decorator",
+   "rank": 208,
+   "released": "2022-01-07",
+   "version": "5.1.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:identify==2.5.11",
+   "name": "identify",
+   "rank": 209,
+   "released": "2022-12-19",
+   "version": "2.5.11"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:grpcio-tools==1.51.1",
+   "name": "grpcio-tools",
+   "rank": 210,
+   "released": "2022-11-29",
+   "version": "1.51.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pre-commit==2.21.0",
+   "name": "pre-commit",
+   "rank": 211,
+   "released": "2022-12-25",
+   "version": "2.21.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jaraco-classes==3.2.3",
+   "name": "jaraco-classes",
+   "rank": 212,
+   "released": "2022-09-27",
+   "version": "3.2.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:cfgv==3.3.1",
+   "name": "cfgv",
+   "rank": 213,
+   "released": "2021-08-25",
+   "version": "3.3.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jaraco-functools==3.5.2",
+   "name": "jaraco-functools",
+   "rank": 214,
+   "released": "2022-09-27",
+   "version": "3.5.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jsonpointer==2.3",
+   "name": "jsonpointer",
+   "rank": 216,
+   "released": "2022-04-10",
+   "version": "2.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:sentry-sdk==1.12.1",
+   "name": "sentry-sdk",
+   "rank": 217,
+   "released": "2022-12-19",
+   "version": "1.12.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:sympy==1.11.1",
+   "name": "sympy",
+   "rank": 218,
+   "released": "2022-08-30",
+   "version": "1.11.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jeepney==0.8.0",
+   "name": "jeepney",
+   "rank": 219,
+   "released": "2022-04-03",
+   "version": "0.8.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:gitpython==3.1.30",
+   "name": "gitpython",
+   "rank": 220,
+   "released": "2022-12-29",
+   "version": "3.1.30"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:mpmath==1.2.1",
+   "name": "mpmath",
+   "rank": 221,
+   "released": "2021-02-09",
+   "version": "1.2.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:secretstorage==3.3.3",
+   "name": "secretstorage",
+   "rank": 222,
+   "released": "2022-08-13",
+   "version": "3.3.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jaraco-context==4.2.0",
+   "name": "jaraco-context",
+   "rank": 223,
+   "released": "2022-11-19",
+   "version": "4.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:backoff==2.2.1",
+   "name": "backoff",
+   "rank": 224,
+   "released": "2022-10-05",
+   "version": "2.2.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:asgiref==3.6.0",
+   "name": "asgiref",
+   "rank": 225,
+   "released": "2022-12-20",
+   "version": "3.6.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:docutils==0.19",
+   "name": "docutils",
+   "rank": 226,
+   "released": "2022-07-05",
+   "version": "0.19"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:deprecated==1.2.13",
+   "name": "deprecated",
+   "rank": 227,
+   "released": "2021-09-05",
+   "version": "1.2.13"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:docker==6.0.1",
+   "name": "docker",
+   "rank": 228,
+   "released": "2022-11-02",
+   "version": "6.0.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:asn1crypto==1.5.1",
+   "name": "asn1crypto",
+   "rank": 229,
+   "released": "2022-03-15",
+   "version": "1.5.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:toml==0.10.2",
+   "name": "toml",
+   "rank": 230,
+   "released": "2020-11-01",
+   "version": "0.10.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:uritemplate==4.1.1",
+   "name": "uritemplate",
+   "rank": 231,
+   "released": "2021-10-13",
+   "version": "4.1.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:smmap==5.0.0",
+   "name": "smmap",
+   "rank": 232,
+   "released": "2021-10-15",
+   "version": "5.0.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:webencodings==0.5.1",
+   "name": "webencodings",
+   "rank": 233,
+   "released": "2017-04-05",
+   "version": "0.5.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:ptyprocess==0.7.0",
+   "name": "ptyprocess",
+   "rank": 234,
+   "released": "2020-12-28",
+   "version": "0.7.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:traitlets==5.8.0",
+   "name": "traitlets",
+   "rank": 236,
+   "released": "2022-12-19",
+   "version": "5.8.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:gitdb==4.0.10",
+   "name": "gitdb",
+   "rank": 237,
+   "released": "2022-11-24",
+   "version": "4.0.10"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-api-python-client==2.70.0",
+   "name": "google-api-python-client",
+   "rank": 238,
+   "released": "2022-12-13",
+   "version": "2.70.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:azure-identity==1.12.0",
+   "name": "azure-identity",
+   "rank": 239,
+   "released": "2022-11-08",
+   "version": "1.12.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:asyncpg==0.27.0",
+   "name": "asyncpg",
+   "rank": 240,
+   "released": "2022-10-26",
+   "version": "0.27.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:aiofiles==22.1.0",
+   "name": "aiofiles",
+   "rank": 241,
+   "released": "2022-09-04",
+   "version": "22.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-auth-httplib2==0.1.0",
+   "name": "google-auth-httplib2",
+   "rank": 242,
+   "released": "2021-03-04",
+   "version": "0.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pexpect==4.8.0",
+   "name": "pexpect",
+   "rank": 243,
+   "released": "2020-01-21",
+   "version": "4.8.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:rapidfuzz==2.13.7",
+   "name": "rapidfuzz",
+   "rank": 244,
+   "released": "2022-12-20",
+   "version": "2.13.7"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:httplib2==0.21.0",
+   "name": "httplib2",
+   "rank": 245,
+   "released": "2022-10-29",
+   "version": "0.21.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:msal-extensions==1.0.0",
+   "name": "msal-extensions",
+   "rank": 247,
+   "released": "2022-02-14",
+   "version": "1.0.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:authlib==1.2.0",
+   "name": "authlib",
+   "rank": 248,
+   "released": "2022-12-06",
+   "version": "1.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:fastjsonschema==2.16.2",
+   "name": "fastjsonschema",
+   "rank": 250,
+   "released": "2022-09-19",
+   "version": "2.16.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jsonpatch==1.32",
+   "name": "jsonpatch",
+   "rank": 251,
+   "released": "2021-03-13",
+   "version": "1.32"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:black==22.12.0",
+   "name": "black",
+   "rank": 252,
+   "released": "2022-12-09",
+   "version": "22.12.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:playwright==1.29.0",
+   "name": "playwright",
+   "rank": 253,
+   "released": "2022-12-21",
+   "version": "1.29.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:executing==1.2.0",
+   "name": "executing",
+   "rank": 254,
+   "released": "2022-10-29",
+   "version": "1.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-auth-oauthlib==0.8.0",
+   "name": "google-auth-oauthlib",
+   "rank": 255,
+   "released": "2022-12-12",
+   "version": "0.8.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:opentelemetry-exporter-otlp-proto-grpc==1.15.0",
+   "name": "opentelemetry-exporter-otlp-proto-grpc",
+   "rank": 256,
+   "released": "2022-12-09",
+   "version": "1.15.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:sqlparse==0.4.3",
+   "name": "sqlparse",
+   "rank": 257,
+   "released": "2022-09-23",
+   "version": "0.4.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:babel==2.11.0",
+   "name": "babel",
+   "rank": 259,
+   "released": "2022-11-01",
+   "version": "2.11.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pyee==9.0.4",
+   "name": "pyee",
+   "rank": 260,
+   "released": "2022-02-04",
+   "version": "9.0.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:async-timeout==4.0.2",
+   "name": "async-timeout",
+   "rank": 261,
+   "released": "2021-12-20",
+   "version": "4.0.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pymupdf==2.0",
+   "name": "pymupdf",
+   "rank": 262,
+   "released": "2019-07-30",
+   "version": "2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:gunicorn==20.1.0",
+   "name": "gunicorn",
+   "rank": 263,
+   "released": "2021-03-27",
+   "version": "20.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tornado==6.2",
+   "name": "tornado",
+   "rank": 264,
+   "released": "2022-07-03",
+   "version": "6.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:markdown==3.4.1",
+   "name": "markdown",
+   "rank": 265,
+   "released": "2022-07-15",
+   "version": "3.4.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:grpc-google-iam-v1==0.12.4",
+   "name": "grpc-google-iam-v1",
+   "rank": 266,
+   "released": "2022-04-06",
+   "version": "0.12.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:transformers==4.25.1",
+   "name": "transformers",
+   "rank": 269,
+   "released": "2022-12-01",
+   "version": "4.25.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tinycss2==1.2.1",
+   "name": "tinycss2",
+   "rank": 270,
+   "released": "2022-10-18",
+   "version": "1.2.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:paramiko==2.12.0",
+   "name": "paramiko",
+   "rank": 271,
+   "released": "2022-11-04",
+   "version": "2.12.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jedi==0.18.2",
+   "name": "jedi",
+   "rank": 272,
+   "released": "2022-11-21",
+   "version": "0.18.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:structlog==22.3.0",
+   "name": "structlog",
+   "rank": 273,
+   "released": "2022-11-24",
+   "version": "22.3.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:parso==0.8.3",
+   "name": "parso",
+   "rank": 274,
+   "released": "2021-11-30",
+   "version": "0.8.3"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:snowflake-connector-python==2.9.0",
+   "name": "snowflake-connector-python",
+   "rank": 275,
+   "released": "2022-12-14",
+   "version": "2.9.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:flatbuffers==22.12.6",
+   "name": "flatbuffers",
+   "rank": 276,
+   "released": "2022-12-07",
+   "version": "22.12.6"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:ipython==8.7.0",
+   "name": "ipython",
+   "rank": 277,
+   "released": "2022-11-28",
+   "version": "8.7.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:asttokens==2.2.1",
+   "name": "asttokens",
+   "rank": 278,
+   "released": "2022-12-05",
+   "version": "2.2.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:xmltodict==0.13.0",
+   "name": "xmltodict",
+   "rank": 279,
+   "released": "2022-05-08",
+   "version": "0.13.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pyzmq==24.0.1",
+   "name": "pyzmq",
+   "rank": 281,
+   "released": "2022-09-21",
+   "version": "24.0.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pytest-timeout==2.1.0",
+   "name": "pytest-timeout",
+   "rank": 282,
+   "released": "2022-01-18",
+   "version": "2.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:brotli==1.0.9",
+   "name": "brotli",
+   "rank": 283,
+   "released": "2020-08-27",
+   "version": "1.0.9"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pyproject-hooks==1.0.0",
+   "name": "pyproject-hooks",
+   "rank": 284,
+   "released": "2022-11-21",
+   "version": "1.0.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:onnxruntime==1.13.1",
+   "name": "onnxruntime",
+   "rank": 285,
+   "released": "2022-10-24",
+   "version": "1.13.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:matplotlib-inline==0.1.6",
+   "name": "matplotlib-inline",
+   "rank": 286,
+   "released": "2022-08-18",
+   "version": "0.1.6"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pure-eval==0.2.2",
+   "name": "pure-eval",
+   "rank": 287,
+   "released": "2022-01-22",
+   "version": "0.2.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:azure-storage-blob==12.14.1",
+   "name": "azure-storage-blob",
+   "rank": 288,
+   "released": "2022-10-19",
+   "version": "12.14.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:watchdog==2.2.0",
+   "name": "watchdog",
+   "rank": 289,
+   "released": "2022-12-05",
+   "version": "2.2.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:build==0.9.0",
+   "name": "build",
+   "rank": 290,
+   "released": "2022-10-27",
+   "version": "0.9.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:stack-data==0.6.2",
+   "name": "stack-data",
+   "rank": 292,
+   "released": "2022-11-27",
+   "version": "0.6.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:python-json-logger==2.0.4",
+   "name": "python-json-logger",
+   "rank": 293,
+   "released": "2022-07-11",
+   "version": "2.0.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:aioitertools==0.11.0",
+   "name": "aioitertools",
+   "rank": 294,
+   "released": "2022-09-18",
+   "version": "0.11.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:isort==5.11.4",
+   "name": "isort",
+   "rank": 296,
+   "released": "2022-12-21",
+   "version": "5.11.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:cachecontrol==0.12.11",
+   "name": "cachecontrol",
+   "rank": 297,
+   "released": "2022-04-19",
+   "version": "0.12.11"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:google-cloud-aiplatform==1.20.0",
+   "name": "google-cloud-aiplatform",
+   "rank": 299,
+   "released": "2022-12-15",
+   "version": "1.20.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jupyter-core==5.1.1",
+   "name": "jupyter-core",
+   "rank": 300,
+   "released": "2022-12-22",
+   "version": "5.1.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:nbformat==5.7.1",
+   "name": "nbformat",
+   "rank": 302,
+   "released": "2022-12-19",
+   "version": "5.7.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:croniter==1.3.8",
+   "name": "croniter",
+   "rank": 303,
+   "released": "2022-11-22",
+   "version": "1.3.8"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pytest-mock==3.10.0",
+   "name": "pytest-mock",
+   "rank": 304,
+   "released": "2022-10-05",
+   "version": "3.10.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:debugpy==1.6.4",
+   "name": "debugpy",
+   "rank": 305,
+   "released": "2022-11-29",
+   "version": "1.6.4"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:marshmallow==3.19.0",
+   "name": "marshmallow",
+   "rank": 306,
+   "released": "2022-11-11",
+   "version": "3.19.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:types-pyyaml==6.0.12.2",
+   "name": "types-pyyaml",
+   "rank": 307,
+   "released": "2022-11-09",
+   "version": "6.0.12.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:nest-asyncio==1.5.6",
+   "name": "nest-asyncio",
+   "rank": 309,
+   "released": "2022-09-30",
+   "version": "1.5.6"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:awscli==1.27.41",
+   "name": "awscli",
+   "rank": 310,
+   "released": "2022-12-30",
+   "version": "1.27.41"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:poetry-core==1.4.0",
+   "name": "poetry-core",
+   "rank": 311,
+   "released": "2022-11-22",
+   "version": "1.4.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:cython==0.29.32",
+   "name": "cython",
+   "rank": 312,
+   "released": "2022-07-29",
+   "version": "0.29.32"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:safetensors==0.2.7",
+   "name": "safetensors",
+   "rank": 313,
+   "released": "2022-12-27",
+   "version": "0.2.7"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pypdfium2==3.15.0",
+   "name": "pypdfium2",
+   "rank": 314,
+   "released": "2022-12-26",
+   "version": "3.15.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:multiprocess==0.70.14",
+   "name": "multiprocess",
+   "rank": 315,
+   "released": "2022-10-24",
+   "version": "0.70.14"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:slack-sdk==3.19.5",
+   "name": "slack-sdk",
+   "rank": 316,
+   "released": "2022-12-02",
+   "version": "3.19.5"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:sqlglot==10.3.2",
+   "name": "sqlglot",
+   "rank": 318,
+   "released": "2022-12-27",
+   "version": "10.3.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:lz4==4.3.2",
+   "name": "lz4",
+   "rank": 319,
+   "released": "2022-12-30",
+   "version": "4.3.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:awswrangler==2.18.0",
+   "name": "awswrangler",
+   "rank": 320,
+   "released": "2022-12-02",
+   "version": "2.18.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:lark==1.1.5",
+   "name": "lark",
+   "rank": 321,
+   "released": "2022-12-06",
+   "version": "1.1.5"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:kubernetes==25.3.0",
+   "name": "kubernetes",
+   "rank": 322,
+   "released": "2022-10-26",
+   "version": "25.3.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jupyter-client==7.4.8",
+   "name": "jupyter-client",
+   "rank": 323,
+   "released": "2022-12-05",
+   "version": "7.4.8"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:beartype==0.11.0",
+   "name": "beartype",
+   "rank": 324,
+   "released": "2022-09-18",
+   "version": "0.11.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:tomli-w==1.0.0",
+   "name": "tomli-w",
+   "rank": 327,
+   "released": "2021-12-01",
+   "version": "1.0.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:setuptools-scm==7.1.0",
+   "name": "setuptools-scm",
+   "rank": 328,
+   "released": "2022-12-17",
+   "version": "7.1.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pycryptodome==3.16.0",
+   "name": "pycryptodome",
+   "rank": 330,
+   "released": "2022-11-26",
+   "version": "3.16.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:pymysql==1.0.2",
+   "name": "pymysql",
+   "rank": 331,
+   "released": "2021-01-09",
+   "version": "1.0.2"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:types-requests==2.28.11.7",
+   "name": "types-requests",
+   "rank": 333,
+   "released": "2022-12-22",
+   "version": "2.28.11.7"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:fastuuid==0.8.0",
+   "name": "fastuuid",
+   "rank": 334,
+   "released": "2022-03-23",
+   "version": "0.8.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:reportlab==3.6.12",
+   "name": "reportlab",
+   "rank": 335,
+   "released": "2022-10-26",
+   "version": "3.6.12"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:termcolor==2.1.1",
+   "name": "termcolor",
+   "rank": 336,
+   "released": "2022-11-20",
+   "version": "2.1.1"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:loguru==0.6.0",
+   "name": "loguru",
+   "rank": 337,
+   "released": "2022-01-29",
+   "version": "0.6.0"
+  },
+  {
+   "ecosystem": "pypi",
+   "id": "old:jsonref==1.0.1",
+   "name": "jsonref",
+   "rank": 338,
+   "released": "2022-11-04",
+   "version": "1.0.1"
+  }
+ ],
+ "count": 300,
+ "cutoff": "2023-01-01",
+ "format": 1,
+ "seed": 20261104,
+ "set": "old_pins",
+ "skipped_no_candidate": 119,
+ "source": "top_pypi.json",
+ "what": "for each popular project, the newest final release uploaded before 2023-01-01 that has a wheel Python 3.12 accepts (what an agent writes when it pins a version it remembers)"
+}

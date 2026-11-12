@@ -1,0 +1,80 @@
+{
+ "all": {
+  "early": {
+   "max": 3400.0,
+   "median": 300.0,
+   "n": 284,
+   "p95": 1150.0,
+   "total": 122600.0
+  },
+  "sequential": {
+   "max": 7150.0,
+   "median": 550.0,
+   "n": 284,
+   "p95": 2400.0,
+   "total": 230650.0
+  },
+  "speedup": 1.88
+ },
+ "by_closure_size": {
+  "16+": {
+   "early": {
+    "max": 3400.0,
+    "median": 1150.0,
+    "n": 30,
+    "p95": 2650.0,
+    "total": 38600.0
+   },
+   "median_requests": 48.0,
+   "median_speedup": 2.32,
+   "sequential": {
+    "max": 7150.0,
+    "median": 2400.0,
+    "n": 30,
+    "p95": 5950.0,
+    "total": 88900.0
+   }
+  },
+  "2-5": {
+   "early": {
+    "max": 500.0,
+    "median": 250.0,
+    "n": 167,
+    "p95": 400.0,
+    "total": 42300.0
+   },
+   "median_requests": 5,
+   "median_speedup": 1.0,
+   "sequential": {
+    "max": 700.0,
+    "median": 250.0,
+    "n": 167,
+    "p95": 600.0,
+    "total": 54250.0
+   }
+  },
+  "6-15": {
+   "early": {
+    "max": 950.0,
+    "median": 400.0,
+    "n": 87,
+    "p95": 850.0,
+    "total": 41700.0
+   },
+   "median_requests": 17,
+   "median_speedup": 2.09,
+   "sequential": {
+    "max": 1800.0,
+    "median": 850.0,
+    "n": 87,
+    "p95": 1600.0,
+    "total": 87500.0
+   }
+  }
+ },
+ "cases": 284,
+ "concurrency": 8,
+ "delay_ms": 50,
+ "identical": 284,
+ "requests": 4613
+}

@@ -1,0 +1,116 @@
+{
+ "by_closure_size": {
+  "1": {
+   "max": 94.2,
+   "median": 43.9,
+   "n": 48,
+   "p95": 81.4
+  },
+  "16+": {
+   "max": 1686.5,
+   "median": 911.2,
+   "n": 4,
+   "p95": 1686.5
+  },
+  "2-5": {
+   "max": 400.5,
+   "median": 100.3,
+   "n": 27,
+   "p95": 257.3
+  },
+  "6-15": {
+   "max": 889.8,
+   "median": 228.5,
+   "n": 21,
+   "p95": 489.1
+  }
+ },
+ "by_set": {
+  "clean_current": {
+   "cold_ms": {
+    "max": 1686.5,
+    "median": 84.0,
+    "n": 50,
+    "p95": 489.1
+   },
+   "registry_calls": {
+    "max": 143,
+    "median": 3.0
+   },
+   "warm_ms": {
+    "max": 2.3,
+    "median": 0.1,
+    "n": 50,
+    "p95": 0.5
+   }
+  },
+  "made_up": {
+   "cold_ms": {
+    "max": 135.4,
+    "median": 91.7,
+    "n": 34,
+    "p95": 124.8
+   },
+   "registry_calls": {
+    "max": 1,
+    "median": 1.0
+   },
+   "warm_ms": {
+    "max": 0.0,
+    "median": 0.0,
+    "n": 34,
+    "p95": 0.0
+   }
+  },
+  "malicious": {
+   "cold_ms": {
+    "max": 0.1,
+    "median": 0.0,
+    "n": 50,
+    "p95": 0.1
+   },
+   "registry_calls": {
+    "max": 0,
+    "median": 0.0
+   },
+   "warm_ms": {
+    "max": 0.1,
+    "median": 0.0,
+    "n": 50,
+    "p95": 0.0
+   }
+  },
+  "old_pins": {
+   "cold_ms": {
+    "max": 1183.1,
+    "median": 77.7,
+    "n": 50,
+    "p95": 440.0
+   },
+   "registry_calls": {
+    "max": 82,
+    "median": 4.0
+   },
+   "warm_ms": {
+    "max": 1.0,
+    "median": 0.0,
+    "n": 50,
+    "p95": 0.0
+   }
+  }
+ },
+ "cases": 184,
+ "different_cases": [],
+ "httpx": "0.28.1",
+ "label": "cloud container (datacenter network), run 2: dependency requests started early",
+ "measured_utc": "2026-11-04T18:54:33Z",
+ "platform": "Linux x86_64",
+ "python": "3.13.18",
+ "same_as_replay": {
+  "different": 0,
+  "same": 184
+ },
+ "sample": "every 6th case of clean_current, old_pins, made_up, malicious",
+ "snapshot_id": "8fd3fbe55c23",
+ "unavailable": 0
+}

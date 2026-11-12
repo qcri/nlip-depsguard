@@ -1,0 +1,26 @@
+{
+  "format": "text",
+  "subformat": "english",
+  "content": "vet pypi:flask-superjson-utils-pro",
+  "submessages": [
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "ecosystem": "pypi",
+        "name": "flask-superjson-utils-pro"
+      },
+      "label": "install_request"
+    },
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "include": [
+          "cyclonedx"
+        ]
+      },
+      "label": "options"
+    }
+  ]
+}

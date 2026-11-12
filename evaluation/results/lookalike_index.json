@@ -1,0 +1,10479 @@
+{
+ "asked": 916870,
+ "by_kind": {
+  "deletion": 235,
+  "insertion": 533,
+  "separator": 2,
+  "substitution": 933,
+  "transposition": 21
+ },
+ "flagged": 1724,
+ "flagged_names": [
+  {
+   "kind": "insertion",
+   "name": "1distro",
+   "of": "distro",
+   "rank": 106
+  },
+  {
+   "kind": "deletion",
+   "name": "a-parser",
+   "of": "ua-parser",
+   "rank": 796
+  },
+  {
+   "kind": "substitution",
+   "name": "abclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "insertion",
+   "name": "acachetools",
+   "of": "cachetools",
+   "rank": 127
+  },
+  {
+   "kind": "insertion",
+   "name": "acelery",
+   "of": "celery",
+   "rank": 452
+  },
+  {
+   "kind": "substitution",
+   "name": "acrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "insertion",
+   "name": "adatasets",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "insertion",
+   "name": "adjango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "adscli",
+   "of": "awscli",
+   "rank": 310
+  },
+  {
+   "kind": "substitution",
+   "name": "aevent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "substitution",
+   "name": "aexpect",
+   "of": "pexpect",
+   "rank": 243
+  },
+  {
+   "kind": "substitution",
+   "name": "afscli",
+   "of": "awscli",
+   "rank": 310
+  },
+  {
+   "kind": "substitution",
+   "name": "agboost",
+   "of": "xgboost",
+   "rank": 629
+  },
+  {
+   "kind": "substitution",
+   "name": "ai-signal",
+   "of": "aiosignal",
+   "rank": 71
+  },
+  {
+   "kind": "deletion",
+   "name": "aifile",
+   "of": "aiofile",
+   "rank": 404
+  },
+  {
+   "kind": "deletion",
+   "name": "aifiles",
+   "of": "aiofiles",
+   "rank": 241
+  },
+  {
+   "kind": "deletion",
+   "name": "aihttp",
+   "of": "aiohttp",
+   "rank": 58
+  },
+  {
+   "kind": "insertion",
+   "name": "ainvoke",
+   "of": "invoke",
+   "rank": 374
+  },
+  {
+   "kind": "insertion",
+   "name": "aio-botocore",
+   "of": "aiobotocore",
+   "rank": 39
+  },
+  {
+   "kind": "insertion",
+   "name": "aio-http",
+   "of": "aiohttp",
+   "rank": 58
+  },
+  {
+   "kind": "insertion",
+   "name": "aiohttpx",
+   "of": "aiohttp",
+   "rank": 58
+  },
+  {
+   "kind": "deletion",
+   "name": "aions",
+   "of": "aiodns",
+   "rank": 952
+  },
+  {
+   "kind": "substitution",
+   "name": "aiorqlite",
+   "of": "aiosqlite",
+   "rank": 368
+  },
+  {
+   "kind": "insertion",
+   "name": "aiosignald",
+   "of": "aiosignal",
+   "rank": 71
+  },
+  {
+   "kind": "insertion",
+   "name": "aiosignalr",
+   "of": "aiosignal",
+   "rank": 71
+  },
+  {
+   "kind": "insertion",
+   "name": "aiosqlite3",
+   "of": "aiosqlite",
+   "rank": 368
+  },
+  {
+   "kind": "deletion",
+   "name": "aisqlite",
+   "of": "aiosqlite",
+   "rank": 368
+  },
+  {
+   "kind": "substitution",
+   "name": "ajango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "alabester",
+   "of": "alabaster",
+   "rank": 860
+  },
+  {
+   "kind": "insertion",
+   "name": "alimits",
+   "of": "limits",
+   "rank": 532
+  },
+  {
+   "kind": "insertion",
+   "name": "allabaster",
+   "of": "alabaster",
+   "rank": 860
+  },
+  {
+   "kind": "substitution",
+   "name": "alnair",
+   "of": "altair",
+   "rank": 519
+  },
+  {
+   "kind": "deletion",
+   "name": "altai",
+   "of": "altair",
+   "rank": 519
+  },
+  {
+   "kind": "deletion",
+   "name": "altar",
+   "of": "altair",
+   "rank": 519
+  },
+  {
+   "kind": "substitution",
+   "name": "altasr",
+   "of": "altair",
+   "rank": 519
+  },
+  {
+   "kind": "insertion",
+   "name": "amsgpack",
+   "of": "msgpack",
+   "rank": 145
+  },
+  {
+   "kind": "insertion",
+   "name": "anest-asyncio",
+   "of": "nest-asyncio",
+   "rank": 309
+  },
+  {
+   "kind": "deletion",
+   "name": "ansicolor",
+   "of": "ansicolors",
+   "rank": 856
+  },
+  {
+   "kind": "substitution",
+   "name": "antlr4-python2-runtime",
+   "of": "antlr4-python3-runtime",
+   "rank": 421
+  },
+  {
+   "kind": "insertion",
+   "name": "aoauthlib",
+   "of": "oauthlib",
+   "rank": 131
+  },
+  {
+   "kind": "substitution",
+   "name": "aocutils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "insertion",
+   "name": "aplotly",
+   "of": "plotly",
+   "rank": 413
+  },
+  {
+   "kind": "insertion",
+   "name": "apluggy",
+   "of": "pluggy",
+   "rank": 11
+  },
+  {
+   "kind": "substitution",
+   "name": "apmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "substitution",
+   "name": "apscli",
+   "of": "awscli",
+   "rank": 310
+  },
+  {
+   "kind": "substitution",
+   "name": "apython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "arcode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "insertion",
+   "name": "arequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "aselenium",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "deletion",
+   "name": "asgire",
+   "of": "asgiref",
+   "rank": 225
+  },
+  {
+   "kind": "insertion",
+   "name": "asgirefs",
+   "of": "asgiref",
+   "rank": 225
+  },
+  {
+   "kind": "substitution",
+   "name": "astair",
+   "of": "altair",
+   "rank": 519
+  },
+  {
+   "kind": "deletion",
+   "name": "astar",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "insertion",
+   "name": "asteroid",
+   "of": "astroid",
+   "rank": 522
+  },
+  {
+   "kind": "deletion",
+   "name": "astrid",
+   "of": "astroid",
+   "rank": 522
+  },
+  {
+   "kind": "substitution",
+   "name": "astro3d",
+   "of": "astroid",
+   "rank": 522
+  },
+  {
+   "kind": "substitution",
+   "name": "astroim",
+   "of": "astroid",
+   "rank": 522
+  },
+  {
+   "kind": "substitution",
+   "name": "asyncbg",
+   "of": "asyncpg",
+   "rank": 240
+  },
+  {
+   "kind": "transposition",
+   "name": "asyncgp",
+   "of": "asyncpg",
+   "rank": 240
+  },
+  {
+   "kind": "substitution",
+   "name": "asyncmg",
+   "of": "asyncpg",
+   "rank": 240
+  },
+  {
+   "kind": "substitution",
+   "name": "asyncpd",
+   "of": "asyncpg",
+   "rank": 240
+  },
+  {
+   "kind": "insertion",
+   "name": "asyncpgw",
+   "of": "asyncpg",
+   "rank": 240
+  },
+  {
+   "kind": "insertion",
+   "name": "asyncpgx",
+   "of": "asyncpg",
+   "rank": 240
+  },
+  {
+   "kind": "substitution",
+   "name": "asyncpq",
+   "of": "asyncpg",
+   "rank": 240
+  },
+  {
+   "kind": "substitution",
+   "name": "asyncpy",
+   "of": "asyncpg",
+   "rank": 240
+  },
+  {
+   "kind": "deletion",
+   "name": "athlib",
+   "of": "authlib",
+   "rank": 248
+  },
+  {
+   "kind": "substitution",
+   "name": "authlit",
+   "of": "authlib",
+   "rank": 248
+  },
+  {
+   "kind": "substitution",
+   "name": "authlix",
+   "of": "authlib",
+   "rank": 248
+  },
+  {
+   "kind": "deletion",
+   "name": "autlib",
+   "of": "authlib",
+   "rank": 248
+  },
+  {
+   "kind": "substitution",
+   "name": "autolib",
+   "of": "authlib",
+   "rank": 248
+  },
+  {
+   "kind": "substitution",
+   "name": "avents",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "aw-cli",
+   "of": "awscli",
+   "rank": 310
+  },
+  {
+   "kind": "deletion",
+   "name": "awsli",
+   "of": "awscli",
+   "rank": 310
+  },
+  {
+   "kind": "substitution",
+   "name": "aython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "insertion",
+   "name": "backoffs",
+   "of": "backoff",
+   "rank": 224
+  },
+  {
+   "kind": "substitution",
+   "name": "bandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "bandito",
+   "of": "bandit",
+   "rank": 669
+  },
+  {
+   "kind": "insertion",
+   "name": "bandits",
+   "of": "bandit",
+   "rank": 669
+  },
+  {
+   "kind": "substitution",
+   "name": "bandyt",
+   "of": "bandit",
+   "rank": 669
+  },
+  {
+   "kind": "insertion",
+   "name": "basedpy2right",
+   "of": "basedpyright",
+   "rank": 940
+  },
+  {
+   "kind": "substitution",
+   "name": "batchling",
+   "of": "hatchling",
+   "rank": 89
+  },
+  {
+   "kind": "substitution",
+   "name": "bbclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "insertion",
+   "name": "bbcrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "substitution",
+   "name": "bcdict",
+   "of": "bidict",
+   "rank": 673
+  },
+  {
+   "kind": "substitution",
+   "name": "bcrxpt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "substitution",
+   "name": "bdflib",
+   "of": "rdflib",
+   "rank": 937
+  },
+  {
+   "kind": "deletion",
+   "name": "bdict",
+   "of": "bidict",
+   "rank": 673
+  },
+  {
+   "kind": "insertion",
+   "name": "bdocutils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "substitution",
+   "name": "bequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "bfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "substitution",
+   "name": "bigarray",
+   "of": "bitarray",
+   "rank": 942
+  },
+  {
+   "kind": "insertion",
+   "name": "bigdict",
+   "of": "bidict",
+   "rank": 673
+  },
+  {
+   "kind": "insertion",
+   "name": "billiards",
+   "of": "billiard",
+   "rank": 450
+  },
+  {
+   "kind": "substitution",
+   "name": "billow",
+   "of": "pillow",
+   "rank": 43
+  },
+  {
+   "kind": "substitution",
+   "name": "bindit",
+   "of": "bandit",
+   "rank": 669
+  },
+  {
+   "kind": "substitution",
+   "name": "biofile",
+   "of": "aiofile",
+   "rank": 404
+  },
+  {
+   "kind": "substitution",
+   "name": "biofiles",
+   "of": "aiofiles",
+   "rank": 241
+  },
+  {
+   "kind": "substitution",
+   "name": "biosignal",
+   "of": "aiosignal",
+   "rank": 71
+  },
+  {
+   "kind": "insertion",
+   "name": "bipython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "insertion",
+   "name": "bit-array",
+   "of": "bitarray",
+   "rank": 942
+  },
+  {
+   "kind": "insertion",
+   "name": "bitdict",
+   "of": "bidict",
+   "rank": 673
+  },
+  {
+   "kind": "substitution",
+   "name": "bitecode",
+   "of": "bytecode",
+   "rank": 502
+  },
+  {
+   "kind": "substitution",
+   "name": "bkrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "deletion",
+   "name": "blake",
+   "of": "blake3",
+   "rank": 916
+  },
+  {
+   "kind": "substitution",
+   "name": "blake2",
+   "of": "blake3",
+   "rank": 916
+  },
+  {
+   "kind": "substitution",
+   "name": "blanker",
+   "of": "blinker",
+   "rank": 171
+  },
+  {
+   "kind": "deletion",
+   "name": "blech",
+   "of": "bleach",
+   "rank": 361
+  },
+  {
+   "kind": "substitution",
+   "name": "blinder",
+   "of": "blinker",
+   "rank": 171
+  },
+  {
+   "kind": "insertion",
+   "name": "blinkter",
+   "of": "blinker",
+   "rank": 171
+  },
+  {
+   "kind": "substitution",
+   "name": "blinter",
+   "of": "blinker",
+   "rank": 171
+  },
+  {
+   "kind": "insertion",
+   "name": "blocket",
+   "of": "locket",
+   "rank": 667
+  },
+  {
+   "kind": "substitution",
+   "name": "blotly",
+   "of": "plotly",
+   "rank": 413
+  },
+  {
+   "kind": "transposition",
+   "name": "bnclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "deletion",
+   "name": "botcore",
+   "of": "botocore",
+   "rank": 22
+  },
+  {
+   "kind": "substitution",
+   "name": "botococe",
+   "of": "botocore",
+   "rank": 22
+  },
+  {
+   "kind": "substitution",
+   "name": "botocote",
+   "of": "botocore",
+   "rank": 22
+  },
+  {
+   "kind": "substitution",
+   "name": "botocove",
+   "of": "botocore",
+   "rank": 22
+  },
+  {
+   "kind": "substitution",
+   "name": "botscore",
+   "of": "botocore",
+   "rank": 22
+  },
+  {
+   "kind": "insertion",
+   "name": "bpandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "deletion",
+   "name": "brace",
+   "of": "bracex",
+   "rank": 429
+  },
+  {
+   "kind": "substitution",
+   "name": "braces",
+   "of": "bracex",
+   "rank": 429
+  },
+  {
+   "kind": "substitution",
+   "name": "brcode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "substitution",
+   "name": "breach",
+   "of": "bleach",
+   "rank": 361
+  },
+  {
+   "kind": "substitution",
+   "name": "briton",
+   "of": "triton",
+   "rank": 473
+  },
+  {
+   "kind": "substitution",
+   "name": "bsdict",
+   "of": "bidict",
+   "rank": 673
+  },
+  {
+   "kind": "substitution",
+   "name": "bsonschema",
+   "of": "jsonschema",
+   "rank": 48
+  },
+  {
+   "kind": "substitution",
+   "name": "bydantic",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "insertion",
+   "name": "bytecodes",
+   "of": "bytecode",
+   "rank": 502
+  },
+  {
+   "kind": "substitution",
+   "name": "bytecore",
+   "of": "bytecode",
+   "rank": 502
+  },
+  {
+   "kind": "substitution",
+   "name": "bython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "cachetoolz",
+   "of": "cachetools",
+   "rank": 127
+  },
+  {
+   "kind": "substitution",
+   "name": "candas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "candit",
+   "of": "bandit",
+   "rank": 669
+  },
+  {
+   "kind": "insertion",
+   "name": "cataloguer",
+   "of": "catalogue",
+   "rank": 745
+  },
+  {
+   "kind": "substitution",
+   "name": "catalogus",
+   "of": "catalogue",
+   "rank": 745
+  },
+  {
+   "kind": "substitution",
+   "name": "cathon",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "catplotlib",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "catsort",
+   "of": "natsort",
+   "rank": 938
+  },
+  {
+   "kind": "substitution",
+   "name": "ccrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "deletion",
+   "name": "cedapy",
+   "of": "cedarpy",
+   "rank": 505
+  },
+  {
+   "kind": "deletion",
+   "name": "celer",
+   "of": "celery",
+   "rank": 452
+  },
+  {
+   "kind": "substitution",
+   "name": "celeri",
+   "of": "celery",
+   "rank": 452
+  },
+  {
+   "kind": "substitution",
+   "name": "celerp",
+   "of": "celery",
+   "rank": 452
+  },
+  {
+   "kind": "insertion",
+   "name": "celerpy",
+   "of": "celery",
+   "rank": 452
+  },
+  {
+   "kind": "insertion",
+   "name": "celeryt",
+   "of": "celery",
+   "rank": 452
+  },
+  {
+   "kind": "substitution",
+   "name": "cevent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "deletion",
+   "name": "cfnlint",
+   "of": "cfn-lint",
+   "rank": 990
+  },
+  {
+   "kind": "substitution",
+   "name": "cfy-lint",
+   "of": "cfn-lint",
+   "rank": 990
+  },
+  {
+   "kind": "substitution",
+   "name": "charded",
+   "of": "chardet",
+   "rank": 193
+  },
+  {
+   "kind": "insertion",
+   "name": "chardet2",
+   "of": "chardet",
+   "rank": 193
+  },
+  {
+   "kind": "substitution",
+   "name": "charnet",
+   "of": "chardet",
+   "rank": 193
+  },
+  {
+   "kind": "substitution",
+   "name": "charset",
+   "of": "chardet",
+   "rank": 193
+  },
+  {
+   "kind": "insertion",
+   "name": "chython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "cidict",
+   "of": "bidict",
+   "rank": 673
+  },
+  {
+   "kind": "substitution",
+   "name": "cillow",
+   "of": "pillow",
+   "rank": 43
+  },
+  {
+   "kind": "insertion",
+   "name": "cimageio",
+   "of": "imageio",
+   "rank": 523
+  },
+  {
+   "kind": "substitution",
+   "name": "clinker",
+   "of": "blinker",
+   "rank": 171
+  },
+  {
+   "kind": "insertion",
+   "name": "cmarkdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "insertion",
+   "name": "cmsgpack",
+   "of": "msgpack",
+   "rank": 145
+  },
+  {
+   "kind": "insertion",
+   "name": "cnotebook",
+   "of": "notebook",
+   "rank": 630
+  },
+  {
+   "kind": "insertion",
+   "name": "cobbler",
+   "of": "cobble",
+   "rank": 948
+  },
+  {
+   "kind": "substitution",
+   "name": "cobblr",
+   "of": "cobble",
+   "rank": 948
+  },
+  {
+   "kind": "substitution",
+   "name": "codeenv",
+   "of": "nodeenv",
+   "rank": 165
+  },
+  {
+   "kind": "insertion",
+   "name": "coinfection",
+   "of": "confection",
+   "rank": 806
+  },
+  {
+   "kind": "substitution",
+   "name": "colars",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "deletion",
+   "name": "cololog",
+   "of": "colorlog",
+   "rank": 485
+  },
+  {
+   "kind": "insertion",
+   "name": "color-log",
+   "of": "colorlog",
+   "rank": 485
+  },
+  {
+   "kind": "substitution",
+   "name": "coloramx",
+   "of": "colorama",
+   "rank": 118
+  },
+  {
+   "kind": "insertion",
+   "name": "colored-logs",
+   "of": "coloredlogs",
+   "rank": 541
+  },
+  {
+   "kind": "deletion",
+   "name": "coloredlog",
+   "of": "coloredlogs",
+   "rank": 541
+  },
+  {
+   "kind": "deletion",
+   "name": "colorlg",
+   "of": "colorlog",
+   "rank": 485
+  },
+  {
+   "kind": "insertion",
+   "name": "colorlogs",
+   "of": "colorlog",
+   "rank": 485
+  },
+  {
+   "kind": "insertion",
+   "name": "colorlogx",
+   "of": "colorlog",
+   "rank": 485
+  },
+  {
+   "kind": "deletion",
+   "name": "colorog",
+   "of": "colorlog",
+   "rank": 485
+  },
+  {
+   "kind": "insertion",
+   "name": "colouredlogs",
+   "of": "coloredlogs",
+   "rank": 541
+  },
+  {
+   "kind": "insertion",
+   "name": "config-argparse",
+   "of": "configargparse",
+   "rank": 833
+  },
+  {
+   "kind": "insertion",
+   "name": "configargparser",
+   "of": "configargparse",
+   "rank": 833
+  },
+  {
+   "kind": "substitution",
+   "name": "cpmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "insertion",
+   "name": "cprotobuf",
+   "of": "protobuf",
+   "rank": 34
+  },
+  {
+   "kind": "insertion",
+   "name": "cpyparsing",
+   "of": "pyparsing",
+   "rank": 91
+  },
+  {
+   "kind": "insertion",
+   "name": "cpytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "cqlalchemy",
+   "of": "sqlalchemy",
+   "rank": 86
+  },
+  {
+   "kind": "insertion",
+   "name": "cqrcode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "insertion",
+   "name": "crequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "croniters",
+   "of": "croniter",
+   "rank": 303
+  },
+  {
+   "kind": "substitution",
+   "name": "cronster",
+   "of": "croniter",
+   "rank": 303
+  },
+  {
+   "kind": "deletion",
+   "name": "cryptogaphy",
+   "of": "cryptography",
+   "rank": 9
+  },
+  {
+   "kind": "deletion",
+   "name": "cryptograph",
+   "of": "cryptography",
+   "rank": 9
+  },
+  {
+   "kind": "insertion",
+   "name": "cryptographys",
+   "of": "cryptography",
+   "rank": 9
+  },
+  {
+   "kind": "deletion",
+   "name": "cryptograpy",
+   "of": "cryptography",
+   "rank": 9
+  },
+  {
+   "kind": "insertion",
+   "name": "crython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "deletion",
+   "name": "crytography",
+   "of": "cryptography",
+   "rank": 9
+  },
+  {
+   "kind": "insertion",
+   "name": "cselenium",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "insertion",
+   "name": "csemver",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "insertion",
+   "name": "ctransformers",
+   "of": "transformers",
+   "rank": 269
+  },
+  {
+   "kind": "substitution",
+   "name": "culture",
+   "of": "vulture",
+   "rank": 945
+  },
+  {
+   "kind": "insertion",
+   "name": "cunidecode",
+   "of": "unidecode",
+   "rank": 672
+  },
+  {
+   "kind": "substitution",
+   "name": "cuthon",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "cvloop",
+   "of": "uvloop",
+   "rank": 120
+  },
+  {
+   "kind": "substitution",
+   "name": "cwthon",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "deletion",
+   "name": "cycle",
+   "of": "cycler",
+   "rank": 197
+  },
+  {
+   "kind": "substitution",
+   "name": "cycles",
+   "of": "cycler",
+   "rank": 197
+  },
+  {
+   "kind": "deletion",
+   "name": "cyclops",
+   "of": "cyclopts",
+   "rank": 341
+  },
+  {
+   "kind": "substitution",
+   "name": "cycparser",
+   "of": "pycparser",
+   "rank": 13
+  },
+  {
+   "kind": "substitution",
+   "name": "cydantic",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "substitution",
+   "name": "cylint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "cymongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "cymysql",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "substitution",
+   "name": "cyopenssl",
+   "of": "pyopenssl",
+   "rank": 166
+  },
+  {
+   "kind": "substitution",
+   "name": "cytron",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "insertion",
+   "name": "dacite1",
+   "of": "dacite",
+   "rank": 737
+  },
+  {
+   "kind": "insertion",
+   "name": "dacite2",
+   "of": "dacite",
+   "rank": 737
+  },
+  {
+   "kind": "substitution",
+   "name": "dacopt",
+   "of": "docopt",
+   "rank": 763
+  },
+  {
+   "kind": "insertion",
+   "name": "dagtasets",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "insertion",
+   "name": "dalembic",
+   "of": "alembic",
+   "rank": 150
+  },
+  {
+   "kind": "deletion",
+   "name": "dango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "darkdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "substitution",
+   "name": "daspython",
+   "of": "dnspython",
+   "rank": 122
+  },
+  {
+   "kind": "substitution",
+   "name": "databricks-cdk",
+   "of": "databricks-sdk",
+   "rank": 317
+  },
+  {
+   "kind": "insertion",
+   "name": "dataclasses-hjson",
+   "of": "dataclasses-json",
+   "rank": 460
+  },
+  {
+   "kind": "insertion",
+   "name": "dataclasses-ujson",
+   "of": "dataclasses-json",
+   "rank": 460
+  },
+  {
+   "kind": "substitution",
+   "name": "datadoc",
+   "of": "datadog",
+   "rank": 428
+  },
+  {
+   "kind": "substitution",
+   "name": "datadot",
+   "of": "datadog",
+   "rank": 428
+  },
+  {
+   "kind": "substitution",
+   "name": "datafog",
+   "of": "datadog",
+   "rank": 428
+  },
+  {
+   "kind": "substitution",
+   "name": "datahog",
+   "of": "datadog",
+   "rank": 428
+  },
+  {
+   "kind": "substitution",
+   "name": "datalets",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "substitution",
+   "name": "datalog",
+   "of": "datadog",
+   "rank": 428
+  },
+  {
+   "kind": "substitution",
+   "name": "datalogue",
+   "of": "catalogue",
+   "rank": 745
+  },
+  {
+   "kind": "substitution",
+   "name": "dataparser",
+   "of": "dateparser",
+   "rank": 528
+  },
+  {
+   "kind": "insertion",
+   "name": "datasets2",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "substitution",
+   "name": "datasett",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "substitution",
+   "name": "datasetu",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "substitution",
+   "name": "datasety",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "substitution",
+   "name": "datazets",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "insertion",
+   "name": "date-parser",
+   "of": "dateparser",
+   "rank": 528
+  },
+  {
+   "kind": "deletion",
+   "name": "dateparse",
+   "of": "dateparser",
+   "rank": 528
+  },
+  {
+   "kind": "substitution",
+   "name": "dattrs",
+   "of": "cattrs",
+   "rank": 562
+  },
+  {
+   "kind": "deletion",
+   "name": "db-core",
+   "of": "dbt-core",
+   "rank": 752
+  },
+  {
+   "kind": "deletion",
+   "name": "db-extractor",
+   "of": "dbt-extractor",
+   "rank": 805
+  },
+  {
+   "kind": "substitution",
+   "name": "dbclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "substitution",
+   "name": "dbconvert",
+   "of": "nbconvert",
+   "rank": 409
+  },
+  {
+   "kind": "substitution",
+   "name": "dbl-core",
+   "of": "dbt-core",
+   "rank": 752
+  },
+  {
+   "kind": "insertion",
+   "name": "dblinker",
+   "of": "blinker",
+   "rank": 171
+  },
+  {
+   "kind": "substitution",
+   "name": "dbsl-py",
+   "of": "absl-py",
+   "rank": 468
+  },
+  {
+   "kind": "substitution",
+   "name": "dccutils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "substitution",
+   "name": "dcrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "deletion",
+   "name": "dcutils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "substitution",
+   "name": "ddcutils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "substitution",
+   "name": "debuggy",
+   "of": "debugpy",
+   "rank": 305
+  },
+  {
+   "kind": "deletion",
+   "name": "debugp",
+   "of": "debugpy",
+   "rank": 305
+  },
+  {
+   "kind": "substitution",
+   "name": "decker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "decopt",
+   "of": "docopt",
+   "rank": 763
+  },
+  {
+   "kind": "insertion",
+   "name": "decorators",
+   "of": "decorator",
+   "rank": 208
+  },
+  {
+   "kind": "insertion",
+   "name": "decoratory",
+   "of": "decorator",
+   "rank": 208
+  },
+  {
+   "kind": "substitution",
+   "name": "decutils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "insertion",
+   "name": "deep-diff",
+   "of": "deepdiff",
+   "rank": 410
+  },
+  {
+   "kind": "substitution",
+   "name": "defusedyml",
+   "of": "defusedxml",
+   "rank": 135
+  },
+  {
+   "kind": "deletion",
+   "name": "deprecate",
+   "of": "deprecated",
+   "rank": 227
+  },
+  {
+   "kind": "substitution",
+   "name": "destlib",
+   "of": "distlib",
+   "rank": 141
+  },
+  {
+   "kind": "substitution",
+   "name": "det-core",
+   "of": "dbt-core",
+   "rank": 752
+  },
+  {
+   "kind": "substitution",
+   "name": "dfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "insertion",
+   "name": "dflit-core",
+   "of": "flit-core",
+   "rank": 801
+  },
+  {
+   "kind": "substitution",
+   "name": "dictlib",
+   "of": "distlib",
+   "rank": 141
+  },
+  {
+   "kind": "substitution",
+   "name": "dimits",
+   "of": "limits",
+   "rank": 532
+  },
+  {
+   "kind": "substitution",
+   "name": "dinja2",
+   "of": "jinja2",
+   "rank": 37
+  },
+  {
+   "kind": "substitution",
+   "name": "disclib",
+   "of": "distlib",
+   "rank": 141
+  },
+  {
+   "kind": "insertion",
+   "name": "diskcache2",
+   "of": "diskcache",
+   "rank": 716
+  },
+  {
+   "kind": "substitution",
+   "name": "disklib",
+   "of": "distlib",
+   "rank": 141
+  },
+  {
+   "kind": "deletion",
+   "name": "dislib",
+   "of": "distlib",
+   "rank": 141
+  },
+  {
+   "kind": "substitution",
+   "name": "dispro",
+   "of": "distro",
+   "rank": 106
+  },
+  {
+   "kind": "substitution",
+   "name": "distcache",
+   "of": "diskcache",
+   "rank": 716
+  },
+  {
+   "kind": "substitution",
+   "name": "distri",
+   "of": "distro",
+   "rank": 106
+  },
+  {
+   "kind": "substitution",
+   "name": "distru",
+   "of": "distro",
+   "rank": 106
+  },
+  {
+   "kind": "substitution",
+   "name": "distry",
+   "of": "distro",
+   "rank": 106
+  },
+  {
+   "kind": "insertion",
+   "name": "dj-ango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "transposition",
+   "name": "djagno",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "djalgo",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "djando",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "insertion",
+   "name": "djangio",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "insertion",
+   "name": "django-filters",
+   "of": "django-filter",
+   "rank": 966
+  },
+  {
+   "kind": "insertion",
+   "name": "django-restframework",
+   "of": "djangorestframework",
+   "rank": 678
+  },
+  {
+   "kind": "insertion",
+   "name": "django-ufilter",
+   "of": "django-filter",
+   "rank": 966
+  },
+  {
+   "kind": "insertion",
+   "name": "djangok",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "insertion",
+   "name": "djangox",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "djangx",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "djangy",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "insertion",
+   "name": "djecorator",
+   "of": "decorator",
+   "rank": 208
+  },
+  {
+   "kind": "insertion",
+   "name": "djocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "djongo",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "dlflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "substitution",
+   "name": "dlt-core",
+   "of": "dbt-core",
+   "rank": 752
+  },
+  {
+   "kind": "substitution",
+   "name": "dmango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "insertion",
+   "name": "dmocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "dmt-core",
+   "of": "dbt-core",
+   "rank": 752
+  },
+  {
+   "kind": "insertion",
+   "name": "dnspython3",
+   "of": "dnspython",
+   "rank": 122
+  },
+  {
+   "kind": "substitution",
+   "name": "do-utils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "substitution",
+   "name": "doblib",
+   "of": "joblib",
+   "rank": 169
+  },
+  {
+   "kind": "insertion",
+   "name": "doc-utils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "substitution",
+   "name": "docgpt",
+   "of": "docopt",
+   "rank": 763
+  },
+  {
+   "kind": "substitution",
+   "name": "docite",
+   "of": "dacite",
+   "rank": 737
+  },
+  {
+   "kind": "substitution",
+   "name": "dock-r",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "dock8r",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "dockeb",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "docked",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "insertion",
+   "name": "dockerd",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "insertion",
+   "name": "dockerr",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "insertion",
+   "name": "dockerx",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "insertion",
+   "name": "dockery",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "insertion",
+   "name": "dockerz",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "insertion",
+   "name": "dockler",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "docklr",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "transposition",
+   "name": "dockre",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "insertion",
+   "name": "dockter",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "docler",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "deletion",
+   "name": "docop",
+   "of": "docopt",
+   "rank": 763
+  },
+  {
+   "kind": "substitution",
+   "name": "docops",
+   "of": "docopt",
+   "rank": 763
+  },
+  {
+   "kind": "insertion",
+   "name": "docopt2",
+   "of": "docopt",
+   "rank": 763
+  },
+  {
+   "kind": "insertion",
+   "name": "docopts",
+   "of": "docopt",
+   "rank": 763
+  },
+  {
+   "kind": "substitution",
+   "name": "docorator",
+   "of": "decorator",
+   "rank": 208
+  },
+  {
+   "kind": "substitution",
+   "name": "docser",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "docxer",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "dofutils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "insertion",
+   "name": "dojango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "transposition",
+   "name": "dokcer",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "deletion",
+   "name": "doker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "dokker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "domutils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "substitution",
+   "name": "dorker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "dowker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "insertion",
+   "name": "dpsutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "insertion",
+   "name": "dpylint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "insertion",
+   "name": "dpytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "dpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "drcutils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "insertion",
+   "name": "drequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "drjson",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "substitution",
+   "name": "drt-core",
+   "of": "dbt-core",
+   "rank": 752
+  },
+  {
+   "kind": "insertion",
+   "name": "dschema",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "substitution",
+   "name": "dst-core",
+   "of": "dbt-core",
+   "rank": 752
+  },
+  {
+   "kind": "deletion",
+   "name": "dstlib",
+   "of": "distlib",
+   "rank": 141
+  },
+  {
+   "kind": "substitution",
+   "name": "dstrace",
+   "of": "ddtrace",
+   "rank": 486
+  },
+  {
+   "kind": "substitution",
+   "name": "dsutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "dtt-common",
+   "of": "dbt-common",
+   "rank": 733
+  },
+  {
+   "kind": "insertion",
+   "name": "duckdbt",
+   "of": "duckdb",
+   "rank": 366
+  },
+  {
+   "kind": "substitution",
+   "name": "duckdf",
+   "of": "duckdb",
+   "rank": 366
+  },
+  {
+   "kind": "substitution",
+   "name": "duckdi",
+   "of": "duckdb",
+   "rank": 366
+  },
+  {
+   "kind": "substitution",
+   "name": "duckdq",
+   "of": "duckdb",
+   "rank": 366
+  },
+  {
+   "kind": "substitution",
+   "name": "ducker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "dvt-adapters",
+   "of": "dbt-adapters",
+   "rank": 728
+  },
+  {
+   "kind": "substitution",
+   "name": "dvt-core",
+   "of": "dbt-core",
+   "rank": 752
+  },
+  {
+   "kind": "insertion",
+   "name": "dyfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "substitution",
+   "name": "dython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "dzdata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "deletion",
+   "name": "easel",
+   "of": "weasel",
+   "rank": 821
+  },
+  {
+   "kind": "deletion",
+   "name": "easyprint",
+   "of": "weasyprint",
+   "rank": 540
+  },
+  {
+   "kind": "substitution",
+   "name": "ebclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "substitution",
+   "name": "edflib",
+   "of": "rdflib",
+   "rank": 937
+  },
+  {
+   "kind": "substitution",
+   "name": "edtrace",
+   "of": "ddtrace",
+   "rank": 486
+  },
+  {
+   "kind": "substitution",
+   "name": "eevent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "substitution",
+   "name": "efinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "deletion",
+   "name": "einop",
+   "of": "einops",
+   "rank": 742
+  },
+  {
+   "kind": "deletion",
+   "name": "elastic-transpor",
+   "of": "elastic-transport",
+   "rank": 787
+  },
+  {
+   "kind": "insertion",
+   "name": "elastic-transports",
+   "of": "elastic-transport",
+   "rank": 787
+  },
+  {
+   "kind": "insertion",
+   "name": "elasticsearch1",
+   "of": "elasticsearch",
+   "rank": 581
+  },
+  {
+   "kind": "insertion",
+   "name": "elasticsearch2",
+   "of": "elasticsearch",
+   "rank": 581
+  },
+  {
+   "kind": "insertion",
+   "name": "elasticsearch5",
+   "of": "elasticsearch",
+   "rank": 581
+  },
+  {
+   "kind": "insertion",
+   "name": "elasticsearch9",
+   "of": "elasticsearch",
+   "rank": 581
+  },
+  {
+   "kind": "insertion",
+   "name": "eloguru",
+   "of": "loguru",
+   "rank": 337
+  },
+  {
+   "kind": "deletion",
+   "name": "email-validaor",
+   "of": "email-validator",
+   "rank": 163
+  },
+  {
+   "kind": "deletion",
+   "name": "emailvalidator",
+   "of": "email-validator",
+   "rank": 163
+  },
+  {
+   "kind": "substitution",
+   "name": "enstaller",
+   "of": "installer",
+   "rank": 415
+  },
+  {
+   "kind": "deletion",
+   "name": "enver",
+   "of": "envier",
+   "rank": 531
+  },
+  {
+   "kind": "deletion",
+   "name": "envie",
+   "of": "envier",
+   "rank": 531
+  },
+  {
+   "kind": "substitution",
+   "name": "enview",
+   "of": "envier",
+   "rank": 531
+  },
+  {
+   "kind": "deletion",
+   "name": "envir",
+   "of": "envier",
+   "rank": 531
+  },
+  {
+   "kind": "substitution",
+   "name": "envoke",
+   "of": "invoke",
+   "rank": 374
+  },
+  {
+   "kind": "substitution",
+   "name": "epscheduler",
+   "of": "apscheduler",
+   "rank": 513
+  },
+  {
+   "kind": "insertion",
+   "name": "epydeck",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "substitution",
+   "name": "epython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "insertion",
+   "name": "erequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "eresponses",
+   "of": "responses",
+   "rank": 391
+  },
+  {
+   "kind": "substitution",
+   "name": "esutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "insertion",
+   "name": "etornado",
+   "of": "tornado",
+   "rank": 264
+  },
+  {
+   "kind": "insertion",
+   "name": "etrafilatura",
+   "of": "trafilatura",
+   "rank": 989
+  },
+  {
+   "kind": "substitution",
+   "name": "evenis",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "deletion",
+   "name": "event",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "eventa",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "eventi",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "evento",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "insertion",
+   "name": "eventus",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "eventx",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "eventy",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "eventz",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "evloop",
+   "of": "uvloop",
+   "rank": 120
+  },
+  {
+   "kind": "insertion",
+   "name": "exceptiongroups",
+   "of": "exceptiongroup",
+   "rank": 142
+  },
+  {
+   "kind": "substitution",
+   "name": "exhash",
+   "of": "xxhash",
+   "rank": 204
+  },
+  {
+   "kind": "deletion",
+   "name": "expect",
+   "of": "pexpect",
+   "rank": 243
+  },
+  {
+   "kind": "substitution",
+   "name": "eytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "ezdata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "insertion",
+   "name": "faastapi",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "deletion",
+   "name": "factory-bo",
+   "of": "factory-boy",
+   "rank": 756
+  },
+  {
+   "kind": "substitution",
+   "name": "factory-bot",
+   "of": "factory-boy",
+   "rank": 756
+  },
+  {
+   "kind": "substitution",
+   "name": "faktory-boy",
+   "of": "factory-boy",
+   "rank": 756
+  },
+  {
+   "kind": "substitution",
+   "name": "fandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "deletion",
+   "name": "fasta",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "substitution",
+   "name": "fastaai",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "fastac",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "substitution",
+   "name": "fastacp",
+   "of": "fastmcp",
+   "rank": 408
+  },
+  {
+   "kind": "substitution",
+   "name": "fastaf",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "substitution",
+   "name": "fastagi",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "fastami",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "fastani",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "fastap2",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "insertion",
+   "name": "fastapi-ccli",
+   "of": "fastapi-cli",
+   "rank": 467
+  },
+  {
+   "kind": "substitution",
+   "name": "fastapi-cls",
+   "of": "fastapi-cli",
+   "rank": 467
+  },
+  {
+   "kind": "substitution",
+   "name": "fastapi2cli",
+   "of": "fastapi-cli",
+   "rank": 467
+  },
+  {
+   "kind": "deletion",
+   "name": "fastapicli",
+   "of": "fastapi-cli",
+   "rank": 467
+  },
+  {
+   "kind": "insertion",
+   "name": "fastapis",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "insertion",
+   "name": "fastapix",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "fastapp",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "fastapp-cli",
+   "of": "fastapi-cli",
+   "rank": 467
+  },
+  {
+   "kind": "substitution",
+   "name": "fastapy",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "fastaq",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "insertion",
+   "name": "fastarg",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "insertion",
+   "name": "fastart",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "insertion",
+   "name": "fastasr",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "substitution",
+   "name": "fastax",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "substitution",
+   "name": "fastcode",
+   "of": "fastcore",
+   "rank": 766
+  },
+  {
+   "kind": "substitution",
+   "name": "fastcord",
+   "of": "fastcore",
+   "rank": 766
+  },
+  {
+   "kind": "insertion",
+   "name": "fastcoref",
+   "of": "fastcore",
+   "rank": 766
+  },
+  {
+   "kind": "insertion",
+   "name": "fastcorex",
+   "of": "fastcore",
+   "rank": 766
+  },
+  {
+   "kind": "substitution",
+   "name": "fastcorn",
+   "of": "fastcore",
+   "rank": 766
+  },
+  {
+   "kind": "deletion",
+   "name": "fastcp",
+   "of": "fastmcp",
+   "rank": 408
+  },
+  {
+   "kind": "insertion",
+   "name": "fastdar",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "substitution",
+   "name": "faster",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "insertion",
+   "name": "faster-whisper2",
+   "of": "faster-whisper",
+   "rank": 963
+  },
+  {
+   "kind": "substitution",
+   "name": "fastgcp",
+   "of": "fastmcp",
+   "rank": 408
+  },
+  {
+   "kind": "substitution",
+   "name": "fasthr",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "substitution",
+   "name": "fastlr",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "substitution",
+   "name": "fastmap",
+   "of": "fastmcp",
+   "rank": 408
+  },
+  {
+   "kind": "deletion",
+   "name": "fastmp",
+   "of": "fastmcp",
+   "rank": 408
+  },
+  {
+   "kind": "substitution",
+   "name": "fastmpp",
+   "of": "fastmcp",
+   "rank": 408
+  },
+  {
+   "kind": "deletion",
+   "name": "fastr",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "insertion",
+   "name": "fastrapi",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "fastrpi",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "insertion",
+   "name": "fastsar",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "insertion",
+   "name": "fastscore",
+   "of": "fastcore",
+   "rank": 766
+  },
+  {
+   "kind": "substitution",
+   "name": "fastsr",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "insertion",
+   "name": "fastuuid7",
+   "of": "fastuuid",
+   "rank": 334
+  },
+  {
+   "kind": "insertion",
+   "name": "fastvar",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "insertion",
+   "name": "fastwapi",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "faztapi",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "fcrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "substitution",
+   "name": "feather",
+   "of": "leather",
+   "rank": 793
+  },
+  {
+   "kind": "deletion",
+   "name": "feedparer",
+   "of": "feedparser",
+   "rank": 968
+  },
+  {
+   "kind": "substitution",
+   "name": "festar",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "substitution",
+   "name": "fexpect",
+   "of": "pexpect",
+   "rank": 243
+  },
+  {
+   "kind": "insertion",
+   "name": "fidentify",
+   "of": "identify",
+   "rank": 209
+  },
+  {
+   "kind": "insertion",
+   "name": "fileblock",
+   "of": "filelock",
+   "rank": 49
+  },
+  {
+   "kind": "insertion",
+   "name": "filetypes",
+   "of": "filetype",
+   "rank": 518
+  },
+  {
+   "kind": "deletion",
+   "name": "finance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "substitution",
+   "name": "finops",
+   "of": "einops",
+   "rank": 742
+  },
+  {
+   "kind": "deletion",
+   "name": "finpython",
+   "of": "findpython",
+   "rank": 589
+  },
+  {
+   "kind": "substitution",
+   "name": "firedis",
+   "of": "hiredis",
+   "rank": 572
+  },
+  {
+   "kind": "substitution",
+   "name": "fistro",
+   "of": "distro",
+   "rank": 106
+  },
+  {
+   "kind": "insertion",
+   "name": "flake82",
+   "of": "flake8",
+   "rank": 514
+  },
+  {
+   "kind": "substitution",
+   "name": "flake9",
+   "of": "flake8",
+   "rank": 514
+  },
+  {
+   "kind": "substitution",
+   "name": "flaked",
+   "of": "flake8",
+   "rank": 514
+  },
+  {
+   "kind": "substitution",
+   "name": "flaken",
+   "of": "flake8",
+   "rank": 514
+  },
+  {
+   "kind": "substitution",
+   "name": "flaker",
+   "of": "flake8",
+   "rank": 514
+  },
+  {
+   "kind": "substitution",
+   "name": "flakey",
+   "of": "flake8",
+   "rank": 514
+  },
+  {
+   "kind": "substitution",
+   "name": "flask-core",
+   "of": "flask-cors",
+   "rank": 492
+  },
+  {
+   "kind": "deletion",
+   "name": "flask-cos",
+   "of": "flask-cors",
+   "rank": 492
+  },
+  {
+   "kind": "insertion",
+   "name": "flastapi",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "flet-core",
+   "of": "flit-core",
+   "rank": 801
+  },
+  {
+   "kind": "insertion",
+   "name": "flint-core",
+   "of": "flit-core",
+   "rank": 801
+  },
+  {
+   "kind": "substitution",
+   "name": "flowapi",
+   "of": "slowapi",
+   "rank": 750
+  },
+  {
+   "kind": "substitution",
+   "name": "focker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "deletion",
+   "name": "fontools",
+   "of": "fonttools",
+   "rank": 144
+  },
+  {
+   "kind": "insertion",
+   "name": "fpandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "fpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "insertion",
+   "name": "frequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "frozenlist2",
+   "of": "frozenlist",
+   "rank": 68
+  },
+  {
+   "kind": "deletion",
+   "name": "frozndict",
+   "of": "frozendict",
+   "rank": 984
+  },
+  {
+   "kind": "insertion",
+   "name": "fschema",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "insertion",
+   "name": "fsphinx",
+   "of": "sphinx",
+   "rank": 832
+  },
+  {
+   "kind": "substitution",
+   "name": "fsrest",
+   "of": "msrest",
+   "rank": 431
+  },
+  {
+   "kind": "deletion",
+   "name": "fstar",
+   "of": "fastar",
+   "rank": 565
+  },
+  {
+   "kind": "substitution",
+   "name": "fsutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "fuckdb",
+   "of": "duckdb",
+   "rank": 366
+  },
+  {
+   "kind": "substitution",
+   "name": "funicorn",
+   "of": "gunicorn",
+   "rank": 263
+  },
+  {
+   "kind": "substitution",
+   "name": "futura",
+   "of": "future",
+   "rank": 484
+  },
+  {
+   "kind": "insertion",
+   "name": "futured",
+   "of": "future",
+   "rank": 484
+  },
+  {
+   "kind": "substitution",
+   "name": "fython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "gbclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "substitution",
+   "name": "gbt-core",
+   "of": "dbt-core",
+   "rank": 752
+  },
+  {
+   "kind": "substitution",
+   "name": "gdflib",
+   "of": "rdflib",
+   "rank": 937
+  },
+  {
+   "kind": "substitution",
+   "name": "geather",
+   "of": "leather",
+   "rank": 793
+  },
+  {
+   "kind": "substitution",
+   "name": "gencon",
+   "of": "genson",
+   "rank": 903
+  },
+  {
+   "kind": "insertion",
+   "name": "genopandas",
+   "of": "geopandas",
+   "rank": 976
+  },
+  {
+   "kind": "substitution",
+   "name": "gensen",
+   "of": "genson",
+   "rank": 903
+  },
+  {
+   "kind": "substitution",
+   "name": "gensin",
+   "of": "genson",
+   "rank": 903
+  },
+  {
+   "kind": "deletion",
+   "name": "gensn",
+   "of": "genson",
+   "rank": 903
+  },
+  {
+   "kind": "substitution",
+   "name": "gensor",
+   "of": "genson",
+   "rank": 903
+  },
+  {
+   "kind": "substitution",
+   "name": "gensyn",
+   "of": "genson",
+   "rank": 903
+  },
+  {
+   "kind": "substitution",
+   "name": "gerent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "substitution",
+   "name": "getent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "insertion",
+   "name": "ghp-import2",
+   "of": "ghp-import",
+   "rank": 929
+  },
+  {
+   "kind": "substitution",
+   "name": "gignore",
+   "of": "rignore",
+   "rank": 552
+  },
+  {
+   "kind": "substitution",
+   "name": "giofile",
+   "of": "aiofile",
+   "rank": 404
+  },
+  {
+   "kind": "substitution",
+   "name": "gispython",
+   "of": "gitpython",
+   "rank": 220
+  },
+  {
+   "kind": "substitution",
+   "name": "gixpython",
+   "of": "gitpython",
+   "rank": 220
+  },
+  {
+   "kind": "substitution",
+   "name": "glinker",
+   "of": "blinker",
+   "rank": 171
+  },
+  {
+   "kind": "substitution",
+   "name": "gobble",
+   "of": "cobble",
+   "rank": 948
+  },
+  {
+   "kind": "substitution",
+   "name": "google-cloud-dms",
+   "of": "google-cloud-kms",
+   "rank": 913
+  },
+  {
+   "kind": "deletion",
+   "name": "gpclib",
+   "of": "grpclib",
+   "rank": 447
+  },
+  {
+   "kind": "substitution",
+   "name": "gpscheduler",
+   "of": "apscheduler",
+   "rank": 513
+  },
+  {
+   "kind": "substitution",
+   "name": "gpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "gqlalchemy",
+   "of": "sqlalchemy",
+   "rank": 86
+  },
+  {
+   "kind": "substitution",
+   "name": "graffe",
+   "of": "griffe",
+   "rank": 730
+  },
+  {
+   "kind": "insertion",
+   "name": "grapheine",
+   "of": "graphene",
+   "rank": 662
+  },
+  {
+   "kind": "deletion",
+   "name": "graphen",
+   "of": "graphene",
+   "rank": 662
+  },
+  {
+   "kind": "insertion",
+   "name": "graphenex",
+   "of": "graphene",
+   "rank": 662
+  },
+  {
+   "kind": "substitution",
+   "name": "grapheno",
+   "of": "graphene",
+   "rank": 662
+  },
+  {
+   "kind": "substitution",
+   "name": "graphent",
+   "of": "graphene",
+   "rank": 662
+  },
+  {
+   "kind": "substitution",
+   "name": "graphenv",
+   "of": "graphene",
+   "rank": 662
+  },
+  {
+   "kind": "substitution",
+   "name": "graphine",
+   "of": "graphene",
+   "rank": 662
+  },
+  {
+   "kind": "substitution",
+   "name": "graphone",
+   "of": "graphene",
+   "rank": 662
+  },
+  {
+   "kind": "substitution",
+   "name": "graphyne",
+   "of": "graphene",
+   "rank": 662
+  },
+  {
+   "kind": "deletion",
+   "name": "greenet",
+   "of": "greenlet",
+   "rank": 88
+  },
+  {
+   "kind": "substitution",
+   "name": "greenlit",
+   "of": "greenlet",
+   "rank": 88
+  },
+  {
+   "kind": "substitution",
+   "name": "greennet",
+   "of": "greenlet",
+   "rank": 88
+  },
+  {
+   "kind": "deletion",
+   "name": "griff",
+   "of": "griffe",
+   "rank": 730
+  },
+  {
+   "kind": "deletion",
+   "name": "grpclb",
+   "of": "grpclib",
+   "rank": 447
+  },
+  {
+   "kind": "transposition",
+   "name": "grpico",
+   "of": "grpcio",
+   "rank": 92
+  },
+  {
+   "kind": "insertion",
+   "name": "gspread2",
+   "of": "gspread",
+   "rank": 600
+  },
+  {
+   "kind": "substitution",
+   "name": "gspreed",
+   "of": "gspread",
+   "rank": 600
+  },
+  {
+   "kind": "substitution",
+   "name": "gsrest",
+   "of": "msrest",
+   "rank": 431
+  },
+  {
+   "kind": "insertion",
+   "name": "gstripe",
+   "of": "stripe",
+   "rank": 470
+  },
+  {
+   "kind": "insertion",
+   "name": "gtokenizers",
+   "of": "tokenizers",
+   "rank": 156
+  },
+  {
+   "kind": "insertion",
+   "name": "gtwisted",
+   "of": "twisted",
+   "rank": 994
+  },
+  {
+   "kind": "substitution",
+   "name": "gumicorn",
+   "of": "gunicorn",
+   "rank": 263
+  },
+  {
+   "kind": "insertion",
+   "name": "gwebsockets",
+   "of": "websockets",
+   "rank": 64
+  },
+  {
+   "kind": "substitution",
+   "name": "gwilio",
+   "of": "twilio",
+   "rank": 765
+  },
+  {
+   "kind": "substitution",
+   "name": "gxhash",
+   "of": "xxhash",
+   "rank": 204
+  },
+  {
+   "kind": "substitution",
+   "name": "gython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "handit",
+   "of": "bandit",
+   "rank": 669
+  },
+  {
+   "kind": "deletion",
+   "name": "harset-normalizer",
+   "of": "charset-normalizer",
+   "rank": 7
+  },
+  {
+   "kind": "deletion",
+   "name": "hatching",
+   "of": "hatchling",
+   "rank": 89
+  },
+  {
+   "kind": "substitution",
+   "name": "hcrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "substitution",
+   "name": "helenium",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "substitution",
+   "name": "henson",
+   "of": "genson",
+   "rank": 903
+  },
+  {
+   "kind": "substitution",
+   "name": "hgboost",
+   "of": "xgboost",
+   "rank": 629
+  },
+  {
+   "kind": "insertion",
+   "name": "hipython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "hocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "deletion",
+   "name": "holiday",
+   "of": "holidays",
+   "rank": 638
+  },
+  {
+   "kind": "insertion",
+   "name": "hrequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "htmldata",
+   "of": "htmldate",
+   "rank": 901
+  },
+  {
+   "kind": "insertion",
+   "name": "http-tools",
+   "of": "httptools",
+   "rank": 124
+  },
+  {
+   "kind": "deletion",
+   "name": "http2",
+   "of": "httpx2",
+   "rank": 98
+  },
+  {
+   "kind": "substitution",
+   "name": "httpcode",
+   "of": "httpcore",
+   "rank": 32
+  },
+  {
+   "kind": "substitution",
+   "name": "httpcord",
+   "of": "httpcore",
+   "rank": 32
+  },
+  {
+   "kind": "substitution",
+   "name": "httpxo",
+   "of": "httpx2",
+   "rank": 98
+  },
+  {
+   "kind": "substitution",
+   "name": "httpxr",
+   "of": "httpx2",
+   "rank": 98
+  },
+  {
+   "kind": "substitution",
+   "name": "httpxx",
+   "of": "httpx2",
+   "rank": 98
+  },
+  {
+   "kind": "substitution",
+   "name": "httpxy",
+   "of": "httpx2",
+   "rank": 98
+  },
+  {
+   "kind": "substitution",
+   "name": "humanice",
+   "of": "humanize",
+   "rank": 445
+  },
+  {
+   "kind": "insertion",
+   "name": "humanizer",
+   "of": "humanize",
+   "rank": 445
+  },
+  {
+   "kind": "insertion",
+   "name": "humansize",
+   "of": "humanize",
+   "rank": 445
+  },
+  {
+   "kind": "substitution",
+   "name": "hvicorn",
+   "of": "uvicorn",
+   "rank": 44
+  },
+  {
+   "kind": "substitution",
+   "name": "hvloop",
+   "of": "uvloop",
+   "rank": 120
+  },
+  {
+   "kind": "substitution",
+   "name": "hybra-core",
+   "of": "hydra-core",
+   "rank": 932
+  },
+  {
+   "kind": "insertion",
+   "name": "hydrag-core",
+   "of": "hydra-core",
+   "rank": 932
+  },
+  {
+   "kind": "substitution",
+   "name": "hyperclip",
+   "of": "pyperclip",
+   "rank": 343
+  },
+  {
+   "kind": "insertion",
+   "name": "hyperframes",
+   "of": "hyperframe",
+   "rank": 182
+  },
+  {
+   "kind": "substitution",
+   "name": "hyphen",
+   "of": "pyphen",
+   "rank": 537
+  },
+  {
+   "kind": "insertion",
+   "name": "hypothesise",
+   "of": "hypothesis",
+   "rank": 384
+  },
+  {
+   "kind": "substitution",
+   "name": "hytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "hython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "ibclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "insertion",
+   "name": "ibpykernel",
+   "of": "ipykernel",
+   "rank": 389
+  },
+  {
+   "kind": "insertion",
+   "name": "ibpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "identipy",
+   "of": "identify",
+   "rank": 209
+  },
+  {
+   "kind": "deletion",
+   "name": "idict",
+   "of": "bidict",
+   "rank": 673
+  },
+  {
+   "kind": "insertion",
+   "name": "idocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "insertion",
+   "name": "ifastapi",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "insertion",
+   "name": "iflake8",
+   "of": "flake8",
+   "rank": 514
+  },
+  {
+   "kind": "insertion",
+   "name": "ifuture",
+   "of": "future",
+   "rank": 484
+  },
+  {
+   "kind": "substitution",
+   "name": "iidict",
+   "of": "bidict",
+   "rank": 673
+  },
+  {
+   "kind": "insertion",
+   "name": "imagesizer",
+   "of": "imagesize",
+   "rank": 808
+  },
+  {
+   "kind": "insertion",
+   "name": "imarkdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "insertion",
+   "name": "imatplotlib",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "insertion",
+   "name": "impython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "insertion",
+   "name": "indentify",
+   "of": "identify",
+   "rank": 209
+  },
+  {
+   "kind": "substitution",
+   "name": "inidiff",
+   "of": "unidiff",
+   "rank": 650
+  },
+  {
+   "kind": "substitution",
+   "name": "inquire-py",
+   "of": "inquirerpy",
+   "rank": 969
+  },
+  {
+   "kind": "substitution",
+   "name": "invode",
+   "of": "invoke",
+   "rank": 374
+  },
+  {
+   "kind": "insertion",
+   "name": "invoker",
+   "of": "invoke",
+   "rank": 374
+  },
+  {
+   "kind": "deletion",
+   "name": "ip-api",
+   "of": "pip-api",
+   "rank": 569
+  },
+  {
+   "kind": "insertion",
+   "name": "ipandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "ipydeck",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "substitution",
+   "name": "ipyfernel",
+   "of": "ipykernel",
+   "rank": 389
+  },
+  {
+   "kind": "insertion",
+   "name": "ipymongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "insertion",
+   "name": "ipython-utils",
+   "of": "python-utils",
+   "rank": 848
+  },
+  {
+   "kind": "deletion",
+   "name": "iredis",
+   "of": "hiredis",
+   "rank": 572
+  },
+  {
+   "kind": "substitution",
+   "name": "iscrypto",
+   "of": "oscrypto",
+   "rank": 867
+  },
+  {
+   "kind": "insertion",
+   "name": "iseaborn",
+   "of": "seaborn",
+   "rank": 635
+  },
+  {
+   "kind": "insertion",
+   "name": "iselenium",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "substitution",
+   "name": "isodata",
+   "of": "isodate",
+   "rank": 161
+  },
+  {
+   "kind": "insertion",
+   "name": "isodate2",
+   "of": "isodate",
+   "rank": 161
+  },
+  {
+   "kind": "substitution",
+   "name": "isofate",
+   "of": "isodate",
+   "rank": 161
+  },
+  {
+   "kind": "substitution",
+   "name": "j-crypto",
+   "of": "jwcrypto",
+   "rank": 875
+  },
+  {
+   "kind": "insertion",
+   "name": "jamespath",
+   "of": "jmespath",
+   "rank": 50
+  },
+  {
+   "kind": "substitution",
+   "name": "jarkdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "deletion",
+   "name": "jblib",
+   "of": "joblib",
+   "rank": 169
+  },
+  {
+   "kind": "substitution",
+   "name": "jccrypto",
+   "of": "jwcrypto",
+   "rank": 875
+  },
+  {
+   "kind": "substitution",
+   "name": "jevent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "insertion",
+   "name": "jevents",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "jfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "substitution",
+   "name": "jimplejson",
+   "of": "simplejson",
+   "rank": 469
+  },
+  {
+   "kind": "deletion",
+   "name": "jinja",
+   "of": "jinja2",
+   "rank": 37
+  },
+  {
+   "kind": "substitution",
+   "name": "jinjaq",
+   "of": "jinja2",
+   "rank": 37
+  },
+  {
+   "kind": "substitution",
+   "name": "jinjat",
+   "of": "jinja2",
+   "rank": 37
+  },
+  {
+   "kind": "substitution",
+   "name": "jinjax",
+   "of": "jinja2",
+   "rank": 37
+  },
+  {
+   "kind": "insertion",
+   "name": "jinjia2",
+   "of": "jinja2",
+   "rank": 37
+  },
+  {
+   "kind": "insertion",
+   "name": "jipython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "insertion",
+   "name": "jobslib",
+   "of": "joblib",
+   "rank": 169
+  },
+  {
+   "kind": "substitution",
+   "name": "jocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "joklib",
+   "of": "joblib",
+   "rank": 169
+  },
+  {
+   "kind": "deletion",
+   "name": "jolib",
+   "of": "joblib",
+   "rank": 169
+  },
+  {
+   "kind": "deletion",
+   "name": "jonschema",
+   "of": "jsonschema",
+   "rank": 48
+  },
+  {
+   "kind": "substitution",
+   "name": "jpywidgets",
+   "of": "ipywidgets",
+   "rank": 574
+  },
+  {
+   "kind": "insertion",
+   "name": "jrequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "jrjson",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "insertion",
+   "name": "jschema",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "insertion",
+   "name": "json-lines",
+   "of": "jsonlines",
+   "rank": 971
+  },
+  {
+   "kind": "insertion",
+   "name": "json-patch",
+   "of": "jsonpatch",
+   "rank": 251
+  },
+  {
+   "kind": "insertion",
+   "name": "json-pointer",
+   "of": "jsonpointer",
+   "rank": 216
+  },
+  {
+   "kind": "insertion",
+   "name": "json-schema",
+   "of": "jsonschema",
+   "rank": 48
+  },
+  {
+   "kind": "insertion",
+   "name": "json2schema",
+   "of": "jsonschema",
+   "rank": 48
+  },
+  {
+   "kind": "deletion",
+   "name": "jsonline",
+   "of": "jsonlines",
+   "rank": 971
+  },
+  {
+   "kind": "substitution",
+   "name": "jsonmatch",
+   "of": "jsonpatch",
+   "rank": 251
+  },
+  {
+   "kind": "insertion",
+   "name": "jsonpatchx",
+   "of": "jsonpatch",
+   "rank": 251
+  },
+  {
+   "kind": "substitution",
+   "name": "jsonpath-ig",
+   "of": "jsonpath-ng",
+   "rank": 414
+  },
+  {
+   "kind": "substitution",
+   "name": "jsonpath-nz",
+   "of": "jsonpath-ng",
+   "rank": 414
+  },
+  {
+   "kind": "insertion",
+   "name": "jsonpickler",
+   "of": "jsonpickle",
+   "rank": 986
+  },
+  {
+   "kind": "substitution",
+   "name": "jsonres",
+   "of": "jsonref",
+   "rank": 338
+  },
+  {
+   "kind": "insertion",
+   "name": "jsonschemax",
+   "of": "jsonschema",
+   "rank": 48
+  },
+  {
+   "kind": "insertion",
+   "name": "jsphinx",
+   "of": "sphinx",
+   "rank": 832
+  },
+  {
+   "kind": "substitution",
+   "name": "jsproto",
+   "of": "wsproto",
+   "rank": 359
+  },
+  {
+   "kind": "deletion",
+   "name": "jupytercore",
+   "of": "jupyter-core",
+   "rank": 300
+  },
+  {
+   "kind": "insertion",
+   "name": "jupyters-server",
+   "of": "jupyter-server",
+   "rank": 558
+  },
+  {
+   "kind": "insertion",
+   "name": "jvirtualenv",
+   "of": "virtualenv",
+   "rank": 134
+  },
+  {
+   "kind": "substitution",
+   "name": "jymysql",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "insertion",
+   "name": "kafka-python3",
+   "of": "kafka-python",
+   "rank": 890
+  },
+  {
+   "kind": "substitution",
+   "name": "keewee",
+   "of": "peewee",
+   "rank": 517
+  },
+  {
+   "kind": "substitution",
+   "name": "kevent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "insertion",
+   "name": "keyrings",
+   "of": "keyring",
+   "rank": 205
+  },
+  {
+   "kind": "substitution",
+   "name": "kfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "substitution",
+   "name": "kjango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "insertion",
+   "name": "klimits",
+   "of": "limits",
+   "rank": 532
+  },
+  {
+   "kind": "substitution",
+   "name": "kotocore",
+   "of": "botocore",
+   "rank": 22
+  },
+  {
+   "kind": "substitution",
+   "name": "koverage",
+   "of": "coverage",
+   "rank": 108
+  },
+  {
+   "kind": "insertion",
+   "name": "kpandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "kpygithub",
+   "of": "pygithub",
+   "rank": 477
+  },
+  {
+   "kind": "substitution",
+   "name": "kqlalchemy",
+   "of": "sqlalchemy",
+   "rank": 86
+  },
+  {
+   "kind": "insertion",
+   "name": "ksphinx",
+   "of": "sphinx",
+   "rank": 832
+  },
+  {
+   "kind": "substitution",
+   "name": "kstandard",
+   "of": "zstandard",
+   "rank": 173
+  },
+  {
+   "kind": "substitution",
+   "name": "ksycopg2",
+   "of": "psycopg2",
+   "rank": 390
+  },
+  {
+   "kind": "insertion",
+   "name": "ktransformers",
+   "of": "transformers",
+   "rank": 269
+  },
+  {
+   "kind": "insertion",
+   "name": "ktriton",
+   "of": "triton",
+   "rank": 473
+  },
+  {
+   "kind": "substitution",
+   "name": "kytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "kython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "landit",
+   "of": "bandit",
+   "rank": 669
+  },
+  {
+   "kind": "substitution",
+   "name": "langchain-code",
+   "of": "langchain-core",
+   "rank": 207
+  },
+  {
+   "kind": "substitution",
+   "name": "langchain-coze",
+   "of": "langchain-core",
+   "rank": 207
+  },
+  {
+   "kind": "insertion",
+   "name": "langchain-openapi",
+   "of": "langchain-openai",
+   "rank": 511
+  },
+  {
+   "kind": "insertion",
+   "name": "langchainn",
+   "of": "langchain",
+   "rank": 198
+  },
+  {
+   "kind": "insertion",
+   "name": "langchaint",
+   "of": "langchain",
+   "rank": 198
+  },
+  {
+   "kind": "transposition",
+   "name": "langchian",
+   "of": "langchain",
+   "rank": 198
+  },
+  {
+   "kind": "deletion",
+   "name": "langcode",
+   "of": "langcodes",
+   "rank": 992
+  },
+  {
+   "kind": "substitution",
+   "name": "lastapi",
+   "of": "fastapi",
+   "rank": 65
+  },
+  {
+   "kind": "substitution",
+   "name": "lastuuid",
+   "of": "fastuuid",
+   "rank": 334
+  },
+  {
+   "kind": "deletion",
+   "name": "lather",
+   "of": "leather",
+   "rank": 793
+  },
+  {
+   "kind": "substitution",
+   "name": "lbt-core",
+   "of": "dbt-core",
+   "rank": 752
+  },
+  {
+   "kind": "insertion",
+   "name": "ldjango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "deletion",
+   "name": "levenstein",
+   "of": "levenshtein",
+   "rank": 949
+  },
+  {
+   "kind": "substitution",
+   "name": "libcdt",
+   "of": "libcst",
+   "rank": 546
+  },
+  {
+   "kind": "substitution",
+   "name": "libcsv",
+   "of": "libcst",
+   "rank": 546
+  },
+  {
+   "kind": "substitution",
+   "name": "libest",
+   "of": "libcst",
+   "rank": 546
+  },
+  {
+   "kind": "substitution",
+   "name": "lifffile",
+   "of": "tifffile",
+   "rank": 755
+  },
+  {
+   "kind": "deletion",
+   "name": "limis",
+   "of": "limits",
+   "rank": 532
+  },
+  {
+   "kind": "deletion",
+   "name": "limit",
+   "of": "limits",
+   "rank": 532
+  },
+  {
+   "kind": "insertion",
+   "name": "limitys",
+   "of": "limits",
+   "rank": 532
+  },
+  {
+   "kind": "deletion",
+   "name": "linker",
+   "of": "blinker",
+   "rank": 171
+  },
+  {
+   "kind": "deletion",
+   "name": "lit-core",
+   "of": "flit-core",
+   "rank": 801
+  },
+  {
+   "kind": "substitution",
+   "name": "liteglm",
+   "of": "litellm",
+   "rank": 295
+  },
+  {
+   "kind": "insertion",
+   "name": "litellm2",
+   "of": "litellm",
+   "rank": 295
+  },
+  {
+   "kind": "deletion",
+   "name": "litelm",
+   "of": "litellm",
+   "rank": 295
+  },
+  {
+   "kind": "substitution",
+   "name": "livellm",
+   "of": "litellm",
+   "rank": 295
+  },
+  {
+   "kind": "deletion",
+   "name": "llmlite",
+   "of": "llvmlite",
+   "rank": 386
+  },
+  {
+   "kind": "transposition",
+   "name": "lmflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "deletion",
+   "name": "locke",
+   "of": "locket",
+   "rank": 667
+  },
+  {
+   "kind": "substitution",
+   "name": "locker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "lockex",
+   "of": "locket",
+   "rank": 667
+  },
+  {
+   "kind": "substitution",
+   "name": "lockey",
+   "of": "locket",
+   "rank": 667
+  },
+  {
+   "kind": "substitution",
+   "name": "lockit",
+   "of": "locket",
+   "rank": 667
+  },
+  {
+   "kind": "substitution",
+   "name": "locopt",
+   "of": "docopt",
+   "rank": 763
+  },
+  {
+   "kind": "substitution",
+   "name": "logfile",
+   "of": "logfire",
+   "rank": 885
+  },
+  {
+   "kind": "deletion",
+   "name": "logfire-ai",
+   "of": "logfire-api",
+   "rank": 626
+  },
+  {
+   "kind": "substitution",
+   "name": "logfore",
+   "of": "logfire",
+   "rank": 885
+  },
+  {
+   "kind": "insertion",
+   "name": "logifire",
+   "of": "logfire",
+   "rank": 885
+  },
+  {
+   "kind": "deletion",
+   "name": "logru",
+   "of": "loguru",
+   "rank": 337
+  },
+  {
+   "kind": "substitution",
+   "name": "logwire",
+   "of": "logfire",
+   "rank": 885
+  },
+  {
+   "kind": "substitution",
+   "name": "longchain",
+   "of": "langchain",
+   "rank": 198
+  },
+  {
+   "kind": "insertion",
+   "name": "lprettytable",
+   "of": "prettytable",
+   "rank": 490
+  },
+  {
+   "kind": "substitution",
+   "name": "lpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "lrjson",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "substitution",
+   "name": "lsutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "lytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "lython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "lzdata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "substitution",
+   "name": "mabplotlib",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "mackdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "substitution",
+   "name": "madplotlib",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "magemaker",
+   "of": "sagemaker",
+   "rank": 999
+  },
+  {
+   "kind": "deletion",
+   "name": "magia",
+   "of": "magika",
+   "rank": 845
+  },
+  {
+   "kind": "substitution",
+   "name": "magica",
+   "of": "magika",
+   "rank": 845
+  },
+  {
+   "kind": "insertion",
+   "name": "magicka",
+   "of": "magika",
+   "rank": 845
+  },
+  {
+   "kind": "deletion",
+   "name": "magik",
+   "of": "magika",
+   "rank": 845
+  },
+  {
+   "kind": "substitution",
+   "name": "magpack",
+   "of": "msgpack",
+   "rank": 145
+  },
+  {
+   "kind": "substitution",
+   "name": "mammath",
+   "of": "mammoth",
+   "rank": 917
+  },
+  {
+   "kind": "substitution",
+   "name": "maoplotlib",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "markdawn",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "substitution",
+   "name": "markdownipy",
+   "of": "markdownify",
+   "rank": 411
+  },
+  {
+   "kind": "insertion",
+   "name": "markitdown1",
+   "of": "markitdown",
+   "rank": 886
+  },
+  {
+   "kind": "insertion",
+   "name": "markitdowng",
+   "of": "markitdown",
+   "rank": 886
+  },
+  {
+   "kind": "insertion",
+   "name": "markudown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "substitution",
+   "name": "marpdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "insertion",
+   "name": "marshmallow2",
+   "of": "marshmallow",
+   "rank": 306
+  },
+  {
+   "kind": "substitution",
+   "name": "mathspec",
+   "of": "pathspec",
+   "rank": 45
+  },
+  {
+   "kind": "insertion",
+   "name": "matiplotlib",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "matplotlab",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "insertion",
+   "name": "matplotlibx",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "matplotlid",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "matplotlii",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "matprotlib",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "mattrs",
+   "of": "cattrs",
+   "rank": 562
+  },
+  {
+   "kind": "substitution",
+   "name": "maxplotlib",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "mayplotlib",
+   "of": "matplotlib",
+   "rank": 172
+  },
+  {
+   "kind": "substitution",
+   "name": "mbclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "substitution",
+   "name": "mccube",
+   "of": "mccabe",
+   "rank": 351
+  },
+  {
+   "kind": "insertion",
+   "name": "mcelery",
+   "of": "celery",
+   "rank": 452
+  },
+  {
+   "kind": "substitution",
+   "name": "mcflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "substitution",
+   "name": "mcmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "substitution",
+   "name": "mcramp",
+   "of": "scramp",
+   "rank": 383
+  },
+  {
+   "kind": "insertion",
+   "name": "mdatasets",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "substitution",
+   "name": "mddocs",
+   "of": "mkdocs",
+   "rank": 922
+  },
+  {
+   "kind": "substitution",
+   "name": "mdflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "insertion",
+   "name": "mdjango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "mdmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "insertion",
+   "name": "mdocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "deletion",
+   "name": "mdocs",
+   "of": "mkdocs",
+   "rank": 922
+  },
+  {
+   "kind": "substitution",
+   "name": "mdtrace",
+   "of": "ddtrace",
+   "rank": 486
+  },
+  {
+   "kind": "deletion",
+   "name": "megaconf",
+   "of": "omegaconf",
+   "rank": 599
+  },
+  {
+   "kind": "substitution",
+   "name": "melenium",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "substitution",
+   "name": "memath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "deletion",
+   "name": "mflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "insertion",
+   "name": "mgitpython",
+   "of": "gitpython",
+   "rank": 220
+  },
+  {
+   "kind": "insertion",
+   "name": "midentify",
+   "of": "identify",
+   "rank": 209
+  },
+  {
+   "kind": "substitution",
+   "name": "midict",
+   "of": "bidict",
+   "rank": 673
+  },
+  {
+   "kind": "insertion",
+   "name": "miniconfig",
+   "of": "iniconfig",
+   "rank": 26
+  },
+  {
+   "kind": "substitution",
+   "name": "mistro",
+   "of": "distro",
+   "rank": 106
+  },
+  {
+   "kind": "substitution",
+   "name": "mjango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "deletion",
+   "name": "mkdoc",
+   "of": "mkdocs",
+   "rank": 922
+  },
+  {
+   "kind": "insertion",
+   "name": "mkdocsi",
+   "of": "mkdocs",
+   "rank": 922
+  },
+  {
+   "kind": "substitution",
+   "name": "mkdocx",
+   "of": "mkdocs",
+   "rank": 922
+  },
+  {
+   "kind": "insertion",
+   "name": "mlaflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "insertion",
+   "name": "mlcflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "substitution",
+   "name": "mlmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "insertion",
+   "name": "mloguru",
+   "of": "loguru",
+   "rank": 337
+  },
+  {
+   "kind": "deletion",
+   "name": "mmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "substitution",
+   "name": "mmflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "substitution",
+   "name": "mmmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "substitution",
+   "name": "mnflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "insertion",
+   "name": "moauthlib",
+   "of": "oauthlib",
+   "rank": 131
+  },
+  {
+   "kind": "substitution",
+   "name": "mocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "moflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "insertion",
+   "name": "moore-itertools",
+   "of": "more-itertools",
+   "rank": 133
+  },
+  {
+   "kind": "insertion",
+   "name": "mpandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "deletion",
+   "name": "mpath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "substitution",
+   "name": "mpflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "insertion",
+   "name": "mplotly",
+   "of": "plotly",
+   "rank": 413
+  },
+  {
+   "kind": "substitution",
+   "name": "mpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "mqflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "substitution",
+   "name": "mqlalchemy",
+   "of": "sqlalchemy",
+   "rank": 86
+  },
+  {
+   "kind": "insertion",
+   "name": "mrequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "mrjson",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "substitution",
+   "name": "mrmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "insertion",
+   "name": "msgpacku",
+   "of": "msgpack",
+   "rank": 145
+  },
+  {
+   "kind": "substitution",
+   "name": "msgspex",
+   "of": "msgspec",
+   "rank": 567
+  },
+  {
+   "kind": "substitution",
+   "name": "msmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "insertion",
+   "name": "msqlparse",
+   "of": "sqlparse",
+   "rank": 257
+  },
+  {
+   "kind": "substitution",
+   "name": "msspec",
+   "of": "fsspec",
+   "rank": 47
+  },
+  {
+   "kind": "substitution",
+   "name": "mstest",
+   "of": "msrest",
+   "rank": 431
+  },
+  {
+   "kind": "substitution",
+   "name": "mtflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "substitution",
+   "name": "muflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "deletion",
+   "name": "multdict",
+   "of": "multidict",
+   "rank": 55
+  },
+  {
+   "kind": "substitution",
+   "name": "mumath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "insertion",
+   "name": "murmurhash3",
+   "of": "murmurhash",
+   "rank": 770
+  },
+  {
+   "kind": "substitution",
+   "name": "mydeck",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "substitution",
+   "name": "mydocs",
+   "of": "mkdocs",
+   "rank": 922
+  },
+  {
+   "kind": "substitution",
+   "name": "mygithub",
+   "of": "pygithub",
+   "rank": 477
+  },
+  {
+   "kind": "substitution",
+   "name": "mylint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "mymath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "substitution",
+   "name": "mymongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "myproj",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "myrest",
+   "of": "msrest",
+   "rank": 431
+  },
+  {
+   "kind": "substitution",
+   "name": "mysocks",
+   "of": "pysocks",
+   "rank": 479
+  },
+  {
+   "kind": "deletion",
+   "name": "mysql-conector-python",
+   "of": "mysql-connector-python",
+   "rank": 675
+  },
+  {
+   "kind": "insertion",
+   "name": "mysqlx-connector-python",
+   "of": "mysql-connector-python",
+   "rank": 675
+  },
+  {
+   "kind": "substitution",
+   "name": "mytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "mython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "mytokens",
+   "of": "pytokens",
+   "rank": 325
+  },
+  {
+   "kind": "substitution",
+   "name": "narkdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "deletion",
+   "name": "narwhal",
+   "of": "narwhals",
+   "rank": 235
+  },
+  {
+   "kind": "substitution",
+   "name": "nattrs",
+   "of": "cattrs",
+   "rank": 562
+  },
+  {
+   "kind": "substitution",
+   "name": "ncconvert",
+   "of": "nbconvert",
+   "rank": 409
+  },
+  {
+   "kind": "substitution",
+   "name": "ncrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "substitution",
+   "name": "ndclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "insertion",
+   "name": "ndocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "deletion",
+   "name": "network",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "insertion",
+   "name": "network-x",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networka",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networkc",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networkd",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networke",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networkg",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networkk",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networkl",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networkm",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networks",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "insertion",
+   "name": "networkxr",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "insertion",
+   "name": "networkxx",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networky",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "networkz",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "nexus-rec",
+   "of": "nexus-rpc",
+   "rank": 538
+  },
+  {
+   "kind": "substitution",
+   "name": "nfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "substitution",
+   "name": "ninja2",
+   "of": "jinja2",
+   "rank": 37
+  },
+  {
+   "kind": "substitution",
+   "name": "nodebook",
+   "of": "notebook",
+   "rank": 630
+  },
+  {
+   "kind": "substitution",
+   "name": "noetry",
+   "of": "poetry",
+   "rank": 500
+  },
+  {
+   "kind": "substitution",
+   "name": "noformat",
+   "of": "nbformat",
+   "rank": 302
+  },
+  {
+   "kind": "insertion",
+   "name": "noscrypto",
+   "of": "oscrypto",
+   "rank": 867
+  },
+  {
+   "kind": "substitution",
+   "name": "nosebook",
+   "of": "notebook",
+   "rank": 630
+  },
+  {
+   "kind": "substitution",
+   "name": "noseenv",
+   "of": "nodeenv",
+   "rank": 165
+  },
+  {
+   "kind": "insertion",
+   "name": "notebook1",
+   "of": "notebook",
+   "rank": 630
+  },
+  {
+   "kind": "insertion",
+   "name": "notebookc",
+   "of": "notebook",
+   "rank": 630
+  },
+  {
+   "kind": "insertion",
+   "name": "notebookr",
+   "of": "notebook",
+   "rank": 630
+  },
+  {
+   "kind": "insertion",
+   "name": "notebookx",
+   "of": "notebook",
+   "rank": 630
+  },
+  {
+   "kind": "insertion",
+   "name": "npyodbc",
+   "of": "pyodbc",
+   "rank": 657
+  },
+  {
+   "kind": "insertion",
+   "name": "npyproj",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "npython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "deletion",
+   "name": "nspython",
+   "of": "dnspython",
+   "rank": 122
+  },
+  {
+   "kind": "substitution",
+   "name": "ntclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-cublas-cu112",
+   "of": "nvidia-cublas-cu12",
+   "rank": 852
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-cublas-cu13",
+   "of": "nvidia-cublas-cu12",
+   "rank": 852
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-cuda-cupti-cu112",
+   "of": "nvidia-cuda-cupti-cu12",
+   "rank": 930
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-cuda-cupti-cu13",
+   "of": "nvidia-cuda-cupti-cu12",
+   "rank": 930
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-cuda-nvrtc-cu112",
+   "of": "nvidia-cuda-nvrtc-cu12",
+   "rank": 887
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-cuda-nvrtc-cu13",
+   "of": "nvidia-cuda-nvrtc-cu12",
+   "rank": 887
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-cuda-runtime-cu112",
+   "of": "nvidia-cuda-runtime-cu12",
+   "rank": 910
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-cuda-runtime-cu13",
+   "of": "nvidia-cuda-runtime-cu12",
+   "rank": 910
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-cudnn-cu112",
+   "of": "nvidia-cudnn-cu12",
+   "rank": 844
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-cudnn-cu113",
+   "of": "nvidia-cudnn-cu13",
+   "rank": 683
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-cufft-cu112",
+   "of": "nvidia-cufft-cu12",
+   "rank": 895
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-cufft-cu13",
+   "of": "nvidia-cufft-cu12",
+   "rank": 895
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-curand-cu112",
+   "of": "nvidia-curand-cu12",
+   "rank": 915
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-curand-cu13",
+   "of": "nvidia-curand-cu12",
+   "rank": 915
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-cusolver-cu112",
+   "of": "nvidia-cusolver-cu12",
+   "rank": 899
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-cusolver-cu13",
+   "of": "nvidia-cusolver-cu12",
+   "rank": 899
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-cusparse-cu112",
+   "of": "nvidia-cusparse-cu12",
+   "rank": 897
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-cusparse-cu13",
+   "of": "nvidia-cusparse-cu12",
+   "rank": 897
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-nccl-cu112",
+   "of": "nvidia-nccl-cu12",
+   "rank": 646
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-nccl-cu113",
+   "of": "nvidia-nccl-cu13",
+   "rank": 654
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-nvjitlink-cu13",
+   "of": "nvidia-nvjitlink-cu12",
+   "rank": 906
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-nvshmem-cu11",
+   "of": "nvidia-nvshmem-cu13",
+   "rank": 712
+  },
+  {
+   "kind": "insertion",
+   "name": "nvidia-nvtx-cu112",
+   "of": "nvidia-nvtx-cu12",
+   "rank": 965
+  },
+  {
+   "kind": "substitution",
+   "name": "nvidia-nvtx-cu13",
+   "of": "nvidia-nvtx-cu12",
+   "rank": 965
+  },
+  {
+   "kind": "deletion",
+   "name": "nvoke",
+   "of": "invoke",
+   "rank": 374
+  },
+  {
+   "kind": "substitution",
+   "name": "nython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "o4json",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "insertion",
+   "name": "oauth2lib",
+   "of": "oauthlib",
+   "rank": 131
+  },
+  {
+   "kind": "deletion",
+   "name": "oauthclient",
+   "of": "oauth2client",
+   "rank": 700
+  },
+  {
+   "kind": "insertion",
+   "name": "obcrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "substitution",
+   "name": "objson",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "deletion",
+   "name": "oblib",
+   "of": "joblib",
+   "rank": 169
+  },
+  {
+   "kind": "deletion",
+   "name": "ocutils",
+   "of": "docutils",
+   "rank": 226
+  },
+  {
+   "kind": "substitution",
+   "name": "ogboost",
+   "of": "xgboost",
+   "rank": 629
+  },
+  {
+   "kind": "deletion",
+   "name": "ojson",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "substitution",
+   "name": "okjson",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "insertion",
+   "name": "olscrypto",
+   "of": "oscrypto",
+   "rank": 867
+  },
+  {
+   "kind": "insertion",
+   "name": "omarkdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "substitution",
+   "name": "omenai",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "onefile",
+   "of": "olefile",
+   "rank": 559
+  },
+  {
+   "kind": "substitution",
+   "name": "openab",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "openad",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "openag",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "insertion",
+   "name": "openagi",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "deletion",
+   "name": "openai-agent",
+   "of": "openai-agents",
+   "rank": 954
+  },
+  {
+   "kind": "insertion",
+   "name": "openair",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "insertion",
+   "name": "openaix",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "openap",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "openaq",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "insertion",
+   "name": "openasi",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "openav",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "insertion",
+   "name": "openaxi",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "opencc-python",
+   "of": "opencv-python",
+   "rank": 595
+  },
+  {
+   "kind": "substitution",
+   "name": "openci",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "opencv-cython",
+   "of": "opencv-python",
+   "rank": 595
+  },
+  {
+   "kind": "insertion",
+   "name": "opengai",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "deletion",
+   "name": "openi",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "openni",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "openpi",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "insertion",
+   "name": "openqai",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "insertion",
+   "name": "openrai",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "opensi",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "insertion",
+   "name": "opentelemetry-instrumentation-httpx2",
+   "of": "opentelemetry-instrumentation-httpx",
+   "rank": 401
+  },
+  {
+   "kind": "substitution",
+   "name": "opentelemetry-instrumentation-psygopg2",
+   "of": "opentelemetry-instrumentation-psycopg2",
+   "rank": 660
+  },
+  {
+   "kind": "substitution",
+   "name": "openui",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "openvi",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "opmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "substitution",
+   "name": "oprnai",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "deletion",
+   "name": "orderedset",
+   "of": "ordered-set",
+   "rank": 718
+  },
+  {
+   "kind": "substitution",
+   "name": "orison",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "insertion",
+   "name": "orjsonl",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "insertion",
+   "name": "os-crypto",
+   "of": "oscrypto",
+   "rank": 867
+  },
+  {
+   "kind": "insertion",
+   "name": "osemgrep",
+   "of": "semgrep",
+   "rank": 771
+  },
+  {
+   "kind": "substitution",
+   "name": "osutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "insertion",
+   "name": "outcomet",
+   "of": "outcome",
+   "rank": 577
+  },
+  {
+   "kind": "deletion",
+   "name": "overage",
+   "of": "coverage",
+   "rank": 108
+  },
+  {
+   "kind": "deletion",
+   "name": "override",
+   "of": "overrides",
+   "rank": 649
+  },
+  {
+   "kind": "substitution",
+   "name": "oxenai",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "substitution",
+   "name": "oxjson",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "substitution",
+   "name": "oython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "p-test",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "p4util",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "insertion",
+   "name": "paandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pabdas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "packaging2",
+   "of": "packaging",
+   "rank": 2
+  },
+  {
+   "kind": "substitution",
+   "name": "pacparser",
+   "of": "pycparser",
+   "rank": 13
+  },
+  {
+   "kind": "transposition",
+   "name": "padnas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pajdas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pamdas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "panadas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "deletion",
+   "name": "panda",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pandaa",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pandag",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pandan",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pandaq",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "pandas-stubsl",
+   "of": "pandas-stubs",
+   "rank": 813
+  },
+  {
+   "kind": "insertion",
+   "name": "pandas2",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "pandas3",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "pandavs",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pandaz",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "panddas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pandes",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pandis",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pandit",
+   "of": "bandit",
+   "rank": 669
+  },
+  {
+   "kind": "substitution",
+   "name": "pandos",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "deletion",
+   "name": "pands",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pandus",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "panndas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "paperclip",
+   "of": "pyperclip",
+   "rank": 343
+  },
+  {
+   "kind": "substitution",
+   "name": "patchling",
+   "of": "hatchling",
+   "rank": 89
+  },
+  {
+   "kind": "insertion",
+   "name": "paundas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "paydeck",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "insertion",
+   "name": "paymongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "pbclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "substitution",
+   "name": "pbspark",
+   "of": "pyspark",
+   "rank": 453
+  },
+  {
+   "kind": "substitution",
+   "name": "pcp-api",
+   "of": "pip-api",
+   "rank": 569
+  },
+  {
+   "kind": "substitution",
+   "name": "pcrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "insertion",
+   "name": "pdf2images",
+   "of": "pdf2image",
+   "rank": 865
+  },
+  {
+   "kind": "substitution",
+   "name": "pdflib",
+   "of": "rdflib",
+   "rank": 937
+  },
+  {
+   "kind": "substitution",
+   "name": "pdmongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "pdutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "peasel",
+   "of": "weasel",
+   "rank": 821
+  },
+  {
+   "kind": "substitution",
+   "name": "pedantic",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "substitution",
+   "name": "peebee",
+   "of": "peewee",
+   "rank": 517
+  },
+  {
+   "kind": "substitution",
+   "name": "peegee",
+   "of": "peewee",
+   "rank": 517
+  },
+  {
+   "kind": "substitution",
+   "name": "peelee",
+   "of": "peewee",
+   "rank": 517
+  },
+  {
+   "kind": "substitution",
+   "name": "peevee",
+   "of": "peewee",
+   "rank": 517
+  },
+  {
+   "kind": "deletion",
+   "name": "peewe",
+   "of": "peewee",
+   "rank": 517
+  },
+  {
+   "kind": "substitution",
+   "name": "pequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "deletion",
+   "name": "pewee",
+   "of": "peewee",
+   "rank": 517
+  },
+  {
+   "kind": "substitution",
+   "name": "pfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "substitution",
+   "name": "pfmongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "pfutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "pgarrow",
+   "of": "pyarrow",
+   "rank": 78
+  },
+  {
+   "kind": "substitution",
+   "name": "pgtest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "insertion",
+   "name": "phandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "deletion",
+   "name": "phinx",
+   "of": "sphinx",
+   "rank": 832
+  },
+  {
+   "kind": "insertion",
+   "name": "phytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pidantic",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "substitution",
+   "name": "piglow",
+   "of": "pillow",
+   "rank": 43
+  },
+  {
+   "kind": "substitution",
+   "name": "pigments",
+   "of": "pygments",
+   "rank": 14
+  },
+  {
+   "kind": "substitution",
+   "name": "pignore",
+   "of": "rignore",
+   "rank": 552
+  },
+  {
+   "kind": "insertion",
+   "name": "piillow",
+   "of": "pillow",
+   "rank": 43
+  },
+  {
+   "kind": "insertion",
+   "name": "pilflow",
+   "of": "pillow",
+   "rank": 43
+  },
+  {
+   "kind": "substitution",
+   "name": "pillod",
+   "of": "pillow",
+   "rank": 43
+  },
+  {
+   "kind": "insertion",
+   "name": "pipe-api",
+   "of": "pip-api",
+   "rank": 569
+  },
+  {
+   "kind": "insertion",
+   "name": "pipython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "pitest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pix-api",
+   "of": "pip-api",
+   "rank": 569
+  },
+  {
+   "kind": "insertion",
+   "name": "pkg-info",
+   "of": "pkginfo",
+   "rank": 443
+  },
+  {
+   "kind": "insertion",
+   "name": "pksycopg2",
+   "of": "psycopg2",
+   "rank": 390
+  },
+  {
+   "kind": "substitution",
+   "name": "pktest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "planwright",
+   "of": "playwright",
+   "rank": 253
+  },
+  {
+   "kind": "deletion",
+   "name": "playright",
+   "of": "playwright",
+   "rank": 253
+  },
+  {
+   "kind": "substitution",
+   "name": "pleach",
+   "of": "bleach",
+   "rank": 361
+  },
+  {
+   "kind": "deletion",
+   "name": "plint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "ploggy",
+   "of": "pluggy",
+   "rank": 11
+  },
+  {
+   "kind": "substitution",
+   "name": "plotlp",
+   "of": "plotly",
+   "rank": 413
+  },
+  {
+   "kind": "substitution",
+   "name": "plotpy",
+   "of": "plotly",
+   "rank": 413
+  },
+  {
+   "kind": "substitution",
+   "name": "plotty",
+   "of": "plotly",
+   "rank": 413
+  },
+  {
+   "kind": "deletion",
+   "name": "plugg",
+   "of": "pluggy",
+   "rank": 11
+  },
+  {
+   "kind": "substitution",
+   "name": "plugpy",
+   "of": "pluggy",
+   "rank": 11
+  },
+  {
+   "kind": "substitution",
+   "name": "plugsy",
+   "of": "pluggy",
+   "rank": 11
+  },
+  {
+   "kind": "deletion",
+   "name": "plugy",
+   "of": "pluggy",
+   "rank": 11
+  },
+  {
+   "kind": "deletion",
+   "name": "pmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "deletion",
+   "name": "pmongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "pocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "pocket",
+   "of": "locket",
+   "rank": 667
+  },
+  {
+   "kind": "substitution",
+   "name": "poetpy",
+   "of": "poetry",
+   "rank": 500
+  },
+  {
+   "kind": "substitution",
+   "name": "poetri",
+   "of": "poetry",
+   "rank": 500
+  },
+  {
+   "kind": "insertion",
+   "name": "poetryx",
+   "of": "poetry",
+   "rank": 500
+  },
+  {
+   "kind": "deletion",
+   "name": "polar",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "substitution",
+   "name": "polare",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "substitution",
+   "name": "polari",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "insertion",
+   "name": "polaris",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "insertion",
+   "name": "polarsi",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "substitution",
+   "name": "polint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "polors",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "insertion",
+   "name": "pooetry",
+   "of": "poetry",
+   "rank": 500
+  },
+  {
+   "kind": "substitution",
+   "name": "porthog",
+   "of": "posthog",
+   "rank": 472
+  },
+  {
+   "kind": "deletion",
+   "name": "pp-api",
+   "of": "pip-api",
+   "rank": 569
+  },
+  {
+   "kind": "substitution",
+   "name": "pplint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "insertion",
+   "name": "pplotly",
+   "of": "plotly",
+   "rank": 413
+  },
+  {
+   "kind": "substitution",
+   "name": "ppmongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "ppvector",
+   "of": "pgvector",
+   "rank": 545
+  },
+  {
+   "kind": "insertion",
+   "name": "prettytables",
+   "of": "prettytable",
+   "rank": 490
+  },
+  {
+   "kind": "insertion",
+   "name": "prettytablex",
+   "of": "prettytable",
+   "rank": 490
+  },
+  {
+   "kind": "deletion",
+   "name": "pright",
+   "of": "pyright",
+   "rank": 458
+  },
+  {
+   "kind": "substitution",
+   "name": "progressbar3",
+   "of": "progressbar2",
+   "rank": 877
+  },
+  {
+   "kind": "substitution",
+   "name": "progressbars",
+   "of": "progressbar2",
+   "rank": 877
+  },
+  {
+   "kind": "substitution",
+   "name": "promethous-client",
+   "of": "prometheus-client",
+   "rank": 199
+  },
+  {
+   "kind": "insertion",
+   "name": "prompt-tool-kit",
+   "of": "prompt-toolkit",
+   "rank": 153
+  },
+  {
+   "kind": "insertion",
+   "name": "prompt-toolkit2",
+   "of": "prompt-toolkit",
+   "rank": 153
+  },
+  {
+   "kind": "insertion",
+   "name": "protobuf3",
+   "of": "protobuf",
+   "rank": 34
+  },
+  {
+   "kind": "insertion",
+   "name": "protobufp",
+   "of": "protobuf",
+   "rank": 34
+  },
+  {
+   "kind": "substitution",
+   "name": "protobug",
+   "of": "protobuf",
+   "rank": 34
+  },
+  {
+   "kind": "substitution",
+   "name": "protobus",
+   "of": "protobuf",
+   "rank": 34
+  },
+  {
+   "kind": "substitution",
+   "name": "protoruf",
+   "of": "protobuf",
+   "rank": 34
+  },
+  {
+   "kind": "insertion",
+   "name": "prylint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "deletion",
+   "name": "pscheduler",
+   "of": "apscheduler",
+   "rank": 513
+  },
+  {
+   "kind": "substitution",
+   "name": "psndas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "psqlmodel",
+   "of": "sqlmodel",
+   "rank": 704
+  },
+  {
+   "kind": "insertion",
+   "name": "psqlparse",
+   "of": "sqlparse",
+   "rank": 257
+  },
+  {
+   "kind": "substitution",
+   "name": "pstest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "insertion",
+   "name": "psutils",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "deletion",
+   "name": "psycog",
+   "of": "psycopg",
+   "rank": 170
+  },
+  {
+   "kind": "insertion",
+   "name": "psycopg3",
+   "of": "psycopg",
+   "rank": 170
+  },
+  {
+   "kind": "deletion",
+   "name": "psycopgbinary",
+   "of": "psycopg-binary",
+   "rank": 181
+  },
+  {
+   "kind": "insertion",
+   "name": "psycopgr",
+   "of": "psycopg",
+   "rank": 170
+  },
+  {
+   "kind": "deletion",
+   "name": "psycpg-binary",
+   "of": "psycopg-binary",
+   "rank": 181
+  },
+  {
+   "kind": "deletion",
+   "name": "ptest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "ptodbc",
+   "of": "pyodbc",
+   "rank": 657
+  },
+  {
+   "kind": "insertion",
+   "name": "ptytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "puckdb",
+   "of": "duckdb",
+   "rank": 366
+  },
+  {
+   "kind": "deletion",
+   "name": "putil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "pvutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "pwright",
+   "of": "pyright",
+   "rank": 458
+  },
+  {
+   "kind": "substitution",
+   "name": "pwtest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pwutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "pxutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "separator",
+   "name": "py-ms-sql",
+   "of": "pymssql",
+   "rank": 550
+  },
+  {
+   "kind": "insertion",
+   "name": "py-mysql",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "substitution",
+   "name": "py-spi",
+   "of": "py-spy",
+   "rank": 842
+  },
+  {
+   "kind": "substitution",
+   "name": "py-spm",
+   "of": "py-spy",
+   "rank": 842
+  },
+  {
+   "kind": "substitution",
+   "name": "py-spw",
+   "of": "py-spy",
+   "rank": 842
+  },
+  {
+   "kind": "insertion",
+   "name": "py-tesseract",
+   "of": "pytesseract",
+   "rank": 836
+  },
+  {
+   "kind": "insertion",
+   "name": "py-test",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "py3dbc",
+   "of": "pyodbc",
+   "rank": 657
+  },
+  {
+   "kind": "deletion",
+   "name": "pyacl",
+   "of": "pynacl",
+   "rank": 184
+  },
+  {
+   "kind": "substitution",
+   "name": "pyadbc",
+   "of": "pyodbc",
+   "rank": 657
+  },
+  {
+   "kind": "substitution",
+   "name": "pyaerial",
+   "of": "pyserial",
+   "rank": 987
+  },
+  {
+   "kind": "insertion",
+   "name": "pyaodbc",
+   "of": "pyodbc",
+   "rank": 657
+  },
+  {
+   "kind": "substitution",
+   "name": "pyaparser",
+   "of": "pycparser",
+   "rank": 13
+  },
+  {
+   "kind": "deletion",
+   "name": "pyares",
+   "of": "pycares",
+   "rank": 919
+  },
+  {
+   "kind": "substitution",
+   "name": "pyarrot",
+   "of": "pyarrow",
+   "rank": 78
+  },
+  {
+   "kind": "substitution",
+   "name": "pyathina",
+   "of": "pyathena",
+   "rank": 920
+  },
+  {
+   "kind": "substitution",
+   "name": "pybase24",
+   "of": "pybase64",
+   "rank": 814
+  },
+  {
+   "kind": "substitution",
+   "name": "pybase69",
+   "of": "pybase64",
+   "rank": 814
+  },
+  {
+   "kind": "substitution",
+   "name": "pybest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pybind12",
+   "of": "pybind11",
+   "rank": 798
+  },
+  {
+   "kind": "insertion",
+   "name": "pybright",
+   "of": "pyright",
+   "rank": 458
+  },
+  {
+   "kind": "substitution",
+   "name": "pycades",
+   "of": "pycares",
+   "rank": 919
+  },
+  {
+   "kind": "substitution",
+   "name": "pycaml",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "substitution",
+   "name": "pycards",
+   "of": "pycares",
+   "rank": 919
+  },
+  {
+   "kind": "deletion",
+   "name": "pycars",
+   "of": "pycares",
+   "rank": 919
+  },
+  {
+   "kind": "substitution",
+   "name": "pycarus",
+   "of": "pycares",
+   "rank": 919
+  },
+  {
+   "kind": "substitution",
+   "name": "pycases",
+   "of": "pycares",
+   "rank": 919
+  },
+  {
+   "kind": "substitution",
+   "name": "pycint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pycocks",
+   "of": "pysocks",
+   "rank": 479
+  },
+  {
+   "kind": "substitution",
+   "name": "pycongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "deletion",
+   "name": "pycopg",
+   "of": "psycopg",
+   "rank": 170
+  },
+  {
+   "kind": "substitution",
+   "name": "pycores",
+   "of": "pycares",
+   "rank": 919
+  },
+  {
+   "kind": "insertion",
+   "name": "pyctest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "insertion",
+   "name": "pydantic2",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "insertion",
+   "name": "pydantic3",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "substitution",
+   "name": "pydastic",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "insertion",
+   "name": "pydbantic",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "deletion",
+   "name": "pydbc",
+   "of": "pyodbc",
+   "rank": 657
+  },
+  {
+   "kind": "deletion",
+   "name": "pydec",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "substitution",
+   "name": "pydeco",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "substitution",
+   "name": "pydecs",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "substitution",
+   "name": "pydentic",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "substitution",
+   "name": "pydesk",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "substitution",
+   "name": "pydest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "insertion",
+   "name": "pydjantic",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "substitution",
+   "name": "pydock",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "substitution",
+   "name": "pydocks",
+   "of": "pysocks",
+   "rank": 479
+  },
+  {
+   "kind": "substitution",
+   "name": "pydongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "pydparser",
+   "of": "pycparser",
+   "rank": 13
+  },
+  {
+   "kind": "substitution",
+   "name": "pydra-core",
+   "of": "hydra-core",
+   "rank": 932
+  },
+  {
+   "kind": "insertion",
+   "name": "pydrantic",
+   "of": "pydantic",
+   "rank": 18
+  },
+  {
+   "kind": "substitution",
+   "name": "pydspy",
+   "of": "py-spy",
+   "rank": 842
+  },
+  {
+   "kind": "substitution",
+   "name": "pyduck",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "substitution",
+   "name": "pyeight",
+   "of": "pyright",
+   "rank": 458
+  },
+  {
+   "kind": "deletion",
+   "name": "pyest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "insertion",
+   "name": "pyexpect",
+   "of": "pexpect",
+   "rank": 243
+  },
+  {
+   "kind": "substitution",
+   "name": "pyfacl",
+   "of": "pynacl",
+   "rank": 184
+  },
+  {
+   "kind": "substitution",
+   "name": "pyfest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "insertion",
+   "name": "pyfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "substitution",
+   "name": "pyflames",
+   "of": "pyflakes",
+   "rank": 437
+  },
+  {
+   "kind": "insertion",
+   "name": "pyflint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pyfongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "insertion",
+   "name": "pyftest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "transposition",
+   "name": "pygemnts",
+   "of": "pygments",
+   "rank": 14
+  },
+  {
+   "kind": "deletion",
+   "name": "pygents",
+   "of": "pygments",
+   "rank": 14
+  },
+  {
+   "kind": "substitution",
+   "name": "pygest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pygethub",
+   "of": "pygithub",
+   "rank": 477
+  },
+  {
+   "kind": "insertion",
+   "name": "pygithub3",
+   "of": "pygithub",
+   "rank": 477
+  },
+  {
+   "kind": "insertion",
+   "name": "pygithubf",
+   "of": "pygithub",
+   "rank": 477
+  },
+  {
+   "kind": "substitution",
+   "name": "pygitpub",
+   "of": "pygithub",
+   "rank": 477
+  },
+  {
+   "kind": "insertion",
+   "name": "pyglint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pygmenus",
+   "of": "pygments",
+   "rank": 14
+  },
+  {
+   "kind": "substitution",
+   "name": "pyhacl",
+   "of": "pynacl",
+   "rank": 184
+  },
+  {
+   "kind": "substitution",
+   "name": "pyhaml",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "substitution",
+   "name": "pyiaml",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "insertion",
+   "name": "pyilint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "deletion",
+   "name": "pyint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pyispy",
+   "of": "py-spy",
+   "rank": 842
+  },
+  {
+   "kind": "substitution",
+   "name": "pyjdbc",
+   "of": "pyodbc",
+   "rank": 657
+  },
+  {
+   "kind": "substitution",
+   "name": "pyjest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "deletion",
+   "name": "pykernel",
+   "of": "ipykernel",
+   "rank": 389
+  },
+  {
+   "kind": "substitution",
+   "name": "pylares",
+   "of": "pycares",
+   "rank": 919
+  },
+  {
+   "kind": "substitution",
+   "name": "pylars",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "substitution",
+   "name": "pylift",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pylight",
+   "of": "pyright",
+   "rank": 458
+  },
+  {
+   "kind": "deletion",
+   "name": "pylin",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pylinc",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pyline",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pyling",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pylinq",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pylinx",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pylist",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "deletion",
+   "name": "pylit",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pyllow",
+   "of": "pillow",
+   "rank": 43
+  },
+  {
+   "kind": "substitution",
+   "name": "pylocks",
+   "of": "pysocks",
+   "rank": 479
+  },
+  {
+   "kind": "substitution",
+   "name": "pymaml",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "substitution",
+   "name": "pymango",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "pymint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pymlsql",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "substitution",
+   "name": "pymondo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "insertion",
+   "name": "pymongol",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "insertion",
+   "name": "pymongos",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "deletion",
+   "name": "pymono",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "pymonzo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "pymoogo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "deletion",
+   "name": "pymsql",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "substitution",
+   "name": "pymssgl",
+   "of": "pymssql",
+   "rank": 550
+  },
+  {
+   "kind": "deletion",
+   "name": "pymupd",
+   "of": "pymupdf",
+   "rank": 262
+  },
+  {
+   "kind": "insertion",
+   "name": "pymysql2",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "insertion",
+   "name": "pymysql6",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "insertion",
+   "name": "pymysqll",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "insertion",
+   "name": "pymysqls",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "deletion",
+   "name": "pynac",
+   "of": "pynacl",
+   "rank": 184
+  },
+  {
+   "kind": "substitution",
+   "name": "pynaco",
+   "of": "pynacl",
+   "rank": 184
+  },
+  {
+   "kind": "substitution",
+   "name": "pynapl",
+   "of": "pynacl",
+   "rank": 184
+  },
+  {
+   "kind": "substitution",
+   "name": "pynccl",
+   "of": "pynacl",
+   "rank": 184
+  },
+  {
+   "kind": "substitution",
+   "name": "pyndas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "pynest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pynight",
+   "of": "pyright",
+   "rank": 458
+  },
+  {
+   "kind": "deletion",
+   "name": "pyodb",
+   "of": "pyodbc",
+   "rank": 657
+  },
+  {
+   "kind": "deletion",
+   "name": "pyodc",
+   "of": "pyodbc",
+   "rank": 657
+  },
+  {
+   "kind": "substitution",
+   "name": "pyp3rclip",
+   "of": "pyperclip",
+   "rank": 343
+  },
+  {
+   "kind": "substitution",
+   "name": "pypaml",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "deletion",
+   "name": "pypark",
+   "of": "pyspark",
+   "rank": 453
+  },
+  {
+   "kind": "deletion",
+   "name": "pyparser",
+   "of": "pycparser",
+   "rank": 13
+  },
+  {
+   "kind": "deletion",
+   "name": "pypdfium",
+   "of": "pypdfium2",
+   "rank": 314
+  },
+  {
+   "kind": "deletion",
+   "name": "pypen",
+   "of": "pyphen",
+   "rank": 537
+  },
+  {
+   "kind": "insertion",
+   "name": "pyperclip3",
+   "of": "pyperclip",
+   "rank": 343
+  },
+  {
+   "kind": "substitution",
+   "name": "pypest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pypgen",
+   "of": "pyphen",
+   "rank": 537
+  },
+  {
+   "kind": "deletion",
+   "name": "pyphe",
+   "of": "pyphen",
+   "rank": 537
+  },
+  {
+   "kind": "insertion",
+   "name": "pyphene",
+   "of": "pyphen",
+   "rank": 537
+  },
+  {
+   "kind": "substitution",
+   "name": "pypher",
+   "of": "pyphen",
+   "rank": 537
+  },
+  {
+   "kind": "substitution",
+   "name": "pyphin",
+   "of": "pyphen",
+   "rank": 537
+  },
+  {
+   "kind": "substitution",
+   "name": "pyphon",
+   "of": "pyphen",
+   "rank": 537
+  },
+  {
+   "kind": "substitution",
+   "name": "pypint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "deletion",
+   "name": "pyprj",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "deletion",
+   "name": "pypro",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pyprob",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pyproc",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "deletion",
+   "name": "pyprocess",
+   "of": "ptyprocess",
+   "rank": 234
+  },
+  {
+   "kind": "substitution",
+   "name": "pyprod",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "insertion",
+   "name": "pyprodj",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pyprof",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pyprog",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "insertion",
+   "name": "pyproj1",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "insertion",
+   "name": "pyprojx",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pyprom",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pyprop",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pypros",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pyprot",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pyprov",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pyproz",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "substitution",
+   "name": "pyqint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "insertion",
+   "name": "pyqtest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pyraml",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "substitution",
+   "name": "pyrest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "insertion",
+   "name": "pyrlint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pyrocks",
+   "of": "pysocks",
+   "rank": 479
+  },
+  {
+   "kind": "deletion",
+   "name": "pyroj",
+   "of": "pyproj",
+   "rank": 726
+  },
+  {
+   "kind": "transposition",
+   "name": "pysan1",
+   "of": "pyasn1",
+   "rank": 70
+  },
+  {
+   "kind": "insertion",
+   "name": "pyserials",
+   "of": "pyserial",
+   "rank": 987
+  },
+  {
+   "kind": "substitution",
+   "name": "pyserval",
+   "of": "pyserial",
+   "rank": 987
+  },
+  {
+   "kind": "substitution",
+   "name": "pysight",
+   "of": "pyright",
+   "rank": 458
+  },
+  {
+   "kind": "deletion",
+   "name": "pysock",
+   "of": "pysocks",
+   "rank": 479
+  },
+  {
+   "kind": "insertion",
+   "name": "pysocks5",
+   "of": "pysocks",
+   "rank": 479
+  },
+  {
+   "kind": "insertion",
+   "name": "pyspaark",
+   "of": "pyspark",
+   "rank": 453
+  },
+  {
+   "kind": "substitution",
+   "name": "pyspack",
+   "of": "pyspark",
+   "rank": 453
+  },
+  {
+   "kind": "substitution",
+   "name": "pyspare",
+   "of": "pyspark",
+   "rank": 453
+  },
+  {
+   "kind": "insertion",
+   "name": "pysparke",
+   "of": "pyspark",
+   "rank": 453
+  },
+  {
+   "kind": "insertion",
+   "name": "pysparks",
+   "of": "pyspark",
+   "rank": 453
+  },
+  {
+   "kind": "substitution",
+   "name": "pysparq",
+   "of": "pyspark",
+   "rank": 453
+  },
+  {
+   "kind": "substitution",
+   "name": "pyspart",
+   "of": "pyspark",
+   "rank": 453
+  },
+  {
+   "kind": "deletion",
+   "name": "pyspy",
+   "of": "py-spy",
+   "rank": 842
+  },
+  {
+   "kind": "deletion",
+   "name": "pyssql",
+   "of": "pymssql",
+   "rank": 550
+  },
+  {
+   "kind": "substitution",
+   "name": "pystark",
+   "of": "pyspark",
+   "rank": 453
+  },
+  {
+   "kind": "insertion",
+   "name": "pystocks",
+   "of": "pysocks",
+   "rank": 479
+  },
+  {
+   "kind": "substitution",
+   "name": "pyteck",
+   "of": "pydeck",
+   "rank": 797
+  },
+  {
+   "kind": "substitution",
+   "name": "pytecode",
+   "of": "bytecode",
+   "rank": 502
+  },
+  {
+   "kind": "substitution",
+   "name": "pyteet",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pytent",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "deletion",
+   "name": "pytes",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "deletion",
+   "name": "pytes-mock",
+   "of": "pytest-mock",
+   "rank": 304
+  },
+  {
+   "kind": "substitution",
+   "name": "pytess",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pytest-cdist",
+   "of": "pytest-xdist",
+   "rank": 176
+  },
+  {
+   "kind": "insertion",
+   "name": "pytest-envx",
+   "of": "pytest-env",
+   "rank": 804
+  },
+  {
+   "kind": "insertion",
+   "name": "pytest-fsplit",
+   "of": "pytest-split",
+   "rank": 580
+  },
+  {
+   "kind": "insertion",
+   "name": "pytest-gcov",
+   "of": "pytest-cov",
+   "rank": 139
+  },
+  {
+   "kind": "insertion",
+   "name": "pytest-html5",
+   "of": "pytest-html",
+   "rank": 973
+  },
+  {
+   "kind": "insertion",
+   "name": "pytest-htmlx",
+   "of": "pytest-html",
+   "rank": 973
+  },
+  {
+   "kind": "deletion",
+   "name": "pytest-http",
+   "of": "pytest-httpx",
+   "rank": 900
+  },
+  {
+   "kind": "substitution",
+   "name": "pytest-lock",
+   "of": "pytest-mock",
+   "rank": 304
+  },
+  {
+   "kind": "insertion",
+   "name": "pytest-rxdist",
+   "of": "pytest-xdist",
+   "rank": 176
+  },
+  {
+   "kind": "insertion",
+   "name": "pytest-venv",
+   "of": "pytest-env",
+   "rank": 804
+  },
+  {
+   "kind": "insertion",
+   "name": "pytest-xhtml",
+   "of": "pytest-html",
+   "rank": 973
+  },
+  {
+   "kind": "substitution",
+   "name": "pytesy",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pytext",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pythen",
+   "of": "pyphen",
+   "rank": 537
+  },
+  {
+   "kind": "insertion",
+   "name": "pythest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "deletion",
+   "name": "python-doc",
+   "of": "python-docx",
+   "rank": 258
+  },
+  {
+   "kind": "substitution",
+   "name": "python-docs",
+   "of": "python-docx",
+   "rank": 258
+  },
+  {
+   "kind": "insertion",
+   "name": "python-dotenvx",
+   "of": "python-dotenv",
+   "rank": 35
+  },
+  {
+   "kind": "substitution",
+   "name": "python-doxx",
+   "of": "python-docx",
+   "rank": 258
+  },
+  {
+   "kind": "insertion",
+   "name": "python-edotenv",
+   "of": "python-dotenv",
+   "rank": 35
+  },
+  {
+   "kind": "deletion",
+   "name": "python-magi",
+   "of": "python-magic",
+   "rank": 735
+  },
+  {
+   "kind": "insertion",
+   "name": "python-pptx2",
+   "of": "python-pptx",
+   "rank": 268
+  },
+  {
+   "kind": "substitution",
+   "name": "python-ragic",
+   "of": "python-magic",
+   "rank": 735
+  },
+  {
+   "kind": "deletion",
+   "name": "python-util",
+   "of": "python-utils",
+   "rank": 848
+  },
+  {
+   "kind": "substitution",
+   "name": "python-utilz",
+   "of": "python-utils",
+   "rank": 848
+  },
+  {
+   "kind": "insertion",
+   "name": "python3-utils",
+   "of": "python-utils",
+   "rank": 848
+  },
+  {
+   "kind": "deletion",
+   "name": "pythonutils",
+   "of": "python-utils",
+   "rank": 848
+  },
+  {
+   "kind": "insertion",
+   "name": "pytimeparser",
+   "of": "pytimeparse",
+   "rank": 710
+  },
+  {
+   "kind": "deletion",
+   "name": "pytoken",
+   "of": "pytokens",
+   "rank": 325
+  },
+  {
+   "kind": "substitution",
+   "name": "pytokenb",
+   "of": "pytokens",
+   "rank": 325
+  },
+  {
+   "kind": "substitution",
+   "name": "pytokenx",
+   "of": "pytokens",
+   "rank": 325
+  },
+  {
+   "kind": "substitution",
+   "name": "pytost",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "deletion",
+   "name": "pytst",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "insertion",
+   "name": "pyttest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pyutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "pyvector",
+   "of": "pgvector",
+   "rank": 545
+  },
+  {
+   "kind": "substitution",
+   "name": "pyvest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "pyvint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pywhen",
+   "of": "pyphen",
+   "rank": 537
+  },
+  {
+   "kind": "deletion",
+   "name": "pywidgets",
+   "of": "ipywidgets",
+   "rank": 574
+  },
+  {
+   "kind": "insertion",
+   "name": "pywright",
+   "of": "pyright",
+   "rank": 458
+  },
+  {
+   "kind": "substitution",
+   "name": "pyxparser",
+   "of": "pycparser",
+   "rank": 13
+  },
+  {
+   "kind": "substitution",
+   "name": "pyyadl",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "substitution",
+   "name": "pyyama",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "substitution",
+   "name": "pyyamb",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "insertion",
+   "name": "pyyamlp",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "substitution",
+   "name": "pyyarl",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "insertion",
+   "name": "pyyarrow",
+   "of": "pyarrow",
+   "rank": 78
+  },
+  {
+   "kind": "substitution",
+   "name": "pyyatl",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "substitution",
+   "name": "pyyawl",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "insertion",
+   "name": "pyyaxml",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "substitution",
+   "name": "pyzint",
+   "of": "pylint",
+   "rank": 534
+  },
+  {
+   "kind": "substitution",
+   "name": "pztest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "qacode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "deletion",
+   "name": "qcode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "substitution",
+   "name": "qcrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "substitution",
+   "name": "qfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "insertion",
+   "name": "qgraphviz",
+   "of": "graphviz",
+   "rank": 571
+  },
+  {
+   "kind": "substitution",
+   "name": "qicode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "insertion",
+   "name": "qinvoke",
+   "of": "invoke",
+   "rank": 374
+  },
+  {
+   "kind": "insertion",
+   "name": "qmarkdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "substitution",
+   "name": "qoblib",
+   "of": "joblib",
+   "rank": 169
+  },
+  {
+   "kind": "substitution",
+   "name": "qoverage",
+   "of": "coverage",
+   "rank": 108
+  },
+  {
+   "kind": "substitution",
+   "name": "qpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "qqcode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "insertion",
+   "name": "qrcodes",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "insertion",
+   "name": "qrcodet",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "insertion",
+   "name": "qrcodex",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "substitution",
+   "name": "qrcody",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "substitution",
+   "name": "qrpcio",
+   "of": "grpcio",
+   "rank": 92
+  },
+  {
+   "kind": "insertion",
+   "name": "qtornado",
+   "of": "tornado",
+   "rank": 264
+  },
+  {
+   "kind": "substitution",
+   "name": "qucode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "substitution",
+   "name": "qython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "r-quests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "deletion",
+   "name": "ramjam",
+   "of": "cramjam",
+   "rank": 623
+  },
+  {
+   "kind": "insertion",
+   "name": "rawscli",
+   "of": "awscli",
+   "rank": 310
+  },
+  {
+   "kind": "deletion",
+   "name": "rcode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "substitution",
+   "name": "rcrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "insertion",
+   "name": "rdatasets",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "insertion",
+   "name": "rdjango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "rdklib",
+   "of": "rdflib",
+   "rank": 937
+  },
+  {
+   "kind": "deletion",
+   "name": "rdlib",
+   "of": "rdflib",
+   "rank": 937
+  },
+  {
+   "kind": "substitution",
+   "name": "rdplib",
+   "of": "rdflib",
+   "rank": 937
+  },
+  {
+   "kind": "substitution",
+   "name": "readtime",
+   "of": "realtime",
+   "rank": 639
+  },
+  {
+   "kind": "substitution",
+   "name": "recuests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "reeltime",
+   "of": "realtime",
+   "rank": 639
+  },
+  {
+   "kind": "transposition",
+   "name": "relatime",
+   "of": "realtime",
+   "rank": 639
+  },
+  {
+   "kind": "deletion",
+   "name": "reltime",
+   "of": "realtime",
+   "rank": 639
+  },
+  {
+   "kind": "insertion",
+   "name": "reportlab2",
+   "of": "reportlab",
+   "rank": 335
+  },
+  {
+   "kind": "insertion",
+   "name": "reportlabh",
+   "of": "reportlab",
+   "rank": 335
+  },
+  {
+   "kind": "substitution",
+   "name": "reportlib",
+   "of": "reportlab",
+   "rank": 335
+  },
+  {
+   "kind": "transposition",
+   "name": "requesst",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "request2",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "requestq",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "requestsh",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "requestx",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "requestz",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "requezts",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "requrests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "requtests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "reqwests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "deletion",
+   "name": "response",
+   "of": "responses",
+   "rank": 391
+  },
+  {
+   "kind": "substitution",
+   "name": "responser",
+   "of": "responses",
+   "rank": 391
+  },
+  {
+   "kind": "substitution",
+   "name": "responsys",
+   "of": "responses",
+   "rank": 391
+  },
+  {
+   "kind": "substitution",
+   "name": "retworkx",
+   "of": "networkx",
+   "rank": 138
+  },
+  {
+   "kind": "substitution",
+   "name": "revent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "insertion",
+   "name": "rfc3987-syntax2",
+   "of": "rfc3987-syntax",
+   "rank": 596
+  },
+  {
+   "kind": "insertion",
+   "name": "rfiletype",
+   "of": "filetype",
+   "rank": 518
+  },
+  {
+   "kind": "insertion",
+   "name": "rfsspec",
+   "of": "fsspec",
+   "rank": 47
+  },
+  {
+   "kind": "substitution",
+   "name": "ritellm",
+   "of": "litellm",
+   "rank": 295
+  },
+  {
+   "kind": "substitution",
+   "name": "rjango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "insertion",
+   "name": "rjmespath",
+   "of": "jmespath",
+   "rank": 50
+  },
+  {
+   "kind": "deletion",
+   "name": "rjson",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "substitution",
+   "name": "rlflow",
+   "of": "mlflow",
+   "rank": 811
+  },
+  {
+   "kind": "substitution",
+   "name": "roblib",
+   "of": "joblib",
+   "rank": 169
+  },
+  {
+   "kind": "substitution",
+   "name": "rocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "rocket",
+   "of": "locket",
+   "rank": 667
+  },
+  {
+   "kind": "deletion",
+   "name": "rpclib",
+   "of": "grpclib",
+   "rank": 447
+  },
+  {
+   "kind": "insertion",
+   "name": "rphonenumbers",
+   "of": "phonenumbers",
+   "rank": 529
+  },
+  {
+   "kind": "insertion",
+   "name": "rpsutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "insertion",
+   "name": "rpytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "rpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "rqlalchemy",
+   "of": "sqlalchemy",
+   "rank": 86
+  },
+  {
+   "kind": "insertion",
+   "name": "rqrcode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "substitution",
+   "name": "rsflib",
+   "of": "rdflib",
+   "rank": 937
+  },
+  {
+   "kind": "substitution",
+   "name": "rsonschema",
+   "of": "jsonschema",
+   "rank": 48
+  },
+  {
+   "kind": "insertion",
+   "name": "rsqlalchemy",
+   "of": "sqlalchemy",
+   "rank": 86
+  },
+  {
+   "kind": "substitution",
+   "name": "rsutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "insertion",
+   "name": "rtrafilatura",
+   "of": "trafilatura",
+   "rank": 989
+  },
+  {
+   "kind": "substitution",
+   "name": "runicorn",
+   "of": "gunicorn",
+   "rank": 263
+  },
+  {
+   "kind": "substitution",
+   "name": "ruquests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "rvirtualenv",
+   "of": "virtualenv",
+   "rank": 134
+  },
+  {
+   "kind": "substitution",
+   "name": "rymysql",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "substitution",
+   "name": "rytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "rython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "samgrep",
+   "of": "semgrep",
+   "rank": 771
+  },
+  {
+   "kind": "substitution",
+   "name": "sbclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "deletion",
+   "name": "scamp",
+   "of": "scramp",
+   "rank": 383
+  },
+  {
+   "kind": "substitution",
+   "name": "scapely",
+   "of": "shapely",
+   "rank": 352
+  },
+  {
+   "kind": "deletion",
+   "name": "schem",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "insertion",
+   "name": "schemai",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "insertion",
+   "name": "schemap",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "insertion",
+   "name": "schemas",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "insertion",
+   "name": "schemav",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "insertion",
+   "name": "schemax",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "substitution",
+   "name": "scheme",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "substitution",
+   "name": "schemv",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "substitution",
+   "name": "schemy",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "substitution",
+   "name": "scikit-learm",
+   "of": "scikit-learn",
+   "rank": 155
+  },
+  {
+   "kind": "insertion",
+   "name": "scikit-learns",
+   "of": "scikit-learn",
+   "rank": 155
+  },
+  {
+   "kind": "insertion",
+   "name": "scikit-learnt",
+   "of": "scikit-learn",
+   "rank": 155
+  },
+  {
+   "kind": "insertion",
+   "name": "scikit-qlearn",
+   "of": "scikit-learn",
+   "rank": 155
+  },
+  {
+   "kind": "insertion",
+   "name": "scikits-learn",
+   "of": "scikit-learn",
+   "rank": 155
+  },
+  {
+   "kind": "substitution",
+   "name": "scmver",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "substitution",
+   "name": "scoamp",
+   "of": "scramp",
+   "rank": 383
+  },
+  {
+   "kind": "deletion",
+   "name": "scram",
+   "of": "scramp",
+   "rank": 383
+  },
+  {
+   "kind": "deletion",
+   "name": "scrap",
+   "of": "scramp",
+   "rank": 383
+  },
+  {
+   "kind": "substitution",
+   "name": "scsamp",
+   "of": "scramp",
+   "rank": 383
+  },
+  {
+   "kind": "substitution",
+   "name": "sctransfer",
+   "of": "s3transfer",
+   "rank": 33
+  },
+  {
+   "kind": "insertion",
+   "name": "scython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "insertion",
+   "name": "seaaborn",
+   "of": "seaborn",
+   "rank": 635
+  },
+  {
+   "kind": "deletion",
+   "name": "sebench",
+   "of": "swebench",
+   "rank": 896
+  },
+  {
+   "kind": "insertion",
+   "name": "secret-storage",
+   "of": "secretstorage",
+   "rank": 222
+  },
+  {
+   "kind": "substitution",
+   "name": "seeborn",
+   "of": "seaborn",
+   "rank": 635
+  },
+  {
+   "kind": "transposition",
+   "name": "segmrep",
+   "of": "semgrep",
+   "rank": 771
+  },
+  {
+   "kind": "insertion",
+   "name": "selenium2",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "insertion",
+   "name": "seleniumx",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "insertion",
+   "name": "sem-ver",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "deletion",
+   "name": "semanticversion",
+   "of": "semantic-version",
+   "rank": 456
+  },
+  {
+   "kind": "insertion",
+   "name": "semaver",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "substitution",
+   "name": "semcer",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "transposition",
+   "name": "semgerp",
+   "of": "semgrep",
+   "rank": 771
+  },
+  {
+   "kind": "substitution",
+   "name": "semper",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "substitution",
+   "name": "semser",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "substitution",
+   "name": "semter",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "substitution",
+   "name": "semvar",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "substitution",
+   "name": "semvec",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "substitution",
+   "name": "sentro-sdk",
+   "of": "sentry-sdk",
+   "rank": 217
+  },
+  {
+   "kind": "substitution",
+   "name": "server",
+   "of": "semver",
+   "rank": 354
+  },
+  {
+   "kind": "insertion",
+   "name": "setuptools-scmx",
+   "of": "setuptools-scm",
+   "rank": 328
+  },
+  {
+   "kind": "substitution",
+   "name": "sevent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "substitution",
+   "name": "sfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "insertion",
+   "name": "shapelym",
+   "of": "shapely",
+   "rank": 352
+  },
+  {
+   "kind": "substitution",
+   "name": "shapepy",
+   "of": "shapely",
+   "rank": 352
+  },
+  {
+   "kind": "deletion",
+   "name": "shapey",
+   "of": "shapely",
+   "rank": 352
+  },
+  {
+   "kind": "transposition",
+   "name": "shapley",
+   "of": "shapely",
+   "rank": 352
+  },
+  {
+   "kind": "deletion",
+   "name": "shaply",
+   "of": "shapely",
+   "rank": 352
+  },
+  {
+   "kind": "substitution",
+   "name": "sharely",
+   "of": "shapely",
+   "rank": 352
+  },
+  {
+   "kind": "substitution",
+   "name": "shifter",
+   "of": "swifter",
+   "rank": 840
+  },
+  {
+   "kind": "substitution",
+   "name": "short-uid",
+   "of": "shortuuid",
+   "rank": 815
+  },
+  {
+   "kind": "deletion",
+   "name": "shortuid",
+   "of": "shortuuid",
+   "rank": 815
+  },
+  {
+   "kind": "deletion",
+   "name": "sifter",
+   "of": "swifter",
+   "rank": 840
+  },
+  {
+   "kind": "substitution",
+   "name": "simgrep",
+   "of": "semgrep",
+   "rank": 771
+  },
+  {
+   "kind": "insertion",
+   "name": "simple-json",
+   "of": "simplejson",
+   "rank": 469
+  },
+  {
+   "kind": "insertion",
+   "name": "simple-websockets",
+   "of": "simple-websocket",
+   "rank": 691
+  },
+  {
+   "kind": "substitution",
+   "name": "sitellm",
+   "of": "litellm",
+   "rank": 295
+  },
+  {
+   "kind": "deletion",
+   "name": "slack-bot",
+   "of": "slack-bolt",
+   "rank": 953
+  },
+  {
+   "kind": "deletion",
+   "name": "slacksdk",
+   "of": "slack-sdk",
+   "rank": 316
+  },
+  {
+   "kind": "substitution",
+   "name": "slinker",
+   "of": "blinker",
+   "rank": 171
+  },
+  {
+   "kind": "deletion",
+   "name": "slowai",
+   "of": "slowapi",
+   "rank": 750
+  },
+  {
+   "kind": "deletion",
+   "name": "smartopen",
+   "of": "smart-open",
+   "rank": 399
+  },
+  {
+   "kind": "transposition",
+   "name": "smegrep",
+   "of": "semgrep",
+   "rank": 771
+  },
+  {
+   "kind": "substitution",
+   "name": "snifter",
+   "of": "swifter",
+   "rank": 840
+  },
+  {
+   "kind": "insertion",
+   "name": "snotebook",
+   "of": "notebook",
+   "rank": 630
+  },
+  {
+   "kind": "deletion",
+   "name": "snowplowtracker",
+   "of": "snowplow-tracker",
+   "rank": 858
+  },
+  {
+   "kind": "substitution",
+   "name": "socker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "deletion",
+   "name": "sockio",
+   "of": "socksio",
+   "rank": 731
+  },
+  {
+   "kind": "substitution",
+   "name": "solars",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "insertion",
+   "name": "soqlmodel",
+   "of": "sqlmodel",
+   "rank": 704
+  },
+  {
+   "kind": "insertion",
+   "name": "spandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "speewee",
+   "of": "peewee",
+   "rank": 517
+  },
+  {
+   "kind": "insertion",
+   "name": "sphinxx",
+   "of": "sphinx",
+   "rank": 832
+  },
+  {
+   "kind": "substitution",
+   "name": "sphynx",
+   "of": "sphinx",
+   "rank": 832
+  },
+  {
+   "kind": "deletion",
+   "name": "spread",
+   "of": "gspread",
+   "rank": 600
+  },
+  {
+   "kind": "deletion",
+   "name": "sproto",
+   "of": "wsproto",
+   "rank": 359
+  },
+  {
+   "kind": "transposition",
+   "name": "sputil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "insertion",
+   "name": "spytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "insertion",
+   "name": "sqlalchemyp",
+   "of": "sqlalchemy",
+   "rank": 86
+  },
+  {
+   "kind": "deletion",
+   "name": "sqlalchemyutils",
+   "of": "sqlalchemy-utils",
+   "rank": 939
+  },
+  {
+   "kind": "insertion",
+   "name": "sqlmodelx",
+   "of": "sqlmodel",
+   "rank": 704
+  },
+  {
+   "kind": "insertion",
+   "name": "sqlparser",
+   "of": "sqlparse",
+   "rank": 257
+  },
+  {
+   "kind": "substitution",
+   "name": "srcode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "insertion",
+   "name": "srequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "sschema",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "substitution",
+   "name": "sscrypto",
+   "of": "oscrypto",
+   "rank": 867
+  },
+  {
+   "kind": "substitution",
+   "name": "ssebench",
+   "of": "swebench",
+   "rank": 896
+  },
+  {
+   "kind": "deletion",
+   "name": "sspec",
+   "of": "fsspec",
+   "rank": 47
+  },
+  {
+   "kind": "insertion",
+   "name": "stacks-data",
+   "of": "stack-data",
+   "rank": 292
+  },
+  {
+   "kind": "deletion",
+   "name": "standard",
+   "of": "zstandard",
+   "rank": 173
+  },
+  {
+   "kind": "substitution",
+   "name": "statsmodelp",
+   "of": "statsmodels",
+   "rank": 570
+  },
+  {
+   "kind": "substitution",
+   "name": "stock-data",
+   "of": "stack-data",
+   "rank": 292
+  },
+  {
+   "kind": "substitution",
+   "name": "storager",
+   "of": "storage3",
+   "rank": 641
+  },
+  {
+   "kind": "substitution",
+   "name": "storages",
+   "of": "storage3",
+   "rank": 641
+  },
+  {
+   "kind": "substitution",
+   "name": "storagex",
+   "of": "storage3",
+   "rank": 641
+  },
+  {
+   "kind": "substitution",
+   "name": "stpipe",
+   "of": "stripe",
+   "rank": 470
+  },
+  {
+   "kind": "insertion",
+   "name": "straitlets",
+   "of": "traitlets",
+   "rank": 236
+  },
+  {
+   "kind": "substitution",
+   "name": "stramp",
+   "of": "scramp",
+   "rank": 383
+  },
+  {
+   "kind": "substitution",
+   "name": "streamkit",
+   "of": "streamlit",
+   "rank": 759
+  },
+  {
+   "kind": "substitution",
+   "name": "streamlat",
+   "of": "streamlit",
+   "rank": 759
+  },
+  {
+   "kind": "insertion",
+   "name": "streamlit1",
+   "of": "streamlit",
+   "rank": 759
+  },
+  {
+   "kind": "insertion",
+   "name": "strictyamlx",
+   "of": "strictyaml",
+   "rank": 670
+  },
+  {
+   "kind": "substitution",
+   "name": "stride",
+   "of": "stripe",
+   "rank": 470
+  },
+  {
+   "kind": "deletion",
+   "name": "strie",
+   "of": "stripe",
+   "rank": 470
+  },
+  {
+   "kind": "substitution",
+   "name": "strike",
+   "of": "stripe",
+   "rank": 470
+  },
+  {
+   "kind": "deletion",
+   "name": "strip",
+   "of": "stripe",
+   "rank": 470
+  },
+  {
+   "kind": "insertion",
+   "name": "stripe3",
+   "of": "stripe",
+   "rank": 470
+  },
+  {
+   "kind": "insertion",
+   "name": "stripje",
+   "of": "stripe",
+   "rank": 470
+  },
+  {
+   "kind": "substitution",
+   "name": "stripy",
+   "of": "stripe",
+   "rank": 470
+  },
+  {
+   "kind": "insertion",
+   "name": "strpipe",
+   "of": "stripe",
+   "rank": 470
+  },
+  {
+   "kind": "insertion",
+   "name": "structlogx",
+   "of": "structlog",
+   "rank": 273
+  },
+  {
+   "kind": "substitution",
+   "name": "sttransfer",
+   "of": "s3transfer",
+   "rank": 33
+  },
+  {
+   "kind": "deletion",
+   "name": "sutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "swiftex",
+   "of": "swifter",
+   "rank": 840
+  },
+  {
+   "kind": "substitution",
+   "name": "switter",
+   "of": "swifter",
+   "rank": 840
+  },
+  {
+   "kind": "substitution",
+   "name": "sylenium",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "substitution",
+   "name": "symgrep",
+   "of": "semgrep",
+   "rank": 771
+  },
+  {
+   "kind": "deletion",
+   "name": "syncpg",
+   "of": "asyncpg",
+   "rank": 240
+  },
+  {
+   "kind": "substitution",
+   "name": "sython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "deletion",
+   "name": "tablate",
+   "of": "tabulate",
+   "rank": 183
+  },
+  {
+   "kind": "insertion",
+   "name": "tabulate2",
+   "of": "tabulate",
+   "rank": 183
+  },
+  {
+   "kind": "insertion",
+   "name": "tabulated",
+   "of": "tabulate",
+   "rank": 183
+  },
+  {
+   "kind": "substitution",
+   "name": "tabulato",
+   "of": "tabulate",
+   "rank": 183
+  },
+  {
+   "kind": "deletion",
+   "name": "tdata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "insertion",
+   "name": "tdjango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "teasel",
+   "of": "weasel",
+   "rank": 821
+  },
+  {
+   "kind": "substitution",
+   "name": "tedata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "substitution",
+   "name": "telenium",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "substitution",
+   "name": "telocal",
+   "of": "tzlocal",
+   "rank": 174
+  },
+  {
+   "kind": "insertion",
+   "name": "temporaliox",
+   "of": "temporalio",
+   "rank": 516
+  },
+  {
+   "kind": "substitution",
+   "name": "temporalis",
+   "of": "temporalio",
+   "rank": 516
+  },
+  {
+   "kind": "insertion",
+   "name": "tensorboardy",
+   "of": "tensorboard",
+   "rank": 871
+  },
+  {
+   "kind": "insertion",
+   "name": "termcolor2",
+   "of": "termcolor",
+   "rank": 336
+  },
+  {
+   "kind": "insertion",
+   "name": "termcolor3",
+   "of": "termcolor",
+   "rank": 336
+  },
+  {
+   "kind": "insertion",
+   "name": "termcolors",
+   "of": "termcolor",
+   "rank": 336
+  },
+  {
+   "kind": "insertion",
+   "name": "termicolor",
+   "of": "termcolor",
+   "rank": 336
+  },
+  {
+   "kind": "substitution",
+   "name": "terminato",
+   "of": "terminado",
+   "rank": 592
+  },
+  {
+   "kind": "insertion",
+   "name": "test-containers",
+   "of": "testcontainers",
+   "rank": 573
+  },
+  {
+   "kind": "substitution",
+   "name": "testtable",
+   "of": "texttable",
+   "rank": 824
+  },
+  {
+   "kind": "substitution",
+   "name": "tex-table",
+   "of": "texttable",
+   "rank": 824
+  },
+  {
+   "kind": "insertion",
+   "name": "text-table",
+   "of": "texttable",
+   "rank": 824
+  },
+  {
+   "kind": "insertion",
+   "name": "texttables",
+   "of": "texttable",
+   "rank": 824
+  },
+  {
+   "kind": "substitution",
+   "name": "tfdata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "substitution",
+   "name": "tfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "substitution",
+   "name": "tgdata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "insertion",
+   "name": "thriftr",
+   "of": "thrift",
+   "rank": 501
+  },
+  {
+   "kind": "insertion",
+   "name": "thrifty",
+   "of": "thrift",
+   "rank": 501
+  },
+  {
+   "kind": "substitution",
+   "name": "tidata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "deletion",
+   "name": "tiffile",
+   "of": "tifffile",
+   "rank": 755
+  },
+  {
+   "kind": "deletion",
+   "name": "timemachine",
+   "of": "time-machine",
+   "rank": 791
+  },
+  {
+   "kind": "deletion",
+   "name": "tinycss",
+   "of": "tinycss2",
+   "rank": 270
+  },
+  {
+   "kind": "deletion",
+   "name": "titon",
+   "of": "triton",
+   "rank": 473
+  },
+  {
+   "kind": "substitution",
+   "name": "tjango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "tkdata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "substitution",
+   "name": "tkdocs",
+   "of": "mkdocs",
+   "rank": 922
+  },
+  {
+   "kind": "insertion",
+   "name": "tmsgpack",
+   "of": "msgpack",
+   "rank": 145
+  },
+  {
+   "kind": "insertion",
+   "name": "tnotebook",
+   "of": "notebook",
+   "rank": 630
+  },
+  {
+   "kind": "substitution",
+   "name": "tocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "deletion",
+   "name": "tokenizer",
+   "of": "tokenizers",
+   "rank": 156
+  },
+  {
+   "kind": "substitution",
+   "name": "tokenizerz",
+   "of": "tokenizers",
+   "rank": 156
+  },
+  {
+   "kind": "substitution",
+   "name": "tolars",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "substitution",
+   "name": "toolkit",
+   "of": "tomlkit",
+   "rank": 53
+  },
+  {
+   "kind": "insertion",
+   "name": "topenai",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "deletion",
+   "name": "torado",
+   "of": "tornado",
+   "rank": 264
+  },
+  {
+   "kind": "insertion",
+   "name": "torch-vision",
+   "of": "torchvision",
+   "rank": 907
+  },
+  {
+   "kind": "transposition",
+   "name": "torchvisoin",
+   "of": "torchvision",
+   "rank": 907
+  },
+  {
+   "kind": "insertion",
+   "name": "tornadio",
+   "of": "tornado",
+   "rank": 264
+  },
+  {
+   "kind": "insertion",
+   "name": "tornadox",
+   "of": "tornado",
+   "rank": 264
+  },
+  {
+   "kind": "insertion",
+   "name": "toronado",
+   "of": "tornado",
+   "rank": 264
+  },
+  {
+   "kind": "substitution",
+   "name": "tracex",
+   "of": "bracex",
+   "rank": 429
+  },
+  {
+   "kind": "deletion",
+   "name": "transformer",
+   "of": "transformers",
+   "rank": 269
+  },
+  {
+   "kind": "insertion",
+   "name": "transformers3",
+   "of": "transformers",
+   "rank": 269
+  },
+  {
+   "kind": "insertion",
+   "name": "transformerst",
+   "of": "transformers",
+   "rank": 269
+  },
+  {
+   "kind": "substitution",
+   "name": "transformerx",
+   "of": "transformers",
+   "rank": 269
+  },
+  {
+   "kind": "insertion",
+   "name": "trequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "trigon",
+   "of": "triton",
+   "rank": 473
+  },
+  {
+   "kind": "substitution",
+   "name": "trikon",
+   "of": "triton",
+   "rank": 473
+  },
+  {
+   "kind": "substitution",
+   "name": "trilio",
+   "of": "twilio",
+   "rank": 765
+  },
+  {
+   "kind": "insertion",
+   "name": "trio-websockets",
+   "of": "trio-websocket",
+   "rank": 676
+  },
+  {
+   "kind": "deletion",
+   "name": "trion",
+   "of": "triton",
+   "rank": 473
+  },
+  {
+   "kind": "substitution",
+   "name": "tritan",
+   "of": "triton",
+   "rank": 473
+  },
+  {
+   "kind": "insertion",
+   "name": "tritony",
+   "of": "triton",
+   "rank": 473
+  },
+  {
+   "kind": "transposition",
+   "name": "tronado",
+   "of": "tornado",
+   "rank": 264
+  },
+  {
+   "kind": "insertion",
+   "name": "tryiton",
+   "of": "triton",
+   "rank": 473
+  },
+  {
+   "kind": "substitution",
+   "name": "tryton",
+   "of": "triton",
+   "rank": 473
+  },
+  {
+   "kind": "substitution",
+   "name": "tsdata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "substitution",
+   "name": "tslocal",
+   "of": "tzlocal",
+   "rank": 174
+  },
+  {
+   "kind": "substitution",
+   "name": "tsproto",
+   "of": "wsproto",
+   "rank": 359
+  },
+  {
+   "kind": "substitution",
+   "name": "tsutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "substitution",
+   "name": "tudata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "substitution",
+   "name": "tvdata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "substitution",
+   "name": "twilic",
+   "of": "twilio",
+   "rank": 765
+  },
+  {
+   "kind": "substitution",
+   "name": "twilit",
+   "of": "twilio",
+   "rank": 765
+  },
+  {
+   "kind": "substitution",
+   "name": "twilix",
+   "of": "twilio",
+   "rank": 765
+  },
+  {
+   "kind": "substitution",
+   "name": "twissed",
+   "of": "twisted",
+   "rank": 994
+  },
+  {
+   "kind": "substitution",
+   "name": "twister",
+   "of": "twisted",
+   "rank": 994
+  },
+  {
+   "kind": "substitution",
+   "name": "twistes",
+   "of": "twisted",
+   "rank": 994
+  },
+  {
+   "kind": "substitution",
+   "name": "tymongo",
+   "of": "pymongo",
+   "rank": 362
+  },
+  {
+   "kind": "substitution",
+   "name": "typed-redis",
+   "of": "types-redis",
+   "rank": 980
+  },
+  {
+   "kind": "insertion",
+   "name": "typedguard",
+   "of": "typeguard",
+   "rank": 398
+  },
+  {
+   "kind": "insertion",
+   "name": "typeguards",
+   "of": "typeguard",
+   "rank": 398
+  },
+  {
+   "kind": "substitution",
+   "name": "tython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "deletion",
+   "name": "ua-parse",
+   "of": "ua-parser",
+   "rank": 796
+  },
+  {
+   "kind": "deletion",
+   "name": "uaparser",
+   "of": "ua-parser",
+   "rank": 796
+  },
+  {
+   "kind": "substitution",
+   "name": "ubconvert",
+   "of": "nbconvert",
+   "rank": 409
+  },
+  {
+   "kind": "insertion",
+   "name": "udocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "ufinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "insertion",
+   "name": "umarkdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "insertion",
+   "name": "umsgpack",
+   "of": "msgpack",
+   "rank": 145
+  },
+  {
+   "kind": "substitution",
+   "name": "uniconfig",
+   "of": "iniconfig",
+   "rank": 26
+  },
+  {
+   "kind": "insertion",
+   "name": "uniqdiff",
+   "of": "unidiff",
+   "rank": 650
+  },
+  {
+   "kind": "substitution",
+   "name": "unloop",
+   "of": "uvloop",
+   "rank": 120
+  },
+  {
+   "kind": "insertion",
+   "name": "uopenai",
+   "of": "openai",
+   "rank": 97
+  },
+  {
+   "kind": "insertion",
+   "name": "upandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "substitution",
+   "name": "upmath",
+   "of": "mpmath",
+   "rank": 221
+  },
+  {
+   "kind": "substitution",
+   "name": "upython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "insertion",
+   "name": "urequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "urllib-3",
+   "of": "urllib3",
+   "rank": 6
+  },
+  {
+   "kind": "substitution",
+   "name": "urllib4",
+   "of": "urllib3",
+   "rank": 6
+  },
+  {
+   "kind": "substitution",
+   "name": "uvicore",
+   "of": "uvicorn",
+   "rank": 44
+  },
+  {
+   "kind": "insertion",
+   "name": "uwcwidth",
+   "of": "wcwidth",
+   "rank": 119
+  },
+  {
+   "kind": "insertion",
+   "name": "uwebsockets",
+   "of": "websockets",
+   "rank": 64
+  },
+  {
+   "kind": "substitution",
+   "name": "uwscli",
+   "of": "awscli",
+   "rank": 310
+  },
+  {
+   "kind": "deletion",
+   "name": "validator",
+   "of": "validators",
+   "rank": 743
+  },
+  {
+   "kind": "deletion",
+   "name": "validatos",
+   "of": "validators",
+   "rank": 743
+  },
+  {
+   "kind": "substitution",
+   "name": "vcrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "insertion",
+   "name": "vdatasets",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "substitution",
+   "name": "velenium",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "deletion",
+   "name": "vents",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "vignore",
+   "of": "rignore",
+   "rank": 552
+  },
+  {
+   "kind": "insertion",
+   "name": "vipython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "insertion",
+   "name": "virtualenv2",
+   "of": "virtualenv",
+   "rank": 134
+  },
+  {
+   "kind": "insertion",
+   "name": "virtualenv3",
+   "of": "virtualenv",
+   "rank": 134
+  },
+  {
+   "kind": "insertion",
+   "name": "virtualenvy",
+   "of": "virtualenv",
+   "rank": 134
+  },
+  {
+   "kind": "substitution",
+   "name": "vocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "insertion",
+   "name": "vplotly",
+   "of": "plotly",
+   "rank": 413
+  },
+  {
+   "kind": "substitution",
+   "name": "vpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "substitution",
+   "name": "vsutil",
+   "of": "psutil",
+   "rank": 101
+  },
+  {
+   "kind": "insertion",
+   "name": "vultures",
+   "of": "vulture",
+   "rank": 945
+  },
+  {
+   "kind": "substitution",
+   "name": "vvicorn",
+   "of": "uvicorn",
+   "rank": 44
+  },
+  {
+   "kind": "substitution",
+   "name": "vython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "substitution",
+   "name": "wanabi",
+   "of": "wasabi",
+   "rank": 794
+  },
+  {
+   "kind": "substitution",
+   "name": "wandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "wasabit",
+   "of": "wasabi",
+   "rank": 794
+  },
+  {
+   "kind": "substitution",
+   "name": "wasapi",
+   "of": "wasabi",
+   "rank": 794
+  },
+  {
+   "kind": "insertion",
+   "name": "watch-dog",
+   "of": "watchdog",
+   "rank": 289
+  },
+  {
+   "kind": "substitution",
+   "name": "watchdag",
+   "of": "watchdog",
+   "rank": 289
+  },
+  {
+   "kind": "substitution",
+   "name": "watchdoc",
+   "of": "watchdog",
+   "rank": 289
+  },
+  {
+   "kind": "insertion",
+   "name": "watchdogs",
+   "of": "watchdog",
+   "rank": 289
+  },
+  {
+   "kind": "substitution",
+   "name": "watchlog",
+   "of": "watchdog",
+   "rank": 289
+  },
+  {
+   "kind": "insertion",
+   "name": "watchtower2",
+   "of": "watchtower",
+   "rank": 995
+  },
+  {
+   "kind": "substitution",
+   "name": "wbclient",
+   "of": "nbclient",
+   "rank": 405
+  },
+  {
+   "kind": "insertion",
+   "name": "wdocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "deletion",
+   "name": "weasl",
+   "of": "weasel",
+   "rank": 821
+  },
+  {
+   "kind": "substitution",
+   "name": "weather",
+   "of": "leather",
+   "rank": 793
+  },
+  {
+   "kind": "substitution",
+   "name": "weavel",
+   "of": "weasel",
+   "rank": 821
+  },
+  {
+   "kind": "substitution",
+   "name": "webrockets",
+   "of": "websockets",
+   "rank": 64
+  },
+  {
+   "kind": "insertion",
+   "name": "websocket-client2",
+   "of": "websocket-client",
+   "rank": 180
+  },
+  {
+   "kind": "insertion",
+   "name": "websockets3",
+   "of": "websockets",
+   "rank": 64
+  },
+  {
+   "kind": "substitution",
+   "name": "websuckets",
+   "of": "websockets",
+   "rank": 64
+  },
+  {
+   "kind": "substitution",
+   "name": "wexpect",
+   "of": "pexpect",
+   "rank": 243
+  },
+  {
+   "kind": "insertion",
+   "name": "white-noise",
+   "of": "whitenoise",
+   "rank": 873
+  },
+  {
+   "kind": "substitution",
+   "name": "wobble",
+   "of": "cobble",
+   "rank": 948
+  },
+  {
+   "kind": "substitution",
+   "name": "wre-commit",
+   "of": "pre-commit",
+   "rank": 211
+  },
+  {
+   "kind": "deletion",
+   "name": "wscli",
+   "of": "awscli",
+   "rank": 310
+  },
+  {
+   "kind": "substitution",
+   "name": "wython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "insertion",
+   "name": "xargcomplete",
+   "of": "argcomplete",
+   "rank": 392
+  },
+  {
+   "kind": "substitution",
+   "name": "xattrs",
+   "of": "cattrs",
+   "rank": 562
+  },
+  {
+   "kind": "substitution",
+   "name": "xcrypt",
+   "of": "bcrypt",
+   "rank": 189
+  },
+  {
+   "kind": "insertion",
+   "name": "xdatasets",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "insertion",
+   "name": "xdjango",
+   "of": "django",
+   "rank": 466
+  },
+  {
+   "kind": "substitution",
+   "name": "xevent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "insertion",
+   "name": "xevents",
+   "of": "events",
+   "rank": 680
+  },
+  {
+   "kind": "substitution",
+   "name": "xfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "insertion",
+   "name": "xgbooost",
+   "of": "xgboost",
+   "rank": 629
+  },
+  {
+   "kind": "substitution",
+   "name": "xinops",
+   "of": "einops",
+   "rank": 742
+  },
+  {
+   "kind": "insertion",
+   "name": "xlitellm",
+   "of": "litellm",
+   "rank": 295
+  },
+  {
+   "kind": "substitution",
+   "name": "xls-writer",
+   "of": "xlsxwriter",
+   "rank": 206
+  },
+  {
+   "kind": "separator",
+   "name": "xml-to-dict",
+   "of": "xmltodict",
+   "rank": 279
+  },
+  {
+   "kind": "insertion",
+   "name": "xmltodict3",
+   "of": "xmltodict",
+   "rank": 279
+  },
+  {
+   "kind": "insertion",
+   "name": "xnotebook",
+   "of": "notebook",
+   "rank": 630
+  },
+  {
+   "kind": "substitution",
+   "name": "xolars",
+   "of": "polars",
+   "rank": 396
+  },
+  {
+   "kind": "insertion",
+   "name": "xorjson",
+   "of": "orjson",
+   "rank": 152
+  },
+  {
+   "kind": "insertion",
+   "name": "xpandas",
+   "of": "pandas",
+   "rank": 38
+  },
+  {
+   "kind": "insertion",
+   "name": "xpropcache",
+   "of": "propcache",
+   "rank": 61
+  },
+  {
+   "kind": "insertion",
+   "name": "xpytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "xpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "insertion",
+   "name": "xpython-utils",
+   "of": "python-utils",
+   "rank": 848
+  },
+  {
+   "kind": "insertion",
+   "name": "xqrcode",
+   "of": "qrcode",
+   "rank": 590
+  },
+  {
+   "kind": "insertion",
+   "name": "xrequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "substitution",
+   "name": "xscrypto",
+   "of": "oscrypto",
+   "rank": 867
+  },
+  {
+   "kind": "insertion",
+   "name": "xtermcolor",
+   "of": "termcolor",
+   "rank": 336
+  },
+  {
+   "kind": "substitution",
+   "name": "xwhash",
+   "of": "xxhash",
+   "rank": 204
+  },
+  {
+   "kind": "substitution",
+   "name": "xython",
+   "of": "cython",
+   "rank": 312
+  },
+  {
+   "kind": "deletion",
+   "name": "yarrow",
+   "of": "pyarrow",
+   "rank": 78
+  },
+  {
+   "kind": "substitution",
+   "name": "ypywidgets",
+   "of": "ipywidgets",
+   "rank": 574
+  },
+  {
+   "kind": "insertion",
+   "name": "yrequests",
+   "of": "requests",
+   "rank": 8
+  },
+  {
+   "kind": "insertion",
+   "name": "yschema",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "insertion",
+   "name": "ysfinance",
+   "of": "yfinance",
+   "rank": 924
+  },
+  {
+   "kind": "substitution",
+   "name": "yt-dlg",
+   "of": "yt-dlp",
+   "rank": 862
+  },
+  {
+   "kind": "insertion",
+   "name": "yt-dlpp",
+   "of": "yt-dlp",
+   "rank": 862
+  },
+  {
+   "kind": "insertion",
+   "name": "yt-dlpr",
+   "of": "yt-dlp",
+   "rank": 862
+  },
+  {
+   "kind": "insertion",
+   "name": "yt-pdlp",
+   "of": "yt-dlp",
+   "rank": 862
+  },
+  {
+   "kind": "deletion",
+   "name": "ytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "deletion",
+   "name": "yyaml",
+   "of": "pyyaml",
+   "rank": 12
+  },
+  {
+   "kind": "substitution",
+   "name": "yytest",
+   "of": "pytest",
+   "rank": 25
+  },
+  {
+   "kind": "substitution",
+   "name": "zarkdown",
+   "of": "markdown",
+   "rank": 265
+  },
+  {
+   "kind": "insertion",
+   "name": "zdatasets",
+   "of": "datasets",
+   "rank": 373
+  },
+  {
+   "kind": "insertion",
+   "name": "zdocker",
+   "of": "docker",
+   "rank": 228
+  },
+  {
+   "kind": "substitution",
+   "name": "zelenium",
+   "of": "selenium",
+   "rank": 634
+  },
+  {
+   "kind": "substitution",
+   "name": "zevent",
+   "of": "gevent",
+   "rank": 687
+  },
+  {
+   "kind": "substitution",
+   "name": "zillow",
+   "of": "pillow",
+   "rank": 43
+  },
+  {
+   "kind": "substitution",
+   "name": "zpython",
+   "of": "ipython",
+   "rank": 277
+  },
+  {
+   "kind": "insertion",
+   "name": "zschema",
+   "of": "schema",
+   "rank": 826
+  },
+  {
+   "kind": "transposition",
+   "name": "ztdata",
+   "of": "tzdata",
+   "rank": 51
+  },
+  {
+   "kind": "substitution",
+   "name": "zymysql",
+   "of": "pymysql",
+   "rank": 331
+  },
+  {
+   "kind": "substitution",
+   "name": "zython",
+   "of": "cython",
+   "rank": 312
+  }
+ ],
+ "flagged_names_in_malware_feed": 0,
+ "in_popular_list": 14993,
+ "index_serial": 43208324,
+ "measured_utc": "2026-11-04T21:03:40Z",
+ "most_imitated": [
+  [
+   "pytest",
+   47
+  ],
+  [
+   "docker",
+   41
+  ],
+  [
+   "pandas",
+   38
+  ],
+  [
+   "requests",
+   28
+  ],
+  [
+   "pylint",
+   27
+  ],
+  [
+   "cython",
+   26
+  ],
+  [
+   "openai",
+   26
+  ],
+  [
+   "django",
+   24
+  ],
+  [
+   "ipython",
+   21
+  ],
+  [
+   "psutil",
+   21
+  ],
+  [
+   "fastar",
+   19
+  ],
+  [
+   "pymongo",
+   19
+  ],
+  [
+   "pyproj",
+   19
+  ],
+  [
+   "fastapi",
+   17
+  ],
+  [
+   "mpmath",
+   16
+  ]
+ ],
+ "one_in": 532,
+ "platform": "Linux x86_64",
+ "popular_names_id": "511773fcf8af",
+ "projects_in_index": 931863,
+ "python": "3.13.18",
+ "registered_names_in_malware_feed": 259,
+ "settings": {
+  "protected_names": 1000,
+  "shortest_protected_name": 6
+ },
+ "settings_table": [
+  {
+   "flagged": 1724,
+   "min_length": 6,
+   "one_in": 532,
+   "protected": 1000,
+   "share": 0.00188
+  },
+  {
+   "flagged": 2926,
+   "min_length": 5,
+   "one_in": 313,
+   "protected": 1000,
+   "share": 0.00319
+  },
+  {
+   "flagged": 4191,
+   "min_length": 4,
+   "one_in": 219,
+   "protected": 1000,
+   "share": 0.00457
+  },
+  {
+   "flagged": 712,
+   "min_length": 6,
+   "one_in": 1288,
+   "protected": 300,
+   "share": 0.00078
+  },
+  {
+   "flagged": 3583,
+   "min_length": 6,
+   "one_in": 256,
+   "protected": 3000,
+   "share": 0.00391
+  },
+  {
+   "flagged": 663,
+   "min_length": 8,
+   "one_in": 1383,
+   "protected": 1000,
+   "share": 0.00072
+  }
+ ],
+ "share": 0.00188,
+ "snapshot_id": "8fd3fbe55c23"
+}

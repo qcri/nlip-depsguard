@@ -1,0 +1,42 @@
+{
+ "oracle": {
+  "flags": "--no-build",
+  "platform": "x86_64-unknown-linux-gnu",
+  "python": "3.12",
+  "tool": "uv 0.13.4 (aarch64-unknown-linux-gnu)",
+  "updated_utc": "2026-11-04T15:20:21Z"
+ },
+ "platform": "Linux aarch64",
+ "policy": {
+  "block_extrapolated": false,
+  "block_malicious": true,
+  "block_not_found": true,
+  "block_root_advisories": true,
+  "block_transitive_severities": [
+   "CRITICAL"
+  ],
+  "fail_closed": true,
+  "lookalike_min_length": 6,
+  "lookalike_top": 1000,
+  "unvettable_local": "warn",
+  "unvettable_remote": "block",
+  "warn_lookalike": true,
+  "warn_transitive_advisories": true
+ },
+ "popular_names": {
+  "count": 15000,
+  "id": "511773fcf8af"
+ },
+ "python": "3.10.12",
+ "recorded_exchanges": 1825,
+ "rows": 5648,
+ "snapshot": {
+  "as_of": "2026-11-04T10:50:15Z",
+  "snapshot_id": "8fd3fbe55c23",
+  "sources": {
+   "ghsa": "5a8dd89b6453",
+   "mal": "65d7c0b05e10",
+   "pypa": "4c48a5a8672f"
+  }
+ }
+}

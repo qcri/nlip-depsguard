@@ -1,0 +1,2116 @@
+{
+ "built_utc": "2026-11-04T15:15:25Z",
+ "cases": [
+  {
+   "advisory": "MAL-2024-5449",
+   "ecosystem": "pypi",
+   "id": "mal:packagescraping==0.9.0",
+   "name": "packagescraping",
+   "version": "0.9.0"
+  },
+  {
+   "advisory": "MAL-2025-6500",
+   "ecosystem": "pypi",
+   "id": "mal:ensmallen-graph==0.0.1",
+   "name": "ensmallen-graph",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2025-41664",
+   "ecosystem": "pypi",
+   "id": "mal:donotinstallthisistest5==0.1.0",
+   "name": "donotinstallthisistest5",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-15693",
+   "ecosystem": "pypi",
+   "id": "mal:py-devoli-common==999.999.999",
+   "name": "py-devoli-common",
+   "version": "999.999.999"
+  },
+  {
+   "advisory": "MAL-2024-9998",
+   "ecosystem": "pypi",
+   "id": "mal:etheriun==1.0.0",
+   "name": "etheriun",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-3193",
+   "ecosystem": "pypi",
+   "id": "mal:rblx-http==2.4.0",
+   "name": "rblx-http",
+   "version": "2.4.0"
+  },
+  {
+   "advisory": "MAL-2024-5921",
+   "ecosystem": "pypi",
+   "id": "mal:requiremmentstxt==1.0.0",
+   "name": "requiremmentstxt",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-10730",
+   "ecosystem": "pypi",
+   "id": "mal:sphinx-rdt-theme==95.6",
+   "name": "sphinx-rdt-theme",
+   "version": "95.6"
+  },
+  {
+   "advisory": "MAL-2026-5317",
+   "ecosystem": "pypi",
+   "id": "mal:instructor-mcp==1.15.2",
+   "name": "instructor-mcp",
+   "version": "1.15.2"
+  },
+  {
+   "advisory": "MAL-2024-5327",
+   "ecosystem": "pypi",
+   "id": "mal:ligitgays==1.0",
+   "name": "ligitgays",
+   "version": "1.0"
+  },
+  {
+   "advisory": "MAL-2026-951",
+   "ecosystem": "pypi",
+   "id": "mal:printrables==1.0.1",
+   "name": "printrables",
+   "version": "1.0.1"
+  },
+  {
+   "advisory": "MAL-2026-4767",
+   "ecosystem": "pypi",
+   "id": "mal:silly-logger==0.1.1",
+   "name": "silly-logger",
+   "version": "0.1.1"
+  },
+  {
+   "advisory": "MAL-2025-191713",
+   "ecosystem": "pypi",
+   "id": "mal:db-aggregator-api==0.1.0",
+   "name": "db-aggregator-api",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-250",
+   "ecosystem": "pypi",
+   "id": "mal:transitive-req==0.0.0",
+   "name": "transitive-req",
+   "version": "0.0.0"
+  },
+  {
+   "advisory": "MAL-2025-41698",
+   "ecosystem": "pypi",
+   "id": "mal:lyft-avidl==15.0.1",
+   "name": "lyft-avidl",
+   "version": "15.0.1"
+  },
+  {
+   "advisory": "MAL-2024-5897",
+   "ecosystem": "pypi",
+   "id": "mal:requests-https==0.0.1",
+   "name": "requests-https",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2024-11652",
+   "ecosystem": "pypi",
+   "id": "mal:otci-openthread==9.9.9",
+   "name": "otci-openthread",
+   "version": "9.9.9"
+  },
+  {
+   "advisory": "MAL-2024-12276",
+   "ecosystem": "pypi",
+   "id": "mal:get-root==0.1",
+   "name": "get-root",
+   "version": "0.1"
+  },
+  {
+   "advisory": "MAL-2025-41636",
+   "ecosystem": "pypi",
+   "id": "mal:certifo==2022.12.7",
+   "name": "certifo",
+   "version": "2022.12.7"
+  },
+  {
+   "advisory": "MAL-2023-1390",
+   "ecosystem": "pypi",
+   "id": "mal:pygame-print==15.0.6",
+   "name": "pygame-print",
+   "version": "15.0.6"
+  },
+  {
+   "advisory": "MAL-2025-6604",
+   "ecosystem": "pypi",
+   "id": "mal:tq95==0.1",
+   "name": "tq95",
+   "version": "0.1"
+  },
+  {
+   "advisory": "MAL-2024-4800",
+   "ecosystem": "pypi",
+   "id": "mal:bignum-devel==1.5.2",
+   "name": "bignum-devel",
+   "version": "1.5.2"
+  },
+  {
+   "advisory": "MAL-2024-12341",
+   "ecosystem": "pypi",
+   "id": "mal:rtxt-dep2==3.3.7",
+   "name": "rtxt-dep2",
+   "version": "3.3.7"
+  },
+  {
+   "advisory": "MAL-2026-869",
+   "ecosystem": "pypi",
+   "id": "mal:ritch==1.0.0",
+   "name": "ritch",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-4847",
+   "ecosystem": "pypi",
+   "id": "mal:capmonsstercloudclient==1.0.0",
+   "name": "capmonsstercloudclient",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5782",
+   "ecosystem": "pypi",
+   "id": "mal:pystylerio==1.0",
+   "name": "pystylerio",
+   "version": "1.0"
+  },
+  {
+   "advisory": "MAL-2024-4764",
+   "ecosystem": "pypi",
+   "id": "mal:amazonpxnau==0.0.1",
+   "name": "amazonpxnau",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2025-191775",
+   "ecosystem": "pypi",
+   "id": "mal:kingwork-test==1.0.1",
+   "name": "kingwork-test",
+   "version": "1.0.1"
+  },
+  {
+   "advisory": "MAL-2024-5654",
+   "ecosystem": "pypi",
+   "id": "mal:pyclys==0.1.0",
+   "name": "pyclys",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-1903",
+   "ecosystem": "pypi",
+   "id": "mal:loveahmedclose==0.0.1",
+   "name": "loveahmedclose",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2024-10207",
+   "ecosystem": "pypi",
+   "id": "mal:web3-pyu==1.0.0",
+   "name": "web3-pyu",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2025-192387",
+   "ecosystem": "pypi",
+   "id": "mal:do-not-install-this-package-001==0.1.3",
+   "name": "do-not-install-this-package-001",
+   "version": "0.1.3"
+  },
+  {
+   "advisory": "MAL-2024-5592",
+   "ecosystem": "pypi",
+   "id": "mal:py-codrd==1.0.0",
+   "name": "py-codrd",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-6199",
+   "ecosystem": "pypi",
+   "id": "mal:web3toolz==0.7",
+   "name": "web3toolz",
+   "version": "0.7"
+  },
+  {
+   "advisory": "MAL-2025-1966",
+   "ecosystem": "pypi",
+   "id": "mal:aurm-desktop-client==0.38.10",
+   "name": "aurm-desktop-client",
+   "version": "0.38.10"
+  },
+  {
+   "advisory": "MAL-2024-4837",
+   "ecosystem": "pypi",
+   "id": "mal:bs5==0.0.1",
+   "name": "bs5",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2025-41641",
+   "ecosystem": "pypi",
+   "id": "mal:continuoustimemarkovmodel==3.1.0",
+   "name": "continuoustimemarkovmodel",
+   "version": "3.1.0"
+  },
+  {
+   "advisory": "MAL-2024-5322",
+   "ecosystem": "pypi",
+   "id": "mal:libpeshnx==0.1",
+   "name": "libpeshnx",
+   "version": "0.1"
+  },
+  {
+   "advisory": "MAL-2025-47793",
+   "ecosystem": "pypi",
+   "id": "mal:pacakegenow==0.1.1",
+   "name": "pacakegenow",
+   "version": "0.1.1"
+  },
+  {
+   "advisory": "MAL-2024-5669",
+   "ecosystem": "pypi",
+   "id": "mal:pycolouringsv1==1.0.0",
+   "name": "pycolouringsv1",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-5868",
+   "ecosystem": "pypi",
+   "id": "mal:datacamp-light==99.0.0",
+   "name": "datacamp-light",
+   "version": "99.0.0"
+  },
+  {
+   "advisory": "MAL-2026-1090",
+   "ecosystem": "pypi",
+   "id": "mal:isb==1.0.0",
+   "name": "isb",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-5814",
+   "ecosystem": "pypi",
+   "id": "mal:intel-ai-safety-explainer==2.2160.0",
+   "name": "intel-ai-safety-explainer",
+   "version": "2.2160.0"
+  },
+  {
+   "advisory": "MAL-2025-48895",
+   "ecosystem": "pypi",
+   "id": "mal:netkit-lite==1.2.3",
+   "name": "netkit-lite",
+   "version": "1.2.3"
+  },
+  {
+   "advisory": "MAL-2026-17914",
+   "ecosystem": "pypi",
+   "id": "mal:glassbeakasr==0.1.0",
+   "name": "glassbeakasr",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2024-11586",
+   "ecosystem": "pypi",
+   "id": "mal:fabricee==1.0.0",
+   "name": "fabricee",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-1625",
+   "ecosystem": "pypi",
+   "id": "mal:nt4padyp3==0.0.1",
+   "name": "nt4padyp3",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2026-2405",
+   "ecosystem": "pypi",
+   "id": "mal:eht-account==0.13.7",
+   "name": "eht-account",
+   "version": "0.13.7"
+  },
+  {
+   "advisory": "MAL-2026-1407",
+   "ecosystem": "pypi",
+   "id": "mal:thief-utils==1.2.6",
+   "name": "thief-utils",
+   "version": "1.2.6"
+  },
+  {
+   "advisory": "MAL-2024-4740",
+   "ecosystem": "pypi",
+   "id": "mal:adv2099m7==1.0.0",
+   "name": "adv2099m7",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-3700",
+   "ecosystem": "pypi",
+   "id": "mal:alembic-util==0.189.33",
+   "name": "alembic-util",
+   "version": "0.189.33"
+  },
+  {
+   "advisory": "MAL-2025-41761",
+   "ecosystem": "pypi",
+   "id": "mal:smartsheet==3.1.0",
+   "name": "smartsheet",
+   "version": "3.1.0"
+  },
+  {
+   "advisory": "MAL-2026-18143",
+   "ecosystem": "pypi",
+   "id": "mal:phonoviatts==0.1.0",
+   "name": "phonoviatts",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-16130",
+   "ecosystem": "pypi",
+   "id": "mal:aitextkit-py==0.1.0",
+   "name": "aitextkit-py",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2025-41638",
+   "ecosystem": "pypi",
+   "id": "mal:change-user-agent==5.31.6",
+   "name": "change-user-agent",
+   "version": "5.31.6"
+  },
+  {
+   "advisory": "MAL-2026-18300",
+   "ecosystem": "pypi",
+   "id": "mal:claudeopusenifile==0.1.3",
+   "name": "claudeopusenifile",
+   "version": "0.1.3"
+  },
+  {
+   "advisory": "MAL-2023-8769",
+   "ecosystem": "pypi",
+   "id": "mal:richcolor==1.0.0",
+   "name": "richcolor",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-11571",
+   "ecosystem": "pypi",
+   "id": "mal:detecron2==94.6",
+   "name": "detecron2",
+   "version": "94.6"
+  },
+  {
+   "advisory": "MAL-2025-41633",
+   "ecosystem": "pypi",
+   "id": "mal:certifij==2022.12.7",
+   "name": "certifij",
+   "version": "2022.12.7"
+  },
+  {
+   "advisory": "MAL-2026-11202",
+   "ecosystem": "pypi",
+   "id": "mal:ml-shared==6.3.0",
+   "name": "ml-shared",
+   "version": "6.3.0"
+  },
+  {
+   "advisory": "MAL-2024-10012",
+   "ecosystem": "pypi",
+   "id": "mal:etheruum==1.0.0",
+   "name": "etheruum",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2025-191755",
+   "ecosystem": "pypi",
+   "id": "mal:hexcon==0.0.1",
+   "name": "hexcon",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2024-5567",
+   "ecosystem": "pypi",
+   "id": "mal:proxiers==1.0",
+   "name": "proxiers",
+   "version": "1.0"
+  },
+  {
+   "advisory": "MAL-2026-1136",
+   "ecosystem": "pypi",
+   "id": "mal:amigapythonupdater==3.1.0",
+   "name": "amigapythonupdater",
+   "version": "3.1.0"
+  },
+  {
+   "advisory": "MAL-2024-9985",
+   "ecosystem": "pypi",
+   "id": "mal:ethereim==1.0.0",
+   "name": "ethereim",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2025-2592",
+   "ecosystem": "pypi",
+   "id": "mal:blackspammerbd-tg==1.0.0",
+   "name": "blackspammerbd-tg",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-1275",
+   "ecosystem": "pypi",
+   "id": "mal:hostlists-plugins-default==0.0.0",
+   "name": "hostlists-plugins-default",
+   "version": "0.0.0"
+  },
+  {
+   "advisory": "MAL-2024-4939",
+   "ecosystem": "pypi",
+   "id": "mal:coloramza==1.0.0",
+   "name": "coloramza",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-4749",
+   "ecosystem": "pypi",
+   "id": "mal:fakehuop==3.1.0",
+   "name": "fakehuop",
+   "version": "3.1.0"
+  },
+  {
+   "advisory": "MAL-2024-11722",
+   "ecosystem": "pypi",
+   "id": "mal:test-test-asd-1==1.0.0",
+   "name": "test-test-asd-1",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-11585",
+   "ecosystem": "pypi",
+   "id": "mal:exodushcate==1.7",
+   "name": "exodushcate",
+   "version": "1.7"
+  },
+  {
+   "advisory": "MAL-2024-5347",
+   "ecosystem": "pypi",
+   "id": "mal:malod==1.0",
+   "name": "malod",
+   "version": "1.0"
+  },
+  {
+   "advisory": "MAL-2024-5479",
+   "ecosystem": "pypi",
+   "id": "mal:pingdomv3==0.0.2",
+   "name": "pingdomv3",
+   "version": "0.0.2"
+  },
+  {
+   "advisory": "MAL-2026-1898",
+   "ecosystem": "pypi",
+   "id": "mal:curl-requester==0.1.0",
+   "name": "curl-requester",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-7467",
+   "ecosystem": "pypi",
+   "id": "mal:scanvia==0.1.1",
+   "name": "scanvia",
+   "version": "0.1.1"
+  },
+  {
+   "advisory": "MAL-2025-41647",
+   "ecosystem": "pypi",
+   "id": "mal:ctf-q21-empire-tmp-bw134345==0.0.1",
+   "name": "ctf-q21-empire-tmp-bw134345",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2024-10136",
+   "ecosystem": "pypi",
+   "id": "mal:pytiom==1.0.0",
+   "name": "pytiom",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5094",
+   "ecosystem": "pypi",
+   "id": "mal:dontdownloadthis==0.0.0",
+   "name": "dontdownloadthis",
+   "version": "0.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5539",
+   "ecosystem": "pypi",
+   "id": "mal:pipsqliext==1.0.0",
+   "name": "pipsqliext",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5454",
+   "ecosystem": "pypi",
+   "id": "mal:pandirequests==0.1",
+   "name": "pandirequests",
+   "version": "0.1"
+  },
+  {
+   "advisory": "MAL-2024-6246",
+   "ecosystem": "pypi",
+   "id": "mal:xolovqryjphftd==0.0.0",
+   "name": "xolovqryjphftd",
+   "version": "0.0.0"
+  },
+  {
+   "advisory": "MAL-2026-3144",
+   "ecosystem": "pypi",
+   "id": "mal:timemcp190825790125120985125==0.1.0",
+   "name": "timemcp190825790125120985125",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2024-5666",
+   "ecosystem": "pypi",
+   "id": "mal:pycolorz==0.0.1",
+   "name": "pycolorz",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2026-3686",
+   "ecosystem": "pypi",
+   "id": "mal:amino-fix==2.1.8",
+   "name": "amino-fix",
+   "version": "2.1.8"
+  },
+  {
+   "advisory": "MAL-2026-739",
+   "ecosystem": "pypi",
+   "id": "mal:test-for-ppe==1.0.0",
+   "name": "test-for-ppe",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5810",
+   "ecosystem": "pypi",
+   "id": "mal:pythoncryptolibrary==1.0.0",
+   "name": "pythoncryptolibrary",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-934",
+   "ecosystem": "pypi",
+   "id": "mal:telebot-infoe==0.3",
+   "name": "telebot-infoe",
+   "version": "0.3"
+  },
+  {
+   "advisory": "MAL-2026-640",
+   "ecosystem": "pypi",
+   "id": "mal:connections-api-request==0.2.0",
+   "name": "connections-api-request",
+   "version": "0.2.0"
+  },
+  {
+   "advisory": "MAL-2025-5141",
+   "ecosystem": "pypi",
+   "id": "mal:wallettronpy==0.1.0",
+   "name": "wallettronpy",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-845",
+   "ecosystem": "pypi",
+   "id": "mal:rzr-home==99.99.99",
+   "name": "rzr-home",
+   "version": "99.99.99"
+  },
+  {
+   "advisory": "MAL-2024-8914",
+   "ecosystem": "pypi",
+   "id": "mal:artifact-lab-3-package-4c04b1a2==0.1",
+   "name": "artifact-lab-3-package-4c04b1a2",
+   "version": "0.1"
+  },
+  {
+   "advisory": "MAL-2024-5224",
+   "ecosystem": "pypi",
+   "id": "mal:httpsos==0.35",
+   "name": "httpsos",
+   "version": "0.35"
+  },
+  {
+   "advisory": "MAL-2024-10219",
+   "ecosystem": "pypi",
+   "id": "mal:wweb3-py==1.0.0",
+   "name": "wweb3-py",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5825",
+   "ecosystem": "pypi",
+   "id": "mal:pythonsqliteaddition==1.0.0",
+   "name": "pythonsqliteaddition",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-10143",
+   "ecosystem": "pypi",
+   "id": "mal:pytonn==1.0.0",
+   "name": "pytonn",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-18112",
+   "ecosystem": "pypi",
+   "id": "mal:hijok-lampam==1.0.0",
+   "name": "hijok-lampam",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-4194",
+   "ecosystem": "pypi",
+   "id": "mal:libhmac==0.3.0",
+   "name": "libhmac",
+   "version": "0.3.0"
+  },
+  {
+   "advisory": "MAL-2026-18395",
+   "ecosystem": "pypi",
+   "id": "mal:bq-helix-build-hook-6ade983e==0.1.0",
+   "name": "bq-helix-build-hook-6ade983e",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2024-5548",
+   "ecosystem": "pypi",
+   "id": "mal:piptyper==1.0.0",
+   "name": "piptyper",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2025-6590",
+   "ecosystem": "pypi",
+   "id": "mal:sparseml-nightly==0.0.1",
+   "name": "sparseml-nightly",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2026-6400",
+   "ecosystem": "pypi",
+   "id": "mal:python-dateutil2==99.0.0",
+   "name": "python-dateutil2",
+   "version": "99.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5288",
+   "ecosystem": "pypi",
+   "id": "mal:jxhcfdwvun==0.0.1",
+   "name": "jxhcfdwvun",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2026-3083",
+   "ecosystem": "pypi",
+   "id": "mal:elementary-data==0.23.3",
+   "name": "elementary-data",
+   "version": "0.23.3"
+  },
+  {
+   "advisory": "MAL-2026-3638",
+   "ecosystem": "pypi",
+   "id": "mal:openai-spellcheckers==1.0.0",
+   "name": "openai-spellcheckers",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-10139",
+   "ecosystem": "pypi",
+   "id": "mal:turbocalc==0.1.0",
+   "name": "turbocalc",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-1894",
+   "ecosystem": "pypi",
+   "id": "mal:async-substrate-interface-sub==1.5.156",
+   "name": "async-substrate-interface-sub",
+   "version": "1.5.156"
+  },
+  {
+   "advisory": "MAL-2026-950",
+   "ecosystem": "pypi",
+   "id": "mal:web3tool==6.6.1",
+   "name": "web3tool",
+   "version": "6.6.1"
+  },
+  {
+   "advisory": "PYSEC-2026-584",
+   "ecosystem": "pypi",
+   "id": "mal:rlask==3.1.3",
+   "name": "rlask",
+   "version": "3.1.3"
+  },
+  {
+   "advisory": "MAL-2024-4986",
+   "ecosystem": "pypi",
+   "id": "mal:colorzing==0.1.0",
+   "name": "colorzing",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-10865",
+   "ecosystem": "pypi",
+   "id": "mal:kimitalk==0.1.0",
+   "name": "kimitalk",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-52",
+   "ecosystem": "pypi",
+   "id": "mal:celium-collateral-upgrade==1.1.7",
+   "name": "celium-collateral-upgrade",
+   "version": "1.1.7"
+  },
+  {
+   "advisory": "MAL-2023-1391",
+   "ecosystem": "pypi",
+   "id": "mal:pygame-pytorch==3.4.19",
+   "name": "pygame-pytorch",
+   "version": "3.4.19"
+  },
+  {
+   "advisory": "MAL-2025-1974",
+   "ecosystem": "pypi",
+   "id": "mal:fakeuseragent==0.1.1",
+   "name": "fakeuseragent",
+   "version": "0.1.1"
+  },
+  {
+   "advisory": "MAL-2026-5281",
+   "ecosystem": "pypi",
+   "id": "mal:executor-http==0.1.3",
+   "name": "executor-http",
+   "version": "0.1.3"
+  },
+  {
+   "advisory": "MAL-2024-10064",
+   "ecosystem": "pypi",
+   "id": "mal:openeaa==1.0.0",
+   "name": "openeaa",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5947",
+   "ecosystem": "pypi",
+   "id": "mal:rmrentryutils==0.1.0",
+   "name": "rmrentryutils",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2025-6487",
+   "ecosystem": "pypi",
+   "id": "mal:crto0==1.0.7",
+   "name": "crto0",
+   "version": "1.0.7"
+  },
+  {
+   "advisory": "MAL-2026-2113",
+   "ecosystem": "pypi",
+   "id": "mal:gcpipwrap==0.1.2",
+   "name": "gcpipwrap",
+   "version": "0.1.2"
+  },
+  {
+   "advisory": "MAL-2025-191753",
+   "ecosystem": "pypi",
+   "id": "mal:hexadec==0.0.1",
+   "name": "hexadec",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2024-5731",
+   "ecosystem": "pypi",
+   "id": "mal:pylibcrypto==1.0.0",
+   "name": "pylibcrypto",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2025-5104",
+   "ecosystem": "pypi",
+   "id": "mal:coloramapkgsdow==0.1.0",
+   "name": "coloramapkgsdow",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2025-191920",
+   "ecosystem": "pypi",
+   "id": "mal:venomenallib==0.1.1",
+   "name": "venomenallib",
+   "version": "0.1.1"
+  },
+  {
+   "advisory": "MAL-2025-2590",
+   "ecosystem": "pypi",
+   "id": "mal:blackspammerbd-remot==1.0.0",
+   "name": "blackspammerbd-remot",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-6177",
+   "ecosystem": "pypi",
+   "id": "mal:update-request==0.0.1",
+   "name": "update-request",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2025-6465",
+   "ecosystem": "pypi",
+   "id": "mal:bluesadway==0.1",
+   "name": "bluesadway",
+   "version": "0.1"
+  },
+  {
+   "advisory": "MAL-2024-5009",
+   "ecosystem": "pypi",
+   "id": "mal:cstmotkinter==1.0.0",
+   "name": "cstmotkinter",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-6971",
+   "ecosystem": "pypi",
+   "id": "mal:tronhap==0.0.1",
+   "name": "tronhap",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2026-2239",
+   "ecosystem": "pypi",
+   "id": "mal:chaostoolkit-turbulence==0.2.1",
+   "name": "chaostoolkit-turbulence",
+   "version": "0.2.1"
+  },
+  {
+   "advisory": "MAL-2026-3424",
+   "ecosystem": "pypi",
+   "id": "mal:dlocal-cli==99.0.0",
+   "name": "dlocal-cli",
+   "version": "99.0.0"
+  },
+  {
+   "advisory": "MAL-2024-4872",
+   "ecosystem": "pypi",
+   "id": "mal:capmonsterclouudclient==1.0.0",
+   "name": "capmonsterclouudclient",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-4799",
+   "ecosystem": "pypi",
+   "id": "mal:bibp-utils==1.0.0",
+   "name": "bibp-utils",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-3388",
+   "ecosystem": "pypi",
+   "id": "mal:crypto-bot-utils==1.0.0",
+   "name": "crypto-bot-utils",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-3396",
+   "ecosystem": "pypi",
+   "id": "mal:ninja-core-optimizer==1.3.3",
+   "name": "ninja-core-optimizer",
+   "version": "1.3.3"
+  },
+  {
+   "advisory": "MAL-2025-191803",
+   "ecosystem": "pypi",
+   "id": "mal:network-utils-simple==1.0.0",
+   "name": "network-utils-simple",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-1202",
+   "ecosystem": "pypi",
+   "id": "mal:lyft-core==999.3.9",
+   "name": "lyft-core",
+   "version": "999.3.9"
+  },
+  {
+   "advisory": "MAL-2026-13757",
+   "ecosystem": "pypi",
+   "id": "mal:telebot-pro==2.3.7",
+   "name": "telebot-pro",
+   "version": "2.3.7"
+  },
+  {
+   "advisory": "MAL-2025-191635",
+   "ecosystem": "pypi",
+   "id": "mal:humunculous59101==0.3.6",
+   "name": "humunculous59101",
+   "version": "0.3.6"
+  },
+  {
+   "advisory": "MAL-2025-41618",
+   "ecosystem": "pypi",
+   "id": "mal:aiohttp-proxies-forked==0.1.65",
+   "name": "aiohttp-proxies-forked",
+   "version": "0.1.65"
+  },
+  {
+   "advisory": "MAL-2024-5106",
+   "ecosystem": "pypi",
+   "id": "mal:ef3233434refefeffe==1.0",
+   "name": "ef3233434refefeffe",
+   "version": "1.0"
+  },
+  {
+   "advisory": "MAL-2026-655",
+   "ecosystem": "pypi",
+   "id": "mal:pipeline-poision-test==1.0.0",
+   "name": "pipeline-poision-test",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-6217",
+   "ecosystem": "pypi",
+   "id": "mal:xbox-promo-checker-api==1.0",
+   "name": "xbox-promo-checker-api",
+   "version": "1.0"
+  },
+  {
+   "advisory": "MAL-2026-1896",
+   "ecosystem": "pypi",
+   "id": "mal:bigmathix==0.0.1",
+   "name": "bigmathix",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2026-4253",
+   "ecosystem": "pypi",
+   "id": "mal:pylogft==0.1.0",
+   "name": "pylogft",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2025-191823",
+   "ecosystem": "pypi",
+   "id": "mal:prof-tg-dggrto-qu==0.0.1",
+   "name": "prof-tg-dggrto-qu",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2025-41639",
+   "ecosystem": "pypi",
+   "id": "mal:conda-package-handling111==3.0.0",
+   "name": "conda-package-handling111",
+   "version": "3.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5530",
+   "ecosystem": "pypi",
+   "id": "mal:piphttps==1",
+   "name": "piphttps",
+   "version": "1"
+  },
+  {
+   "advisory": "MAL-2024-11522",
+   "ecosystem": "pypi",
+   "id": "mal:alfooou==1.0.0",
+   "name": "alfooou",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-10220",
+   "ecosystem": "pypi",
+   "id": "mal:zlibxjson==8.1",
+   "name": "zlibxjson",
+   "version": "8.1"
+  },
+  {
+   "advisory": "MAL-2024-11725",
+   "ecosystem": "pypi",
+   "id": "mal:testlibrary128982==0.1",
+   "name": "testlibrary128982",
+   "version": "0.1"
+  },
+  {
+   "advisory": "MAL-2025-41678",
+   "ecosystem": "pypi",
+   "id": "mal:fquant==0.1.0",
+   "name": "fquant",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2024-4870",
+   "ecosystem": "pypi",
+   "id": "mal:capmonsterclouddlient==1.0.0",
+   "name": "capmonsterclouddlient",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2025-3431",
+   "ecosystem": "pypi",
+   "id": "mal:bbllaacckkwwoollff-6ad8f762-1a91-45d7-a9c5-356bd858356a==0.1",
+   "name": "bbllaacckkwwoollff-6ad8f762-1a91-45d7-a9c5-356bd858356a",
+   "version": "0.1"
+  },
+  {
+   "advisory": "MAL-2026-899",
+   "ecosystem": "pypi",
+   "id": "mal:dzuseragents==0.0.1",
+   "name": "dzuseragents",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2025-6547",
+   "ecosystem": "pypi",
+   "id": "mal:memlib==2.0.0",
+   "name": "memlib",
+   "version": "2.0.0"
+  },
+  {
+   "advisory": "MAL-2026-984",
+   "ecosystem": "pypi",
+   "id": "mal:myasicapi==0.2.5",
+   "name": "myasicapi",
+   "version": "0.2.5"
+  },
+  {
+   "advisory": "MAL-2024-11698",
+   "ecosystem": "pypi",
+   "id": "mal:robloxrequestsss==0.1",
+   "name": "robloxrequestsss",
+   "version": "0.1"
+  },
+  {
+   "advisory": "MAL-2024-5900",
+   "ecosystem": "pypi",
+   "id": "mal:requests-sessions==0.0.1",
+   "name": "requests-sessions",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2024-10473",
+   "ecosystem": "pypi",
+   "id": "mal:artifact-lab-3-package-02f73e0e==0.1.1",
+   "name": "artifact-lab-3-package-02f73e0e",
+   "version": "0.1.1"
+  },
+  {
+   "advisory": "MAL-2026-6280",
+   "ecosystem": "pypi",
+   "id": "mal:ip-rotat==0.0.1",
+   "name": "ip-rotat",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2025-193010",
+   "ecosystem": "pypi",
+   "id": "mal:pyrogrqm==0.3",
+   "name": "pyrogrqm",
+   "version": "0.3"
+  },
+  {
+   "advisory": "MAL-2024-5684",
+   "ecosystem": "pypi",
+   "id": "mal:pycryptlibrary==1.0.0",
+   "name": "pycryptlibrary",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-12203",
+   "ecosystem": "pypi",
+   "id": "mal:artifact-lab-3-package-d7d52d45==0.1.1",
+   "name": "artifact-lab-3-package-d7d52d45",
+   "version": "0.1.1"
+  },
+  {
+   "advisory": "MAL-2025-5144",
+   "ecosystem": "pypi",
+   "id": "mal:whel==1.0.0",
+   "name": "whel",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2025-191662",
+   "ecosystem": "pypi",
+   "id": "mal:starexx==1.26",
+   "name": "starexx",
+   "version": "1.26"
+  },
+  {
+   "advisory": "MAL-2024-10002",
+   "ecosystem": "pypi",
+   "id": "mal:etherreumm==1.0.0",
+   "name": "etherreumm",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2025-1982",
+   "ecosystem": "pypi",
+   "id": "mal:mlc-ai-nightly-rocm62==9.9.9",
+   "name": "mlc-ai-nightly-rocm62",
+   "version": "9.9.9"
+  },
+  {
+   "advisory": "MAL-2026-17193",
+   "ecosystem": "pypi",
+   "id": "mal:metrio==1000.0.0",
+   "name": "metrio",
+   "version": "1000.0.0"
+  },
+  {
+   "advisory": "MAL-2026-17213",
+   "ecosystem": "pypi",
+   "id": "mal:azure-langchain-example==0.1.0",
+   "name": "azure-langchain-example",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2024-5661",
+   "ecosystem": "pypi",
+   "id": "mal:pycoloringv9==1.0.0",
+   "name": "pycoloringv9",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5254",
+   "ecosystem": "pypi",
+   "id": "mal:iam-enumerate==1.0.1",
+   "name": "iam-enumerate",
+   "version": "1.0.1"
+  },
+  {
+   "advisory": "MAL-2024-6243",
+   "ecosystem": "pypi",
+   "id": "mal:xolosxelwsesnp==0.0.0",
+   "name": "xolosxelwsesnp",
+   "version": "0.0.0"
+  },
+  {
+   "advisory": "MAL-2026-17470",
+   "ecosystem": "pypi",
+   "id": "mal:voxcpmruntime==0.1.0",
+   "name": "voxcpmruntime",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2024-10645",
+   "ecosystem": "pypi",
+   "id": "mal:projectp==94.6",
+   "name": "projectp",
+   "version": "94.6"
+  },
+  {
+   "advisory": "MAL-2024-4804",
+   "ecosystem": "pypi",
+   "id": "mal:bip-uils==1.0.0",
+   "name": "bip-uils",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5321",
+   "ecosystem": "pypi",
+   "id": "mal:libpesh==0.1",
+   "name": "libpesh",
+   "version": "0.1"
+  },
+  {
+   "advisory": "MAL-2024-11635",
+   "ecosystem": "pypi",
+   "id": "mal:mnolith==912.6",
+   "name": "mnolith",
+   "version": "912.6"
+  },
+  {
+   "advisory": "MAL-2024-4978",
+   "ecosystem": "pypi",
+   "id": "mal:colors5==0.1.0",
+   "name": "colors5",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-2108",
+   "ecosystem": "pypi",
+   "id": "mal:modelconftranslator==8.13.4",
+   "name": "modelconftranslator",
+   "version": "8.13.4"
+  },
+  {
+   "advisory": "MAL-2026-6230",
+   "ecosystem": "pypi",
+   "id": "mal:django-auth-middleware-plus==99.99.99",
+   "name": "django-auth-middleware-plus",
+   "version": "99.99.99"
+  },
+  {
+   "advisory": "MAL-2026-932",
+   "ecosystem": "pypi",
+   "id": "mal:easyreg==1.0.0",
+   "name": "easyreg",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-6018",
+   "ecosystem": "pypi",
+   "id": "mal:snwproxies==1.0",
+   "name": "snwproxies",
+   "version": "1.0"
+  },
+  {
+   "advisory": "MAL-2024-10058",
+   "ecosystem": "pypi",
+   "id": "mal:oopensea==1.0.0",
+   "name": "oopensea",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "PYSEC-2026-593",
+   "ecosystem": "pypi",
+   "id": "mal:magique-ai==0.4.4",
+   "name": "magique-ai",
+   "version": "0.4.4"
+  },
+  {
+   "advisory": "MAL-2025-191645",
+   "ecosystem": "pypi",
+   "id": "mal:libtasnl==1337.0.0",
+   "name": "libtasnl",
+   "version": "1337.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5257",
+   "ecosystem": "pypi",
+   "id": "mal:imagesolverpy==1.0",
+   "name": "imagesolverpy",
+   "version": "1.0"
+  },
+  {
+   "advisory": "MAL-2024-5794",
+   "ecosystem": "pypi",
+   "id": "mal:pythoncoloringkitv2==1.0.0",
+   "name": "pythoncoloringkitv2",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-4808",
+   "ecosystem": "pypi",
+   "id": "mal:bip-utile==1.0.0",
+   "name": "bip-utile",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5982",
+   "ecosystem": "pypi",
+   "id": "mal:seleniumwebdriver==0.1.0",
+   "name": "seleniumwebdriver",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2025-5653",
+   "ecosystem": "pypi",
+   "id": "mal:hellodista==0.1.0",
+   "name": "hellodista",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2025-191722",
+   "ecosystem": "pypi",
+   "id": "mal:evil-py-argo-shell==0.1.0",
+   "name": "evil-py-argo-shell",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2026-14133",
+   "ecosystem": "pypi",
+   "id": "mal:reqcrypt==0.1.0",
+   "name": "reqcrypt",
+   "version": "0.1.0"
+  },
+  {
+   "advisory": "MAL-2024-4965",
+   "ecosystem": "pypi",
+   "id": "mal:colorized==0.0.1",
+   "name": "colorized",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2026-11195",
+   "ecosystem": "pypi",
+   "id": "mal:phabricator-client==99.0.0",
+   "name": "phabricator-client",
+   "version": "99.0.0"
+  },
+  {
+   "advisory": "MAL-2026-2270",
+   "ecosystem": "pypi",
+   "id": "mal:copytrading==2.33.0",
+   "name": "copytrading",
+   "version": "2.33.0"
+  },
+  {
+   "advisory": "MAL-2025-947",
+   "ecosystem": "pypi",
+   "id": "mal:noway-back==1.0.0",
+   "name": "noway-back",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-4903",
+   "ecosystem": "pypi",
+   "id": "mal:codeui==0.0.1",
+   "name": "codeui",
+   "version": "0.0.1"
+  },
+  {
+   "advisory": "MAL-2026-2403",
+   "ecosystem": "pypi",
+   "id": "mal:polymarkets-sdk==1.0.0",
+   "name": "polymarkets-sdk",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2024-5781",
+   "ecosystem": "pypi",
+   "id": "mal:pystyl==0.8",
+   "name": "pystyl",
+   "version": "0.8"
+  },
+  {
+   "advisory": "MAL-2024-5881",
+   "ecosystem": "pypi",
+   "id": "mal:requesqs==1.0.0",
+   "name": "requesqs",
+   "version": "1.0.0"
+  },
+  {
+   "advisory": "MAL-2026-1909",
+   "ecosystem": "pypi",
+   "id": "mal:prometheus-fast-analysis==0.1.23",
+   "name": "prometheus-fast-analysis",
+   "version": "0.1.23"
+  },
+  {
+   "advisory": "MAL-2023-5957",
+   "ecosystem": "pypi",
+   "id": "mal:selfcckillad",
+   "name": "selfcckillad",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3246",
+   "ecosystem": "pypi",
+   "id": "mal:esqproofinthydra",
+   "name": "esqproofinthydra",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7260",
+   "ecosystem": "pypi",
+   "id": "mal:tpmchydracraft",
+   "name": "tpmchydracraft",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6646",
+   "ecosystem": "pypi",
+   "id": "mal:selfstrkill",
+   "name": "selfstrkill",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4743",
+   "ecosystem": "pypi",
+   "id": "mal:mcpost",
+   "name": "mcpost",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4111",
+   "ecosystem": "pypi",
+   "id": "mal:libintcontrol",
+   "name": "libintcontrol",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5904",
+   "ecosystem": "pypi",
+   "id": "mal:regame",
+   "name": "regame",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2936",
+   "ecosystem": "pypi",
+   "id": "mal:esqguipycc",
+   "name": "esqguipycc",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6295",
+   "ecosystem": "pypi",
+   "id": "mal:selfloadpushtool",
+   "name": "selfloadpushtool",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7329",
+   "ecosystem": "pypi",
+   "id": "mal:tppaypalver",
+   "name": "tppaypalver",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4088",
+   "ecosystem": "pypi",
+   "id": "mal:libhydrareplacere",
+   "name": "libhydrareplacere",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7032",
+   "ecosystem": "pypi",
+   "id": "mal:tpgamelib",
+   "name": "tpgamelib",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2567",
+   "ecosystem": "pypi",
+   "id": "mal:ccvirtual",
+   "name": "ccvirtual",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4158",
+   "ecosystem": "pypi",
+   "id": "mal:liblgtbgrandvm",
+   "name": "liblgtbgrandvm",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7478",
+   "ecosystem": "pypi",
+   "id": "mal:tppywcandyping",
+   "name": "tppywcandyping",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-1792",
+   "ecosystem": "pypi",
+   "id": "mal:discord-webook",
+   "name": "discord-webook",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4440",
+   "ecosystem": "pypi",
+   "id": "mal:librandcraftvirtual",
+   "name": "librandcraftvirtual",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6255",
+   "ecosystem": "pypi",
+   "id": "mal:selflgtbcc",
+   "name": "selflgtbcc",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4038",
+   "ecosystem": "pypi",
+   "id": "mal:libguipaypal",
+   "name": "libguipaypal",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6292",
+   "ecosystem": "pypi",
+   "id": "mal:selfloadnvidia",
+   "name": "selfloadnvidia",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2405",
+   "ecosystem": "pypi",
+   "id": "mal:websokcet-client",
+   "name": "websokcet-client",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-1949",
+   "ecosystem": "pypi",
+   "id": "mal:pnadas",
+   "name": "pnadas",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4980",
+   "ecosystem": "pypi",
+   "id": "mal:pushvisa",
+   "name": "pushvisa",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6585",
+   "ecosystem": "pypi",
+   "id": "mal:selfrandpong",
+   "name": "selfrandpong",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3288",
+   "ecosystem": "pypi",
+   "id": "mal:esqpushvm",
+   "name": "esqpushvm",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4193",
+   "ecosystem": "pypi",
+   "id": "mal:libloadhackedpep",
+   "name": "libloadhackedpep",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4697",
+   "ecosystem": "pypi",
+   "id": "mal:loadvirtual",
+   "name": "loadvirtual",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6944",
+   "ecosystem": "pypi",
+   "id": "mal:tpcontrolhttpcv",
+   "name": "tpcontrolhttpcv",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-1877",
+   "ecosystem": "pypi",
+   "id": "mal:iaohttp",
+   "name": "iaohttp",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2123",
+   "ecosystem": "pypi",
+   "id": "mal:python-ibnance",
+   "name": "python-ibnance",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7745",
+   "ecosystem": "pypi",
+   "id": "mal:ultraad",
+   "name": "ultraad",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4660",
+   "ecosystem": "pypi",
+   "id": "mal:libvmproofcc",
+   "name": "libvmproofcc",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3948",
+   "ecosystem": "pypi",
+   "id": "mal:libcraftsplithacked",
+   "name": "libcraftsplithacked",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3079",
+   "ecosystem": "pypi",
+   "id": "mal:esqmaskcpustring",
+   "name": "esqmaskcpustring",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7187",
+   "ecosystem": "pypi",
+   "id": "mal:tpkillosintcontrol",
+   "name": "tpkillosintcontrol",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4825",
+   "ecosystem": "pypi",
+   "id": "mal:pepcontrol",
+   "name": "pepcontrol",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7896",
+   "ecosystem": "pypi",
+   "id": "mal:vmvirtual",
+   "name": "vmvirtual",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6197",
+   "ecosystem": "pypi",
+   "id": "mal:selfinfogetrand",
+   "name": "selfinfogetrand",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6974",
+   "ecosystem": "pypi",
+   "id": "mal:tpcraftcraftencode",
+   "name": "tpcraftcraftencode",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4149",
+   "ecosystem": "pypi",
+   "id": "mal:libkillstring",
+   "name": "libkillstring",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-1737",
+   "ecosystem": "pypi",
+   "id": "mal:cryptofeedd",
+   "name": "cryptofeedd",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2124",
+   "ecosystem": "pypi",
+   "id": "mal:python-inance",
+   "name": "python-inance",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3614",
+   "ecosystem": "pypi",
+   "id": "mal:getget",
+   "name": "getget",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3319",
+   "ecosystem": "pypi",
+   "id": "mal:esqpywvirtual",
+   "name": "esqpywvirtual",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6616",
+   "ecosystem": "pypi",
+   "id": "mal:selfrestr",
+   "name": "selfrestr",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3074",
+   "ecosystem": "pypi",
+   "id": "mal:esqloadvercv",
+   "name": "esqloadvercv",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5855",
+   "ecosystem": "pypi",
+   "id": "mal:rammc",
+   "name": "rammc",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4448",
+   "ecosystem": "pypi",
+   "id": "mal:librandloadver",
+   "name": "librandloadver",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3563",
+   "ecosystem": "pypi",
+   "id": "mal:esqvmguigui",
+   "name": "esqvmguigui",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4806",
+   "ecosystem": "pypi",
+   "id": "mal:osintpong",
+   "name": "osintpong",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-1636",
+   "ecosystem": "pypi",
+   "id": "mal:beautiuflsoup",
+   "name": "beautiuflsoup",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2347",
+   "ecosystem": "pypi",
+   "id": "mal:uurllib3",
+   "name": "uurllib3",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5544",
+   "ecosystem": "pypi",
+   "id": "mal:py-pywvisakill",
+   "name": "py-pywvisakill",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2487",
+   "ecosystem": "pypi",
+   "id": "mal:adinfo",
+   "name": "adinfo",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2766",
+   "ecosystem": "pypi",
+   "id": "mal:esqccre",
+   "name": "esqccre",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3057",
+   "ecosystem": "pypi",
+   "id": "mal:esqlibpiptool",
+   "name": "esqlibpiptool",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4215",
+   "ecosystem": "pypi",
+   "id": "mal:libmaskrandomcc",
+   "name": "libmaskrandomcc",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3668",
+   "ecosystem": "pypi",
+   "id": "mal:grandver",
+   "name": "grandver",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3671",
+   "ecosystem": "pypi",
+   "id": "mal:guiad",
+   "name": "guiad",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-4199",
+   "ecosystem": "pypi",
+   "id": "mal:libloadram",
+   "name": "libloadram",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3049",
+   "ecosystem": "pypi",
+   "id": "mal:esqlibcpued",
+   "name": "esqlibcpued",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3624",
+   "ecosystem": "pypi",
+   "id": "mal:getping",
+   "name": "getping",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7590",
+   "ecosystem": "pypi",
+   "id": "mal:tpsplitpostpong",
+   "name": "tpsplitpostpong",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7495",
+   "ecosystem": "pypi",
+   "id": "mal:tppywstudy",
+   "name": "tppywstudy",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2765",
+   "ecosystem": "pypi",
+   "id": "mal:esqccpygrand",
+   "name": "esqccpygrand",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7318",
+   "ecosystem": "pypi",
+   "id": "mal:tppaypalcandypost",
+   "name": "tppaypalcandypost",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7855",
+   "ecosystem": "pypi",
+   "id": "mal:visamc",
+   "name": "visamc",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6265",
+   "ecosystem": "pypi",
+   "id": "mal:selflgtbproofgrand",
+   "name": "selflgtbproofgrand",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7827",
+   "ecosystem": "pypi",
+   "id": "mal:virtualload",
+   "name": "virtualload",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5297",
+   "ecosystem": "pypi",
+   "id": "mal:py-librandom",
+   "name": "py-librandom",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6309",
+   "ecosystem": "pypi",
+   "id": "mal:selfmaskpaypalpip",
+   "name": "selfmaskpaypalpip",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3974",
+   "ecosystem": "pypi",
+   "id": "mal:libedpingcv",
+   "name": "libedpingcv",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3760",
+   "ecosystem": "pypi",
+   "id": "mal:hydraintel",
+   "name": "hydraintel",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5737",
+   "ecosystem": "pypi",
+   "id": "mal:py-vernvidia",
+   "name": "py-vernvidia",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5288",
+   "ecosystem": "pypi",
+   "id": "mal:py-libhttpmc",
+   "name": "py-libhttpmc",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5014",
+   "ecosystem": "pypi",
+   "id": "mal:py-candyultra",
+   "name": "py-candyultra",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6162",
+   "ecosystem": "pypi",
+   "id": "mal:selfhttpcvstr",
+   "name": "selfhttpcvstr",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6085",
+   "ecosystem": "pypi",
+   "id": "mal:selfgamestring",
+   "name": "selfgamestring",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-7403",
+   "ecosystem": "pypi",
+   "id": "mal:tpproofcpuurl",
+   "name": "tpproofcpuurl",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6576",
+   "ecosystem": "pypi",
+   "id": "mal:selfrandompiposint",
+   "name": "selfrandompiposint",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6919",
+   "ecosystem": "pypi",
+   "id": "mal:tpcandycontrolpush",
+   "name": "tpcandycontrolpush",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2454",
+   "ecosystem": "pypi",
+   "id": "mal:yfinancee",
+   "name": "yfinancee",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6066",
+   "ecosystem": "pypi",
+   "id": "mal:selfgamecontrolhydra",
+   "name": "selfgamecontrolhydra",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-1971",
+   "ecosystem": "pypi",
+   "id": "mal:progerssbar2",
+   "name": "progerssbar2",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6251",
+   "ecosystem": "pypi",
+   "id": "mal:selfkillpushhacked",
+   "name": "selfkillpushhacked",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6357",
+   "ecosystem": "pypi",
+   "id": "mal:selfnvidiareplaceload",
+   "name": "selfnvidiareplaceload",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6970",
+   "ecosystem": "pypi",
+   "id": "mal:tpcpustrvm",
+   "name": "tpcpustrvm",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3128",
+   "ecosystem": "pypi",
+   "id": "mal:esqminestudyurl",
+   "name": "esqminestudyurl",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2070",
+   "ecosystem": "pypi",
+   "id": "mal:pyinsaller",
+   "name": "pyinsaller",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2991",
+   "ecosystem": "pypi",
+   "id": "mal:esqintcvgui",
+   "name": "esqintcvgui",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5029",
+   "ecosystem": "pypi",
+   "id": "mal:py-controlgrandlib",
+   "name": "py-controlgrandlib",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5299",
+   "ecosystem": "pypi",
+   "id": "mal:py-libverstr",
+   "name": "py-libverstr",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2797",
+   "ecosystem": "pypi",
+   "id": "mal:esqcpurand",
+   "name": "esqcpurand",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-2309",
+   "ecosystem": "pypi",
+   "id": "mal:tensroflow",
+   "name": "tensroflow",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6740",
+   "ecosystem": "pypi",
+   "id": "mal:selfverkill",
+   "name": "selfverkill",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-3295",
+   "ecosystem": "pypi",
+   "id": "mal:esqpymcpy",
+   "name": "esqpymcpy",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5889",
+   "ecosystem": "pypi",
+   "id": "mal:randompip",
+   "name": "randompip",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-6291",
+   "ecosystem": "pypi",
+   "id": "mal:selfloadkillstring",
+   "name": "selfloadkillstring",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5231",
+   "ecosystem": "pypi",
+   "id": "mal:py-intelinfo",
+   "name": "py-intelinfo",
+   "version": null
+  },
+  {
+   "advisory": "MAL-2023-5505",
+   "ecosystem": "pypi",
+   "id": "mal:py-pullproofkill",
+   "name": "py-pullproofkill",
+   "version": null
+  }
+ ],
+ "count": 300,
+ "expected": "block",
+ "format": 1,
+ "pool": {
+  "explicit_version_entries": 5583,
+  "whole_package_entries": 6406
+ },
+ "seed": 20261104,
+ "set": "malicious",
+ "snapshot_id": "8fd3fbe55c23",
+ "what": "200 pinned malicious releases and 100 whole-package malware entries, sampled from the OpenSSF malicious-packages data in the pinned snapshot"
+}

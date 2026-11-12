@@ -1,0 +1,1143 @@
+{
+  "format": "text",
+  "subformat": "english",
+  "content": "BLOCK pypi:docker-compose==1.23.2 - critical advisory in transitive dependency: PYSEC-2018-49 (pyyaml==3.13); closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2, texttable==0.9.1, dockerpty==0.4.1 [closure=16, <varies> ms, cache=miss]",
+  "submessages": [
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "decision": "block",
+        "applicable": true,
+        "verdicts": [
+          {
+            "decision": "block",
+            "reasons": [
+              "critical advisory in transitive dependency: PYSEC-2018-49 (pyyaml==3.13)",
+              "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2, texttable==0.9.1, dockerpty==0.4.1"
+            ],
+            "request": {
+              "ecosystem": "pypi",
+              "name": "docker-compose",
+              "version_requested": "1.23.2",
+              "version_resolved": "1.23.2",
+              "purl": "pkg:pypi/docker-compose@1.23.2"
+            },
+            "root_advisories": [],
+            "transitive": [
+              {
+                "package": "pyyaml",
+                "version": "3.13",
+                "advisories": [
+                  "PYSEC-2018-49",
+                  "PYSEC-2021-142"
+                ]
+              },
+              {
+                "package": "requests",
+                "version": "2.20.1",
+                "advisories": [
+                  "PYSEC-2023-74",
+                  "PYSEC-2026-1872",
+                  "PYSEC-2026-1873",
+                  "PYSEC-2026-2275"
+                ]
+              },
+              {
+                "package": "idna",
+                "version": "2.7",
+                "advisories": [
+                  "PYSEC-2024-60",
+                  "PYSEC-2026-215"
+                ]
+              },
+              {
+                "package": "urllib3",
+                "version": "1.24.3",
+                "advisories": [
+                  "PYSEC-2020-148",
+                  "PYSEC-2023-192",
+                  "PYSEC-2023-212",
+                  "PYSEC-2026-141",
+                  "PYSEC-2026-1994",
+                  "PYSEC-2026-1995",
+                  "PYSEC-2026-1996",
+                  "PYSEC-2026-1998",
+                  "PYSEC-2026-1999",
+                  "PYSEC-2026-4177"
+                ]
+              }
+            ],
+            "closure_size": 16,
+            "closure": [
+              "docker-compose==1.23.2",
+              "cached-property==1.5.2",
+              "docopt==0.6.2",
+              "pyyaml==3.13",
+              "requests==2.20.1",
+              "texttable==0.9.1",
+              "websocket-client==0.59.0",
+              "docker==3.7.3",
+              "dockerpty==0.4.1",
+              "six==1.17.0",
+              "jsonschema==2.6.0",
+              "chardet==3.0.4",
+              "idna==2.7",
+              "urllib3==1.24.3",
+              "certifi==2026.10.23",
+              "docker-pycreds==0.4.0"
+            ],
+            "closure_complete": false,
+            "notes": [
+              "dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2, texttable==0.9.1, dockerpty==0.4.1"
+            ],
+            "policy": {
+              "block_not_found": true,
+              "block_malicious": true,
+              "block_root_advisories": true,
+              "block_extrapolated": false,
+              "warn_transitive_advisories": true,
+              "block_transitive_severities": [
+                "CRITICAL"
+              ],
+              "fail_closed": true,
+              "unvettable_remote": "block",
+              "unvettable_local": "warn",
+              "warn_lookalike": true,
+              "lookalike_top": 1000,
+              "lookalike_min_length": 6
+            },
+            "intel": "snapshot+pypi-json",
+            "intel_data": {
+              "snapshot_id": "8fd3fbe55c23",
+              "as_of": "2026-11-04T10:50:15Z",
+              "sources": {
+                "ghsa": "5a8dd89b6453",
+                "mal": "65d7c0b05e10",
+                "pypa": "4c48a5a8672f"
+              }
+            },
+            "cache": "miss",
+            "http_calls": 38,
+            "timing_ms": {
+              "total": "<varies>"
+            },
+            "lookalike": null,
+            "lookalike_data": {
+              "popular_names_id": "511773fcf8af"
+            }
+          }
+        ]
+      },
+      "label": "verdict"
+    },
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "bomFormat": "CycloneDX",
+        "specVersion": "1.7",
+        "version": 1,
+        "metadata": {
+          "tools": {
+            "components": [
+              {
+                "type": "application",
+                "name": "nlip-depsguard",
+                "version": "0.1.0"
+              }
+            ]
+          },
+          "component": {
+            "type": "library",
+            "bom-ref": "pkg:pypi/docker-compose@1.23.2",
+            "name": "docker-compose",
+            "purl": "pkg:pypi/docker-compose@1.23.2",
+            "version": "1.23.2"
+          },
+          "properties": [
+            {
+              "name": "depsguard:decision",
+              "value": "block"
+            },
+            {
+              "name": "depsguard:reason",
+              "value": "critical advisory in transitive dependency: PYSEC-2018-49 (pyyaml==3.13)"
+            },
+            {
+              "name": "depsguard:reason",
+              "value": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2, texttable==0.9.1, dockerpty==0.4.1"
+            },
+            {
+              "name": "depsguard:closure-complete",
+              "value": "false"
+            },
+            {
+              "name": "depsguard:intel",
+              "value": "snapshot+pypi-json"
+            },
+            {
+              "name": "depsguard:advisory-data",
+              "value": "{\"as_of\":\"2026-11-04T10:50:15Z\",\"snapshot_id\":\"8fd3fbe55c23\",\"sources\":{\"ghsa\":\"5a8dd89b6453\",\"mal\":\"65d7c0b05e10\",\"pypa\":\"4c48a5a8672f\"}}"
+            },
+            {
+              "name": "depsguard:lookalike-data",
+              "value": "{\"popular_names_id\":\"511773fcf8af\"}"
+            },
+            {
+              "name": "depsguard:policy",
+              "value": "{\"block_extrapolated\":false,\"block_malicious\":true,\"block_not_found\":true,\"block_root_advisories\":true,\"block_transitive_severities\":[\"CRITICAL\"],\"fail_closed\":true,\"lookalike_min_length\":6,\"lookalike_top\":1000,\"unvettable_local\":\"warn\",\"unvettable_remote\":\"block\",\"warn_lookalike\":true,\"warn_transitive_advisories\":true}"
+            }
+          ]
+        },
+        "components": [
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/cached-property@1.5.2",
+            "name": "cached-property",
+            "purl": "pkg:pypi/cached-property@1.5.2",
+            "version": "1.5.2"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/certifi@2026.10.23",
+            "name": "certifi",
+            "purl": "pkg:pypi/certifi@2026.10.23",
+            "version": "2026.10.23"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/chardet@3.0.4",
+            "name": "chardet",
+            "purl": "pkg:pypi/chardet@3.0.4",
+            "version": "3.0.4"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/docker-pycreds@0.4.0",
+            "name": "docker-pycreds",
+            "purl": "pkg:pypi/docker-pycreds@0.4.0",
+            "version": "0.4.0"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/docker@3.7.3",
+            "name": "docker",
+            "purl": "pkg:pypi/docker@3.7.3",
+            "version": "3.7.3"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/dockerpty@0.4.1",
+            "name": "dockerpty",
+            "purl": "pkg:pypi/dockerpty@0.4.1",
+            "version": "0.4.1"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/docopt@0.6.2",
+            "name": "docopt",
+            "purl": "pkg:pypi/docopt@0.6.2",
+            "version": "0.6.2"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/idna@2.7",
+            "name": "idna",
+            "purl": "pkg:pypi/idna@2.7",
+            "version": "2.7"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/jsonschema@2.6.0",
+            "name": "jsonschema",
+            "purl": "pkg:pypi/jsonschema@2.6.0",
+            "version": "2.6.0"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/pyyaml@3.13",
+            "name": "pyyaml",
+            "purl": "pkg:pypi/pyyaml@3.13",
+            "version": "3.13"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/requests@2.20.1",
+            "name": "requests",
+            "purl": "pkg:pypi/requests@2.20.1",
+            "version": "2.20.1"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/six@1.17.0",
+            "name": "six",
+            "purl": "pkg:pypi/six@1.17.0",
+            "version": "1.17.0"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/texttable@0.9.1",
+            "name": "texttable",
+            "purl": "pkg:pypi/texttable@0.9.1",
+            "version": "0.9.1"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/urllib3@1.24.3",
+            "name": "urllib3",
+            "purl": "pkg:pypi/urllib3@1.24.3",
+            "version": "1.24.3"
+          },
+          {
+            "type": "library",
+            "bom-ref": "pkg:pypi/websocket-client@0.59.0",
+            "name": "websocket-client",
+            "purl": "pkg:pypi/websocket-client@0.59.0",
+            "version": "0.59.0"
+          }
+        ],
+        "dependencies": [
+          {
+            "ref": "pkg:pypi/cached-property@1.5.2"
+          },
+          {
+            "ref": "pkg:pypi/certifi@2026.10.23"
+          },
+          {
+            "ref": "pkg:pypi/chardet@3.0.4"
+          },
+          {
+            "ref": "pkg:pypi/docker-compose@1.23.2",
+            "dependsOn": [
+              "pkg:pypi/cached-property@1.5.2",
+              "pkg:pypi/docker@3.7.3",
+              "pkg:pypi/dockerpty@0.4.1",
+              "pkg:pypi/docopt@0.6.2",
+              "pkg:pypi/jsonschema@2.6.0",
+              "pkg:pypi/pyyaml@3.13",
+              "pkg:pypi/requests@2.20.1",
+              "pkg:pypi/six@1.17.0",
+              "pkg:pypi/texttable@0.9.1",
+              "pkg:pypi/websocket-client@0.59.0"
+            ]
+          },
+          {
+            "ref": "pkg:pypi/docker-pycreds@0.4.0",
+            "dependsOn": [
+              "pkg:pypi/six@1.17.0"
+            ]
+          },
+          {
+            "ref": "pkg:pypi/docker@3.7.3",
+            "dependsOn": [
+              "pkg:pypi/docker-pycreds@0.4.0",
+              "pkg:pypi/requests@2.20.1",
+              "pkg:pypi/six@1.17.0",
+              "pkg:pypi/websocket-client@0.59.0"
+            ]
+          },
+          {
+            "ref": "pkg:pypi/dockerpty@0.4.1"
+          },
+          {
+            "ref": "pkg:pypi/docopt@0.6.2"
+          },
+          {
+            "ref": "pkg:pypi/idna@2.7"
+          },
+          {
+            "ref": "pkg:pypi/jsonschema@2.6.0"
+          },
+          {
+            "ref": "pkg:pypi/pyyaml@3.13"
+          },
+          {
+            "ref": "pkg:pypi/requests@2.20.1",
+            "dependsOn": [
+              "pkg:pypi/certifi@2026.10.23",
+              "pkg:pypi/chardet@3.0.4",
+              "pkg:pypi/idna@2.7",
+              "pkg:pypi/urllib3@1.24.3"
+            ]
+          },
+          {
+            "ref": "pkg:pypi/six@1.17.0"
+          },
+          {
+            "ref": "pkg:pypi/texttable@0.9.1"
+          },
+          {
+            "ref": "pkg:pypi/urllib3@1.24.3"
+          },
+          {
+            "ref": "pkg:pypi/websocket-client@0.59.0",
+            "dependsOn": [
+              "pkg:pypi/six@1.17.0"
+            ]
+          }
+        ],
+        "vulnerabilities": [
+          {
+            "id": "PYSEC-2018-49",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2018-49"
+            },
+            "references": [
+              {
+                "id": "CVE-2017-18342",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-18342"
+                }
+              },
+              {
+                "id": "GHSA-rprw-h62v-c2w7",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-rprw-h62v-c2w7"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "critical",
+                "method": "other"
+              }
+            ],
+            "description": "In PyYAML before 5.1, the yaml.load() API could execute arbitrary code if used with untrusted data. The load() function has been deprecated in version 5.1 and t",
+            "recommendation": "Use a release that contains the fix: 5.1",
+            "affects": [
+              {
+                "ref": "pkg:pypi/pyyaml@3.13",
+                "versions": [
+                  {
+                    "version": "3.13",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2020-148",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2020-148"
+            },
+            "references": [
+              {
+                "id": "CVE-2020-26137",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-26137"
+                }
+              },
+              {
+                "id": "GHSA-wqvq-5m8c-6g24",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-wqvq-5m8c-6g24"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "urllib3 before 1.25.9 allows CRLF injection if the attacker controls the HTTP request method, as demonstrated by inserting CR and LF control characters in the f",
+            "recommendation": "Use a release that contains the fix: 1.25.9",
+            "affects": [
+              {
+                "ref": "pkg:pypi/urllib3@1.24.3",
+                "versions": [
+                  {
+                    "version": "1.24.3",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2021-142",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2021-142"
+            },
+            "references": [
+              {
+                "id": "CVE-2020-14343",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-14343"
+                }
+              },
+              {
+                "id": "GHSA-8q59-q68h-6hv4",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-8q59-q68h-6hv4"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "critical",
+                "method": "other"
+              }
+            ],
+            "description": "A vulnerability was discovered in the PyYAML library in versions before 5.4, where it is susceptible to arbitrary code execution when it processes untrusted YAM",
+            "recommendation": "Use a release that contains the fix: 5.4",
+            "affects": [
+              {
+                "ref": "pkg:pypi/pyyaml@3.13",
+                "versions": [
+                  {
+                    "version": "3.13",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2023-192",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2023-192"
+            },
+            "references": [
+              {
+                "id": "CVE-2023-43804",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-43804"
+                }
+              },
+              {
+                "id": "GHSA-v845-jxx5-vc9f",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-v845-jxx5-vc9f"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "high",
+                "method": "other"
+              }
+            ],
+            "description": "urllib3 is a user-friendly HTTP client library for Python. urllib3 doesn't treat the `Cookie` HTTP header special or provide any helpers for managing cookies ov",
+            "recommendation": "Use a release that contains the fix: 1.26.17",
+            "affects": [
+              {
+                "ref": "pkg:pypi/urllib3@1.24.3",
+                "versions": [
+                  {
+                    "version": "1.24.3",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2023-212",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2023-212"
+            },
+            "references": [
+              {
+                "id": "CVE-2023-45803",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45803"
+                }
+              },
+              {
+                "id": "GHSA-g4mx-q9vg-27p4",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-g4mx-q9vg-27p4"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "urllib3 is a user-friendly HTTP client library for Python. urllib3 previously wouldn't remove the HTTP request body when an HTTP redirect response using status",
+            "recommendation": "Use a release that contains the fix: 1.26.18",
+            "affects": [
+              {
+                "ref": "pkg:pypi/urllib3@1.24.3",
+                "versions": [
+                  {
+                    "version": "1.24.3",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2023-74",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2023-74"
+            },
+            "references": [
+              {
+                "id": "CVE-2023-32681",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-32681"
+                }
+              },
+              {
+                "id": "GHSA-j8r2-6x86-q33q",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-j8r2-6x86-q33q"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "Requests is a HTTP library. Since Requests 2.3.0, Requests has been leaking Proxy-Authorization headers to destination servers when redirected to an HTTPS endpo",
+            "recommendation": "Use a release that contains the fix: 2.31.0",
+            "affects": [
+              {
+                "ref": "pkg:pypi/requests@2.20.1",
+                "versions": [
+                  {
+                    "version": "2.20.1",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2024-60",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2024-60"
+            },
+            "references": [
+              {
+                "id": "CVE-2024-3651",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3651"
+                }
+              },
+              {
+                "id": "GHSA-jjg7-2v4v-x38h",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-jjg7-2v4v-x38h"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "high",
+                "method": "other"
+              }
+            ],
+            "description": "A vulnerability was identified in the kjd/idna library, specifically within the `idna.encode()` function, affecting version 3.6. The issue arises from the funct",
+            "recommendation": "Use a release that contains the fix: 3.7",
+            "affects": [
+              {
+                "ref": "pkg:pypi/idna@2.7",
+                "versions": [
+                  {
+                    "version": "2.7",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-141",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-141"
+            },
+            "references": [
+              {
+                "id": "CVE-2026-44431",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44431"
+                }
+              },
+              {
+                "id": "GHSA-qccp-gfcp-xxvc",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-qccp-gfcp-xxvc"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "high",
+                "method": "other"
+              }
+            ],
+            "description": "urllib3 is an HTTP client library for Python. From 1.23 to before 2.7.0, cross-origin redirects followed from the low-level API via ProxyManager.connection_from",
+            "recommendation": "Use a release that contains the fix: 2.7.0",
+            "affects": [
+              {
+                "ref": "pkg:pypi/urllib3@1.24.3",
+                "versions": [
+                  {
+                    "version": "1.24.3",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-1872",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-1872"
+            },
+            "references": [
+              {
+                "id": "CVE-2024-47081",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-47081"
+                }
+              },
+              {
+                "id": "GHSA-9hjg-9r4m-mvj7",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-9hjg-9r4m-mvj7"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "Requests vulnerable to .netrc credentials leak via malicious URLs",
+            "recommendation": "Use a release that contains the fix: 2.32.4",
+            "affects": [
+              {
+                "ref": "pkg:pypi/requests@2.20.1",
+                "versions": [
+                  {
+                    "version": "2.20.1",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-1873",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-1873"
+            },
+            "references": [
+              {
+                "id": "CVE-2024-35195",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-35195"
+                }
+              },
+              {
+                "id": "GHSA-9wx4-h78v-vm56",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-9wx4-h78v-vm56"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "Requests `Session` object does not verify requests after making first request with verify=False",
+            "recommendation": "Use a release that contains the fix: 2.32.0",
+            "affects": [
+              {
+                "ref": "pkg:pypi/requests@2.20.1",
+                "versions": [
+                  {
+                    "version": "2.20.1",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-1994",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-1994"
+            },
+            "references": [
+              {
+                "id": "CVE-2025-66471",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66471"
+                }
+              },
+              {
+                "id": "GHSA-2xpw-w6gg-jr37",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-2xpw-w6gg-jr37"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "high",
+                "method": "other"
+              }
+            ],
+            "description": "urllib3 streaming API improperly handles highly compressed data",
+            "recommendation": "Use a release that contains the fix: 2.6.0",
+            "affects": [
+              {
+                "ref": "pkg:pypi/urllib3@1.24.3",
+                "versions": [
+                  {
+                    "version": "1.24.3",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-1995",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-1995"
+            },
+            "references": [
+              {
+                "id": "CVE-2024-37891",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37891"
+                }
+              },
+              {
+                "id": "GHSA-34jh-p97f-mpxf",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-34jh-p97f-mpxf"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects",
+            "recommendation": "Use a release that contains the fix: 1.26.19",
+            "affects": [
+              {
+                "ref": "pkg:pypi/urllib3@1.24.3",
+                "versions": [
+                  {
+                    "version": "1.24.3",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-1996",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-1996"
+            },
+            "references": [
+              {
+                "id": "CVE-2026-21441",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21441"
+                }
+              },
+              {
+                "id": "GHSA-38jv-5279-wg99",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-38jv-5279-wg99"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "high",
+                "method": "other"
+              }
+            ],
+            "description": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)",
+            "recommendation": "Use a release that contains the fix: 2.6.3",
+            "affects": [
+              {
+                "ref": "pkg:pypi/urllib3@1.24.3",
+                "versions": [
+                  {
+                    "version": "1.24.3",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-1998",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-1998"
+            },
+            "references": [
+              {
+                "id": "CVE-2025-66418",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66418"
+                }
+              },
+              {
+                "id": "GHSA-gm62-xv2j-4w53",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-gm62-xv2j-4w53"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "high",
+                "method": "other"
+              }
+            ],
+            "description": "urllib3 allows an unbounded number of links in the decompression chain",
+            "recommendation": "Use a release that contains the fix: 2.6.0",
+            "affects": [
+              {
+                "ref": "pkg:pypi/urllib3@1.24.3",
+                "versions": [
+                  {
+                    "version": "1.24.3",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-1999",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-1999"
+            },
+            "references": [
+              {
+                "id": "CVE-2025-50181",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-50181"
+                }
+              },
+              {
+                "id": "GHSA-pq67-6m6q-mj2v",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-pq67-6m6q-mj2v"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation",
+            "recommendation": "Use a release that contains the fix: 2.5.0",
+            "affects": [
+              {
+                "ref": "pkg:pypi/urllib3@1.24.3",
+                "versions": [
+                  {
+                    "version": "1.24.3",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-215",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-215"
+            },
+            "references": [
+              {
+                "id": "CVE-2026-45409",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45409"
+                }
+              },
+              {
+                "id": "GHSA-65pc-fj4g-8rjx",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-65pc-fj4g-8rjx"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "Internationalized Domain Names in Applications (IDNA) for Python provides support for Internationalized Domain Names in Applications (IDNA) and Unicode IDNA Com",
+            "recommendation": "Use a release that contains the fix: 3.15",
+            "affects": [
+              {
+                "ref": "pkg:pypi/idna@2.7",
+                "versions": [
+                  {
+                    "version": "2.7",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-2275",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-2275"
+            },
+            "references": [
+              {
+                "id": "CVE-2026-25645",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25645"
+                }
+              },
+              {
+                "id": "GHSA-gc5v-m9x4-r6x2",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-gc5v-m9x4-r6x2"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "medium",
+                "method": "other"
+              }
+            ],
+            "description": "Requests is a HTTP library. Prior to version 2.33.0, the `requests.utils.extract_zipped_paths()` utility function uses a predictable filename when extracting fi",
+            "recommendation": "Use a release that contains the fix: 2.33.0",
+            "affects": [
+              {
+                "ref": "pkg:pypi/requests@2.20.1",
+                "versions": [
+                  {
+                    "version": "2.20.1",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PYSEC-2026-4177",
+            "source": {
+              "name": "PyPI Advisory Database",
+              "url": "https://osv.dev/vulnerability/PYSEC-2026-4177"
+            },
+            "references": [
+              {
+                "id": "CVE-2026-97689",
+                "source": {
+                  "name": "National Vulnerability Database",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97689"
+                }
+              },
+              {
+                "id": "GHSA-vxq7-64xx-v4gw",
+                "source": {
+                  "name": "GitHub Advisory Database",
+                  "url": "https://github.com/advisories/GHSA-vxq7-64xx-v4gw"
+                }
+              }
+            ],
+            "ratings": [
+              {
+                "severity": "high",
+                "method": "other"
+              }
+            ],
+            "description": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+            "recommendation": "Use a release that contains the fix: 2.8.0",
+            "affects": [
+              {
+                "ref": "pkg:pypi/urllib3@1.24.3",
+                "versions": [
+                  {
+                    "version": "1.24.3",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "serialNumber": "urn:uuid:f64f07ac-d2f6-50a2-b81d-a94455044065"
+      },
+      "label": "cyclonedx"
+    }
+  ]
+}

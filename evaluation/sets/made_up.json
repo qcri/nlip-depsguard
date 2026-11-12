@@ -1,0 +1,1613 @@
+{
+ "built_utc": "2026-11-04T15:17:50Z",
+ "candidates_checked": 849,
+ "cases": [
+  {
+   "base": "lxml",
+   "ecosystem": "pypi",
+   "id": "made:pylxml-secure",
+   "kind": "composed",
+   "name": "pylxml-secure",
+   "version": null
+  },
+  {
+   "base": "pluggy",
+   "ecosystem": "pypi",
+   "id": "made:pluggy-session",
+   "kind": "composed",
+   "name": "pluggy-session",
+   "version": null
+  },
+  {
+   "base": "jsonpointer",
+   "ecosystem": "pypi",
+   "id": "made:pyjsonpointer-toolkit",
+   "kind": "composed",
+   "name": "pyjsonpointer-toolkit",
+   "version": null
+  },
+  {
+   "base": "msgpack",
+   "ecosystem": "pypi",
+   "id": "made:msgpack-yaml-xl",
+   "kind": "composed",
+   "name": "msgpack-yaml-xl",
+   "version": null
+  },
+  {
+   "base": "jeepney",
+   "ecosystem": "pypi",
+   "id": "made:jeepney-embedding",
+   "kind": "composed",
+   "name": "jeepney-embedding",
+   "version": null
+  },
+  {
+   "base": "coverage",
+   "ecosystem": "pypi",
+   "id": "made:coverage-crypto",
+   "kind": "composed",
+   "name": "coverage-crypto",
+   "version": null
+  },
+  {
+   "base": "dnspython",
+   "ecosystem": "pypi",
+   "id": "made:pydnspython-plugin",
+   "kind": "composed",
+   "name": "pydnspython-plugin",
+   "version": null
+  },
+  {
+   "base": "xlsxwriter",
+   "ecosystem": "pypi",
+   "id": "made:prompt-xlsxwriter",
+   "kind": "composed",
+   "name": "prompt-xlsxwriter",
+   "version": null
+  },
+  {
+   "base": "zstandard",
+   "ecosystem": "pypi",
+   "id": "made:pyzstandard-core",
+   "kind": "composed",
+   "name": "pyzstandard-core",
+   "version": null
+  },
+  {
+   "base": "tenacity",
+   "ecosystem": "pypi",
+   "id": "made:tenacity-serializer",
+   "kind": "composed",
+   "name": "tenacity-serializer",
+   "version": null
+  },
+  {
+   "base": "identify",
+   "ecosystem": "pypi",
+   "id": "made:rate-limit-identify",
+   "kind": "composed",
+   "name": "rate-limit-identify",
+   "version": null
+  },
+  {
+   "base": "cryptography",
+   "ecosystem": "pypi",
+   "id": "made:pycryptography-next",
+   "kind": "composed",
+   "name": "pycryptography-next",
+   "version": null
+  },
+  {
+   "base": "itsdangerous",
+   "ecosystem": "pypi",
+   "id": "made:itsdangerous-image-async",
+   "kind": "composed",
+   "name": "itsdangerous-image-async",
+   "version": null
+  },
+  {
+   "base": "keyring",
+   "ecosystem": "pypi",
+   "id": "made:pykeyring-extended",
+   "kind": "composed",
+   "name": "pykeyring-extended",
+   "version": null
+  },
+  {
+   "base": "identify",
+   "ecosystem": "pypi",
+   "id": "made:pyidentify-api",
+   "kind": "composed",
+   "name": "pyidentify-api",
+   "version": null
+  },
+  {
+   "base": "werkzeug",
+   "ecosystem": "pypi",
+   "id": "made:image-werkzeug",
+   "kind": "composed",
+   "name": "image-werkzeug",
+   "version": null
+  },
+  {
+   "base": "urllib3",
+   "ecosystem": "pypi",
+   "id": "made:urllib3-proxy",
+   "kind": "composed",
+   "name": "urllib3-proxy",
+   "version": null
+  },
+  {
+   "base": "websockets",
+   "ecosystem": "pypi",
+   "id": "made:websockets-secure",
+   "kind": "composed",
+   "name": "websockets-secure",
+   "version": null
+  },
+  {
+   "base": "mypy",
+   "ecosystem": "pypi",
+   "id": "made:mypy-cookies-xl",
+   "kind": "composed",
+   "name": "mypy-cookies-xl",
+   "version": null
+  },
+  {
+   "base": "websockets",
+   "ecosystem": "pypi",
+   "id": "made:websockets-config-lib",
+   "kind": "composed",
+   "name": "websockets-config-lib",
+   "version": null
+  },
+  {
+   "base": "itsdangerous",
+   "ecosystem": "pypi",
+   "id": "made:itsdangerous-logging",
+   "kind": "composed",
+   "name": "itsdangerous-logging",
+   "version": null
+  },
+  {
+   "base": "jsonpointer",
+   "ecosystem": "pypi",
+   "id": "made:html-jsonpointer",
+   "kind": "composed",
+   "name": "html-jsonpointer",
+   "version": null
+  },
+  {
+   "base": "mpmath",
+   "ecosystem": "pypi",
+   "id": "made:mpmath-mock",
+   "kind": "composed",
+   "name": "mpmath-mock",
+   "version": null
+  },
+  {
+   "base": "threadpoolctl",
+   "ecosystem": "pypi",
+   "id": "made:queue-threadpoolctl",
+   "kind": "composed",
+   "name": "queue-threadpoolctl",
+   "version": null
+  },
+  {
+   "base": "pyparsing",
+   "ecosystem": "pypi",
+   "id": "made:pyparsing-cli",
+   "kind": "composed",
+   "name": "pyparsing-cli",
+   "version": null
+  },
+  {
+   "base": "hyperframe",
+   "ecosystem": "pypi",
+   "id": "made:hyperframe-graphql",
+   "kind": "composed",
+   "name": "hyperframe-graphql",
+   "version": null
+  },
+  {
+   "base": "jinja2",
+   "ecosystem": "pypi",
+   "id": "made:metrics-jinja2",
+   "kind": "composed",
+   "name": "metrics-jinja2",
+   "version": null
+  },
+  {
+   "base": "typer",
+   "ecosystem": "pypi",
+   "id": "made:typer-yaml-adapter",
+   "kind": "composed",
+   "name": "typer-yaml-adapter",
+   "version": null
+  },
+  {
+   "base": "fsspec",
+   "ecosystem": "pypi",
+   "id": "made:fsspec-lib",
+   "kind": "composed",
+   "name": "fsspec-lib",
+   "version": null
+  },
+  {
+   "base": "websockets",
+   "ecosystem": "pypi",
+   "id": "made:websockets-pro",
+   "kind": "composed",
+   "name": "websockets-pro",
+   "version": null
+  },
+  {
+   "base": "urllib3",
+   "ecosystem": "pypi",
+   "id": "made:cache-urllib3",
+   "kind": "composed",
+   "name": "cache-urllib3",
+   "version": null
+  },
+  {
+   "base": "matplotlib",
+   "ecosystem": "pypi",
+   "id": "made:pymatplotlib-bridge",
+   "kind": "composed",
+   "name": "pymatplotlib-bridge",
+   "version": null
+  },
+  {
+   "base": "rich",
+   "ecosystem": "pypi",
+   "id": "made:pyrich-xl",
+   "kind": "composed",
+   "name": "pyrich-xl",
+   "version": null
+  },
+  {
+   "base": "openpyxl",
+   "ecosystem": "pypi",
+   "id": "made:pyopenpyxl-lib",
+   "kind": "composed",
+   "name": "pyopenpyxl-lib",
+   "version": null
+  },
+  {
+   "base": "httpx",
+   "ecosystem": "pypi",
+   "id": "made:httpx-yaml-lib",
+   "kind": "composed",
+   "name": "httpx-yaml-lib",
+   "version": null
+  },
+  {
+   "base": "networkx",
+   "ecosystem": "pypi",
+   "id": "made:pynetworkx-bridge",
+   "kind": "composed",
+   "name": "pynetworkx-bridge",
+   "version": null
+  },
+  {
+   "base": "defusedxml",
+   "ecosystem": "pypi",
+   "id": "made:defusedxml-queue",
+   "kind": "composed",
+   "name": "defusedxml-queue",
+   "version": null
+  },
+  {
+   "base": "urllib3",
+   "ecosystem": "pypi",
+   "id": "made:urllib3-easy",
+   "kind": "composed",
+   "name": "urllib3-easy",
+   "version": null
+  },
+  {
+   "base": "pluggy",
+   "ecosystem": "pypi",
+   "id": "made:pluggy-queue",
+   "kind": "composed",
+   "name": "pluggy-queue",
+   "version": null
+  },
+  {
+   "base": "sniffio",
+   "ecosystem": "pypi",
+   "id": "made:pysniffio-bridge",
+   "kind": "composed",
+   "name": "pysniffio-bridge",
+   "version": null
+  },
+  {
+   "base": "yarl",
+   "ecosystem": "pypi",
+   "id": "made:yarl-testing",
+   "kind": "composed",
+   "name": "yarl-testing",
+   "version": null
+  },
+  {
+   "base": "kiwisolver",
+   "ecosystem": "pypi",
+   "id": "made:pykiwisolver-next",
+   "kind": "composed",
+   "name": "pykiwisolver-next",
+   "version": null
+  },
+  {
+   "base": "mypy",
+   "ecosystem": "pypi",
+   "id": "made:mypy-extended",
+   "kind": "composed",
+   "name": "mypy-extended",
+   "version": null
+  },
+  {
+   "base": "grpcio",
+   "ecosystem": "pypi",
+   "id": "made:excel-grpcio",
+   "kind": "composed",
+   "name": "excel-grpcio",
+   "version": null
+  },
+  {
+   "base": "asgiref",
+   "ecosystem": "pypi",
+   "id": "made:retry-asgiref",
+   "kind": "composed",
+   "name": "retry-asgiref",
+   "version": null
+  },
+  {
+   "base": "yarl",
+   "ecosystem": "pypi",
+   "id": "made:yarl-migrate",
+   "kind": "composed",
+   "name": "yarl-migrate",
+   "version": null
+  },
+  {
+   "base": "contourpy",
+   "ecosystem": "pypi",
+   "id": "made:contourpy-json",
+   "kind": "composed",
+   "name": "contourpy-json",
+   "version": null
+  },
+  {
+   "base": "aiosignal",
+   "ecosystem": "pypi",
+   "id": "made:aiosignal-easy",
+   "kind": "composed",
+   "name": "aiosignal-easy",
+   "version": null
+  },
+  {
+   "base": "alembic",
+   "ecosystem": "pypi",
+   "id": "made:alembic-json-next",
+   "kind": "composed",
+   "name": "alembic-json-next",
+   "version": null
+  },
+  {
+   "base": "pyyaml",
+   "ecosystem": "pypi",
+   "id": "made:pyyaml-memory",
+   "kind": "composed",
+   "name": "pyyaml-memory",
+   "version": null
+  },
+  {
+   "base": "aiohttp",
+   "ecosystem": "pypi",
+   "id": "made:pyaiohttp-bridge",
+   "kind": "composed",
+   "name": "pyaiohttp-bridge",
+   "version": null
+  },
+  {
+   "base": "pytest",
+   "ecosystem": "pypi",
+   "id": "made:pytest-cache-extra",
+   "kind": "composed",
+   "name": "pytest-cache-extra",
+   "version": null
+  },
+  {
+   "base": "tqdm",
+   "ecosystem": "pypi",
+   "id": "made:vector-tqdm",
+   "kind": "composed",
+   "name": "vector-tqdm",
+   "version": null
+  },
+  {
+   "base": "werkzeug",
+   "ecosystem": "pypi",
+   "id": "made:werkzeug-excel",
+   "kind": "composed",
+   "name": "werkzeug-excel",
+   "version": null
+  },
+  {
+   "base": "jiter",
+   "ecosystem": "pypi",
+   "id": "made:jiter-connector",
+   "kind": "composed",
+   "name": "jiter-connector",
+   "version": null
+  },
+  {
+   "base": "hyperframe",
+   "ecosystem": "pypi",
+   "id": "made:hyperframe-integration",
+   "kind": "composed",
+   "name": "hyperframe-integration",
+   "version": null
+  },
+  {
+   "base": "fonttools",
+   "ecosystem": "pypi",
+   "id": "made:pyfonttools-secure",
+   "kind": "composed",
+   "name": "pyfonttools-secure",
+   "version": null
+  },
+  {
+   "base": "tiktoken",
+   "ecosystem": "pypi",
+   "id": "made:tiktoken-helpers",
+   "kind": "composed",
+   "name": "tiktoken-helpers",
+   "version": null
+  },
+  {
+   "base": "lxml",
+   "ecosystem": "pypi",
+   "id": "made:lxml-cookies",
+   "kind": "composed",
+   "name": "lxml-cookies",
+   "version": null
+  },
+  {
+   "base": "pyarrow",
+   "ecosystem": "pypi",
+   "id": "made:pyarrow-cache-sdk",
+   "kind": "composed",
+   "name": "pyarrow-cache-sdk",
+   "version": null
+  },
+  {
+   "base": "uvicorn",
+   "ecosystem": "pypi",
+   "id": "made:uvicorn-pdf",
+   "kind": "composed",
+   "name": "uvicorn-pdf",
+   "version": null
+  },
+  {
+   "base": "sympy",
+   "ecosystem": "pypi",
+   "id": "made:pysympy-utils",
+   "kind": "composed",
+   "name": "pysympy-utils",
+   "version": null
+  },
+  {
+   "base": "httpcore2",
+   "ecosystem": "pypi",
+   "id": "made:httpcore2-config",
+   "kind": "composed",
+   "name": "httpcore2-config",
+   "version": null
+  },
+  {
+   "base": "sniffio",
+   "ecosystem": "pypi",
+   "id": "made:sniffio-parser-contrib",
+   "kind": "composed",
+   "name": "sniffio-parser-contrib",
+   "version": null
+  },
+  {
+   "base": "soupsieve",
+   "ecosystem": "pypi",
+   "id": "made:soupsieve-vector-plugin",
+   "kind": "composed",
+   "name": "soupsieve-vector-plugin",
+   "version": null
+  },
+  {
+   "base": "toml",
+   "ecosystem": "pypi",
+   "id": "made:toml-proxy-async",
+   "kind": "composed",
+   "name": "toml-proxy-async",
+   "version": null
+  },
+  {
+   "base": "starlette",
+   "ecosystem": "pypi",
+   "id": "made:pystarlette-toolkit",
+   "kind": "composed",
+   "name": "pystarlette-toolkit",
+   "version": null
+  },
+  {
+   "base": "anthropic",
+   "ecosystem": "pypi",
+   "id": "made:cookies-anthropic",
+   "kind": "composed",
+   "name": "cookies-anthropic",
+   "version": null
+  },
+  {
+   "base": "distlib",
+   "ecosystem": "pypi",
+   "id": "made:pydistlib-lib",
+   "kind": "composed",
+   "name": "pydistlib-lib",
+   "version": null
+  },
+  {
+   "base": "propcache",
+   "ecosystem": "pypi",
+   "id": "made:memory-propcache",
+   "kind": "composed",
+   "name": "memory-propcache",
+   "version": null
+  },
+  {
+   "base": "filelock",
+   "ecosystem": "pypi",
+   "id": "made:validator-filelock",
+   "kind": "composed",
+   "name": "validator-filelock",
+   "version": null
+  },
+  {
+   "base": "propcache",
+   "ecosystem": "pypi",
+   "id": "made:orm-propcache",
+   "kind": "composed",
+   "name": "orm-propcache",
+   "version": null
+  },
+  {
+   "base": "itsdangerous",
+   "ecosystem": "pypi",
+   "id": "made:schema-itsdangerous",
+   "kind": "composed",
+   "name": "schema-itsdangerous",
+   "version": null
+  },
+  {
+   "base": "tokenizers",
+   "ecosystem": "pypi",
+   "id": "made:tokenizers-proxy",
+   "kind": "composed",
+   "name": "tokenizers-proxy",
+   "version": null
+  },
+  {
+   "base": "frozenlist",
+   "ecosystem": "pypi",
+   "id": "made:frozenlist-auth-easy",
+   "kind": "composed",
+   "name": "frozenlist-auth-easy",
+   "version": null
+  },
+  {
+   "base": "dnspython",
+   "ecosystem": "pypi",
+   "id": "made:dnspython-json",
+   "kind": "composed",
+   "name": "dnspython-json",
+   "version": null
+  },
+  {
+   "base": "httpx",
+   "ecosystem": "pypi",
+   "id": "made:validator-httpx",
+   "kind": "composed",
+   "name": "validator-httpx",
+   "version": null
+  },
+  {
+   "base": "s3transfer",
+   "ecosystem": "pypi",
+   "id": "made:s3transfer-client",
+   "kind": "composed",
+   "name": "s3transfer-client",
+   "version": null
+  },
+  {
+   "base": "docker",
+   "ecosystem": "pypi",
+   "id": "made:pydocker-xl",
+   "kind": "composed",
+   "name": "pydocker-xl",
+   "version": null
+  },
+  {
+   "base": "ruff",
+   "ecosystem": "pypi",
+   "id": "made:pyruff-utils",
+   "kind": "composed",
+   "name": "pyruff-utils",
+   "version": null
+  },
+  {
+   "base": "multidict",
+   "ecosystem": "pypi",
+   "id": "made:multidict-next",
+   "kind": "composed",
+   "name": "multidict-next",
+   "version": null
+  },
+  {
+   "base": "deprecated",
+   "ecosystem": "pypi",
+   "id": "made:migrate-deprecated",
+   "kind": "composed",
+   "name": "migrate-deprecated",
+   "version": null
+  },
+  {
+   "base": "ruff",
+   "ecosystem": "pypi",
+   "id": "made:ssl-ruff",
+   "kind": "composed",
+   "name": "ssl-ruff",
+   "version": null
+  },
+  {
+   "base": "tzdata",
+   "ecosystem": "pypi",
+   "id": "made:tzdata-crypto",
+   "kind": "composed",
+   "name": "tzdata-crypto",
+   "version": null
+  },
+  {
+   "base": "httpcore2",
+   "ecosystem": "pypi",
+   "id": "made:httpcore2-secure",
+   "kind": "composed",
+   "name": "httpcore2-secure",
+   "version": null
+  },
+  {
+   "base": "aiobotocore",
+   "ecosystem": "pypi",
+   "id": "made:aiobotocore-plugin",
+   "kind": "composed",
+   "name": "aiobotocore-plugin",
+   "version": null
+  },
+  {
+   "base": "httpcore2",
+   "ecosystem": "pypi",
+   "id": "made:pyhttpcore2-helper",
+   "kind": "composed",
+   "name": "pyhttpcore2-helper",
+   "version": null
+  },
+  {
+   "base": "werkzeug",
+   "ecosystem": "pypi",
+   "id": "made:werkzeug-kit",
+   "kind": "composed",
+   "name": "werkzeug-kit",
+   "version": null
+  },
+  {
+   "base": "regex",
+   "ecosystem": "pypi",
+   "id": "made:regex-migrate",
+   "kind": "composed",
+   "name": "regex-migrate",
+   "version": null
+  },
+  {
+   "base": "uvicorn",
+   "ecosystem": "pypi",
+   "id": "made:uvicorn-vector",
+   "kind": "composed",
+   "name": "uvicorn-vector",
+   "version": null
+  },
+  {
+   "base": "asgiref",
+   "ecosystem": "pypi",
+   "id": "made:html-asgiref",
+   "kind": "composed",
+   "name": "html-asgiref",
+   "version": null
+  },
+  {
+   "base": "pathspec",
+   "ecosystem": "pypi",
+   "id": "made:pathspec-logging",
+   "kind": "composed",
+   "name": "pathspec-logging",
+   "version": null
+  },
+  {
+   "base": "beautifulsoup4",
+   "ecosystem": "pypi",
+   "id": "made:beautifulsoup4-yaml",
+   "kind": "composed",
+   "name": "beautifulsoup4-yaml",
+   "version": null
+  },
+  {
+   "base": "uvloop",
+   "ecosystem": "pypi",
+   "id": "made:uvloop-embedding-plus",
+   "kind": "composed",
+   "name": "uvloop-embedding-plus",
+   "version": null
+  },
+  {
+   "base": "hatchling",
+   "ecosystem": "pypi",
+   "id": "made:hatchling-agent",
+   "kind": "composed",
+   "name": "hatchling-agent",
+   "version": null
+  },
+  {
+   "base": "pyparsing",
+   "ecosystem": "pypi",
+   "id": "made:pyparsing-graphql-extended",
+   "kind": "composed",
+   "name": "pyparsing-graphql-extended",
+   "version": null
+  },
+  {
+   "base": "mypy",
+   "ecosystem": "pypi",
+   "id": "made:pymypy-gpt",
+   "kind": "composed",
+   "name": "pymypy-gpt",
+   "version": null
+  },
+  {
+   "base": "tzdata",
+   "ecosystem": "pypi",
+   "id": "made:excel-tzdata",
+   "kind": "composed",
+   "name": "excel-tzdata",
+   "version": null
+  },
+  {
+   "base": "hyperframe",
+   "ecosystem": "pypi",
+   "id": "made:audio-hyperframe",
+   "kind": "composed",
+   "name": "audio-hyperframe",
+   "version": null
+  },
+  {
+   "base": "uvloop",
+   "ecosystem": "pypi",
+   "id": "made:uvloop-validator",
+   "kind": "composed",
+   "name": "uvloop-validator",
+   "version": null
+  },
+  {
+   "base": "fsspec",
+   "ecosystem": "pypi",
+   "id": "made:dsspec",
+   "kind": "typo",
+   "name": "dsspec",
+   "version": null
+  },
+  {
+   "base": "matplotlib",
+   "ecosystem": "pypi",
+   "id": "made:matplotilb",
+   "kind": "typo",
+   "name": "matplotilb",
+   "version": null
+  },
+  {
+   "base": "distlib",
+   "ecosystem": "pypi",
+   "id": "made:distliib",
+   "kind": "typo",
+   "name": "distliib",
+   "version": null
+  },
+  {
+   "base": "pluggy",
+   "ecosystem": "pypi",
+   "id": "made:pluhgy",
+   "kind": "typo",
+   "name": "pluhgy",
+   "version": null
+  },
+  {
+   "base": "markupsafe",
+   "ecosystem": "pypi",
+   "id": "made:arkupsafe",
+   "kind": "typo",
+   "name": "arkupsafe",
+   "version": null
+  },
+  {
+   "base": "s3fs",
+   "ecosystem": "pypi",
+   "id": "made:3fs",
+   "kind": "typo",
+   "name": "3fs",
+   "version": null
+  },
+  {
+   "base": "yarl",
+   "ecosystem": "pypi",
+   "id": "made:yqrl",
+   "kind": "typo",
+   "name": "yqrl",
+   "version": null
+  },
+  {
+   "base": "werkzeug",
+   "ecosystem": "pypi",
+   "id": "made:werkzeuug",
+   "kind": "typo",
+   "name": "werkzeuug",
+   "version": null
+  },
+  {
+   "base": "virtualenv",
+   "ecosystem": "pypi",
+   "id": "made:virtulenv",
+   "kind": "typo",
+   "name": "virtulenv",
+   "version": null
+  },
+  {
+   "base": "pluggy",
+   "ecosystem": "pypi",
+   "id": "made:plyggy",
+   "kind": "typo",
+   "name": "plyggy",
+   "version": null
+  },
+  {
+   "base": "s3fs",
+   "ecosystem": "pypi",
+   "id": "made:3sfs",
+   "kind": "typo",
+   "name": "3sfs",
+   "version": null
+  },
+  {
+   "base": "coverage",
+   "ecosystem": "pypi",
+   "id": "made:voverage",
+   "kind": "typo",
+   "name": "voverage",
+   "version": null
+  },
+  {
+   "base": "httpcore",
+   "ecosystem": "pypi",
+   "id": "made:httpccore",
+   "kind": "typo",
+   "name": "httpccore",
+   "version": null
+  },
+  {
+   "base": "pynacl",
+   "ecosystem": "pypi",
+   "id": "made:pynalc",
+   "kind": "typo",
+   "name": "pynalc",
+   "version": null
+  },
+  {
+   "base": "grpcio",
+   "ecosystem": "pypi",
+   "id": "made:gtpcio",
+   "kind": "typo",
+   "name": "gtpcio",
+   "version": null
+  },
+  {
+   "base": "oauthlib",
+   "ecosystem": "pypi",
+   "id": "made:oaurhlib",
+   "kind": "typo",
+   "name": "oaurhlib",
+   "version": null
+  },
+  {
+   "base": "filelock",
+   "ecosystem": "pypi",
+   "id": "made:filelockk",
+   "kind": "typo",
+   "name": "filelockk",
+   "version": null
+  },
+  {
+   "base": "httpcore2",
+   "ecosystem": "pypi",
+   "id": "made:httpvore2",
+   "kind": "typo",
+   "name": "httpvore2",
+   "version": null
+  },
+  {
+   "base": "tenacity",
+   "ecosystem": "pypi",
+   "id": "made:tennacity",
+   "kind": "typo",
+   "name": "tennacity",
+   "version": null
+  },
+  {
+   "base": "kiwisolver",
+   "ecosystem": "pypi",
+   "id": "made:kieisolver",
+   "kind": "typo",
+   "name": "kieisolver",
+   "version": null
+  },
+  {
+   "base": "frozenlist",
+   "ecosystem": "pypi",
+   "id": "made:frozelist",
+   "kind": "typo",
+   "name": "frozelist",
+   "version": null
+  },
+  {
+   "base": "jsonpointer",
+   "ecosystem": "pypi",
+   "id": "made:jssonpointer",
+   "kind": "typo",
+   "name": "jssonpointer",
+   "version": null
+  },
+  {
+   "base": "chardet",
+   "ecosystem": "pypi",
+   "id": "made:cgardet",
+   "kind": "typo",
+   "name": "cgardet",
+   "version": null
+  },
+  {
+   "base": "platformdirs",
+   "ecosystem": "pypi",
+   "id": "made:platfordmirs",
+   "kind": "typo",
+   "name": "platfordmirs",
+   "version": null
+  },
+  {
+   "base": "mako",
+   "ecosystem": "pypi",
+   "id": "made:mko",
+   "kind": "typo",
+   "name": "mko",
+   "version": null
+  },
+  {
+   "base": "httptools",
+   "ecosystem": "pypi",
+   "id": "made:httptols",
+   "kind": "typo",
+   "name": "httptols",
+   "version": null
+  },
+  {
+   "base": "shellingham",
+   "ecosystem": "pypi",
+   "id": "made:shellignham",
+   "kind": "typo",
+   "name": "shellignham",
+   "version": null
+  },
+  {
+   "base": "referencing",
+   "ecosystem": "pypi",
+   "id": "made:referemcing",
+   "kind": "typo",
+   "name": "referemcing",
+   "version": null
+  },
+  {
+   "base": "pathspec",
+   "ecosystem": "pypi",
+   "id": "made:pathspeec",
+   "kind": "typo",
+   "name": "pathspeec",
+   "version": null
+  },
+  {
+   "base": "tomlkit",
+   "ecosystem": "pypi",
+   "id": "made:tommlkit",
+   "kind": "typo",
+   "name": "tommlkit",
+   "version": null
+  },
+  {
+   "base": "tomli",
+   "ecosystem": "pypi",
+   "id": "made:ttomli",
+   "kind": "typo",
+   "name": "ttomli",
+   "version": null
+  },
+  {
+   "base": "asgiref",
+   "ecosystem": "pypi",
+   "id": "made:asgirwf",
+   "kind": "typo",
+   "name": "asgirwf",
+   "version": null
+  },
+  {
+   "base": "pillow",
+   "ecosystem": "pypi",
+   "id": "made:piklow",
+   "kind": "typo",
+   "name": "piklow",
+   "version": null
+  },
+  {
+   "base": "sortedcontainers",
+   "ecosystem": "pypi",
+   "id": "made:sortedcoontainers",
+   "kind": "typo",
+   "name": "sortedcoontainers",
+   "version": null
+  },
+  {
+   "base": "pycparser",
+   "ecosystem": "pypi",
+   "id": "made:pycparaer",
+   "kind": "typo",
+   "name": "pycparaer",
+   "version": null
+  },
+  {
+   "base": "contourpy",
+   "ecosystem": "pypi",
+   "id": "made:cnotourpy",
+   "kind": "typo",
+   "name": "cnotourpy",
+   "version": null
+  },
+  {
+   "base": "kiwisolver",
+   "ecosystem": "pypi",
+   "id": "made:kiwisolve",
+   "kind": "typo",
+   "name": "kiwisolve",
+   "version": null
+  },
+  {
+   "base": "exceptiongroup",
+   "ecosystem": "pypi",
+   "id": "made:excepitongroup",
+   "kind": "typo",
+   "name": "excepitongroup",
+   "version": null
+  },
+  {
+   "base": "jinja2",
+   "ecosystem": "pypi",
+   "id": "made:jonja2",
+   "kind": "typo",
+   "name": "jonja2",
+   "version": null
+  },
+  {
+   "base": "networkx",
+   "ecosystem": "pypi",
+   "id": "made:netowrkx",
+   "kind": "typo",
+   "name": "netowrkx",
+   "version": null
+  },
+  {
+   "base": "mdurl",
+   "ecosystem": "pypi",
+   "id": "made:ndurl",
+   "kind": "typo",
+   "name": "ndurl",
+   "version": null
+  },
+  {
+   "base": "psycopg",
+   "ecosystem": "pypi",
+   "id": "made:psycopgg",
+   "kind": "typo",
+   "name": "psycopgg",
+   "version": null
+  },
+  {
+   "base": "fsspec",
+   "ecosystem": "pypi",
+   "id": "made:fssec",
+   "kind": "typo",
+   "name": "fssec",
+   "version": null
+  },
+  {
+   "base": "fsspec",
+   "ecosystem": "pypi",
+   "id": "made:faspec",
+   "kind": "typo",
+   "name": "faspec",
+   "version": null
+  },
+  {
+   "base": "joblib",
+   "ecosystem": "pypi",
+   "id": "made:jolbib",
+   "kind": "typo",
+   "name": "jolbib",
+   "version": null
+  },
+  {
+   "base": "asn1crypto",
+   "ecosystem": "pypi",
+   "id": "made:asn11crypto",
+   "kind": "typo",
+   "name": "asn11crypto",
+   "version": null
+  },
+  {
+   "base": "backoff",
+   "ecosystem": "pypi",
+   "id": "made:bsckoff",
+   "kind": "typo",
+   "name": "bsckoff",
+   "version": null
+  },
+  {
+   "base": "multidict",
+   "ecosystem": "pypi",
+   "id": "made:multidit",
+   "kind": "typo",
+   "name": "multidit",
+   "version": null
+  },
+  {
+   "base": "yarl",
+   "ecosystem": "pypi",
+   "id": "made:yrl",
+   "kind": "typo",
+   "name": "yrl",
+   "version": null
+  },
+  {
+   "base": "httpcore2",
+   "ecosystem": "pypi",
+   "id": "made:htpcore2",
+   "kind": "typo",
+   "name": "htpcore2",
+   "version": null
+  },
+  {
+   "base": "gitpython",
+   "ecosystem": "pypi",
+   "id": "made:gtpython",
+   "kind": "typo",
+   "name": "gtpython",
+   "version": null
+  },
+  {
+   "base": "cycler",
+   "ecosystem": "pypi",
+   "id": "made:vycler",
+   "kind": "typo",
+   "name": "vycler",
+   "version": null
+  },
+  {
+   "base": "tokenizers",
+   "ecosystem": "pypi",
+   "id": "made:tojenizers",
+   "kind": "typo",
+   "name": "tojenizers",
+   "version": null
+  },
+  {
+   "base": "tomli",
+   "ecosystem": "pypi",
+   "id": "made:tomlli",
+   "kind": "typo",
+   "name": "tomlli",
+   "version": null
+  },
+  {
+   "base": "coverage",
+   "ecosystem": "pypi",
+   "id": "made:covreage",
+   "kind": "typo",
+   "name": "covreage",
+   "version": null
+  },
+  {
+   "base": "distlib",
+   "ecosystem": "pypi",
+   "id": "made:disstlib",
+   "kind": "typo",
+   "name": "disstlib",
+   "version": null
+  },
+  {
+   "base": "jiter",
+   "ecosystem": "pypi",
+   "id": "made:kiter",
+   "kind": "typo",
+   "name": "kiter",
+   "version": null
+  },
+  {
+   "base": "pillow",
+   "ecosystem": "pypi",
+   "id": "made:ipllow",
+   "kind": "typo",
+   "name": "ipllow",
+   "version": null
+  },
+  {
+   "base": "pluggy",
+   "ecosystem": "pypi",
+   "id": "made:plggy",
+   "kind": "typo",
+   "name": "plggy",
+   "version": null
+  },
+  {
+   "base": "sympy",
+   "ecosystem": "pypi",
+   "id": "made:smypy",
+   "kind": "typo",
+   "name": "smypy",
+   "version": null
+  },
+  {
+   "base": "s3fs",
+   "ecosystem": "pypi",
+   "id": "made:s3ffs",
+   "kind": "typo",
+   "name": "s3ffs",
+   "version": null
+  },
+  {
+   "base": "chardet",
+   "ecosystem": "pypi",
+   "id": "made:chqrdet",
+   "kind": "typo",
+   "name": "chqrdet",
+   "version": null
+  },
+  {
+   "base": "isodate",
+   "ecosystem": "pypi",
+   "id": "made:isidate",
+   "kind": "typo",
+   "name": "isidate",
+   "version": null
+  },
+  {
+   "base": "anthropic",
+   "ecosystem": "pypi",
+   "id": "made:anthroppic",
+   "kind": "typo",
+   "name": "anthroppic",
+   "version": null
+  },
+  {
+   "base": "requests",
+   "ecosystem": "pypi",
+   "id": "made:rewuests",
+   "kind": "typo",
+   "name": "rewuests",
+   "version": null
+  },
+  {
+   "base": "pyarrow",
+   "ecosystem": "pypi",
+   "id": "made:pyaarrow",
+   "kind": "typo",
+   "name": "pyaarrow",
+   "version": null
+  },
+  {
+   "base": "pyparsing",
+   "ecosystem": "pypi",
+   "id": "made:pyparsibg",
+   "kind": "typo",
+   "name": "pyparsibg",
+   "version": null
+  },
+  {
+   "base": "identify",
+   "ecosystem": "pypi",
+   "id": "made:identift",
+   "kind": "typo",
+   "name": "identift",
+   "version": null
+  },
+  {
+   "base": "regex",
+   "ecosystem": "pypi",
+   "id": "made:eegex",
+   "kind": "typo",
+   "name": "eegex",
+   "version": null
+  },
+  {
+   "base": "mako",
+   "ecosystem": "pypi",
+   "id": "made:msko",
+   "kind": "typo",
+   "name": "msko",
+   "version": null
+  },
+  {
+   "base": "cffi",
+   "ecosystem": "pypi",
+   "id": "made:cdfi",
+   "kind": "typo",
+   "name": "cdfi",
+   "version": null
+  },
+  {
+   "base": "networkx",
+   "ecosystem": "pypi",
+   "id": "made:netwworkx",
+   "kind": "typo",
+   "name": "netwworkx",
+   "version": null
+  },
+  {
+   "base": "msgpack",
+   "ecosystem": "pypi",
+   "id": "made:nsgpack",
+   "kind": "typo",
+   "name": "nsgpack",
+   "version": null
+  },
+  {
+   "base": "pypdf",
+   "ecosystem": "pypi",
+   "id": "made:pypdg",
+   "kind": "typo",
+   "name": "pypdg",
+   "version": null
+  },
+  {
+   "base": "pandas",
+   "ecosystem": "pypi",
+   "id": "made:pansas",
+   "kind": "typo",
+   "name": "pansas",
+   "version": null
+  },
+  {
+   "base": "cfgv",
+   "ecosystem": "pypi",
+   "id": "made:vfgv",
+   "kind": "typo",
+   "name": "vfgv",
+   "version": null
+  },
+  {
+   "base": "cycler",
+   "ecosystem": "pypi",
+   "id": "made:cyclet",
+   "kind": "typo",
+   "name": "cyclet",
+   "version": null
+  },
+  {
+   "base": "colorama",
+   "ecosystem": "pypi",
+   "id": "made:olorama",
+   "kind": "typo",
+   "name": "olorama",
+   "version": null
+  },
+  {
+   "base": "backoff",
+   "ecosystem": "pypi",
+   "id": "made:backff",
+   "kind": "typo",
+   "name": "backff",
+   "version": null
+  },
+  {
+   "base": "defusedxml",
+   "ecosystem": "pypi",
+   "id": "made:defusedxxml",
+   "kind": "typo",
+   "name": "defusedxxml",
+   "version": null
+  },
+  {
+   "base": "tenacity",
+   "ecosystem": "pypi",
+   "id": "made:tenactiy",
+   "kind": "typo",
+   "name": "tenactiy",
+   "version": null
+  },
+  {
+   "base": "botocore",
+   "ecosystem": "pypi",
+   "id": "made:botoocre",
+   "kind": "typo",
+   "name": "botoocre",
+   "version": null
+  },
+  {
+   "base": "tzdata",
+   "ecosystem": "pypi",
+   "id": "made:rzdata",
+   "kind": "typo",
+   "name": "rzdata",
+   "version": null
+  },
+  {
+   "base": "aiosignal",
+   "ecosystem": "pypi",
+   "id": "made:aiosigbal",
+   "kind": "typo",
+   "name": "aiosigbal",
+   "version": null
+  },
+  {
+   "base": "soupsieve",
+   "ecosystem": "pypi",
+   "id": "made:sousieve",
+   "kind": "typo",
+   "name": "sousieve",
+   "version": null
+  },
+  {
+   "base": "psycopg",
+   "ecosystem": "pypi",
+   "id": "made:pstcopg",
+   "kind": "typo",
+   "name": "pstcopg",
+   "version": null
+  },
+  {
+   "base": "protobuf",
+   "ecosystem": "pypi",
+   "id": "made:orotobuf",
+   "kind": "typo",
+   "name": "orotobuf",
+   "version": null
+  },
+  {
+   "base": "markupsafe",
+   "ecosystem": "pypi",
+   "id": "made:markupsaafe",
+   "kind": "typo",
+   "name": "markupsaafe",
+   "version": null
+  },
+  {
+   "base": "tqdm",
+   "ecosystem": "pypi",
+   "id": "made:twdm",
+   "kind": "typo",
+   "name": "twdm",
+   "version": null
+  },
+  {
+   "base": "boto3",
+   "ecosystem": "pypi",
+   "id": "made:bpto3",
+   "kind": "typo",
+   "name": "bpto3",
+   "version": null
+  },
+  {
+   "base": "hpack",
+   "ecosystem": "pypi",
+   "id": "made:hhpack",
+   "kind": "typo",
+   "name": "hhpack",
+   "version": null
+  },
+  {
+   "base": "asn1crypto",
+   "ecosystem": "pypi",
+   "id": "made:asnc1rypto",
+   "kind": "typo",
+   "name": "asnc1rypto",
+   "version": null
+  },
+  {
+   "base": "sqlalchemy",
+   "ecosystem": "pypi",
+   "id": "made:sqlachemy",
+   "kind": "typo",
+   "name": "sqlachemy",
+   "version": null
+  },
+  {
+   "base": "rich",
+   "ecosystem": "pypi",
+   "id": "made:richh",
+   "kind": "typo",
+   "name": "richh",
+   "version": null
+  },
+  {
+   "base": "librt",
+   "ecosystem": "pypi",
+   "id": "made:libet",
+   "kind": "typo",
+   "name": "libet",
+   "version": null
+  },
+  {
+   "base": "werkzeug",
+   "ecosystem": "pypi",
+   "id": "made:werkeug",
+   "kind": "typo",
+   "name": "werkeug",
+   "version": null
+  },
+  {
+   "base": "rich",
+   "ecosystem": "pypi",
+   "id": "made:rihc",
+   "kind": "typo",
+   "name": "rihc",
+   "version": null
+  },
+  {
+   "base": "fastapi",
+   "ecosystem": "pypi",
+   "id": "made:fastaip",
+   "kind": "typo",
+   "name": "fastaip",
+   "version": null
+  },
+  {
+   "base": "distro",
+   "ecosystem": "pypi",
+   "id": "made:dsitro",
+   "kind": "typo",
+   "name": "dsitro",
+   "version": null
+  },
+  {
+   "base": "chardet",
+   "ecosystem": "pypi",
+   "id": "made:chsrdet",
+   "kind": "typo",
+   "name": "chsrdet",
+   "version": null
+  }
+ ],
+ "checked_absent_utc": "2026-11-04T15:17:50Z",
+ "count": 200,
+ "expected": "block",
+ "format": 1,
+ "seed": 20261104,
+ "set": "made_up",
+ "what": "names an assistant might invent (project + topic + suffix) or mistype (one keystroke away from a popular project) that PyPI returned 404 for when the set was built"
+}

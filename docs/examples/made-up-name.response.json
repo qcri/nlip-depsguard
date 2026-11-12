@@ -1,0 +1,134 @@
+{
+  "format": "text",
+  "subformat": "english",
+  "content": "BLOCK pypi:flask-superjson-utils-pro - not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/flask-superjson-utils-pro/ [closure=0, <varies> ms, cache=miss]",
+  "submessages": [
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "decision": "block",
+        "applicable": true,
+        "verdicts": [
+          {
+            "decision": "block",
+            "reasons": [
+              "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/flask-superjson-utils-pro/"
+            ],
+            "request": {
+              "ecosystem": "pypi",
+              "name": "flask-superjson-utils-pro",
+              "version_requested": null,
+              "version_resolved": null,
+              "purl": "pkg:pypi/flask-superjson-utils-pro"
+            },
+            "root_advisories": [],
+            "transitive": [],
+            "closure_size": 0,
+            "closure": [],
+            "closure_complete": null,
+            "notes": [],
+            "policy": {
+              "block_not_found": true,
+              "block_malicious": true,
+              "block_root_advisories": true,
+              "block_extrapolated": false,
+              "warn_transitive_advisories": true,
+              "block_transitive_severities": [
+                "CRITICAL"
+              ],
+              "fail_closed": true,
+              "unvettable_remote": "block",
+              "unvettable_local": "warn",
+              "warn_lookalike": true,
+              "lookalike_top": 1000,
+              "lookalike_min_length": 6
+            },
+            "intel": "snapshot+pypi-json",
+            "intel_data": {
+              "snapshot_id": "8fd3fbe55c23",
+              "as_of": "2026-11-04T10:50:15Z",
+              "sources": {
+                "ghsa": "5a8dd89b6453",
+                "mal": "65d7c0b05e10",
+                "pypa": "4c48a5a8672f"
+              }
+            },
+            "cache": "miss",
+            "http_calls": 1,
+            "timing_ms": {
+              "total": "<varies>"
+            },
+            "lookalike": null,
+            "lookalike_data": {
+              "popular_names_id": "511773fcf8af"
+            }
+          }
+        ]
+      },
+      "label": "verdict"
+    },
+    {
+      "format": "structured",
+      "subformat": "JSON",
+      "content": {
+        "bomFormat": "CycloneDX",
+        "specVersion": "1.7",
+        "version": 1,
+        "metadata": {
+          "tools": {
+            "components": [
+              {
+                "type": "application",
+                "name": "nlip-depsguard",
+                "version": "0.1.0"
+              }
+            ]
+          },
+          "component": {
+            "type": "library",
+            "bom-ref": "pkg:pypi/flask-superjson-utils-pro",
+            "name": "flask-superjson-utils-pro",
+            "purl": "pkg:pypi/flask-superjson-utils-pro"
+          },
+          "properties": [
+            {
+              "name": "depsguard:decision",
+              "value": "block"
+            },
+            {
+              "name": "depsguard:reason",
+              "value": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/flask-superjson-utils-pro/"
+            },
+            {
+              "name": "depsguard:closure-complete",
+              "value": "unknown"
+            },
+            {
+              "name": "depsguard:intel",
+              "value": "snapshot+pypi-json"
+            },
+            {
+              "name": "depsguard:advisory-data",
+              "value": "{\"as_of\":\"2026-11-04T10:50:15Z\",\"snapshot_id\":\"8fd3fbe55c23\",\"sources\":{\"ghsa\":\"5a8dd89b6453\",\"mal\":\"65d7c0b05e10\",\"pypa\":\"4c48a5a8672f\"}}"
+            },
+            {
+              "name": "depsguard:lookalike-data",
+              "value": "{\"popular_names_id\":\"511773fcf8af\"}"
+            },
+            {
+              "name": "depsguard:policy",
+              "value": "{\"block_extrapolated\":false,\"block_malicious\":true,\"block_not_found\":true,\"block_root_advisories\":true,\"block_transitive_severities\":[\"CRITICAL\"],\"fail_closed\":true,\"lookalike_min_length\":6,\"lookalike_top\":1000,\"unvettable_local\":\"warn\",\"unvettable_remote\":\"block\",\"warn_lookalike\":true,\"warn_transitive_advisories\":true}"
+            },
+            {
+              "name": "depsguard:dependency-graph",
+              "value": "not recorded"
+            }
+          ]
+        },
+        "serialNumber": "urn:uuid:b88241d2-d6e2-5c76-9ca8-271749f4639a"
+      },
+      "label": "cyclonedx"
+    }
+  ]
+}
