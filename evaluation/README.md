@@ -6,7 +6,7 @@ re-run offline with one command:
 ```
 docker build -t nlip-depsguard . && docker run --rm --network none nlip-depsguard    # all of the below, in a container on Python 3.13 (run from the repository root)
 pip install -c constraints.txt -r requirements.txt -r requirements-validate.txt    # or here, with Python 3.10 or newer (the second file adds the two independent validators, see below)
-python evaluation/reproduce.py            # no network, nothing written (22 s on an Apple M4 Max, Python 3.13.7, 12 Nov 2026)
+python evaluation/reproduce.py            # no network, nothing written
 python evaluation/reproduce.py --tests    # and then the whole test suite
 ```
 
