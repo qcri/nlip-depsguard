@@ -824,7 +824,7 @@ def test_the_settings_entry_is_what_claude_code_reads_and_fails_closed():
 
 def test_the_hook_is_one_file_that_needs_nothing_but_python():
     source = HOOK.read_text()
-    ast.parse(source, feature_version=(3, 8))                         # the oldest Python that a Mac may have by default
+    ast.parse(source, feature_version=(3, 8))                         # the hook runs on the user's own python3, which may be old
     imported = set()
     for node in ast.walk(ast.parse(source)):
         if isinstance(node, ast.Import):
@@ -855,7 +855,7 @@ OTHER_PYTHONS = sorted({p for p in (shutil.which(f"python3.{n}") for n in (8, 9,
 @pytest.mark.skipif(not OTHER_PYTHONS, reason="no other Python 3.x on the path")
 @pytest.mark.parametrize("python", OTHER_PYTHONS)
 def test_the_hook_gives_the_same_answers_on_every_python_that_is_here(python, monkeypatch):
-    """The hook is what a Mac runs with whatever python3 it has (3.9 for the Xcode tools); this runs it on each version found."""
+    """The hook runs with whatever python3 the user's machine has, which may be old; this runs it on each version found."""
     def on(exe, ev, env):
         base = {k: v for k, v in os.environ.items() if not k.startswith("NLIP_") and "proxy" not in k.lower()}
         done = subprocess.run([exe, "-I", str(HOOK)], input=json.dumps(ev).encode(), env={**base, **env}, capture_output=True, timeout=60)

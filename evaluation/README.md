@@ -6,7 +6,7 @@ re-run offline with one command:
 ```
 docker build -t nlip-depsguard . && docker run --rm --network none nlip-depsguard    # all of the below, in a container on Python 3.13 (run from the repository root)
 pip install -c constraints.txt -r requirements.txt -r requirements-validate.txt    # or here, with Python 3.10 or newer (the second file adds the two independent validators, see below)
-python evaluation/reproduce.py            # no network, nothing written (22 s on an Apple M4 Max, Python 3.13.7, 12 Nov 2026)
+python evaluation/reproduce.py            # no network, nothing written
 python evaluation/reproduce.py --tests    # and then the whole test suite
 ```
 
@@ -15,7 +15,7 @@ decisions, the install-command table, the outage runs, the package identifiers a
 messages quoted in `docs/`, the simulated time saved by fetching side by side, the look-alike measurements and the summary tables come out exactly as committed (timings are the
 one thing allowed to differ). Before the review of our code on 10 November 2026 it was run on Python 3.10, 3.12, 3.13 and 3.14, on Linux x86_64 and on Linux
 aarch64, each time in a fresh environment, with identical results (on x86_64 with the package versions of `constraints.txt`; the logs
-are not in the repository, so which versions the aarch64 runs used cannot be checked here). The code as changed after that review was replayed on Python 3.13.7 on macOS arm64 on 12 November 2026: 8 of 8 checks
+are not in the repository, so which versions the aarch64 runs used cannot be checked here). The code as changed after that review was replayed in the container of `make docker` (Python 3.13.18, Linux on arm64) on 14 November 2026: 8 of 8 checks
 identical.
 
 ## What is measured
