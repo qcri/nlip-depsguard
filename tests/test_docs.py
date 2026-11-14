@@ -649,8 +649,12 @@ def test_no_checkout_changes_line_endings_because_the_reproduction_compares_byte
 # ---- the code ------------------------------------------------------------------------------------------------------------------
 
 def python_files():
+    """The project's own Python files. Stored results are left out: they are data, and a run's records keep the scripts a model
+    wrote during the run."""
+    results = ROOT / "evaluation" / "results"
     for folder, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d not in {".git", ".venv", ".venv-uv", "venv", ".pytest_cache", "__pycache__"}]
+        dirs[:] = [d for d in dirs if d not in {".git", ".venv", ".venv-uv", "venv", ".pytest_cache", "__pycache__"}
+                   and Path(folder) / d != results]
         yield from (Path(folder) / name for name in sorted(files) if name.endswith(".py"))
 
 
