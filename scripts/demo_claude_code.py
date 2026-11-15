@@ -386,15 +386,18 @@ def start_session(argv: list, project: Path, env: dict) -> int:
 
 
 def self_check(url: str, home: Path) -> int:
-    """The hook's own --check against the guard: one question that needs no registry.  Then which Claude Code is here."""
+    """The hook's own --check against the guard: one question that needs no registry.  Then whether Claude Code is here and answers
+    --version.  0 only when both work, since the demo needs both."""
     p = subprocess.run([sys.executable, "-I", str(HOOK), "--check"], env={"PATH": os.environ.get("PATH", os.defpath), "NLIP_GUARD_URL": url},
                        capture_output=True, text=True)
     print((p.stdout.strip() or p.stderr.strip()), flush=True)
-    claude = shutil.which("claude")
-    version = subprocess.run([claude, "--version"], capture_output=True, text=True, stdin=subprocess.DEVNULL,
-                             env={"PATH": os.environ.get("PATH", os.defpath), "HOME": str(home)}).stdout.strip() if claude else ""
-    print(f"Claude Code: {version or 'not found'}")
-    return p.returncode
+    claude, version = shutil.which("claude"), ""
+    if claude:
+        v = subprocess.run([claude, "--version"], capture_output=True, text=True, stdin=subprocess.DEVNULL,
+                           env={"PATH": os.environ.get("PATH", os.defpath), "HOME": str(home)})
+        version = v.stdout.strip() if v.returncode == 0 else ""
+    print(f"Claude Code: {version or ('it did not answer --version' if claude else 'not found')}")
+    return p.returncode or (0 if version else 1)
 
 
 def run_requests(a, project: Path, settings_file: Path, env: dict, audit) -> int:

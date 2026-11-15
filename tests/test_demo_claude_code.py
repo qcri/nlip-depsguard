@@ -231,7 +231,7 @@ def test_the_session_starts_claude_code_in_the_project_with_the_hook_the_key_hel
     if not port_is_free(demo.PORT):
         pytest.skip(f"something already listens on 127.0.0.1:{demo.PORT}, where the demo starts its guard")
     key_file(tmp_path, f"ANTHROPIC_API_KEY={FAKE_KEY}\n")
-    for name in SECRETS:
+    for name in SECRETS + [n for n in os.environ if n.startswith("NLIP_GUARD_")]:      # the demo's own defaults: the pinned snapshot
         monkeypatch.delenv(name, raising=False)
     started = []
     monkeypatch.setattr(demo, "start_session", lambda argv, project, env: started.append((argv, project, env)) or 0)
@@ -386,6 +386,14 @@ def test_the_demos_image_is_the_projects_image_with_the_claude_code_the_demo_nam
     assert "COPY" not in text and "Build the base again first" in text, "it says that the base must be built first"
 
 
+def test_the_self_check_fails_where_claude_code_is_missing_since_the_demo_cannot_run_there(tmp_path):
+    if not port_is_free(demo.PORT):
+        pytest.skip(f"something already listens on 127.0.0.1:{demo.PORT}, where the demo starts its guard")
+    p = subprocess.run([sys.executable, str(SCRIPT), "--self-check", "--home", str(tmp_path)], capture_output=True, text=True, timeout=120,
+                       env={"PATH": str(tmp_path / "nothing-here"), "HOME": str(tmp_path)}, stdin=subprocess.DEVNULL)
+    assert p.returncode == 1 and "ok: the guard at" in p.stdout and "Claude Code: not found" in p.stdout, (p.stdout, p.stderr)
+
+
 # ---- with the claude command, which the demo's image has -------------------------------------------------------------------------
 
 @pytest.mark.skipif(shutil.which("claude") is None, reason="needs the `claude` command, which the demo's image has")
@@ -396,6 +404,6 @@ def test_the_self_check_starts_the_guard_on_the_pinned_snapshot_and_reaches_it_t
     p = subprocess.run([sys.executable, str(SCRIPT), "--self-check", "--home", str(tmp_path)], capture_output=True, text=True, timeout=120,
                        env={"PATH": os.environ["PATH"], "HOME": str(tmp_path)}, stdin=subprocess.DEVNULL)
     assert p.returncode == 0 and f"ok: the guard at http://127.0.0.1:{demo.PORT} answered" in p.stdout, (p.stdout, p.stderr)
-    assert f"Claude Code: {demo.CLAUDE_CODE} " in p.stdout
+    assert re.search(r"^Claude Code: \d+\.\d+\.\d+", p.stdout, re.M), p.stdout    # the pinned version: the Dockerfile's test
     pinned = snapshot.Snapshot.load().info()["snapshot_id"]
     assert f"advisories from backend snapshot (snapshot+pypi-json, snapshot {pinned})" in (tmp_path / "nlip-demo" / "guard.log").read_text()
