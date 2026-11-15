@@ -10,6 +10,12 @@ __pycache__/
 venv/
 
 # things a running guard writes or reads: never commit them
+.env
+# the copies of .env that vim, emacs and nano leave next to it
+.env~
+.env.save
+\#.env#
+..env.sw?
 tokens*.txt
 *.key
 *.pem
