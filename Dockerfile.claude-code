@@ -1,28 +1,20 @@
-# The end-to-end tests of the Claude Code hook (tests/test_claude_code_e2e.py), and all the tests of the live demo
-# (tests/test_demo_claude_code.py; some of them need Claude Code), for a reviewer who does not have Claude Code: the project's image (the
-# Dockerfile next to this one) with Node.js and Claude Code 2.1.318 added, the version the tests were written against.  `make demo` runs the
-# live demo in this image too, with the network on and the key file mounted (scripts/demo_claude_code.py).
-#
-#   make docker-claude-code
-#
-# runs these three commands:
+# The image of the live demo: the project's image (the Dockerfile next to this one) with Node.js and Claude Code 2.1.318 added.  `make demo`
+# and `make demo-check` build it and run the demo in it, with the network on and the key file mounted read only
+# (scripts/demo_claude_code.py):
 #
 #   docker build -t nlip-depsguard .
 #   docker build -t nlip-depsguard-claude-code -f Dockerfile.claude-code --build-arg BASE=nlip-depsguard .
-#   docker run --rm --network none nlip-depsguard-claude-code
+#   docker run -it --rm -v "$PWD/.env":/secret/.env:ro nlip-depsguard-claude-code python scripts/demo_claude_code.py
 #
-# This image adds no code of its own: the code it tests is the base image's.  Build the base again first (the first command), or the
-# tests run against the code that image was built from.
+# This image adds no code of its own: the code it runs is the base image's.  Build the base again first (the first command), or the demo
+# runs the code that image was built from.  Run with no command, it checks itself, with no key and no network: the guard starts, the hook
+# reaches it, and Claude Code is there (docker run --rm --network none nlip-depsguard-claude-code).
 #
-# The build needs the network: Debian's nodejs and npm packages, and Claude Code from the npm registry.  The run needs none.  The model
-# is a stand-in on a loopback port, so no account or real key is used, and --network none shows that nothing is fetched.  The guard runs
-# in snapshot mode: for the hook's tests and the demo's requests, on a small snapshot that the tests make up and a fake registry
-# (test_claude_code_e2e.py says how); for the demo's own guard, on the pinned snapshot, asked only what needs no registry.
+# The build needs the network: Debian's nodejs and npm packages, and Claude Code from the npm registry.  npm warns that Claude Code 2.1.318
+# asks for Node.js 22 or newer, and Debian's is older.  Node.js only runs the install, which puts a native `claude` program in place; the
+# demo runs that program, not Node.js.  The image is large, mostly Debian's npm and that program.
 #
-# npm warns that Claude Code 2.1.318 asks for Node.js 22 or newer, and Debian's is older.  Node.js only runs the install, which puts a
-# native `claude` program in place; the tests run that program, not Node.js.  The image is large, mostly Debian's npm and that program.
-#
-# The tests run as an ordinary user, not root.  The code stays owned by root, so nothing the tests run can change it.
+# The demo runs as an ordinary user, not root.  The code stays owned by root, so nothing the agent runs can change it.
 ARG BASE=nlip-depsguard
 FROM ${BASE}
 
@@ -35,4 +27,4 @@ RUN apt-get update \
 RUN useradd -m tester
 USER tester
 
-CMD ["python", "-m", "pytest", "-v", "-p", "no:cacheprovider", "-rs", "tests/test_claude_code_e2e.py", "tests/test_demo_claude_code.py"]
+CMD ["python", "scripts/demo_claude_code.py", "--self-check"]

@@ -18,17 +18,7 @@ critical flaw one level down        block     critical advisory in transitive de
 
 (Shortened output of a run on 4 November 2026. The registry part changes as PyPI changes; the advisory data is the pinned snapshot `8fd3fbe55c23`.)
 
-And inside a real agent: Claude Code, with the guard's hook in its settings, is asked to run `pip install requests==2.19.0`. The command does not run, and the model is told why:
-
-```
-nlip-depsguard blocked this command; nothing was installed.
-  BLOCK pypi:requests==2.19.0: requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, ...; 2 transitive dependencies carry known advisories: idna==2.7, urllib3==1.23
-Do not get around the check (another installer, a URL, a local file or a copy of the package).  Choose another package or version, or tell the user what was found and ask.
-```
-
-(A run of Claude Code 2.1.318 with a stand-in for the model, a fake `pip` that installs nothing and the guard on its pinned advisory snapshot (the default `snapshot` backend), made on or before 10 November 2026. No log of that run is stored, and the end-to-end tests do not print these lines, because they use a small made-up snapshot: [docs/claude-code.md](docs/claude-code.md).)
-
-To try it with a real model, you need Docker and an Anthropic API key. Put the key in `.env` (`cp .env.example .env`, then put the key after `ANTHROPIC_API_KEY=`) and run `make demo`: in a container, it starts the guard and Claude Code 2.1.318 with the hook in its settings, and opens a Claude Code session in which you ask it to install packages. `make demo-check` runs four fixed installs instead, with nobody asked:
+And inside a real agent, with a real model: you need Docker and an Anthropic API key. Put the key in `.env` (`cp .env.example .env`, then put the key after `ANTHROPIC_API_KEY=`) and run `make demo`: in a container, it starts the guard and Claude Code 2.1.318 with the hook in its settings, and opens a Claude Code session in which you ask it to install packages. `make demo-check` runs four fixed installs instead, with nobody asked:
 
 ```
 $ make demo-check
@@ -44,7 +34,7 @@ $ make demo-check
 [4/4] a current release: pip install requests
       guard:     ALLOW requests==2.34.2: no known advisories in the resolved closure
       installed: certifi==2026.10.23, charset-normalizer==3.5.2, idna==3.20, requests==2.34.2, urllib3==2.8.0
-The model's cost, as Claude Code reported it: $0.0039 for 4 request(s), with the model haiku.
+The model's cost, as Claude Code reported it: $0.0053 for 4 request(s), with the model haiku.
 ```
 
 (Shortened output of a run on 15 November 2026. Left out: the image builds before it, the lines with what Claude Code said, and, at the end, the guard's decisions as its audit log lists them and the check of the log's hash chain, which found it intact. PyPI's answers and the model's words change from day to day. No log of the run is stored.) Nothing is installed on your machine, and your own Claude Code is not touched. The key never goes into an image, and the commands the agent runs do not get it in their environment: [docs/claude-code.md](docs/claude-code.md), "The demo, in a container".
@@ -58,7 +48,7 @@ One security function at the tool boundary, where an agent calls outside tools a
 
 | Figure 1 | Here |
 |---|---|
-| Agent | a coding agent, unchanged. Run with the guard: Claude Code 2.1.318, with a stand-in for the model (`test_claude_code_e2e.py`). The decorator is tested around a stand-in install tool, also in front of the real guard service (`test_agents.py`), but not inside an agent framework |
+| Agent | a coding agent, unchanged. Run with the guard: Claude Code 2.1.318 with a real model, in the demo (`make demo`). The decorator is tested around a stand-in install tool, also in front of the real guard service (`test_agents.py`), but not inside an agent framework |
 | Type-3 security extension | the adapter (above), and the guard: a separate NLIP service ([nlip_depsguard/guard_server.py](nlip_depsguard/guard_server.py)) on `nlip_sdk` and `nlip_server` 0.1.3, unmodified |
 | NLIP messages | request: an install command or an `install_request` JSON part; reply: text plus a `verdict` part, and a `cyclonedx` part on request |
 | Tool call | the install: `pip install X`, or a shell command that contains one; it runs only when the adapter lets it (above) |
@@ -75,7 +65,7 @@ docker build -t nlip-depsguard .
 docker run --rm --network none nlip-depsguard      # about three minutes, no network: every committed result must come out again, then the tests
 ```
 
-It ends with `reproduced: every committed result comes out again` and exit status 0. `make docker` runs both commands. The build needs the network once, to install the packages; the run needs none, and `--network none` shows that nothing is fetched. A few tests need a tool the image does not have (the real `claude` command, `make`, the `openssl` command, a second Python) and are skipped there, each saying so. For the tests that need `claude`, `make docker-claude-code` builds the same image with Claude Code 2.1.318 added (`Dockerfile.claude-code`) and runs them in it, also with no network. The live demo with a real model, `make demo`, runs in that image too (above).
+It ends with `reproduced: every committed result comes out again` and exit status 0. `make docker` runs both commands. The build needs the network once, to install the packages; the run needs none, and `--network none` shows that nothing is fetched. A few tests need a tool the image does not have (`make`, the `openssl` command, a second Python, and for one test of the demo the `claude` command) and are skipped there, each saying so. The live demo with a real model, `make demo`, runs in this image with Claude Code 2.1.318 added (`Dockerfile.claude-code`; above).
 
 `reproduce.py` replays 5,648 recorded decisions from recorded registry answers and the pinned advisory snapshot. It exits with status 0 only if each of eight checks gives exactly what is committed (decisions, install-command forms, registry outage, package identifiers and bills of materials, the documentation's example messages, the simulated time saved by fetching dependencies side by side, the look-alike measurements, summary tables). With `--tests` it then runs the test suite. The code needs Python 3.10 or newer. Before the review of our code on 10 November 2026 it was tested on 3.10, 3.12, 3.13 and 3.14 (no logs of those runs are stored); the code as changed since was replayed on 3.13, in the container of `make docker` (14 November 2026). The packages of `requirements-validate.txt`, installed in the image and by each set-up of the next section, let it also check the bills of materials against the official CycloneDX JSON schemas and the identifiers against the reference Package-URL parser; without them those two checks are skipped and the output says so.
 
@@ -126,7 +116,6 @@ Everything below is replayed offline by `reproduce.py`, except where a row says 
 | Registry unreachable (1, 5, 20, 100 % of requests dropped) | fail-closed: no decision became weaker; with fail-closed turned off (`Policy.fail_closed`), 3, 38, 88 and 273 did (of 1,100 decisions) |
 | Registered names one slip from a very popular one: a warning, never a block | 5.8% of the 11,950 names the pinned malware feed lists are one slip from a top-1,000 name, against 0.5% of 5,000 legitimate projects held out of the list (12.1 times as often); of the 916,870 other names PyPI has registered, 1,724 (1 in 532) are flagged, a dated live count that `reproduce.py` does not replay. [evaluation/README.md](evaluation/README.md) |
 | Time per decision, live registry, no cache: a dated live run (4 November 2026, from a datacenter network) that `reproduce.py` does not replay | median 44 ms for a single package, 0.9 s for 16 or more (the guard fetches dependencies side by side; in a simulation with 50 ms per request, the median for 16 or more packages fell from 2.4 s to 1.15 s); replayed from disk 0 to 2 ms |
-| Inside the real Claude Code (2.1.318), not replayed by `reproduce.py`: `python -m pytest tests/test_claude_code_e2e.py`, or `make docker-claude-code` without a local Claude Code | a blocked install never runs; a clean one does; a warning asks the person even under an allow rule, and in `bypassPermissions`, `dontAsk` and `plan` mode it is refused with its reasons; with the guard down installs are held back and other commands run; a hook that crashes, times out or whose interpreter is gone stops the command when the printed settings are used (and, without them, does not: the reason for them); a hook file that is missing stops it either way. For a hook that times out, this holds from Claude Code 2.1.295 on, the first version that knows the setting `onFailure`. About 70 ms added to each shell command. [docs/claude-code.md](docs/claude-code.md) |
 
 ## Standards
 
@@ -156,8 +145,8 @@ Everything below is replayed offline by `reproduce.py`, except where a row says 
 | `scripts/validate_snapshot.py`, `validation/` | checks of the snapshot against PyPI's and OSV's own advisory lists |
 | `scripts/live_check.py`, `scripts/demo_snapshot.py` | live comparison of the three backends (`snapshot`, `pypi`, `depsdev`), and the demo above |
 | `scripts/demo_claude_code.py`, `.env.example` | the live demo with a real model (`make demo`, `make demo-check`): the guard and Claude Code in one container, the key read from `.env`. [docs/claude-code.md](docs/claude-code.md) |
-| `tests/` | the tests; `python -m pytest -q` runs them offline (`pytest.ini` points it there). `tests/test_claude_code_e2e.py` runs the real `claude` command against a stand-in for the model, with the guard on the `snapshot` backend, a small made-up snapshot and a fake registry, and is skipped where `claude` is not installed. `test_nlip_facts.py` checks what the code relies on in `nlip_sdk` and `nlip_server` |
-| `Dockerfile`, `Dockerfile.claude-code`, `Makefile`, `requirements*.txt`, `constraints.txt` | the container (`make docker`), and the same with Claude Code 2.1.318 added, for the hook's end-to-end tests (`make docker-claude-code`) and the live demo (`make demo`, `make demo-check`); `make reproduce` and `make reproduce-uv` (set up an environment and replay everything), `make test`, `make serve`, `make hook`; the requirements to run, to validate the standards output with the official checkers, and to rebuild the snapshot; the exact version of every package (`make constraints` pins them again) |
+| `tests/` | the tests; `python -m pytest -q` runs them offline (`pytest.ini` points it there). `test_nlip_facts.py` checks what the code relies on in `nlip_sdk` and `nlip_server` |
+| `Dockerfile`, `Dockerfile.claude-code`, `Makefile`, `requirements*.txt`, `constraints.txt` | the container (`make docker`), and the same with Claude Code 2.1.318 added, for the live demo (`make demo`, `make demo-check`); `make reproduce` and `make reproduce-uv` (set up an environment and replay everything), `make test`, `make serve`, `make hook`; the requirements to run, to validate the standards output with the official checkers, and to rebuild the snapshot; the exact version of every package (`make constraints` pins them again) |
 
 ## What it does not do
 
@@ -168,7 +157,7 @@ Everything below is replayed offline by `reproduce.py`, except where a row says 
 - Old releases that publish no machine-readable dependency list leave the closure incomplete, and so does a version conflict that the resolver cannot settle, because it does not backtrack; the guard says so and answers at least warn.
 - It works out every dependency tree for one fixed environment, Python 3.12 on Linux x86_64 (`PY_ENV` in `nlip_depsguard/guard.py`), so that the answer does not depend on the machine the guard runs on. A dependency that only another platform or Python version pulls in is not followed, so it is not vetted. For an install with no version, the `snapshot` and `pypi` backends vet the newest release that installs on Python 3.12; on another Python an installer may pick another one (`guarded_tool` pins the install to the release vetted; the hook does not change the command).
 - The guard reads one command at a time, and only its text. A script the agent writes and then runs (`bash setup.sh`) is not looked into. An index set by an earlier command (an exported `PIP_INDEX_URL`) or written into a configuration file by other means is not seen. A command the guard does not take for an install (`gem install`, `apt-get install`, `brew install`), or one whose installer or verb is only a shell variable (`p=pip; $p install x`, `pip $VERB x`), is not vetted: the guard answers that it found no install in it, so in Claude Code it runs. Text that only mentions an install is read as one, a false alarm: in `grep -rn "pip install" README.md` the guard finds an install of a package named `README.md`. How often such false alarms happen in real sessions was not measured.
-- Claude Code: tried with 2.1.318, in the Claude Code container (`make docker-claude-code`, Linux on arm64), where all 31 end-to-end tests passed on 14 November 2026; no log of the run is stored. With a real model (haiku), the live demo was run in the same image on 14 and 15 November 2026 ([docs/claude-code.md](docs/claude-code.md)). On a version before 2.1.295, the first that knows the setting `onFailure`, a hook that Claude Code stops waiting for lets the command run. The question to the person in a terminal session was not tried by hand.
+- Claude Code: tried with 2.1.318 and a real model (haiku), in the demo's container (Linux on arm64), on 14 and 15 November 2026 ([docs/claude-code.md](docs/claude-code.md)). The setting `onFailure` in the printed entry, which stops the command when the hook fails or takes too long, needs Claude Code 2.1.295 or later (its changelog). The question to the person in a terminal session was not tried by hand.
 - Access control is simple: static bearer tokens read from a file, TLS served by uvicorn, a per-caller rate limit that lives in one process. No expiry or scopes for tokens, no OAuth.
 - The audit log shows that a record was changed; it does not stop anyone from changing it (the last lines can be cut off unnoticed unless you noted the head elsewhere, and whoever holds the key can rewrite everything).
 - **Known problems in the command reader, found on 12 November 2026 and not fixed.** Each was checked again on the current code:

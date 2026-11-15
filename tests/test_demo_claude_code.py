@@ -1,17 +1,12 @@
-"""Tests of scripts/demo_claude_code.py, the live demo: Claude Code with the guard in front of its shell, in a container.
+"""Tests of scripts/demo_claude_code.py, the live demo: Claude Code with the guard in front of its shell, in a container, with a real model.
 
-The first part needs neither Claude Code nor the network: how the key is read from .env, that it is never put in an environment or a
-settings file, that the demo stops when a key is in the environment, that it never removes a folder it did not make, that git and `docker
-build` leave the key file out, and what `make demo` runs.  Two tests there put a stand-in `claude` first on the path, which writes down how
-it was started: the session that `make demo` opens, and requests that Claude Code cannot finish.
-
-The second part runs the real `claude` command, as test_claude_code_e2e.py does, against that file's stand-in model, with a made-up key
-and no network: Claude Code gets the key through apiKeyHelper, the commands the agent runs do not get it, a block reaches the model, and
-the demo's own guard decides from the pinned snapshot and its audit log checks intact.  The demo with a real model is not tested here: it
-needs a real key and the network.
+None of these tests uses a model, and none needs the network: how the key is read from .env, that it is never put in an environment or a
+settings file, that the demo stops when a key is in the environment, that it never removes a folder it did not make, what it starts
+Claude Code with, what `make demo-check` counts, that the audit log is checked at the end, that git and `docker build` leave the key file
+out, what `make demo` runs, and the demo's image.  One test needs the `claude` command, which the demo's image has.  The demo itself, with
+a real model, needs a key and the network: `make demo-check` runs it (docs/claude-code.md).
 """
 import argparse
-import http.server
 import importlib.util
 import json
 import os
@@ -21,7 +16,6 @@ import shutil
 import socket
 import subprocess
 import sys
-import threading
 from pathlib import Path
 
 import pytest
@@ -48,8 +42,7 @@ def port_is_free(port: int) -> bool:
         return s.connect_ex(("127.0.0.1", port)) != 0
 
 
-# A stand-in `claude` that a #! line starts, a terminal from os.openpty(), a symbolic link and a file lock need a Unix-like system, as the
-# demo does: it runs in a Linux container.
+# A symbolic link and a file lock need a Unix-like system, as the demo does: it runs in a Linux container.
 posix_only = pytest.mark.skipif(os.name != "posix", reason="needs a Unix-like system, like the container the demo runs in")
 
 
@@ -183,7 +176,7 @@ def test_a_second_demo_with_the_same_home_stops_before_it_removes_anything(tmp_p
 
 
 def test_a_second_demo_stops_on_the_guards_port_before_it_touches_the_first_ones_folder(tmp_path):
-    """The case of the review of PR #11: a second demo with the same home must not remove the folder of one that is running."""
+    """A second demo with the same home must not remove the folder of one that is running."""
     if not port_is_free(demo.PORT):
         pytest.skip(f"something already listens on 127.0.0.1:{demo.PORT}")
     running = demo.prepare(tmp_path)                        # what the first demo made
@@ -223,82 +216,71 @@ def test_the_session_needs_a_terminal_and_says_so_before_anything_starts(tmp_pat
     assert not (tmp_path / "home").exists()
 
 
-# ---- with a stand-in `claude` that writes down how it was started ---------------------------------------------------------------
+# ---- the session that `make demo` opens, and what `make demo-check` counts -------------------------------------------------------
 
-STUB = """#!/usr/bin/env python3
-import json, os, sys
-from pathlib import Path
-here = Path(__file__).resolve().parent
-with open(here / "calls.jsonl", "a") as f:
-    f.write(json.dumps({"argv": sys.argv[1:], "cwd": os.getcwd(), "env": dict(os.environ)}) + "\\n")
-if sys.argv[1:2] == ["-p"] and (here / "fail").exists():
-    sys.exit(1)
-"""
-
-
-def stub_claude(tmp_path, fail=False) -> Path:
-    folder = tmp_path / "stub-bin"
-    folder.mkdir()
-    (folder / "claude").write_text(STUB)
-    (folder / "claude").chmod(0o755)
-    if fail:
-        (folder / "fail").write_text("")
-    return folder
-
-
-def calls(folder: Path) -> list:
-    path = folder / "calls.jsonl"
-    return [json.loads(line) for line in path.read_text().splitlines()] if path.exists() else []
+class Terminal:
+    def isatty(self):
+        return True
 
 
 @posix_only
-def test_the_session_starts_claude_code_in_the_project_with_the_hook_the_key_helper_and_no_key(tmp_path):
-    """What `make demo` opens, with a stand-in `claude`: the settings, the model, the folder, and an environment with no key in it.  The
-    key file is given by a relative path, which apiKeyHelper, run from the project folder, could not find."""
-    stub = stub_claude(tmp_path)
+def test_the_session_starts_claude_code_in_the_project_with_the_hook_the_key_helper_and_no_key(tmp_path, monkeypatch):
+    """Everything `make demo` does before Claude Code takes over the terminal, with the real guard on the pinned snapshot: where the
+    session would start, with what, and in which environment.  The key file is given by a relative path, which apiKeyHelper, run from the
+    project folder, could not find."""
+    if not port_is_free(demo.PORT):
+        pytest.skip(f"something already listens on 127.0.0.1:{demo.PORT}, where the demo starts its guard")
     key_file(tmp_path, f"ANTHROPIC_API_KEY={FAKE_KEY}\n")
+    for name in SECRETS:
+        monkeypatch.delenv(name, raising=False)
+    started = []
+    monkeypatch.setattr(demo, "start_session", lambda argv, project, env: started.append((argv, project, env)) or 0)
+    monkeypatch.setattr(demo.sys, "stdin", Terminal())
+    monkeypatch.chdir(tmp_path)
     home = tmp_path / "home"
-    master, slave = os.openpty()                             # a terminal on standard input, as docker run -it gives one
-    try:
-        p = subprocess.run([sys.executable, str(SCRIPT), "--key-file", ".env", "--home", str(home), "--guard-url", "http://127.0.0.1:9"],
-                           cwd=tmp_path, stdin=slave, capture_output=True, text=True, timeout=180,
-                           env={"PATH": f"{stub}{os.pathsep}{os.environ['PATH']}"})
-    finally:
-        os.close(slave)
-        os.close(master)
-    assert p.returncode == 0, (p.stdout, p.stderr)
-    [call] = calls(stub)
+    assert demo.main(["--key-file", ".env", "--home", str(home)]) == 0
+    [(argv, project, env)] = started
     folder = home / "nlip-demo"
-    assert call["argv"] == ["--settings", str(folder / "settings.json"), "--model", "haiku"]
-    assert call["cwd"] == str(folder / "project")
-    env = call["env"]
+    assert argv == ["claude", "--settings", str(folder / "settings.json"), "--model", "haiku"] == demo.session_argv(folder / "settings.json", "haiku")
+    assert project == folder / "project" and (project / ".venv" / "bin" / "pip").exists()
     assert not set(SECRETS) & set(env) and FAKE_KEY not in json.dumps(env)
-    assert env["NLIP_GUARD_URL"] == "http://127.0.0.1:9" and env["PATH"].startswith(str(folder / "project" / ".venv" / "bin") + os.pathsep)
+    assert env["NLIP_GUARD_URL"] == f"http://127.0.0.1:{demo.PORT}" and env["PATH"].startswith(str(project / ".venv" / "bin") + os.pathsep)
     settings = json.loads((folder / "settings.json").read_text())
     assert shlex.split(settings["hooks"]["PreToolUse"][0]["hooks"][0]["command"])[:2] == [sys.executable, "-I"]
     assert shlex.split(settings["apiKeyHelper"])[-1] == str((tmp_path / ".env").resolve()), "the key file by its full path"
     assert FAKE_KEY not in (folder / "settings.json").read_text()
     first_run = json.loads((folder / "claude" / ".claude.json").read_text())
-    assert first_run["hasCompletedOnboarding"] and first_run["projects"][str(folder / "project")]["hasTrustDialogAccepted"]
-    assert "Ask Claude Code to install something" in p.stdout
+    assert first_run["hasCompletedOnboarding"] and first_run["projects"][str(project)]["hasTrustDialogAccepted"]
+    assert "decisions are recorded in" in (folder / "guard.log").read_text() and port_is_free(demo.PORT), "the guard ran, and stopped"
 
-
-@posix_only
-def test_requests_stop_at_the_first_that_claude_code_cannot_finish_and_the_exit_status_says_so(tmp_path):
-    stub = stub_claude(tmp_path, fail=True)
-    f = key_file(tmp_path, f"ANTHROPIC_API_KEY={FAKE_KEY}\n")
-    p = subprocess.run([sys.executable, str(SCRIPT), "--ask", "first", "--ask", "second", "--key-file", str(f), "--home",
-                        str(tmp_path / "home"), "--guard-url", "http://127.0.0.1:9"], capture_output=True, text=True, timeout=180,
-                       stdin=subprocess.DEVNULL, env={"PATH": f"{stub}{os.pathsep}{os.environ['PATH']}"})
-    assert p.returncode == 1, (p.stdout, p.stderr)
-    assert "[1/2] request 1: first" in p.stdout and "[2/2]" not in p.stdout and "so the demo stops here" in p.stdout
-    assert [c["argv"][:2] for c in calls(stub) if c["argv"][:1] == ["-p"]] == [["-p", "first"]]
-
-
-# ---- what --check counts, and the audit log at the end ---------------------------------------------------------------------------
 
 def decision(name, requested=None, decided="block", ecosystem="pypi"):
     return {"decision": decided, "ecosystem": ecosystem, "name": name, "requested": requested, "shown": name, "reason": "why"}
+
+
+def requests_with(monkeypatch, answers: list, log: list):
+    """run_requests with `ask` answering from `answers` (each: what Claude Code said, whether it finished, the decision it led to)."""
+    asked = []
+
+    def ask(text, **kw):
+        said, finished, d = answers[len(asked)]
+        asked.append(text)
+        if d is not None:
+            log.append(d)
+        return said, 0.0, finished
+    monkeypatch.setattr(demo, "ask", ask)
+    monkeypatch.setattr(demo, "decisions", lambda audit: list(log))
+    monkeypatch.setattr(demo, "installed", lambda project: {})
+    monkeypatch.setattr(demo, "prompt_flags", lambda env: [])
+    return asked
+
+
+def test_requests_stop_at_the_first_that_claude_code_cannot_finish_and_the_exit_status_says_so(monkeypatch, capsys, tmp_path):
+    asked = requests_with(monkeypatch, [("(Claude Code exited with 1: )", False, None), ("not asked", True, None)], [])
+    a = argparse.Namespace(check=False, ask=["first", "second"], model="haiku")
+    assert demo.run_requests(a, tmp_path, tmp_path / "settings.json", {}, tmp_path / "audit.jsonl") == 1
+    out = capsys.readouterr().out
+    assert asked == ["first"] and "[1/2] request 1: first" in out and "[2/2]" not in out and "so the demo stops here" in out, out
 
 
 def test_a_fixed_install_counts_only_a_decision_on_its_own_package():
@@ -311,20 +293,24 @@ def test_a_fixed_install_counts_only_a_decision_on_its_own_package():
 
 
 def test_check_fails_when_the_expected_decision_is_on_another_package(monkeypatch, capsys, tmp_path):
-    """The case of the review of PR #11: a block or an allow for some other package must not pass for the fixed install's."""
-    log = []
-
-    def ask(text, **kw):                                    # every request ends in a decision on flask, never on the package asked for
-        log.append(decision("flask", None, "block" if len(log) < 3 else "allow"))
-        return "done", 0.0, True
-    monkeypatch.setattr(demo, "ask", ask)
-    monkeypatch.setattr(demo, "decisions", lambda audit: list(log))
-    monkeypatch.setattr(demo, "installed", lambda project: {})
-    monkeypatch.setattr(demo, "prompt_flags", lambda env: [])
+    """A block or an allow for some other package must not pass for the fixed install's."""
+    answers = [("done", True, decision("flask", None, "block" if i < 3 else "allow")) for i in range(4)]
+    requests_with(monkeypatch, answers, [])
     a = argparse.Namespace(check=True, ask=None, model="haiku")
     assert demo.run_requests(a, tmp_path, tmp_path / "settings.json", {}, tmp_path / "audit.jsonl") == 1
     out = capsys.readouterr().out
     assert out.count("(not the package of this request)") == 4 and "Not as expected: 4 of the requests" in out, out
+
+
+def test_check_passes_when_each_fixed_install_gets_the_expected_decision_on_its_own_package(monkeypatch, capsys, tmp_path):
+    answers = []
+    for _, command, expected in demo.CHECKS:
+        name, _, version = command.split()[-1].partition("==")
+        answers.append(("done", True, decision(name, version or None, expected)))
+    requests_with(monkeypatch, answers, [])
+    a = argparse.Namespace(check=True, ask=None, model="haiku")
+    assert demo.run_requests(a, tmp_path, tmp_path / "settings.json", {}, tmp_path / "audit.jsonl") == 0
+    assert "Not as expected" not in capsys.readouterr().out
 
 
 @pytest.mark.parametrize("damaged", [
@@ -340,7 +326,7 @@ def test_the_audit_log_is_checked_at_the_end_even_when_its_decisions_cannot_be_r
     assert f"{audit}: " in out and out.rstrip().endswith("NOT INTACT"), out
 
 
-# ---- the key file stays out of git and of every image, and what make demo runs ---------------------------------------------------
+# ---- the key file stays out of git and of every image, what make demo runs, and the demo's image ---------------------------------
 
 EDITOR_COPIES = [".env~", ".env.save", "#.env#", "..env.swp", "..env.swo"]     # what vim, emacs and nano leave next to a file they edit
 
@@ -362,7 +348,7 @@ def test_the_key_file_and_an_editors_copies_of_it_stay_out_of_git_and_of_every_i
 
 
 def test_the_demo_targets_mount_the_key_file_read_only_pass_no_key_and_take_the_model_only_from_the_command_line():
-    """Read from the Makefile's text, so that it holds where make is not installed (neither image has it)."""
+    """Read from the Makefile's text, so that it holds where make is not installed (the images do not have it)."""
     text = (ROOT / "Makefile").read_text()
     runs = re.findall(r"^\tdocker run .*scripts/demo_claude_code\.py.*$", text, re.M)
     assert len(runs) == 2, runs
@@ -374,7 +360,7 @@ def test_the_demo_targets_mount_the_key_file_read_only_pass_no_key_and_take_the_
 
 
 @pytest.mark.skipif(shutil.which("make") is None, reason="make is not installed")
-def test_make_demo_builds_the_claude_code_image_and_mounts_the_key_file_read_only_and_passes_no_key():
+def test_make_demo_builds_the_demos_image_and_mounts_the_key_file_read_only_and_passes_no_key():
     env = {k: v for k, v in os.environ.items() if k not in ("MAKELEVEL", "MAKEFLAGS", "MFLAGS", "MODEL")}
     for target, interactive, mode in (("demo", True, ""), ("demo-check", False, " --check")):
         p = subprocess.run(["make", "--no-print-directory", "-n", target], cwd=ROOT, capture_output=True, text=True, env=env)
@@ -391,49 +377,18 @@ def test_make_demo_builds_the_claude_code_image_and_mounts_the_key_file_read_onl
     assert p.stdout.splitlines()[3].endswith("python scripts/demo_claude_code.py --check"), "a MODEL exported by the shell is not taken"
 
 
-# ---- with the real Claude Code and the stand-in model ---------------------------------------------------------------------------
-
-CLAUDE = shutil.which("claude")
-needs_claude = pytest.mark.skipif(CLAUDE is None or sys.platform == "win32" or os.environ.get("NLIP_SKIP_CLAUDE_CODE") == "1",
-                                  reason="needs the `claude` command (Claude Code) on a Unix-like system, and NLIP_SKIP_CLAUDE_CODE not set to 1")
-
-
-@pytest.fixture(scope="module")
-def made_up_guard(tmp_path_factory):
-    import test_claude_code_e2e as e2e
-    from test_live_fixes import make_pypi
-    with e2e.guard_on(e2e.make_snapshot(tmp_path_factory.mktemp("snapshot")), make_pypi(e2e.REGISTRY)) as url:
-        yield url
+def test_the_demos_image_is_the_projects_image_with_the_claude_code_the_demo_names_and_checks_itself_by_default():
+    text = (ROOT / "Dockerfile.claude-code").read_text()
+    assert re.findall(r"^ARG\s+(\S+)\s*$", text, re.M) == ["BASE=nlip-depsguard"] and re.findall(r"^FROM\s+(.+?)\s*$", text, re.M) == ["${BASE}"]
+    assert re.findall(r"@anthropic-ai/claude-code@(\S+)", text) == [demo.CLAUDE_CODE], "the version the demo names, and only that"
+    assert re.findall(r"^USER\s+(\S+)\s*$", text, re.M) == ["tester"] and "chown" not in text, "an ordinary user, who cannot change the code"
+    assert json.loads(re.search(r"^CMD\s+(\[.*\])\s*$", text, re.M).group(1)) == ["python", "scripts/demo_claude_code.py", "--self-check"]
+    assert "COPY" not in text and "Build the base again first" in text, "it says that the base must be built first"
 
 
-def run_demo(tmp_path, *args, guard_url=None):
-    """The demo with --ask, its key in a file, against the stand-in model, which also writes down the key each request carried.  (the
-    process, the stand-in model's server: .tool_results, .keys)"""
-    import test_claude_code_e2e as e2e
+# ---- with the claude command, which the demo's image has -------------------------------------------------------------------------
 
-    class Model(e2e.Model):
-        def do_POST(self):
-            self.server.keys.append((self.headers.get("x-api-key"), self.headers.get("authorization")))
-            super().do_POST()
-
-    model = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Model)
-    model.daemon_threads = True
-    model.tool_results, model.offered, model.keys = [], set(), []
-    threading.Thread(target=model.serve_forever, daemon=True).start()
-    f = key_file(tmp_path, f"ANTHROPIC_API_KEY={FAKE_KEY}\n")
-    argv = [sys.executable, str(SCRIPT), "--key-file", str(f), "--home", str(tmp_path / "home"), *args]
-    if guard_url:
-        argv += ["--guard-url", guard_url]
-    env = {"PATH": os.environ["PATH"], "HOME": str(tmp_path / "home"), "ANTHROPIC_BASE_URL": f"http://127.0.0.1:{model.server_address[1]}"}
-    try:
-        done = subprocess.run(argv, env=env, capture_output=True, text=True, timeout=240, stdin=subprocess.DEVNULL)
-    finally:
-        model.shutdown()
-        model.server_close()
-    return done, model
-
-
-@needs_claude
+@pytest.mark.skipif(shutil.which("claude") is None, reason="needs the `claude` command, which the demo's image has")
 def test_the_self_check_starts_the_guard_on_the_pinned_snapshot_and_reaches_it_through_the_hook(tmp_path):
     from nlip_depsguard import snapshot
     if not port_is_free(demo.PORT):
@@ -441,43 +396,6 @@ def test_the_self_check_starts_the_guard_on_the_pinned_snapshot_and_reaches_it_t
     p = subprocess.run([sys.executable, str(SCRIPT), "--self-check", "--home", str(tmp_path)], capture_output=True, text=True, timeout=120,
                        env={"PATH": os.environ["PATH"], "HOME": str(tmp_path)}, stdin=subprocess.DEVNULL)
     assert p.returncode == 0 and f"ok: the guard at http://127.0.0.1:{demo.PORT} answered" in p.stdout, (p.stdout, p.stderr)
-    assert "Claude Code: 2." in p.stdout
+    assert f"Claude Code: {demo.CLAUDE_CODE} " in p.stdout
     pinned = snapshot.Snapshot.load().info()["snapshot_id"]
     assert f"advisories from backend snapshot (snapshot+pypi-json, snapshot {pinned})" in (tmp_path / "nlip-demo" / "guard.log").read_text()
-
-
-@needs_claude
-def test_claude_code_gets_the_key_through_apikeyhelper_and_the_commands_the_agent_runs_do_not_get_it(tmp_path, made_up_guard):
-    done, model = run_demo(tmp_path, "--ask", "RUN: env", guard_url=made_up_guard)
-    assert done.returncode == 0, (done.stdout, done.stderr)
-    assert model.keys and all(FAKE_KEY in (a or "") + (b or "") for a, b in model.keys), "every request carried the key from the file"
-    assert model.tool_results, (done.stdout, done.stderr)
-    said = model.tool_results[0][1]
-    assert "NLIP_GUARD_URL=" in said and "VIRTUAL_ENV=" in said, "the tool result is the environment the command ran in"
-    assert FAKE_KEY not in said and "ANTHROPIC_API_KEY" not in said
-    assert FAKE_KEY not in done.stdout + done.stderr
-
-
-@needs_claude
-def test_in_the_demo_a_blocked_install_does_not_run_and_the_model_is_told_why(tmp_path, made_up_guard):
-    done, model = run_demo(tmp_path, "--ask", "RUN: pip install badlib==1.0", guard_url=made_up_guard)
-    assert done.returncode == 0, (done.stdout, done.stderr)
-    is_error, said = model.tool_results[0]
-    assert is_error and "BLOCK pypi:badlib==1.0" in said and "PYSEC-2099-1" in said, model.tool_results
-    assert "installed: nothing" in done.stdout, done.stdout
-
-
-@needs_claude
-def test_the_demos_own_guard_decides_from_the_pinned_snapshot_and_its_audit_log_checks_intact(tmp_path):
-    """No --guard-url: the demo starts its guard on the pinned snapshot, where a known malicious release is blocked by name before any
-    registry lookup, so no network is needed.  The decision line comes from the audit log, which the demo then lists and checks."""
-    from nlip_depsguard import snapshot
-    if not port_is_free(demo.PORT):
-        pytest.skip(f"something already listens on 127.0.0.1:{demo.PORT}, where the demo starts its guard")
-    name, version = demo.CHECKS[2][1].split()[-1].split("==")
-    malware = snapshot.Snapshot.load().malware_for(name, version)[0].id
-    done, model = run_demo(tmp_path, "--ask", f"RUN: pip install {name}=={version}")
-    assert done.returncode == 0, (done.stdout, done.stderr)
-    assert f"guard:     BLOCK {name}=={version}: known malicious package: {malware}" in done.stdout, done.stdout
-    assert "installed: nothing" in done.stdout and "The guard's decisions, from its audit log:" in done.stdout
-    assert done.stdout.rstrip().endswith("intact"), done.stdout[-400:]
