@@ -297,14 +297,15 @@ def test_requests_stop_at_the_first_that_claude_code_cannot_finish_and_the_exit_
 
 # ---- what --check counts, and the audit log at the end ---------------------------------------------------------------------------
 
-def decision(name, requested=None, decided="block"):
-    return {"decision": decided, "name": name, "requested": requested, "shown": name, "reason": "why"}
+def decision(name, requested=None, decided="block", ecosystem="pypi"):
+    return {"decision": decided, "ecosystem": ecosystem, "name": name, "requested": requested, "shown": name, "reason": "why"}
 
 
 def test_a_fixed_install_counts_only_a_decision_on_its_own_package():
     assert demo.for_this_install("pip install requests==2.19.0", decision("requests", "2.19.0"))
     assert not demo.for_this_install("pip install requests==2.19.0", decision("requests", "2.31.0"))
     assert not demo.for_this_install("pip install requests==2.19.0", decision("flask"))
+    assert not demo.for_this_install("pip install requests==2.19.0", decision("requests", "2.19.0", ecosystem="npm"))
     assert demo.for_this_install("pip install requests", decision("Requests", "2.34.2"))
     assert demo.for_this_install("pip install reqeusts", decision("reqeusts"))
 
@@ -326,14 +327,17 @@ def test_check_fails_when_the_expected_decision_is_on_another_package(monkeypatc
     assert out.count("(not the package of this request)") == 4 and "Not as expected: 4 of the requests" in out, out
 
 
-def test_the_audit_log_is_checked_at_the_end_even_when_no_decision_in_it_can_be_read(tmp_path, capfd):
-    """A log damaged before its last line (a damaged last line reads as an interrupted write, which the check notes and allows)."""
+@pytest.mark.parametrize("damaged", [
+    '{"v": 1, "seq": 1, "event": "decision", "damaged\n',                                            # not JSON
+    '{"v": 1, "seq": 1, "event": "decision", "request": "damaged", "reasons": "damaged"}\n',         # JSON, but not what the guard writes
+])
+def test_the_audit_log_is_checked_at_the_end_even_when_its_decisions_cannot_be_read(tmp_path, capfd, damaged):
+    """Each damaged line comes before another line (a damaged last line reads as an interrupted write, which the check notes and allows)."""
     audit = tmp_path / "audit.jsonl"
-    audit.write_text('{"v": 1, "seq": 1, "event": "decision", "damaged\n{"v": 1, "seq": 2}\n')
+    audit.write_text(damaged + '{"v": 1, "seq": 2}\n')
     demo.report(audit)
     out = capfd.readouterr().out
-    assert "The guard made no decision.  Its audit log:" in out and f"{audit}: " in out, out
-    assert out.rstrip().endswith("NOT INTACT"), out
+    assert f"{audit}: " in out and out.rstrip().endswith("NOT INTACT"), out
 
 
 # ---- the key file stays out of git and of every image, and what make demo runs ---------------------------------------------------

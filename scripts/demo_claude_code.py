@@ -258,8 +258,9 @@ def installed(project: Path) -> dict:
 
 
 def decisions(audit) -> list:
-    """Each decision in the guard's audit log, oldest first: the decision, the package's name and the version asked for, the package as
-    the guard resolved it, and the first reason."""
+    """Each decision in the guard's audit log, oldest first: the decision, the package's ecosystem, name and the version asked for, the
+    package as the guard resolved it, and the first reason.  A line that is not what the guard writes is read as far as it can be, never
+    with an error: checking the log is `report`'s job."""
     out = []
     if audit is not None and audit.exists():
         for line in audit.read_text(errors="replace").splitlines():
@@ -268,20 +269,22 @@ def decisions(audit) -> list:
             except ValueError:
                 continue
             if isinstance(r, dict) and r.get("event") == "decision":
-                q = r.get("request") or {}
-                version = q.get("version_resolved") or q.get("version_requested")
-                why = (r.get("reasons") or ["no known advisories in the resolved closure"])[0]      # as `auditlog show` words it
-                out.append({"decision": str(r.get("decision")), "name": str(q.get("name") or ""), "requested": q.get("version_requested"),
-                            "shown": f"{q.get('name')}{'==' + version if version else ''}", "reason": why})
+                q = r.get("request") if isinstance(r.get("request"), dict) else {}
+                reasons = r.get("reasons") if isinstance(r.get("reasons"), list) and r.get("reasons") else \
+                    ["no known advisories in the resolved closure"]                                  # as `auditlog show` words it
+                name, requested = str(q.get("name") or ""), q.get("version_requested")
+                version = q.get("version_resolved") or requested
+                out.append({"decision": str(r.get("decision")), "ecosystem": str(q.get("ecosystem") or ""), "name": name,
+                            "requested": requested, "shown": f"{name}{'==' + str(version) if version else ''}", "reason": str(reasons[0])})
     return out
 
 
 def for_this_install(command: str, d: dict) -> bool:
-    """Whether a decision is for the package of a fixed install, `pip install NAME` or `pip install NAME==VERSION`: the same name, and
-    the same version when the command pins one."""
+    """Whether a decision is for the package of a fixed install, `pip install NAME` or `pip install NAME==VERSION`: a PyPI package of the
+    same name, and of the same version when the command pins one."""
     name, _, version = command.split()[-1].partition("==")
     canonical = lambda s: re.sub(r"[-_.]+", "-", s).lower()                 # noqa: E731  (package names, as PyPI compares them)
-    return canonical(d["name"]) == canonical(name) and (not version or d["requested"] == version)
+    return d["ecosystem"] == "pypi" and canonical(d["name"]) == canonical(name) and (not version or d["requested"] == version)
 
 
 def one_line(text: str, width: int = 160) -> str:
@@ -435,12 +438,14 @@ def report(audit: Path) -> None:
         print("\nThe guard made no decision and wrote no audit log.")
         return
     env = {"PATH": os.defpath, "PYTHONDONTWRITEBYTECODE": "1"}
-    if decisions(audit):
-        print("\nThe guard's decisions, from its audit log:", flush=True)
-        subprocess.run([sys.executable, "-m", "nlip_depsguard.auditlog", "show", str(audit), "-n", "50"], cwd=ROOT, env=env)
-    else:
-        print("\nThe guard made no decision.  Its audit log:", flush=True)
-    subprocess.run([sys.executable, "-m", "nlip_depsguard.auditlog", "verify", str(audit)], cwd=ROOT, env=env)
+    try:
+        if decisions(audit):
+            print("\nThe guard's decisions, from its audit log:", flush=True)
+            subprocess.run([sys.executable, "-m", "nlip_depsguard.auditlog", "show", str(audit), "-n", "50"], cwd=ROOT, env=env)
+        else:
+            print("\nThe guard made no decision.  Its audit log:", flush=True)
+    finally:                                                # nothing in the listing may keep the log from being checked
+        subprocess.run([sys.executable, "-m", "nlip_depsguard.auditlog", "verify", str(audit)], cwd=ROOT, env=env)
 
 
 def main(argv=None) -> int:
