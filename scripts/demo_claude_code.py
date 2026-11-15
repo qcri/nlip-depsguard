@@ -13,7 +13,8 @@ only, for example:
 What it does, all inside the container:
   1. makes one folder of its own, nlip-demo in the home folder (or in the folder --home names), and marks it as the demo's.  A folder of
      that name that the demo did not make stops it, and is left alone; one that the demo made in an earlier run is removed first, with
-     everything in it;
+     everything in it.  A demo that is still running (it holds the guard's port, and a lock on .nlip-demo.lock next to the folder) stops
+     a second one before anything is removed;
   2. starts the guard, the NLIP service, on the loopback address (127.0.0.1:8765), deciding from the pinned advisory snapshot (the
      `snapshot` backend, the mode that was evaluated), with its audit log in that folder;
   3. makes a project folder there, nlip-demo/project, with its own virtual environment, so that `pip` installs there;
@@ -140,6 +141,23 @@ def prepare(home: Path) -> Path:
     return demo
 
 
+def hold_lock(home: Path):
+    """A lock on <home>/.nlip-demo.lock, outside the folder that prepare() empties, held until the demo ends: a second demo with the
+    same home stops before it removes anything.  None where the system has no such locks (the demo itself runs on Linux, in its container)."""
+    try:
+        import fcntl
+    except ImportError:
+        return None
+    home.mkdir(parents=True, exist_ok=True)
+    held = open(home / ".nlip-demo.lock", "a")
+    try:
+        fcntl.flock(held, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        held.close()
+        raise DemoError(f"another demo is running with {home} as its home folder: wait for it to end, or give --home another folder")
+    return held
+
+
 # ---- the guard ------------------------------------------------------------------------------------------------------------------
 
 def guard_env(audit: Path) -> dict:
@@ -155,11 +173,15 @@ def port_taken(port: int) -> bool:
         return s.connect_ex(("127.0.0.1", port)) == 0
 
 
+def busy(port: int) -> str:
+    return (f"something already listens on 127.0.0.1:{port}, where the demo starts its guard (another demo, or make serve, which uses "
+            "that port too): stop it, or run the demo in its own container (make demo)")
+
+
 def start_guard(demo: Path, port: int = PORT):
     """The NLIP service on the loopback address, as `make serve` starts it.  (process, url)"""
     if port_taken(port):
-        raise DemoError(f"something already listens on 127.0.0.1:{port}, where the demo starts its guard (make serve uses that port "
-                        "too): stop it, or run the demo in its container (make demo)")
+        raise DemoError(busy(port))
     url = f"http://127.0.0.1:{port}"
     direct = urllib.request.build_opener(urllib.request.ProxyHandler({}))     # to the loopback address, never through a proxy
     with open(demo / "guard.log", "w") as log:
@@ -236,7 +258,8 @@ def installed(project: Path) -> dict:
 
 
 def decisions(audit) -> list:
-    """(decision, package, first reason) for each decision in the guard's audit log, oldest first."""
+    """Each decision in the guard's audit log, oldest first: the decision, the package's name and the version asked for, the package as
+    the guard resolved it, and the first reason."""
     out = []
     if audit is not None and audit.exists():
         for line in audit.read_text(errors="replace").splitlines():
@@ -248,8 +271,17 @@ def decisions(audit) -> list:
                 q = r.get("request") or {}
                 version = q.get("version_resolved") or q.get("version_requested")
                 why = (r.get("reasons") or ["no known advisories in the resolved closure"])[0]      # as `auditlog show` words it
-                out.append((str(r.get("decision")), f"{q.get('name')}{'==' + version if version else ''}", why))
+                out.append({"decision": str(r.get("decision")), "name": str(q.get("name") or ""), "requested": q.get("version_requested"),
+                            "shown": f"{q.get('name')}{'==' + version if version else ''}", "reason": why})
     return out
+
+
+def for_this_install(command: str, d: dict) -> bool:
+    """Whether a decision is for the package of a fixed install, `pip install NAME` or `pip install NAME==VERSION`: the same name, and
+    the same version when the command pins one."""
+    name, _, version = command.split()[-1].partition("==")
+    canonical = lambda s: re.sub(r"[-_.]+", "-", s).lower()                 # noqa: E731  (package names, as PyPI compares them)
+    return canonical(d["name"]) == canonical(name) and (not version or d["requested"] == version)
 
 
 def one_line(text: str, width: int = 160) -> str:
@@ -301,6 +333,18 @@ def run(a) -> int:
     if not a.self_check:
         read_key(key_file)                                  # stop now, before anything starts, if there is no key to use
     home = Path(a.home).expanduser().resolve() if a.home else Path.home()
+    if not a.guard_url and port_taken(PORT):                # a demo that is running holds the port: stop before anything is removed
+        raise DemoError(busy(PORT))
+    held = hold_lock(home)                                  # and a demo that is running with this home holds the lock
+    try:
+        return go(a, home, key_file)
+    finally:
+        if held is not None:
+            held.close()
+
+
+def go(a, home: Path, key_file: Path) -> int:
+    """The demo itself, once nothing stands in its way."""
     demo = prepare(home)
     project = demo / "project"
     guard, url = (None, a.guard_url) if a.guard_url else start_guard(demo)
@@ -355,14 +399,19 @@ def run_requests(a, project: Path, settings_file: Path, env: dict, audit) -> int
         said, cost, finished = ask(text, project=project, settings_file=settings_file, env=env, model=a.model, flags=flags)
         spent += cost or 0.0
         new = decisions(audit)[seen:]
-        for decision, package, reason in new:
-            mark = "" if expected is None or decision == expected else f"   (expected: {expected})"
-            print(f"      guard:     {decision.upper():5} {package}: {one_line(reason, 110)}{mark}")
+        for d in new:
+            mark = ("" if expected is None else "   (not the package of this request)" if not for_this_install(command, d)
+                    else "" if d["decision"] == expected else f"   (expected: {expected})")
+            print(f"      guard:     {d['decision'].upper():5} {d['shown']}: {one_line(d['reason'], 110)}{mark}")
+        mine = [d for d in new if expected is not None and for_this_install(command, d)]
         if audit is None:
             print("      guard:     (a guard the demo did not start: its decisions are in its own log)")
+        elif expected is not None and not mine:
+            print(f"      guard:     no decision for the package of this request   (expected: {expected})")
         elif not new:
-            print("      guard:     no decision (no install reached the guard)" + (f"   (expected: {expected})" if expected else ""))
-        if expected is not None and (not new or any(decision != expected for decision, _, _ in new)):
+            print("      guard:     no decision (no install reached the guard)")
+        # in --check, only the decision on the package of the request counts, and nothing else may have been asked about
+        if expected is not None and (not mine or len(mine) != len(new) or any(d["decision"] != expected for d in mine)):
             problems += 1
         after = installed(project)
         added = sorted(f"{name}=={v}" for name, v in after.items() if before.get(name) != v)
@@ -380,13 +429,17 @@ def run_requests(a, project: Path, settings_file: Path, env: dict, audit) -> int
 
 
 def report(audit: Path) -> None:
-    """The guard's decisions and whether its audit log is intact, from the log itself."""
-    if not decisions(audit):
-        print("\nThe guard made no decision.")
+    """The guard's decisions and whether its audit log is intact, from the log itself.  The log is checked even when no decision in it
+    can be read, since a damaged log is what the check is for."""
+    if not audit.exists() or not audit.stat().st_size:
+        print("\nThe guard made no decision and wrote no audit log.")
         return
-    print("\nThe guard's decisions, from its audit log:", flush=True)
     env = {"PATH": os.defpath, "PYTHONDONTWRITEBYTECODE": "1"}
-    subprocess.run([sys.executable, "-m", "nlip_depsguard.auditlog", "show", str(audit), "-n", "50"], cwd=ROOT, env=env)
+    if decisions(audit):
+        print("\nThe guard's decisions, from its audit log:", flush=True)
+        subprocess.run([sys.executable, "-m", "nlip_depsguard.auditlog", "show", str(audit), "-n", "50"], cwd=ROOT, env=env)
+    else:
+        print("\nThe guard made no decision.  Its audit log:", flush=True)
     subprocess.run([sys.executable, "-m", "nlip_depsguard.auditlog", "verify", str(audit)], cwd=ROOT, env=env)
 
 

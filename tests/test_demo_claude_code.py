@@ -10,11 +10,13 @@ and no network: Claude Code gets the key through apiKeyHelper, the commands the 
 the demo's own guard decides from the pinned snapshot and its audit log checks intact.  The demo with a real model is not tested here: it
 needs a real key and the network.
 """
+import argparse
 import http.server
 import importlib.util
 import json
 import os
 import re
+import shlex
 import shutil
 import socket
 import subprocess
@@ -44,6 +46,11 @@ def key_file(tmp_path, text: str, name: str = ".env") -> Path:
 def port_is_free(port: int) -> bool:
     with socket.socket() as s:
         return s.connect_ex(("127.0.0.1", port)) != 0
+
+
+# A stand-in `claude` that a #! line starts, a terminal from os.openpty(), a symbolic link and a file lock need a Unix-like system, as the
+# demo does: it runs in a Linux container.
+posix_only = pytest.mark.skipif(os.name != "posix", reason="needs a Unix-like system, like the container the demo runs in")
 
 
 # ---- the key ------------------------------------------------------------------------------------------------------------------
@@ -104,8 +111,9 @@ def test_the_settings_are_the_printed_hook_entry_with_this_python_and_apikeyhelp
     f = key_file(tmp_path, f"ANTHROPIC_API_KEY={FAKE_KEY}\n")
     s = demo.settings(f)
     assert s["hooks"] == hook.settings_entry(str(demo.HOOK), python=sys.executable)["hooks"]
-    assert s["hooks"]["PreToolUse"][0]["hooks"][0]["command"].startswith(sys.executable + " -I "), "the hook's Python by its full path"
-    assert s["apiKeyHelper"].split() == [sys.executable, "-I", str(SCRIPT), "--print-key", str(f)]
+    command = shlex.split(s["hooks"]["PreToolUse"][0]["hooks"][0]["command"])
+    assert command[:3] == [sys.executable, "-I", str(demo.HOOK)], "the hook's Python by its full path"
+    assert shlex.split(s["apiKeyHelper"]) == [sys.executable, "-I", str(SCRIPT), "--print-key", str(f)]
     assert FAKE_KEY not in json.dumps(s)
 
 
@@ -155,11 +163,38 @@ def test_the_demo_never_removes_a_folder_it_did_not_make(tmp_path):
     with pytest.raises(demo.DemoError, match="was not made by the demo, so it is left alone"):
         demo.prepare(tmp_path)
     assert mine.read_text() == "not the demo's"
-    (tmp_path / "elsewhere").mkdir()
-    (tmp_path / "linked").mkdir()
-    (tmp_path / "linked" / "nlip-demo").symlink_to(tmp_path / "elsewhere")
-    with pytest.raises(demo.DemoError, match="not a folder the demo made"):
-        demo.prepare(tmp_path / "linked")
+    if os.name == "posix":                                   # a symbolic link needs no special rights there
+        (tmp_path / "elsewhere").mkdir()
+        (tmp_path / "linked").mkdir()
+        (tmp_path / "linked" / "nlip-demo").symlink_to(tmp_path / "elsewhere")
+        with pytest.raises(demo.DemoError, match="not a folder the demo made"):
+            demo.prepare(tmp_path / "linked")
+
+
+@posix_only
+def test_a_second_demo_with_the_same_home_stops_before_it_removes_anything(tmp_path):
+    held = demo.hold_lock(tmp_path)
+    try:
+        with pytest.raises(demo.DemoError, match="another demo is running with"):
+            demo.hold_lock(tmp_path)
+    finally:
+        held.close()
+    demo.hold_lock(tmp_path).close()                        # free again once the first one ends
+
+
+def test_a_second_demo_stops_on_the_guards_port_before_it_touches_the_first_ones_folder(tmp_path):
+    """The case of the review of PR #11: a second demo with the same home must not remove the folder of one that is running."""
+    if not port_is_free(demo.PORT):
+        pytest.skip(f"something already listens on 127.0.0.1:{demo.PORT}")
+    running = demo.prepare(tmp_path)                        # what the first demo made
+    (running / "audit.jsonl").write_text("the first demo's log\n")
+    with socket.socket() as s:                              # and the port its guard holds
+        s.bind(("127.0.0.1", demo.PORT))
+        s.listen()
+        p = subprocess.run([sys.executable, str(SCRIPT), "--self-check", "--home", str(tmp_path)], capture_output=True, text=True,
+                           timeout=60, stdin=subprocess.DEVNULL, env={"PATH": os.environ["PATH"]})
+    assert p.returncode == 2 and "something already listens on 127.0.0.1" in p.stderr, p.stderr
+    assert (running / "audit.jsonl").read_text() == "the first demo's log\n"
 
 
 def test_the_demo_starts_from_an_empty_folder_of_its_own_each_time(tmp_path):
@@ -216,6 +251,7 @@ def calls(folder: Path) -> list:
     return [json.loads(line) for line in path.read_text().splitlines()] if path.exists() else []
 
 
+@posix_only
 def test_the_session_starts_claude_code_in_the_project_with_the_hook_the_key_helper_and_no_key(tmp_path):
     """What `make demo` opens, with a stand-in `claude`: the settings, the model, the folder, and an environment with no key in it.  The
     key file is given by a relative path, which apiKeyHelper, run from the project folder, could not find."""
@@ -239,14 +275,15 @@ def test_the_session_starts_claude_code_in_the_project_with_the_hook_the_key_hel
     assert not set(SECRETS) & set(env) and FAKE_KEY not in json.dumps(env)
     assert env["NLIP_GUARD_URL"] == "http://127.0.0.1:9" and env["PATH"].startswith(str(folder / "project" / ".venv" / "bin") + os.pathsep)
     settings = json.loads((folder / "settings.json").read_text())
-    assert settings["hooks"]["PreToolUse"][0]["hooks"][0]["command"].startswith(sys.executable + " -I ")
-    assert settings["apiKeyHelper"].split()[-1] == str((tmp_path / ".env").resolve()), "the key file by its full path"
+    assert shlex.split(settings["hooks"]["PreToolUse"][0]["hooks"][0]["command"])[:2] == [sys.executable, "-I"]
+    assert shlex.split(settings["apiKeyHelper"])[-1] == str((tmp_path / ".env").resolve()), "the key file by its full path"
     assert FAKE_KEY not in (folder / "settings.json").read_text()
     first_run = json.loads((folder / "claude" / ".claude.json").read_text())
     assert first_run["hasCompletedOnboarding"] and first_run["projects"][str(folder / "project")]["hasTrustDialogAccepted"]
     assert "Ask Claude Code to install something" in p.stdout
 
 
+@posix_only
 def test_requests_stop_at_the_first_that_claude_code_cannot_finish_and_the_exit_status_says_so(tmp_path):
     stub = stub_claude(tmp_path, fail=True)
     f = key_file(tmp_path, f"ANTHROPIC_API_KEY={FAKE_KEY}\n")
@@ -256,6 +293,47 @@ def test_requests_stop_at_the_first_that_claude_code_cannot_finish_and_the_exit_
     assert p.returncode == 1, (p.stdout, p.stderr)
     assert "[1/2] request 1: first" in p.stdout and "[2/2]" not in p.stdout and "so the demo stops here" in p.stdout
     assert [c["argv"][:2] for c in calls(stub) if c["argv"][:1] == ["-p"]] == [["-p", "first"]]
+
+
+# ---- what --check counts, and the audit log at the end ---------------------------------------------------------------------------
+
+def decision(name, requested=None, decided="block"):
+    return {"decision": decided, "name": name, "requested": requested, "shown": name, "reason": "why"}
+
+
+def test_a_fixed_install_counts_only_a_decision_on_its_own_package():
+    assert demo.for_this_install("pip install requests==2.19.0", decision("requests", "2.19.0"))
+    assert not demo.for_this_install("pip install requests==2.19.0", decision("requests", "2.31.0"))
+    assert not demo.for_this_install("pip install requests==2.19.0", decision("flask"))
+    assert demo.for_this_install("pip install requests", decision("Requests", "2.34.2"))
+    assert demo.for_this_install("pip install reqeusts", decision("reqeusts"))
+
+
+def test_check_fails_when_the_expected_decision_is_on_another_package(monkeypatch, capsys, tmp_path):
+    """The case of the review of PR #11: a block or an allow for some other package must not pass for the fixed install's."""
+    log = []
+
+    def ask(text, **kw):                                    # every request ends in a decision on flask, never on the package asked for
+        log.append(decision("flask", None, "block" if len(log) < 3 else "allow"))
+        return "done", 0.0, True
+    monkeypatch.setattr(demo, "ask", ask)
+    monkeypatch.setattr(demo, "decisions", lambda audit: list(log))
+    monkeypatch.setattr(demo, "installed", lambda project: {})
+    monkeypatch.setattr(demo, "prompt_flags", lambda env: [])
+    a = argparse.Namespace(check=True, ask=None, model="haiku")
+    assert demo.run_requests(a, tmp_path, tmp_path / "settings.json", {}, tmp_path / "audit.jsonl") == 1
+    out = capsys.readouterr().out
+    assert out.count("(not the package of this request)") == 4 and "Not as expected: 4 of the requests" in out, out
+
+
+def test_the_audit_log_is_checked_at_the_end_even_when_no_decision_in_it_can_be_read(tmp_path, capfd):
+    """A log damaged before its last line (a damaged last line reads as an interrupted write, which the check notes and allows)."""
+    audit = tmp_path / "audit.jsonl"
+    audit.write_text('{"v": 1, "seq": 1, "event": "decision", "damaged\n{"v": 1, "seq": 2}\n')
+    demo.report(audit)
+    out = capfd.readouterr().out
+    assert "The guard made no decision.  Its audit log:" in out and f"{audit}: " in out, out
+    assert out.rstrip().endswith("NOT INTACT"), out
 
 
 # ---- the key file stays out of git and of every image, and what make demo runs ---------------------------------------------------
