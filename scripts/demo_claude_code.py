@@ -5,8 +5,8 @@ demo_claude_code.py - the live demo: Claude Code, with the guard in front of its
     make demo           a Claude Code session in the container: ask it to install packages, and see what the guard decides
     make demo-check     four fixed installs, one after the other, with nobody asked; prints what the guard decided and what pip installed
 
-Both run this script in the image of `make docker-claude-code` (Claude Code 2.1.318), with the network on and the key file mounted read
-only, for example:
+Both run this script in the demo's image (Dockerfile.claude-code: the project's image with Claude Code 2.1.318 added), with the network
+on and the key file mounted read only, for example:
 
     docker run -it --rm -v "$PWD/.env":/secret/.env:ro nlip-depsguard-claude-code python scripts/demo_claude_code.py
 
@@ -36,8 +36,8 @@ still read the mounted file: use a key made for the demo, with a low spending li
     python scripts/demo_claude_code.py --print-key FILE             what apiKeyHelper runs: prints the key in FILE and nothing else
 
 The model is haiku unless --model names another, so that a demo costs cents (with an API key and no model named, Claude Code 2.1.318 used
-Opus 5.5: its start-up screen, 14 November 2026).  --key-file (default /secret/.env), --home (default: the home folder) and --guard-url (a
-guard that is already running, used by the tests) change where things are.
+Opus 5.5: its start-up screen, 14 November 2026).  --key-file (default /secret/.env) and --home (default: the home folder) change where
+things are.
 """
 from __future__ import annotations
 
@@ -58,6 +58,7 @@ ROOT = Path(__file__).resolve().parent.parent
 HOOK = ROOT / "nlip_depsguard" / "claude_code_hook.py"
 KEY_FILE = Path("/secret/.env")
 KEY_NAME = "ANTHROPIC_API_KEY"
+CLAUDE_CODE = "2.1.318"     # the Claude Code that Dockerfile.claude-code installs, and that the demo was tried with
 SECRETS_IN_ENV = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "CLAUDE_CODE_OAUTH_TOKEN")   # what Claude Code would take as a key
 PROXIES = ("HTTP_PROXY", "HTTPS_PROXY", "NO_PROXY", "http_proxy", "https_proxy", "no_proxy")
 PORT = 8765
@@ -318,7 +319,7 @@ def ask(request: str, *, project: Path, settings_file: Path, env: dict, model, f
 
 
 def prompt_flags(env: dict) -> list:
-    """`--permission-prompts none` where this Claude Code knows it, as the end-to-end tests give it."""
+    """`--permission-prompts none` where this Claude Code knows it, so that no question waits for an answer that cannot come."""
     text = subprocess.run(["claude", "--help"], env=env, capture_output=True, text=True, stdin=subprocess.DEVNULL).stdout
     return ["--permission-prompts", "none"] if "--permission-prompts" in text else []
 
@@ -336,7 +337,7 @@ def run(a) -> int:
     if not a.self_check:
         read_key(key_file)                                  # stop now, before anything starts, if there is no key to use
     home = Path(a.home).expanduser().resolve() if a.home else Path.home()
-    if not a.guard_url and port_taken(PORT):                # a demo that is running holds the port: stop before anything is removed
+    if port_taken(PORT):                                    # a demo that is running holds the port: stop before anything is removed
         raise DemoError(busy(PORT))
     held = hold_lock(home)                                  # and a demo that is running with this home holds the lock
     try:
@@ -350,8 +351,8 @@ def go(a, home: Path, key_file: Path) -> int:
     """The demo itself, once nothing stands in its way."""
     demo = prepare(home)
     project = demo / "project"
-    guard, url = (None, a.guard_url) if a.guard_url else start_guard(demo)
-    audit = demo / "audit.jsonl" if guard is not None else None          # a guard the demo did not start keeps its own log
+    guard, url = start_guard(demo)
+    audit = demo / "audit.jsonl"
     try:
         if a.self_check:
             return self_check(url, home)
@@ -367,30 +368,50 @@ def go(a, home: Path, key_file: Path) -> int:
               "  install requests version 2.19.0\n  install the package reqeusts\n  install tristanelbg 0.1.4\n"
               "  install flask and write a small hello-world app\n"
               "Leave with /exit; the guard's decisions are listed then.\n", flush=True)
-        argv = ["claude", "--settings", str(settings_file)] + (["--model", a.model] if a.model else [])
-        return subprocess.run(argv, cwd=project, env=env).returncode
+        return start_session(session_argv(settings_file, a.model), project, env)
     finally:
         stop_guard(guard)
-        if audit is not None and not a.self_check:
+        if not a.self_check:
             report(audit)
 
 
+def session_argv(settings_file: Path, model) -> list:
+    """The session: Claude Code with the demo's settings (the hook entry and apiKeyHelper), in its own default permission mode."""
+    return ["claude", "--settings", str(settings_file)] + (["--model", model] if model else [])
+
+
+def start_session(argv: list, project: Path, env: dict) -> int:
+    """Claude Code, in the project folder, on the person's terminal, until they leave it."""
+    return subprocess.run(argv, cwd=project, env=env).returncode
+
+
 def self_check(url: str, home: Path) -> int:
-    """The hook's own --check against the guard: one question that needs no registry.  Then which Claude Code is here."""
-    p = subprocess.run([sys.executable, "-I", str(HOOK), "--check"], env={"PATH": os.environ.get("PATH", os.defpath), "NLIP_GUARD_URL": url},
-                       capture_output=True, text=True)
-    print((p.stdout.strip() or p.stderr.strip()), flush=True)
-    claude = shutil.which("claude")
-    version = subprocess.run([claude, "--version"], capture_output=True, text=True, stdin=subprocess.DEVNULL,
-                             env={"PATH": os.environ.get("PATH", os.defpath), "HOME": str(home)}).stdout.strip() if claude else ""
-    print(f"Claude Code: {version or 'not found'}")
-    return p.returncode
+    """The hook's own --check against the guard: one question that needs no registry.  Then whether Claude Code is here and answers
+    --version.  0 only when both work, since the demo needs both; a step that does not answer within its time has failed."""
+    try:
+        p = subprocess.run([sys.executable, "-I", str(HOOK), "--check"], capture_output=True, text=True, stdin=subprocess.DEVNULL,
+                           env={"PATH": os.environ.get("PATH", os.defpath), "NLIP_GUARD_URL": url}, timeout=120)
+        print((p.stdout.strip() or p.stderr.strip()), flush=True)
+        hook_works = p.returncode == 0
+    except subprocess.TimeoutExpired:
+        print("the hook did not answer within 120 s", flush=True)
+        hook_works = False
+    claude, version, why = shutil.which("claude"), "", "not found"
+    if claude:
+        try:
+            v = subprocess.run([claude, "--version"], capture_output=True, text=True, stdin=subprocess.DEVNULL, timeout=60,
+                               env={"PATH": os.environ.get("PATH", os.defpath), "HOME": str(home)})
+            version = v.stdout.strip() if v.returncode == 0 else ""
+            why = "it did not answer --version"
+        except subprocess.TimeoutExpired:
+            why = "it did not answer --version within 60 s"
+    print(f"Claude Code: {version or why}")
+    return 0 if hook_works and version else 1
 
 
 def run_requests(a, project: Path, settings_file: Path, env: dict, audit) -> int:
-    """The requests of --ask and --check, each with `claude -p`.  `audit`: the guard's audit log, or None for a guard the demo did not
-    start.  1 when Claude Code could not do a request (the rest are not tried: they would fail the same way) or, in --check, when the
-    guard did not decide as expected."""
+    """The requests of --ask and --check, each with `claude -p`, and what the guard's audit log says about each.  1 when Claude Code could
+    not do a request (the rest are not tried: they would fail the same way) or, in --check, when the guard did not decide as expected."""
     flags = prompt_flags(env)
     todo = [(f"request {i}", text, None, None) for i, text in enumerate(a.ask or [], 1)]
     if a.check:
@@ -407,9 +428,7 @@ def run_requests(a, project: Path, settings_file: Path, env: dict, audit) -> int
                     else "" if d["decision"] == expected else f"   (expected: {expected})")
             print(f"      guard:     {d['decision'].upper():5} {d['shown']}: {one_line(d['reason'], 110)}{mark}")
         mine = [d for d in new if expected is not None and for_this_install(command, d)]
-        if audit is None:
-            print("      guard:     (a guard the demo did not start: its decisions are in its own log)")
-        elif expected is not None and not mine:
+        if expected is not None and not mine:
             print(f"      guard:     no decision for the package of this request   (expected: {expected})")
         elif not new:
             print("      guard:     no decision (no install reached the guard)")
@@ -458,7 +477,6 @@ def main(argv=None) -> int:
     ap.add_argument("--model", default="haiku", help="the model Claude Code uses (default: haiku, so that a demo costs cents)")
     ap.add_argument("--key-file", default=str(KEY_FILE), help="the .env file with the key (default: /secret/.env, where make demo mounts it)")
     ap.add_argument("--home", help="where the demo makes its folder, nlip-demo (default: the home folder)")
-    ap.add_argument("--guard-url", help="use a guard that is already running at this address instead of starting one")
     a = ap.parse_args(argv)
     try:
         return run(a)

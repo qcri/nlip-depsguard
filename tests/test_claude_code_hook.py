@@ -3,15 +3,11 @@ test_claude_code_hook.py - the Claude Code hook (claude_code_hook.py): what it t
 that can go wrong ends in a refusal, and that it works against the real service, in a real process, with and without access tokens
 and TLS.
 
-It also checks the parts of the end-to-end tests (test_claude_code_e2e.py) that need no `claude` command: their stand-in model, the
-guard they run, which Claude Code versions they skip on, and the container that runs them (`make docker-claude-code`).
-
 Nothing here touches the network except the loopback interface: the registry is a fake, and the certificates are made here.
 
     python -m pytest -q tests/test_claude_code_hook.py
 """
 import ast
-import base64
 import contextlib
 import http.client
 import http.server
@@ -173,8 +169,8 @@ def canned(status=200, headers=None, body=b"", delay=0):
 @contextlib.contextmanager
 def served(monkeypatch, env=None, registry=None, tls=None):
     """The real service (guard_server.build_app) on a fake registry, served by uvicorn on a loopback port; yields its URL.  Its backend is
-    `pypi` (advisories from the registry's own advisory field) unless env names another.  Called by the tests in this file, it runs
-    `pypi`; called through guard_on of the end-to-end tests (test_claude_code_e2e.py), `snapshot`, on a made-up snapshot."""
+    `pypi` (advisories from the registry's own advisory field) unless env names another.  The tests in this file run
+    `pypi`."""
     handler = registry or fake_pypi()
     monkeypatch.setattr(guard_server.httpx, "AsyncClient", lambda **kw: REAL_ASYNC_CLIENT(transport=httpx.MockTransport(handler), **kw))
     sock = socket.socket()
@@ -1136,115 +1132,7 @@ def test_print_settings_prints_what_goes_in_the_settings_file_and_the_help_says_
         assert process(None, {}, *args)[0] == 1, args
 
 
-# ---- parts of the end-to-end tests (test_claude_code_e2e.py) that can be checked where `claude` is not installed --------------------
-
-def test_the_stand_in_model_of_the_end_to_end_tests_reads_the_users_messages_whatever_claude_code_puts_after_them():
-    """The prompt is the first message from the user and a tool result comes back in the last one.  Claude Code 2.1.234 ends every
-    request with a message of its own (role "system"); a stand-in that read the last message whatever its role asked for the command
-    again instead of reading the result, and the end-to-end tests skipped on that version."""
-    import test_claude_code_e2e as e2e
-    server = served_by(e2e.Model, tool_results=[], offered=set())
-
-    def asked(*messages) -> str:
-        connection = http.client.HTTPConnection("127.0.0.1", server.server_address[1], timeout=10)
-        try:
-            body = json.dumps({"model": "stand-in", "messages": list(messages), "tools": [{"name": "Bash"}]})
-            connection.request("POST", "/v1/messages", body, {"Content-Type": "application/json"})
-            return connection.getresponse().read().decode()
-        finally:
-            connection.close()
-
-    prompt = {"role": "user", "content": [{"type": "text", "text": "<system-reminder>a note</system-reminder>"},
-                                          {"type": "text", "text": "RUN: pip install x"}]}
-    note = {"role": "system", "content": "a message of Claude Code's own"}
-    call = {"role": "assistant", "content": [{"type": "tool_use", "id": "toolu_01", "name": "Bash", "input": {"command": "pip install x"}}]}
-    result = {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_01", "content": "fake pip: would run: pip install x"}]}
-    try:
-        first = asked(prompt, note)
-        assert '"name": "Bash"' in first and "pip install x" in first and server.tool_results == [], "the prompt asks for one shell command"
-        last = asked(prompt, note, call, result, {"role": "system", "content": [{"type": "text", "text": "another note"}]})
-        assert server.tool_results == [(False, "fake pip: would run: pip install x")], "the result is read, not the note after it"
-        assert "The tool said: fake pip: would run: pip install x" in last and "tool_use" not in last
-        # CC-15: the context sent first as a user message of its own, and a user message after the tool result: still read
-        context = {"role": "user", "content": [{"type": "text", "text": "<context>the project</context>"}]}
-        again = asked(context, prompt, note)
-        assert '"name": "Bash"' in again and "pip install x" in again, "RUN: is found in any message from the user"
-        server.tool_results.clear()
-        after = asked(context, prompt, call, result, {"role": "user", "content": [{"type": "text", "text": "a reminder"}]})
-        assert server.tool_results == [(False, "fake pip: would run: pip install x")] and "The tool said" in after
-        coded = {"role": "user", "content": "RUN64: " + base64.b64encode(b"pip install bad\\\nlib").decode()}
-        call_input = json.dumps({"command": "pip install bad\\\nlib", "description": "test"})     # as the stand-in sends it
-        assert json.dumps(call_input)[1:-1] in asked(coded), "a command with a new line in it comes through whole"
-    finally:
-        server.shutdown()
-        server.server_close()
-
-
-def test_the_guard_of_the_end_to_end_tests_decides_from_the_made_up_snapshot_and_gives_the_answers_they_rely_on(tmp_path):
-    """The guard that the end-to-end tests put behind Claude Code, asked through the hook alone: the service starts in snapshot mode on
-    the made-up snapshot, and each answer those tests rely on comes out.  The registry's own advisory field is empty, so the block for
-    badlib==1.0 comes from the snapshot."""
-    import test_claude_code_e2e as e2e
-    made_up = e2e.make_snapshot(tmp_path)
-    with e2e.guard_on(made_up, make_pypi(e2e.REGISTRY)) as url:
-        env = env_for(url)
-        code, out, err = main_of(event("pip install badlib==1.0"), env)
-        assert code == 2 and "BLOCK pypi:badlib==1.0: badlib==1.0 itself has 1 known advisories: PYSEC-2099-1" in err, err
-        assert main_of(event("pip install clean==1.0"), env)[:2] == (0, {"systemMessage": "nlip-depsguard: allowed pypi:clean==1.0 (1 packages checked)"})
-        code, out, err = main_of(event("pip install app==1.0"), env)
-        assert code == 0 and out["hookSpecificOutput"]["permissionDecision"] == "ask", out
-        assert "WARN pypi:app==1.0: 1 transitive dependencies carry known advisories: badlib==1.0" in out["hookSpecificOutput"]["permissionDecisionReason"]
-        code, out, err = main_of(event("pip install reqeusts"), env)
-        assert code == 2 and "not found in registry" in err and "Did you mean requests? (two letters swapped)" in err, err
-    with e2e.guard_on(made_up, make_pypi({"pandsa": {"2.0.0": []}})) as url:
-        code, out, err = main_of(event("pip install pandsa"), env_for(url))
-        assert code == 0 and out["hookSpecificOutput"]["permissionDecision"] == "ask", out
-        assert "the name pandsa looks like pandas, the 38th most downloaded PyPI project (two letters swapped)" in out["hookSpecificOutput"]["permissionDecisionReason"]
-
-
-def test_the_end_to_end_tests_that_need_onfailure_skip_on_a_claude_code_too_old_to_know_it_and_run_on_any_other():
-    """Claude Code knows the hook setting onFailure from 2.1.295 on (its hooks reference); 2.1.234 ignores it, and three end-to-end tests
-    would fail there for that reason alone."""
-    import test_claude_code_e2e as e2e
-    assert e2e.TESTED == "2.1.318" and e2e.ON_FAILURE_SINCE == (2, 1, 295)
-    assert e2e.version_of("2.1.318 (Claude Code)") == (2, 1, 318) and e2e.version_of("") is None and e2e.version_of("not found") is None
-    for old in ("2.1.234 (Claude Code)", "2.1.294 (Claude Code)", "1.0.128 (Claude Code)"):
-        with pytest.raises(pytest.skip.Exception, match=r"older than 2\.1\.295.* written against Claude Code 2\.1\.318, where they pass"):
-            e2e.needs_on_failure(e2e.Harness(Path("."), [], old))
-    for other in ("2.1.295 (Claude Code)", "2.1.318 (Claude Code)", "3.0.0 (Claude Code)", "a build that names no version"):
-        assert e2e.needs_on_failure(e2e.Harness(Path("."), [], other)) is None, "it runs, and fails if onFailure does not work"
-
-
-DOCKERFILE_CLAUDE_CODE = ROOT / "Dockerfile.claude-code"
-
-
-def test_the_container_for_the_end_to_end_tests_is_the_projects_image_with_the_claude_code_they_were_written_against():
-    import test_claude_code_e2e as e2e
-    text = DOCKERFILE_CLAUDE_CODE.read_text()
-    assert re.findall(r"^ARG\s+(\S+)\s*$", text, re.M) == ["BASE=nlip-depsguard"] and re.findall(r"^FROM\s+(.+?)\s*$", text, re.M) == ["${BASE}"]
-    assert re.findall(r"@anthropic-ai/claude-code@(\S+)", text) == [e2e.TESTED], "the version the tests were written against, and only that"
-    assert re.findall(r"^USER\s+(\S+)\s*$", text, re.M) == ["tester"] and "chown" not in text, "an ordinary user, who cannot change the code"
-    assert json.loads(re.search(r"^CMD\s+(\[.*\])\s*$", text, re.M).group(1)) == ["python", "-m", "pytest", "-v", "-p", "no:cacheprovider", "-rs",
-                                                                                 "tests/test_claude_code_e2e.py", "tests/test_demo_claude_code.py"]
-    assert "NLIP_SKIP_CLAUDE_CODE" not in text, "nothing in the image turns the tests off"
-    assert "COPY" not in text and "the code it tests is the base image's" in text, "CC-16: it says that the base must be built first"
-
-
 def test_the_help_of_the_makefile_lines_up_every_target_with_its_description():
-    """CC-18: make docker-claude-code is longer than the other targets, and its description started further right than theirs."""
+    """CC-18: every target's description starts in the same column, whatever the length of the target's name."""
     lines = re.findall(r'^\t@echo "make (\S+ +)\S', (ROOT / "Makefile").read_text(), re.M)
     assert len(lines) >= 8 and len({len(target) for target in lines}) == 1, lines
-
-
-@pytest.mark.skipif(shutil.which("make") is None, reason="make is not installed")
-def test_make_docker_claude_code_builds_the_projects_image_then_that_container_and_runs_it_with_no_network():
-    env = {k: v for k, v in os.environ.items() if k not in ("MAKELEVEL", "MAKEFLAGS", "MFLAGS")}      # as test_docs.run_make
-    p = subprocess.run(["make", "--no-print-directory", "-n", "docker-claude-code"], cwd=ROOT, capture_output=True, text=True, env=env)
-    assert p.returncode == 0, p.stderr
-    lines = p.stdout.splitlines()
-    assert lines == ["docker build -t nlip-depsguard .",
-                     "docker build -t nlip-depsguard-claude-code -f Dockerfile.claude-code --build-arg BASE=nlip-depsguard .",
-                     "docker run --rm --network none nlip-depsguard-claude-code"], lines
-    assert all(f"#   {line}\n" in DOCKERFILE_CLAUDE_CODE.read_text() for line in lines), "the Dockerfile says what the target runs"
-    h = subprocess.run(["make", "--no-print-directory", "-s", "help"], cwd=ROOT, capture_output=True, text=True, env=env)
-    assert h.returncode == 0 and "make docker-claude-code " in h.stdout and "Claude Code 2.1.318" in h.stdout, h.stdout

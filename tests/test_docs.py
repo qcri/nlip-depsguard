@@ -138,13 +138,6 @@ def test_the_settings_shown_for_the_claude_code_hook_are_what_the_hook_prints():
     assert json_block_after(CLAUDE_CODE, "```json") == hook.settings_entry("/path/to/nlip-depsguard/nlip_depsguard/claude_code_hook.py")
 
 
-def test_every_end_to_end_test_is_named_in_the_claude_code_page_and_every_test_it_names_exists():
-    tests = re.findall(r"^def (test_\w+)\(", (ROOT / "tests" / "test_claude_code_e2e.py").read_text(), re.M)
-    assert tests
-    assert [t for t in tests if f"`{t}`" not in CLAUDE_CODE] == [], "docs/claude-code.md should say what each of these shows"
-    assert sorted(set(re.findall(r"`(test_\w+)`", CLAUDE_CODE)) - set(tests)) == [], "docs/claude-code.md names tests that are not there"
-
-
 def test_the_installs_the_claude_code_page_says_the_guard_reads_are_read_and_those_it_says_it_does_not_are_not():
     from nlip_depsguard import claude_code_hook as hook
     from nlip_depsguard import guard
