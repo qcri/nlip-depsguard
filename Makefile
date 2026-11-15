@@ -18,6 +18,14 @@
 #
 #   make docker-claude-code               the image of `make docker` with Claude Code 2.1.318 added (Dockerfile.claude-code); in it,
 #                                         with no network, those tests run
+#
+# The live demo: Claude Code, with the guard in front of its shell, installing from PyPI, in that same image with the network on.  It
+# needs an Anthropic API key in .env (copy .env.example).  The container gets that file, read only, when it starts, so the key is never
+# part of an image (scripts/demo_claude_code.py says how the key is kept away from the commands the agent runs):
+#
+#   make demo                             a Claude Code session in the container: ask it to install packages and see what the guard decides
+#   make demo-check                       four fixed installs, with nobody asked: what the guard decided and what pip installed
+#   make demo MODEL=sonnet                another model (the demo uses haiku unless MODEL is given on the command line)
 
 PYTHON ?= python3
 VENV   ?= .venv
@@ -27,7 +35,7 @@ UVVENV ?= .venv-uv
 IMAGE  ?= nlip-depsguard
 INSTALL = -c constraints.txt -r requirements.txt -r requirements-validate.txt pytest
 
-.PHONY: help docker docker-claude-code reproduce reproduce-uv test serve hook constraints clean
+.PHONY: help docker docker-claude-code demo demo-check reproduce reproduce-uv test serve hook constraints clean
 .DEFAULT_GOAL := help
 
 help:
@@ -38,6 +46,8 @@ help:
 	@echo "make serve               the NLIP service on 127.0.0.1:8765, deciding from the pinned advisory snapshot"
 	@echo "make hook                print the entry that puts the guard in front of Claude Code's shell"
 	@echo "make docker-claude-code  the container of make docker with Claude Code 2.1.318 added; in it, with no network, run the end-to-end tests of the hook (needs Docker only)"
+	@echo "make demo                the live demo in that container, with the network on: a Claude Code session with the guard in front of its shell (needs .env with an Anthropic API key)"
+	@echo "make demo-check          the same container: four fixed installs with nobody asked; prints what the guard decided and what pip installed (needs .env too)"
 	@echo "make constraints         for maintainers: pin the version of every package again (needs uv and the network)"
 	@echo "make clean               remove the environments and the caches"
 
@@ -49,6 +59,23 @@ docker-claude-code:
 	docker build -t $(IMAGE) .
 	docker build -t $(IMAGE)-claude-code -f Dockerfile.claude-code --build-arg BASE=$(IMAGE) .
 	docker run --rm --network none $(IMAGE)-claude-code
+
+# The key file is checked first: when the file to mount is missing, Docker makes an empty folder in its place.
+NEED_ENV = @test -f .env || { echo "make $@ needs the file .env with your Anthropic API key: cp .env.example .env, then put the key in it" >&2; exit 2; }
+# The model only when given on the command line: make would also take a MODEL that the shell happens to export.
+DEMO_MODEL = $(if $(filter command line,$(origin MODEL)), --model $(MODEL))
+
+demo:
+	$(NEED_ENV)
+	docker build -t $(IMAGE) .
+	docker build -t $(IMAGE)-claude-code -f Dockerfile.claude-code --build-arg BASE=$(IMAGE) .
+	docker run -it --rm -v "$(CURDIR)/.env":/secret/.env:ro $(IMAGE)-claude-code python scripts/demo_claude_code.py$(DEMO_MODEL)
+
+demo-check:
+	$(NEED_ENV)
+	docker build -t $(IMAGE) .
+	docker build -t $(IMAGE)-claude-code -f Dockerfile.claude-code --build-arg BASE=$(IMAGE) .
+	docker run --rm -v "$(CURDIR)/.env":/secret/.env:ro $(IMAGE)-claude-code python scripts/demo_claude_code.py --check$(DEMO_MODEL)
 
 $(VENV)/.installed: requirements.txt requirements-validate.txt constraints.txt
 	@$(PYTHON) -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10 or newer is needed; use make docker or make reproduce-uv (neither needs a Python), or try: make reproduce PYTHON=python3.12")'

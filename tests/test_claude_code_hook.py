@@ -1225,7 +1225,7 @@ def test_the_container_for_the_end_to_end_tests_is_the_projects_image_with_the_c
     assert re.findall(r"@anthropic-ai/claude-code@(\S+)", text) == [e2e.TESTED], "the version the tests were written against, and only that"
     assert re.findall(r"^USER\s+(\S+)\s*$", text, re.M) == ["tester"] and "chown" not in text, "an ordinary user, who cannot change the code"
     assert json.loads(re.search(r"^CMD\s+(\[.*\])\s*$", text, re.M).group(1)) == ["python", "-m", "pytest", "-v", "-p", "no:cacheprovider", "-rs",
-                                                                                 "tests/test_claude_code_e2e.py"]
+                                                                                 "tests/test_claude_code_e2e.py", "tests/test_demo_claude_code.py"]
     assert "NLIP_SKIP_CLAUDE_CODE" not in text, "nothing in the image turns the tests off"
     assert "COPY" not in text and "the code it tests is the base image's" in text, "CC-16: it says that the base must be built first"
 
