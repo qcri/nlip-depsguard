@@ -394,6 +394,19 @@ def test_the_self_check_fails_where_claude_code_is_missing_since_the_demo_cannot
     assert p.returncode == 1 and "ok: the guard at" in p.stdout and "Claude Code: not found" in p.stdout, (p.stdout, p.stderr)
 
 
+def test_the_self_check_fails_when_claude_code_does_not_answer_within_its_time(tmp_path, monkeypatch, capsys):
+    """No step of the self-check may wait for ever: a `claude --version` that never answers counts as Claude Code not working."""
+    def run(argv, **kw):
+        assert kw.get("timeout"), f"{argv[:2]} has no time limit"
+        if argv[0] == "/where/claude/is":
+            raise subprocess.TimeoutExpired(argv, kw["timeout"])
+        return subprocess.CompletedProcess(argv, 0, "ok: the guard answered", "")
+    monkeypatch.setattr(demo.shutil, "which", lambda name: "/where/claude/is" if name == "claude" else None)
+    monkeypatch.setattr(demo.subprocess, "run", run)
+    assert demo.self_check("http://127.0.0.1:9", tmp_path) == 1
+    assert "Claude Code: it did not answer --version within 60 s" in capsys.readouterr().out
+
+
 # ---- with the claude command, which the demo's image has -------------------------------------------------------------------------
 
 @pytest.mark.skipif(shutil.which("claude") is None, reason="needs the `claude` command, which the demo's image has")

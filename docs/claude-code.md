@@ -83,7 +83,7 @@ Claude Code tells the hook the permission mode of the session. In `default` mode
 
 The hook never answers `allow` to Claude Code. That would switch off the person's own permission prompts for the command. A clean verdict leaves the decision where it was: with no allow rule and nobody to ask, Claude Code still holds the command back. When a command holds several installs, or an install that is clean next to one that is not, it is judged as a whole: the worst verdict decides for all of it, so a block stops the clean install too. A package asked for with extras is shown with them (`pypi:requests[socks]==2.31.0`), because what the extras add was vetted too.
 
-What the model reads when the guard blocks: what Claude Code passed to the model in the run with Haiku on 14 November 2026 (the first line is Claude Code's wrapper around what the hook wrote), for old pins with known advisories, a package that the malware feed lists, and a name that PyPI does not have:
+What the model reads when the guard blocks: what Claude Code passed to the model in the run with Haiku on 14 November 2026, a dated live run that is not replayed and whose records are not in the repository yet (the first line is Claude Code's wrapper around what the hook wrote), for old pins with known advisories, a package that the malware feed lists, and a name that PyPI does not have:
 
 ```
 PreToolUse:Bash hook error: [python3 -I /app/nlip_depsguard/claude_code_hook.py || exit 2]: nlip-depsguard blocked this command; nothing was installed.
@@ -123,7 +123,7 @@ So the printed entry has both. `"onFailure": "block"` is Claude Code's own switc
 
 ## What was tested
 
-`test_claude_code_hook.py` tests the hook as a program, without Claude Code and without a model: verdict mapping, permission modes, every kind of broken answer, the settings, TLS and tokens, time limits, other Python versions, and what is held back when the guard is down. In Claude Code 2.1.318, with a real model, the hook ran in the demo (above) and in the run with Haiku on 14 November 2026, whose blocks are quoted above.
+`test_claude_code_hook.py` tests the hook as a program, without Claude Code and without a model: verdict mapping, permission modes, every kind of broken answer, the settings, TLS and tokens, time limits, other Python versions, and what is held back when the guard is down. In Claude Code 2.1.318, with a real model, the hook ran in the demo (above) and in the run with Haiku on 14 November 2026, whose blocks are quoted above. Both are dated live runs, not replayed; the records of the run with Haiku are not in the repository yet.
 
 ## What it costs
 

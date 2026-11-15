@@ -387,17 +387,26 @@ def start_session(argv: list, project: Path, env: dict) -> int:
 
 def self_check(url: str, home: Path) -> int:
     """The hook's own --check against the guard: one question that needs no registry.  Then whether Claude Code is here and answers
-    --version.  0 only when both work, since the demo needs both."""
-    p = subprocess.run([sys.executable, "-I", str(HOOK), "--check"], env={"PATH": os.environ.get("PATH", os.defpath), "NLIP_GUARD_URL": url},
-                       capture_output=True, text=True)
-    print((p.stdout.strip() or p.stderr.strip()), flush=True)
-    claude, version = shutil.which("claude"), ""
+    --version.  0 only when both work, since the demo needs both; a step that does not answer within its time has failed."""
+    try:
+        p = subprocess.run([sys.executable, "-I", str(HOOK), "--check"], capture_output=True, text=True, stdin=subprocess.DEVNULL,
+                           env={"PATH": os.environ.get("PATH", os.defpath), "NLIP_GUARD_URL": url}, timeout=120)
+        print((p.stdout.strip() or p.stderr.strip()), flush=True)
+        hook_works = p.returncode == 0
+    except subprocess.TimeoutExpired:
+        print("the hook did not answer within 120 s", flush=True)
+        hook_works = False
+    claude, version, why = shutil.which("claude"), "", "not found"
     if claude:
-        v = subprocess.run([claude, "--version"], capture_output=True, text=True, stdin=subprocess.DEVNULL,
-                           env={"PATH": os.environ.get("PATH", os.defpath), "HOME": str(home)})
-        version = v.stdout.strip() if v.returncode == 0 else ""
-    print(f"Claude Code: {version or ('it did not answer --version' if claude else 'not found')}")
-    return p.returncode or (0 if version else 1)
+        try:
+            v = subprocess.run([claude, "--version"], capture_output=True, text=True, stdin=subprocess.DEVNULL, timeout=60,
+                               env={"PATH": os.environ.get("PATH", os.defpath), "HOME": str(home)})
+            version = v.stdout.strip() if v.returncode == 0 else ""
+            why = "it did not answer --version"
+        except subprocess.TimeoutExpired:
+            why = "it did not answer --version within 60 s"
+    print(f"Claude Code: {version or why}")
+    return 0 if hook_works and version else 1
 
 
 def run_requests(a, project: Path, settings_file: Path, env: dict, audit) -> int:
