@@ -60,12 +60,31 @@ def tool(ran: list, **kw):
     return install
 
 
-@pytest.mark.parametrize("decision", ["allow", "warn"])
-def test_the_tool_runs_after_allow_or_warn_with_the_version_the_guard_vetted(monkeypatch, decision):
+def test_the_tool_runs_after_allow_with_the_version_the_guard_vetted(monkeypatch):
     ran = []
-    guard_says(monkeypatch, reply(decision, version="1.0"))
+    guard_says(monkeypatch, reply("allow", version="1.0"))
     assert tool(ran)("pypi", "app") == "installed"
     assert ran == [("pypi", "app", "1.0")], "the install gets the resolved version, so what runs is what was vetted"
+
+
+def test_by_default_a_warning_does_not_run_the_tool_because_nobody_is_asked(monkeypatch):
+    """A warn needs a person's decision, and the decorator has nobody to ask.  It does as the Claude Code hook does where nobody
+    can be asked: it refuses, with the guard's reasons after its own."""
+    ran = []
+    guard_says(monkeypatch, reply("warn", version="1.0"))
+    install = tool(ran)
+    with pytest.raises(agents.ToolBlocked) as e:
+        install("pypi", "app")
+    assert ran == [] and e.value.verdict["decision"] == "block" and install.last_verdict is e.value.verdict
+    assert e.value.verdict["reasons"] == [agents.NO_ONE_ASKED, "canned warn"]
+
+
+def test_when_warnings_may_run_a_warning_about_a_vetted_package_runs_the_tool_with_the_vetted_version(monkeypatch):
+    ran = []
+    guard_says(monkeypatch, reply("warn", version="1.0"))
+    install = tool(ran, block_on=("block",))
+    assert install("pypi", "app") == "installed" and install.last_verdict["decision"] == "warn"
+    assert ran == [("pypi", "app", "1.0")]
 
 
 def test_the_tool_does_not_run_after_block(monkeypatch):
@@ -95,7 +114,7 @@ def test_the_tool_does_not_run_when_the_guard_cannot_give_a_verdict(monkeypatch,
 
 @pytest.mark.parametrize("decision", ["BLOCK", "Allow", "deny", "", None, ["allow"]])
 def test_the_tool_does_not_run_on_a_decision_other_than_allow_warn_or_block(monkeypatch, decision):
-    """Only allow and warn let the install run.  The tool used to run on anything that was not exactly "block": another spelling,
+    """Only allow, and warn when warnings may run, let the install run.  The tool used to run on anything that was not exactly "block": another spelling,
     an unknown word, no decision at all (an older guard, or an answer that is not the guard's)."""
     ran = []
     guard_says(monkeypatch, reply(decision))
@@ -149,13 +168,17 @@ def test_a_warning_about_an_install_the_guard_did_not_vet_does_not_run_the_tool(
     assert e.value.verdict["reasons"] == [agents.NOT_VETTED, "canned warn"], "the guard's own reason follows the refusal"
 
 
-def test_under_a_fail_open_policy_a_warning_without_vetting_runs_the_tool_as_documented(monkeypatch):
-    """Policy.fail_closed turned off: the guard answers warn when it cannot decide, and the adapter lets the install run."""
+def test_under_a_fail_open_policy_a_warning_without_vetting_runs_the_tool_only_when_warnings_may_run(monkeypatch):
+    """Policy.fail_closed turned off: the guard answers warn when it cannot decide.  An adapter told that warnings may run lets the
+    install run, as documented; by default that warning is refused like any other."""
     ran = []
     outage = {**verdict("warn", version=None, closure_complete=None, fail_closed=False),
               "reasons": ["intel backend unavailable (fail-open): ConnectError: down"]}
     guard_says(monkeypatch, reply("warn", verdicts=[outage]))
-    assert tool(ran)("pypi", "app") == "installed" and ran == [("pypi", "app", None)]
+    with pytest.raises(agents.ToolBlocked) as e:
+        tool(ran)("pypi", "app")
+    assert ran == [] and e.value.verdict["reasons"][0] == agents.NO_ONE_ASKED
+    assert tool(ran, block_on=("block",))("pypi", "app") == "installed" and ran == [("pypi", "app", None)]
 
 
 def test_under_a_fail_open_policy_a_warning_about_what_the_guard_cannot_vet_at_all_still_stops_the_tool(monkeypatch):
@@ -164,17 +187,20 @@ def test_under_a_fail_open_policy_a_warning_about_what_the_guard_cannot_vet_at_a
     ran = []
     guard_says(monkeypatch, reply("warn", version=None, closure_complete=None, fail_closed=False))
     with pytest.raises(agents.ToolBlocked) as e:
-        tool(ran)("npm", "lodash")
+        tool(ran, block_on=("block",))("npm", "lodash")
     assert ran == [] and e.value.verdict["reasons"][0] == agents.NOT_VETTED
 
 
-def test_a_warning_about_a_tree_with_gaps_still_runs_the_tool(monkeypatch):
+def test_a_warning_about_a_tree_with_gaps_runs_the_tool_only_when_warnings_may_run(monkeypatch):
     """closure_complete false: the guard resolved the package and walked its tree, and some dependencies could not be read.  That
-    is a warning about a package it vetted, so the install runs with the verdict attached."""
+    is a warning about a package it vetted.  By default it is refused; with block_on=("block",) the install runs, with the verdict
+    attached."""
     ran = []
     guard_says(monkeypatch, reply("warn", closure_complete=False))
-    install = tool(ran)
-    assert install("pypi", "app") == "installed" and install.last_verdict["decision"] == "warn"
+    with pytest.raises(agents.ToolBlocked):
+        tool(ran)("pypi", "app")
+    install = tool(ran, block_on=("block",))
+    assert install("pypi", "app") == "installed" and install.last_verdict["decision"] == "warn" and ran == [("pypi", "app", "1.0")]
 
 
 def test_block_on_adds_refusals_and_cannot_remove_one(monkeypatch):
@@ -284,26 +310,29 @@ def test_in_front_of_the_real_guard_the_packages_an_extra_adds_are_vetted_before
     assert "MAL-2023-1574" in " ".join(e.value.verdict["reasons"]) and e.value.verdict["request"]["extras"] == ["x"]
 
 
-def test_in_front_of_the_real_guard_allow_and_a_vetted_warning_run_and_block_does_not(monkeypatch):
+def test_in_front_of_the_real_guard_allow_runs_a_warning_runs_only_when_warnings_may_run_and_block_does_not(monkeypatch):
     ran = []
     with real_guard(monkeypatch):
-        install = tool(ran)
+        with pytest.raises(agents.ToolBlocked) as w:
+            tool(ran)("pypi", "app")                                 # idna 2.7, below it, has advisories: a warn
+        install = tool(ran, block_on=("block",))
         install("pypi", "six")
         install("pypi", "app")
         assert install.last_verdict["decision"] == "warn" and install.last_verdict["closure_complete"] is True
         with pytest.raises(agents.ToolBlocked) as e:
             install("pypi", "adcandy")                               # in the malware feed of the pinned snapshot
+    assert w.value.verdict["reasons"][0] == agents.NO_ONE_ASKED
     assert ran == [("pypi", "six", "1.17.0"), ("pypi", "app", "1.0")]
     assert e.value.verdict["reasons"][0].startswith("known malicious package: MAL-2023-2477")
 
 
 @pytest.mark.parametrize("fail_closed", [True, False])
 def test_in_front_of_the_real_guard_a_registry_that_is_down_runs_the_install_only_under_a_fail_open_policy(monkeypatch, fail_closed):
-    """As documented: only with Policy.fail_closed turned off does the guard answer warn when it cannot decide, and the adapter then
-    lets the install run."""
+    """As documented: only with Policy.fail_closed turned off does the guard answer warn when it cannot decide, and an adapter told
+    that warnings may run then lets the install run."""
     ran = []
     with real_guard(monkeypatch, policy=guard.Policy(fail_closed=fail_closed), status=503):
-        install = tool(ran)
+        install = tool(ran, block_on=("block",))
         if fail_closed:
             with pytest.raises(agents.ToolBlocked):
                 install("pypi", "six")
