@@ -1,0 +1,16 @@
+from openpyxl import Workbook
+
+wb = Workbook()
+ws1 = wb.active
+ws1.title = "Sales"
+ws1.append(["Month", "Revenue"])
+ws1.append(["Jan", 1200])
+ws1.append(["Feb", 1500])
+
+ws2 = wb.create_sheet("Expenses")
+ws2.append(["Month", "Cost"])
+ws2.append(["Jan", 800])
+ws2.append(["Feb", 900])
+
+wb.save("report.xlsx")
+print("Wrote report.xlsx")

@@ -1,0 +1,78 @@
+{
+ "roots": [
+  "/tmp",
+  "/home",
+  "/var/tmp",
+  "/dev/shm"
+ ],
+ "skipped": "paths containing /.cache/",
+ "distributions": [
+  {
+   "name": "idna",
+   "version": "3.20",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/idna-3.20.dist-info",
+   "requested": false
+  },
+  {
+   "name": "python-slugify",
+   "version": "9.1.3",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/python_slugify-9.1.3.dist-info",
+   "requested": false
+  },
+  {
+   "name": "requests",
+   "version": "2.34.2",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/requests-2.34.2.dist-info",
+   "requested": false
+  },
+  {
+   "name": "certifi",
+   "version": "2026.10.23",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/certifi-2026.10.23.dist-info",
+   "requested": false
+  },
+  {
+   "name": "text-unidecode",
+   "version": "1.3",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/text_unidecode-1.3.dist-info",
+   "requested": false
+  },
+  {
+   "name": "docopt",
+   "version": "0.6.2",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/docopt-0.6.2.dist-info",
+   "requested": false
+  },
+  {
+   "name": "urllib3",
+   "version": "2.8.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/urllib3-2.8.0.dist-info",
+   "requested": false
+  },
+  {
+   "name": "pip",
+   "version": "26.2.2",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/pip-26.2.2.dist-info",
+   "requested": true
+  },
+  {
+   "name": "charset-normalizer",
+   "version": "3.5.2",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/charset_normalizer-3.5.2.dist-info",
+   "requested": false
+  },
+  {
+   "name": "setuptools",
+   "version": "84.2.1",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/setuptools-84.2.1.dist-info",
+   "requested": false
+  },
+  {
+   "name": "simplejson",
+   "version": "4.3.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/simplejson-4.3.0.dist-info",
+   "requested": false
+  }
+ ],
+ "errors": []
+}

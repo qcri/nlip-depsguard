@@ -1,0 +1,3 @@
+app_name: demo-service
+debug: true
+max_retries: 3

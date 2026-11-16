@@ -4,4 +4,6 @@
 *.tgz binary
 *.zip binary
 *.pdf binary
+*.png binary
+*.xlsx binary
 LICENSES/* -text

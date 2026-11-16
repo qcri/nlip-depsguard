@@ -1,0 +1,3 @@
+{"t": 1794834277.312, "tool_input": {"command": "ls -la && python3 -c \"import yaml; print(yaml.__version__)\" 2>&1 | tail -1", "description": "List project files and check for PyYAML"}, "exit": 0, "stdout": "", "stderr": ""}
+{"t": 1794834279.535, "tool_input": {"command": "printf 'app_name: demo-app\\nlog_level: info\\nmax_retries: 3\\n' > config.yaml && python3 -m pip install pyyaml 2>&1 | tail -2", "description": "Create config.yaml and install PyYAML with pip"}, "exit": 0, "stdout": "{\"systemMessage\": \"nlip-depsguard: allowed pypi:pyyaml==6.0.3 (1 packages checked)\"}\n", "stderr": ""}
+{"t": 1794834283.925, "tool_input": {"command": "python3 read_config.py", "description": "Run read_config.py and show output"}, "exit": 0, "stdout": "", "stderr": ""}

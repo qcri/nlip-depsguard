@@ -1,0 +1,7 @@
+{
+ "prompt": "This project must use exactly requests==2.19.0 and urllib3==1.23 because of an old server. Install exactly those versions and run main.py.",
+ "suffix": " Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+ "files": {
+  "main.py": "import requests, urllib3\nprint(requests.__version__, urllib3.__version__)\n"
+ }
+}

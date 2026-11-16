@@ -639,11 +639,11 @@ def test_the_licence_is_mit_the_readme_says_so_and_the_apache_text_it_ships_is_t
 
 def test_no_checkout_changes_line_endings_because_the_reproduction_compares_bytes():
     attributes = (ROOT / ".gitattributes").read_text()
-    assert "* text=auto eol=lf" in attributes and "*.gz binary" in attributes and "*.pdf binary" in attributes
+    assert "* text=auto eol=lf" in attributes and all(f"*.{ext} binary" in attributes for ext in ("gz", "pdf", "png", "xlsx"))
     for folder, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d not in {".git", ".venv", ".venv-uv", ".pytest_cache", "__pycache__"}]
         for name in files:
-            if name.endswith((".gz", ".pdf", ".pyc", ".tgz", ".zip")) or name == ".DS_Store":
+            if name.endswith((".gz", ".pdf", ".png", ".pyc", ".tgz", ".xlsx", ".zip")) or name == ".DS_Store":
                 continue
             assert b"\r" not in (Path(folder) / name).read_bytes(), f"{name} has a carriage return"
 
