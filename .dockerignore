@@ -18,3 +18,13 @@ __pycache__
 **/.env.save
 **/#.env#
 **/..env.sw?
+# Inside the folders that the Dockerfile copies: what a running guard writes or reads, as in .gitignore (an access token, a key, an audit
+# log), and the runs with a real model (their scripts and records), which nothing in the image reads.
+**/tokens*.txt
+**/*.key
+**/*.pem
+**/audit*.jsonl
+**/audit*.jsonl.*
+evaluation/real_model_run
+evaluation/real_model_baselines
+evaluation/results/real_model_run_*

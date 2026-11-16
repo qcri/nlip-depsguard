@@ -528,10 +528,13 @@ def test_the_dockerfile_is_one_recent_python_with_the_pinned_packages_and_runs_t
     m = re.fullmatch(r"python:(\d+)\.(\d+)-slim", bases[0])
     assert m and (int(m.group(1)), int(m.group(2))) >= (3, 13), f"{bases[0]}: a recent Python (3.13 or newer), named by its minor release"
     copies = re.findall(r"^COPY\s+(.+)$", text, re.M)
-    assert len(copies) == 2 and copies[1] == ". .", copies
     brought = copies[0].split()[:-1]
     assert sorted(brought) == ["constraints.txt", "requirements-validate.txt", "requirements.txt"] and all((ROOT / name).exists() for name in brought)
-    assert text.index("COPY " + copies[0]) < text.index("RUN pip install") < text.index("COPY . ."), "install first, so the layer is reused when only code changes"
+    named = [source for line in copies[1:] for source in line.split()[:-1]]
+    assert named and "." not in named, "each folder and file is named, never the whole build folder: nothing else in a working copy gets in"
+    assert {"nlip_depsguard", "snapshot_data", "evaluation", "tests"} <= set(named), named
+    assert all((ROOT / source).exists() for source in named), [source for source in named if not (ROOT / source).exists()]
+    assert text.index("COPY " + copies[0]) < text.index("RUN pip install") < text.index("COPY " + copies[1]), "install first, so the layer is reused when only code changes"
     assert f"RUN pip install {install_arguments()}\n" in text, "the same packages at the same versions as every other route"
     assert "PYTHONDONTWRITEBYTECODE=1" in text, "reproduce.py promises to write nothing"
     assert json.loads(re.search(r"^CMD\s+(\[.*\])\s*$", text, re.M).group(1)) == ["python", "evaluation/reproduce.py", "--tests"]
@@ -545,6 +548,10 @@ def test_the_dockerignore_leaves_out_what_nothing_reads_and_nothing_else():
     import fnmatch
     patterns = dockerignore_lines()
     assert {".git", ".venv", "__pycache__", ".pytest_cache"} <= set(patterns), patterns
+    # The scripts and records of the runs with a real model stay out of the image on purpose: they run with the repository
+    # mounted, and nothing in the image reads them.  Everything else in the folder must go in.
+    runs = ("evaluation/real_model_run", "evaluation/real_model_baselines", "evaluation/results/real_model_run_")
+    assert {"evaluation/real_model_run", "evaluation/real_model_baselines", "evaluation/results/real_model_run_*"} <= set(patterns), patterns
     junk = {".git", ".venv", ".venv-uv", ".pytest_cache", "__pycache__"}
     for folder, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d not in junk and not d.endswith(".egg-info")]
@@ -552,6 +559,8 @@ def test_the_dockerignore_leaves_out_what_nothing_reads_and_nothing_else():
             if name in (".DS_Store", ".git") or name.endswith(".pyc"):        # in a git worktree, .git is a file, not a folder
                 continue
             rel = (Path(folder) / name).relative_to(ROOT).as_posix()
+            if rel.startswith(runs):
+                continue
             hit = [p for p in patterns if fnmatch.fnmatch(rel, p) or fnmatch.fnmatch(name, p)]
             assert not hit, f"{rel} would be left out of the image by {hit}, and something may read it"
 
@@ -630,11 +639,11 @@ def test_the_licence_is_mit_the_readme_says_so_and_the_apache_text_it_ships_is_t
 
 def test_no_checkout_changes_line_endings_because_the_reproduction_compares_bytes():
     attributes = (ROOT / ".gitattributes").read_text()
-    assert "* text=auto eol=lf" in attributes and "*.gz binary" in attributes and "*.pdf binary" in attributes
+    assert "* text=auto eol=lf" in attributes and all(f"*.{ext} binary" in attributes for ext in ("gz", "pdf", "png", "xlsx"))
     for folder, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d not in {".git", ".venv", ".venv-uv", ".pytest_cache", "__pycache__"}]
         for name in files:
-            if name.endswith((".gz", ".pdf", ".pyc", ".tgz", ".zip")) or name == ".DS_Store":
+            if name.endswith((".gz", ".pdf", ".png", ".pyc", ".tgz", ".xlsx", ".zip")) or name == ".DS_Store":
                 continue
             assert b"\r" not in (Path(folder) / name).read_bytes(), f"{name} has a carriage return"
 

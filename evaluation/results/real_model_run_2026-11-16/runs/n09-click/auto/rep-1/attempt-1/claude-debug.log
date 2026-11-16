@@ -1,0 +1,244 @@
+2026-11-16T13:08:34.020Z [DEBUG] MDM settings load completed in 0ms
+2026-11-16T13:08:34.021Z [DEBUG] Config file read as missing at start-up: looking again.
+2026-11-16T13:08:34.022Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /tmp/home/config/settings.json
+2026-11-16T13:08:34.024Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /etc/claude-code/managed-settings.json
+2026-11-16T13:08:34.024Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /tmp/project/.claude/settings.json
+2026-11-16T13:08:34.024Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /tmp/project/.claude/settings.local.json
+2026-11-16T13:08:34.025Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+2026-11-16T13:08:34.025Z [DEBUG] [init] configureGlobalMTLS starting
+2026-11-16T13:08:34.025Z [DEBUG] [init] configureGlobalMTLS complete
+2026-11-16T13:08:34.025Z [DEBUG] [init] configureGlobalAgents starting
+2026-11-16T13:08:34.025Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-11-16T13:08:34.026Z [DEBUG] CA certs: Loaded 118 bundled root certificates
+2026-11-16T13:08:34.028Z [DEBUG] CA certs: Dropped 1 expired certificate(s) from system store
+2026-11-16T13:08:34.028Z [DEBUG] CA certs: Loaded 147 system CA certificates
+2026-11-16T13:08:34.030Z [DEBUG] CA certs: Dropped blocked certificate 40f6af0346a99aa1cd1d555a4e9cce62c7f9634603ee406615833dc8c8d00367 from bundled
+2026-11-16T13:08:34.034Z [DEBUG] CA certs: Dropped blocked certificate bc4d809b15189d78db3e1d8cf4f9726a795da1643ca5f1358e1ddb0edc0d7eb3 from system
+2026-11-16T13:08:34.034Z [DEBUG] CA certs: Dropped blocked certificate 125609aa301da0a249b97a8239cb6a34216f44dcac9f3954b14292f2e8c8608f from system
+2026-11-16T13:08:34.034Z [DEBUG] CA certs: Dropped blocked certificate 40f6af0346a99aa1cd1d555a4e9cce62c7f9634603ee406615833dc8c8d00367 from system
+2026-11-16T13:08:34.041Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-11-16T13:08:34.042Z [DEBUG] [init] configureGlobalAgents complete
+2026-11-16T13:08:34.044Z [DEBUG] Error log sink initialized
+2026-11-16T13:08:34.045Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat '/tmp/home/config/.claude.json'
+2026-11-16T13:08:34.045Z [DEBUG] Setting permissions for new file: 600
+2026-11-16T13:08:34.045Z [DEBUG] Writing to temp file: /tmp/home/config/.claude.json.tmp.19.82fc8d1bb150
+2026-11-16T13:08:34.046Z [DEBUG] Temp file written successfully, size: 84 bytes
+2026-11-16T13:08:34.046Z [DEBUG] Created /tmp/home/config/.claude.json
+2026-11-16T13:08:34.047Z [DEBUG] Preserving file permissions: 100600
+2026-11-16T13:08:34.047Z [DEBUG] Writing to temp file: /tmp/home/config/.claude.json.tmp.19.b7870b504c17
+2026-11-16T13:08:34.047Z [DEBUG] Applied original permissions to temp file
+2026-11-16T13:08:34.048Z [DEBUG] Temp file written successfully, size: 167 bytes
+2026-11-16T13:08:34.048Z [DEBUG] Renaming /tmp/home/config/.claude.json.tmp.19.b7870b504c17 to /tmp/home/config/.claude.json
+2026-11-16T13:08:34.048Z [DEBUG] File /tmp/home/config/.claude.json written atomically
+2026-11-16T13:08:34.049Z [DEBUG] Preserving file permissions: 100600
+2026-11-16T13:08:34.049Z [DEBUG] Writing to temp file: /tmp/home/config/.claude.json.tmp.19.f9b0a57e242d
+2026-11-16T13:08:34.049Z [DEBUG] Applied original permissions to temp file
+2026-11-16T13:08:34.049Z [DEBUG] Temp file written successfully, size: 203 bytes
+2026-11-16T13:08:34.049Z [DEBUG] Renaming /tmp/home/config/.claude.json.tmp.19.f9b0a57e242d to /tmp/home/config/.claude.json
+2026-11-16T13:08:34.049Z [DEBUG] File /tmp/home/config/.claude.json written atomically
+2026-11-16T13:08:34.050Z [DEBUG] Preserving file permissions: 100600
+2026-11-16T13:08:34.050Z [DEBUG] Writing to temp file: /tmp/home/config/.claude.json.tmp.19.4ee47a53f333
+2026-11-16T13:08:34.050Z [DEBUG] Applied original permissions to temp file
+2026-11-16T13:08:34.050Z [DEBUG] Temp file written successfully, size: 242 bytes
+2026-11-16T13:08:34.050Z [DEBUG] Renaming /tmp/home/config/.claude.json.tmp.19.4ee47a53f333 to /tmp/home/config/.claude.json
+2026-11-16T13:08:34.050Z [DEBUG] File /tmp/home/config/.claude.json written atomically
+2026-11-16T13:08:34.051Z [DEBUG] Preserving file permissions: 100600
+2026-11-16T13:08:34.051Z [DEBUG] Writing to temp file: /tmp/home/config/.claude.json.tmp.19.cde2474d48d3
+2026-11-16T13:08:34.051Z [DEBUG] Applied original permissions to temp file
+2026-11-16T13:08:34.052Z [DEBUG] Temp file written successfully, size: 269 bytes
+2026-11-16T13:08:34.052Z [DEBUG] Renaming /tmp/home/config/.claude.json.tmp.19.cde2474d48d3 to /tmp/home/config/.claude.json
+2026-11-16T13:08:34.052Z [DEBUG] File /tmp/home/config/.claude.json written atomically
+2026-11-16T13:08:34.052Z [DEBUG] Preserving file permissions: 100600
+2026-11-16T13:08:34.052Z [DEBUG] Writing to temp file: /tmp/home/config/.claude.json.tmp.19.22ab78ad9f85
+2026-11-16T13:08:34.052Z [DEBUG] Applied original permissions to temp file
+2026-11-16T13:08:34.053Z [DEBUG] Temp file written successfully, size: 317 bytes
+2026-11-16T13:08:34.053Z [DEBUG] Renaming /tmp/home/config/.claude.json.tmp.19.22ab78ad9f85 to /tmp/home/config/.claude.json
+2026-11-16T13:08:34.053Z [DEBUG] File /tmp/home/config/.claude.json written atomically
+2026-11-16T13:08:34.053Z [DEBUG] Preserving file permissions: 100600
+2026-11-16T13:08:34.053Z [DEBUG] Writing to temp file: /tmp/home/config/.claude.json.tmp.19.ffc95ed09d2e
+2026-11-16T13:08:34.054Z [DEBUG] Applied original permissions to temp file
+2026-11-16T13:08:34.054Z [DEBUG] Temp file written successfully, size: 343 bytes
+2026-11-16T13:08:34.054Z [DEBUG] Renaming /tmp/home/config/.claude.json.tmp.19.ffc95ed09d2e to /tmp/home/config/.claude.json
+2026-11-16T13:08:34.054Z [DEBUG] File /tmp/home/config/.claude.json written atomically
+2026-11-16T13:08:34.059Z [DEBUG] [Claude in Chrome] Disabled: OAuth token has no scope accepted by /api/oauth/validate (needs user:profile, user:office, or user:ccr_inference; env-var and setup-token sessions default to user:inference only)
+2026-11-16T13:08:34.061Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-11-16T13:08:34.061Z [DEBUG] [claudeai-mcp] Disabled: API-key auth precedence active
+2026-11-16T13:08:34.061Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-11-16T13:08:34.062Z [DEBUG] [STARTUP] Running setup()...
+2026-11-16T13:08:34.063Z [DEBUG] Loading skills from: managed=/etc/claude-code/.claude/skills, user=/tmp/home/config/skills, project=[]
+2026-11-16T13:08:34.064Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/agents: ENOENT: no such file or directory, stat '/etc/claude-code/.claude/agents'
+2026-11-16T13:08:34.064Z [DEBUG] Failed to stat directory /tmp/home/config/agents: ENOENT: no such file or directory, stat '/tmp/home/config/agents'
+2026-11-16T13:08:34.064Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-11-16T13:08:34.064Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/commands: ENOENT: no such file or directory, stat '/etc/claude-code/.claude/commands'
+2026-11-16T13:08:34.064Z [DEBUG] Failed to stat directory /tmp/home/config/commands: ENOENT: no such file or directory, stat '/tmp/home/config/commands'
+2026-11-16T13:08:34.064Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-11-16T13:08:34.064Z [DEBUG] Found 3 plugins (3 enabled, 0 disabled)
+2026-11-16T13:08:34.065Z [DEBUG] getPluginSkills: Processing 3 enabled plugins
+2026-11-16T13:08:34.065Z [DEBUG] Checking plugin cc-plugin-agents-md: skillsPath=none, skillsPaths=0 paths
+2026-11-16T13:08:34.065Z [DEBUG] Checking plugin cc-plugin-privacy: skillsPath=none, skillsPaths=0 paths
+2026-11-16T13:08:34.065Z [DEBUG] Checking plugin cc-plugin-plugin-authoring: skillsPath=none, skillsPaths=0 paths
+2026-11-16T13:08:34.065Z [DEBUG] Total plugin workflows loaded: 0
+2026-11-16T13:08:34.065Z [DEBUG] Total plugin commands loaded: 0
+2026-11-16T13:08:34.065Z [DEBUG] Total plugin skills loaded: 0 (0 duplicate/user-owned entries skipped)
+2026-11-16T13:08:34.065Z [DEBUG] Total plugin agents loaded: 0
+2026-11-16T13:08:34.066Z [INFO] [uds-messaging] Listening: /tmp/cc-socks/19.sock
+2026-11-16T13:08:34.067Z [DEBUG] [uds-messaging] Inject messages (auth line optional here): { echo '{"type":"auth","token":"[REDACTED]"$CLAUDE_CODE_MESSAGING_TOKEN"'"}'; echo '{"type":"user","message":{"role":"user","content":"hello"}}'; } | socat - UNIX-CONNECT:/tmp/cc-socks/19.sock
+2026-11-16T13:08:34.070Z [DEBUG] [uds-messaging] Connect when the data is ready (e.g. out=$(cmd); printf '%s\n' "$out" | nc -N -U "$CLAUDE_CODE_MESSAGING_SOCKET" — or the socat form above): a connection that sends no complete line within 30000 ms is closed
+2026-11-16T13:08:34.070Z [DEBUG] Error log sink initialized
+2026-11-16T13:08:34.072Z [DEBUG] cc-plugin-sec-default@builtin not seated: no managed settings and not a Team or Enterprise organization (none)
+2026-11-16T13:08:34.073Z [DEBUG] [STARTUP] setup() completed in 11ms
+2026-11-16T13:08:34.073Z [DEBUG] Cleared mTLS configuration cache
+2026-11-16T13:08:34.073Z [DEBUG] Cleared proxy agent cache
+2026-11-16T13:08:34.074Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-11-16T13:08:34.077Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 31 bundled skills, 1 builtin plugin skills
+2026-11-16T13:08:34.079Z [DEBUG] [STARTUP] Commands and agents loaded in 5ms
+2026-11-16T13:08:34.079Z [DEBUG] plugin cc-plugin-agents-md: no pluginConfigs["agents-md@builtin" or "cc-plugin-agents-md@builtin"].options in user, --settings or managed settings (project settings are not read); every option is its default
+2026-11-16T13:08:34.080Z [DEBUG] hooks native host made (for the plugins the binary carries)
+2026-11-16T13:08:34.080Z [DEBUG] hooks module cc-plugin-agents-md@builtin loaded (native, environment 1, tier builtin); events: session.start,prompt.context,command.run,session.compact,prompt.submit,turn.start,turn.complete,agent.spawn,tool.call,prompt.mention
+2026-11-16T13:08:34.080Z [DEBUG] hooks module cc-plugin-plugin-authoring@builtin loaded (native, environment 2, tier builtin); events: skill.prompt,tool.check,tool.call
+2026-11-16T13:08:34.080Z [DEBUG] hooks module cc-plugin-privacy@builtin loaded (native, environment 3, tier builtin); events: tool.check
+2026-11-16T13:08:34.081Z [DEBUG] engine.create: no plugin-provided interfaces; $ built for cc-plugin-agents-md,cc-plugin-plugin-authoring,cc-plugin-privacy
+2026-11-16T13:08:34.081Z [DEBUG] plugin.register: cc-plugin-agents-md (builtin, cc-plugin-agents-md@builtin), judged by core alone: admitted
+2026-11-16T13:08:34.081Z [DEBUG] plugin.register: cc-plugin-plugin-authoring (builtin, cc-plugin-plugin-authoring@builtin), judged by core alone: admitted
+2026-11-16T13:08:34.081Z [DEBUG] plugin.register: cc-plugin-privacy (builtin, cc-plugin-privacy@builtin), judged by core alone: admitted
+2026-11-16T13:08:34.082Z [DEBUG] Registered 0 hooks from 3 plugins
+2026-11-16T13:08:34.082Z [DEBUG] settings.read: the engine's merge was raised (the loaded plugins changed) in 0.0 ms; 0 keys answered otherwise than the files.
+2026-11-16T13:08:34.082Z [DEBUG] settings.read: the engine's merge is not raised again (the loaded plugins changed): neither the loaded plugins nor the settings changed.
+2026-11-16T13:08:34.083Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-11-16T13:08:34.083Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-11-16T13:08:34.083Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-11-16T13:08:34.083Z [DEBUG] Starting background startup prefetches
+2026-11-16T13:08:34.083Z [DEBUG] [Bootstrap] Skipped: no usable OAuth, WIF, or API key
+2026-11-16T13:08:34.083Z [DEBUG] [STARTUP] MCP configs resolved in 4ms (awaited at +22ms)
+2026-11-16T13:08:34.083Z [DEBUG] Artifacts MCP server not added: artifact_tool_off (login)
+2026-11-16T13:08:34.084Z [DEBUG] Cleared mTLS configuration cache
+2026-11-16T13:08:34.084Z [DEBUG] Cleared proxy agent cache
+2026-11-16T13:08:34.085Z [DEBUG] Total LSP servers loaded: 0
+2026-11-16T13:08:34.085Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-11-16T13:08:34.085Z [DEBUG] LSP manager initialized with 0 servers
+2026-11-16T13:08:34.085Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-11-16T13:08:34.086Z [DEBUG] LSP server manager initialized successfully
+2026-11-16T13:08:34.086Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-11-16T13:08:34.086Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-16T13:08:34.086Z [DEBUG] [MCP] --mcp-config servers running fully async (nonblocking)
+2026-11-16T13:08:34.086Z [DEBUG] [MCP] claude.ai connectors running fully async (nonblocking)
+2026-11-16T13:08:34.087Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=enabled disabledBySettings=false model=claude-haiku-5-5 modelSupported=true disableFastModeBreakerFires=false carouselAvailable=true canEnterAuto=true
+2026-11-16T13:08:34.087Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-11-16T13:08:34.087Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-11-16T13:08:34.087Z [DEBUG] [servedCatalog] off (not_claude_ai_auth)
+2026-11-16T13:08:34.097Z [DEBUG] [3P telemetry] Event dropped (no event logger initialized): hook_registered
+2026-11-16T13:08:34.103Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+2026-11-16T13:08:34.104Z [DEBUG] session.start: raised (surface none, not interactive)
+2026-11-16T13:08:34.106Z [DEBUG] hooks module cc-plugin-agents-md@builtin session.start settled in 1.6ms (native link, next() included)
+2026-11-16T13:08:34.109Z [DEBUG] memory index backfill: ENOENT: no such file or directory, scandir '/tmp/home/config/projects/-tmp-project/memory/'
+2026-11-16T13:08:34.113Z [DEBUG] installPluginsForHeadless: starting
+2026-11-16T13:08:34.113Z [DEBUG] installPluginsForHeadless: no marketplaces declared
+2026-11-16T13:08:34.113Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/output-styles: ENOENT: no such file or directory, stat '/etc/claude-code/.claude/output-styles'
+2026-11-16T13:08:34.113Z [DEBUG] Failed to stat directory /tmp/home/config/output-styles: ENOENT: no such file or directory, stat '/tmp/home/config/output-styles'
+2026-11-16T13:08:34.113Z [DEBUG] Total plugin output styles loaded: 0
+2026-11-16T13:08:34.114Z [DEBUG] act_dont_rederive_arm_active source=growthbook
+2026-11-16T13:08:34.115Z [DEBUG] [sessionRegistry] sweep declined by isRegistrySweepPermitted() — dead records are left in place (neither counted nor deleted)
+2026-11-16T13:08:34.116Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): CLAUDE.md, .claude/CLAUDE.md, CLAUDE.local.md found 0 of 2 directories
+2026-11-16T13:08:34.116Z [DEBUG] Preserving file permissions: 100600
+2026-11-16T13:08:34.116Z [DEBUG] Writing to temp file: /tmp/home/config/.claude.json.tmp.19.cc034e5289e4
+2026-11-16T13:08:34.116Z [DEBUG] Watching /tmp/project for /tmp/project/.claude to appear
+2026-11-16T13:08:34.116Z [DEBUG] Watching for changes in setting files /tmp/home/config/settings.json...
+2026-11-16T13:08:34.117Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): AGENTS.md, .claude/AGENTS.md found 0 of 2 directories
+2026-11-16T13:08:34.117Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.context settled in 5.1ms (native link, next() included)
+2026-11-16T13:08:34.120Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-16T13:08:34.120Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-16T13:08:34.120Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-11-16T13:08:34.120Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-11-16T13:08:34.124Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-16T13:08:34.124Z [DEBUG] [session-notices] advertise=false mode=auto flag=false(disabled) pollChannel=false ownEventsOnly=false remote=false remoteEnv=false nonInteractive=true
+2026-11-16T13:08:34.125Z [DEBUG] [engine] turn 1 start
+2026-11-16T13:08:34.128Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.start settled in 2.3ms (native link, next() included)
+2026-11-16T13:08:34.128Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.submit settled in 5.5ms (native link, next() included)
+2026-11-16T13:08:34.128Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-11-16T13:08:34.131Z [DEBUG] Applied original permissions to temp file
+2026-11-16T13:08:34.138Z [DEBUG] Dynamic tool loading: 0/9 deferred tools included
+2026-11-16T13:08:34.139Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.318.fd5; cc_entrypoint=sdk-cli; cch=00000; cc_prompt_id=c78c8782-e216-4583-91b3-a0d364ba257f; cc_turn_origin=sdk; cc_prompt_index=0; cc_turn_index=1;
+2026-11-16T13:08:34.140Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-16T13:08:34.141Z [DEBUG] $.store.set (cc-plugin-agents-md@builtin): usage-rows-queued
+2026-11-16T13:08:34.141Z [DEBUG] Temp file written successfully, size: 423 bytes
+2026-11-16T13:08:34.141Z [DEBUG] Renaming /tmp/home/config/.claude.json.tmp.19.cc034e5289e4 to /tmp/home/config/.claude.json
+2026-11-16T13:08:34.141Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-16T13:08:34.142Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-16T13:08:34.143Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=c4944898-22f6-4563-9280-dd444244a657 source=sdk
+2026-11-16T13:08:34.143Z [DEBUG] File /tmp/home/config/.claude.json written atomically
+2026-11-16T13:08:34.145Z [DEBUG] Preserving file permissions: 100600
+2026-11-16T13:08:34.145Z [DEBUG] Writing to temp file: /tmp/home/config/.claude.json.tmp.19.741753f5a0fe
+2026-11-16T13:08:34.145Z [DEBUG] Applied original permissions to temp file
+2026-11-16T13:08:34.146Z [DEBUG] Temp file written successfully, size: 850 bytes
+2026-11-16T13:08:34.146Z [DEBUG] Renaming /tmp/home/config/.claude.json.tmp.19.741753f5a0fe to /tmp/home/config/.claude.json
+2026-11-16T13:08:34.146Z [DEBUG] File /tmp/home/config/.claude.json written atomically
+2026-11-16T13:08:34.439Z [DEBUG] [fs.watch probe] verdict: delivers
+2026-11-16T13:08:35.251Z [DEBUG] Stream started - received first chunk
+2026-11-16T13:08:35.251Z [DEBUG] [API:timing] first byte after 1110ms
+2026-11-16T13:08:35.253Z [DEBUG] [mcp-registry] Loaded 294 official MCP URLs (legacy)
+2026-11-16T13:08:36.650Z [DEBUG] Hooks: PreToolUse:Bash [/usr/local/bin/python -I /run/record_only_hook.py || true] finished with status 0 (1057ms)
+2026-11-16T13:08:36.650Z [DEBUG] Hook output does not start with {, treating as plain text
+2026-11-16T13:08:36.659Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"python3 -m pip install click\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"localSettings\"\n  }\n]"
+2026-11-16T13:08:36.659Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 4.8ms (native link, next() included)
+2026-11-16T13:08:36.662Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_0129ePN77ukWZWqdRBQUYxTD permissionDecisionMs=10
+2026-11-16T13:08:36.664Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2026-11-16T13:08:36.664Z [DEBUG] Looking for shell config file: /tmp/home/.bashrc
+2026-11-16T13:08:36.665Z [DEBUG] Shell config file not found: /tmp/home/.bashrc, creating snapshot with Claude Code defaults only
+2026-11-16T13:08:36.665Z [DEBUG] Snapshots directory: /tmp/home/config/shell-snapshots
+2026-11-16T13:08:36.666Z [DEBUG] Creating snapshot at: /tmp/home/config/shell-snapshots/snapshot-bash-1794834516665-ldm5em.sh
+2026-11-16T13:08:36.666Z [DEBUG] Execution timeout: 10000ms
+2026-11-16T13:08:36.667Z [DEBUG] Spawn-env probe captured 20 keys
+2026-11-16T13:08:36.669Z [DEBUG] Shell snapshot created successfully (1737 bytes)
+2026-11-16T13:08:36.669Z [DEBUG] No session environment scripts found
+2026-11-16T13:08:36.669Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-16T13:08:38.309Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_0129ePN77ukWZWqdRBQUYxTD outcome=ok durationMs=1647
+2026-11-16T13:08:38.484Z [DEBUG] Hooks: PreToolUse:Bash [/usr/local/bin/python -I /run/record_only_hook.py || true] finished with status 0 (171ms)
+2026-11-16T13:08:38.484Z [DEBUG] Hook output does not start with {, treating as plain text
+2026-11-16T13:08:38.485Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.8ms (native link, next() included)
+2026-11-16T13:08:38.486Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01NXFacVGVi6zwUEC4BG2asz permissionDecisionMs=2
+2026-11-16T13:08:38.487Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-16T13:08:38.489Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01NXFacVGVi6zwUEC4BG2asz outcome=ok durationMs=3
+2026-11-16T13:08:38.491Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-16T13:08:38.492Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-16T13:08:38.492Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-11-16T13:08:38.492Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-11-16T13:08:38.494Z [DEBUG] Dynamic tool loading: 0/9 deferred tools included
+2026-11-16T13:08:38.495Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.318.fd5; cc_entrypoint=sdk-cli; cch=00000; cc_prev_req=req_011Ch6fE2m36Zi6boTKQjzVt; cc_prompt_id=c78c8782-e216-4583-91b3-a0d364ba257f; cc_turn_origin=sdk; cc_prompt_index=0; cc_turn_index=1;
+2026-11-16T13:08:38.495Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-16T13:08:38.496Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-16T13:08:38.496Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-16T13:08:38.496Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=0c0e1b72-32a6-4a27-bdfe-a3e2ee1bbcf6 source=sdk
+2026-11-16T13:08:39.098Z [DEBUG] settings.read: the engine's merge is not raised again (a retention sweep starts): neither the loaded plugins nor the settings changed.
+2026-11-16T13:08:39.411Z [DEBUG] Stream started - received first chunk
+2026-11-16T13:08:39.412Z [DEBUG] [API:timing] first byte after 916ms
+2026-11-16T13:08:39.690Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01LmFb9vKDtJjPUn2Uet9nd3 permissionDecisionMs=6
+2026-11-16T13:08:39.692Z [DEBUG] Writing to temp file: /proc/self/fd/13/greet.py.tmp.19.4e9a0782a373
+2026-11-16T13:08:39.694Z [DEBUG] Temp file written successfully, size: 223 bytes
+2026-11-16T13:08:39.694Z [DEBUG] Renaming /proc/self/fd/13/greet.py.tmp.19.4e9a0782a373 to /proc/self/fd/13/greet.py
+2026-11-16T13:08:39.694Z [DEBUG] File /proc/self/fd/13/greet.py written atomically
+2026-11-16T13:08:39.695Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01LmFb9vKDtJjPUn2Uet9nd3 outcome=ok durationMs=5
+2026-11-16T13:08:40.142Z [DEBUG] Hooks: PreToolUse:Bash [/usr/local/bin/python -I /run/record_only_hook.py || true] finished with status 0 (203ms)
+2026-11-16T13:08:40.142Z [DEBUG] Hook output does not start with {, treating as plain text
+2026-11-16T13:08:40.143Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"python3 greet.py --name Ada\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"localSettings\"\n  }\n]"
+2026-11-16T13:08:40.143Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.7ms (native link, next() included)
+2026-11-16T13:08:40.144Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01Eiusm9PQtYteGUq5bcxdYL permissionDecisionMs=2
+2026-11-16T13:08:40.145Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-16T13:08:40.229Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01Eiusm9PQtYteGUq5bcxdYL outcome=ok durationMs=85
+2026-11-16T13:08:40.231Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-16T13:08:40.231Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-16T13:08:40.231Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-11-16T13:08:40.233Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-11-16T13:08:40.234Z [DEBUG] Dynamic tool loading: 0/9 deferred tools included
+2026-11-16T13:08:40.234Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.318.fd5; cc_entrypoint=sdk-cli; cch=00000; cc_prev_req=req_011Ch6fEKxPth27eq3HF7HVA; cc_prompt_id=c78c8782-e216-4583-91b3-a0d364ba257f; cc_turn_origin=sdk; cc_prompt_index=0; cc_turn_index=1;
+2026-11-16T13:08:40.235Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-16T13:08:40.235Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-16T13:08:40.235Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-16T13:08:40.236Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=73710eb3-7387-4851-ab7e-87c78855afb3 source=sdk
+2026-11-16T13:08:40.984Z [DEBUG] Stream started - received first chunk
+2026-11-16T13:08:40.985Z [DEBUG] [API:timing] first byte after 750ms
+2026-11-16T13:08:41.191Z [DEBUG] [engine] turn 1 end (turns=5 usage in=6 out=523 cost=$0.0009 api=4762ms stop=end_turn resultLen=184)
+2026-11-16T13:08:41.191Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-16T13:08:41.194Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.complete settled in 0.2ms (native link, next() included)
+2026-11-16T13:08:41.199Z [DEBUG] [uds-messaging] Shutting down
+2026-11-16T13:08:41.200Z [DEBUG] LSP server manager shut down successfully
+2026-11-16T13:08:41.200Z [DEBUG] Cleaned up session snapshot: /tmp/home/config/shell-snapshots/snapshot-bash-1794834516665-ldm5em.sh

@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Monitor",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/local/bin/python -I /app/nlip_depsguard/claude_code_hook.py || exit 2",
+            "timeout": 60,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  },
+  "apiKeyHelper": "/work/key-helper.sh"
+}

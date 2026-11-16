@@ -22,12 +22,15 @@ from .nlip_clients import NLIPAsyncClient, NLIPClient, describe_failure, json_pa
 RUN_ON = ("allow", "warn")      # the only decisions on which an install goes ahead; any other answer, or none, stops it
 NOT_VETTED = ("not vetted (fail-closed): the guard resolved no package for this install, and nobody is asked here, "
               "so its warning does not let the install run")
+NO_ONE_ASKED = ("not run: the guard warned, a warning needs a person's decision, and nobody is asked here "
+                "(block_on=(\"block\",) lets a warning about a package the guard vetted run the tool)")
 REMOVED = "# [removed by egress guard: "      # what an outgoing command that is cut out becomes
 
 
 class ToolBlocked(Exception):
     """The wrapped tool did not run.  .verdict is the verdict it acted on: the guard's own, or one made here with decision "block"
-    and a first reason that says why (no verdict it could use, or a warning about an install the guard did not vet)."""
+    and a first reason that says why (no verdict it could use, a warning about an install the guard did not vet, or a warning while
+    warnings may not run, which is the default)."""
 
     def __init__(self, verdict: dict):
         super().__init__(_say(verdict))
@@ -108,16 +111,18 @@ def _fail_open(v: dict) -> bool:
     return isinstance(policy, dict) and policy.get("fail_closed") is False and str(reasons[0]).startswith(OUTAGE)
 
 
-def guarded_tool(guard_url: str, block_on=("block",), fail_closed: bool = True, token=None, ca_file=None):
+def guarded_tool(guard_url: str, block_on=("block", "warn"), fail_closed: bool = True, token=None, ca_file=None):
     """The adapter: before the wrapped tool installs (ecosystem, name, version), ask the guard over NLIP and carry out its answer.
 
-    The tool runs, with the version the guard resolved, only on allow, or on warn about a package the guard vetted (see _vetted);
-    the warning is in .last_verdict.  Otherwise it raises ToolBlocked and the tool does not run:
-      - on block, and on any decision named in block_on: ("block", "warn") refuses warnings too;
+    The tool runs, with the version the guard resolved, on allow.  A warning needs a person's decision, and nobody is asked here,
+    so by default (block_on=("block", "warn")) a warning stops the tool, with NO_ONE_ASKED before the guard's reasons: the Claude
+    Code hook does the same where nobody can be asked.  block_on=("block",) lets a warning about a package the guard vetted (see
+    _vetted) run the tool, with the warning in .last_verdict.  Otherwise it raises ToolBlocked and the tool does not run:
+      - on block, and on any decision named in block_on;
       - on a warning about an install the guard did not vet at all (an ecosystem its backend does not support, a misspelt one),
-        because nobody is asked here.  When the guard's own policy is fail-open, and it warned because it could not reach the
-        registry (its reason says so), the tool runs, as documented for a registry that cannot be reached; any other warning
-        without vetting still stops it;
+        with NOT_VETTED first.  When warnings may run, and the guard's own policy is fail-open and it warned because it could not
+        reach the registry (its reason says so), the tool runs, as documented for a registry that cannot be reached; any other
+        warning without vetting still stops it;
       - when the guard cannot be reached, answers with an error, or its answer is not a verdict this adapter can read (no
         verdict, nothing vetted, a decision other than allow, warn or block).  With fail_closed=False that error is raised as it is.
     The answer is not softened by its overall decision: the stricter of the two counts.  A tool that takes extras (extras=["x"] for
@@ -137,6 +142,8 @@ def guarded_tool(guard_url: str, block_on=("block",), fail_closed: bool = True, 
                 v = _no_verdict(ecosystem, name, e)
             if v["decision"] == "warn" and not _vetted(v) and not _fail_open(v):
                 v = {**v, "decision": "block", "reasons": [NOT_VETTED, *v["reasons"]]}
+            elif v["decision"] == "warn" and "warn" in block_on:
+                v = {**v, "decision": "block", "reasons": [NO_ONE_ASKED, *v["reasons"]]}
             inner.last_verdict = v
             if v["decision"] not in RUN_ON or v["decision"] in block_on:
                 raise ToolBlocked(v)

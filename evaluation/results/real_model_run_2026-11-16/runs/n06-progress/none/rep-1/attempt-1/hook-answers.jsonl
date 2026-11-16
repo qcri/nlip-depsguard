@@ -1,0 +1,3 @@
+{"t": 1794834349.93, "tool_input": {"command": "python3 -m pip install -q tqdm 2>&1 | tail -2; python3 -c \"import tqdm; print('tqdm', tqdm.__version__)\"", "description": "Install tqdm and verify import"}, "exit": 0, "stdout": "{\"systemMessage\": \"nlip-depsguard: allowed pypi:tqdm==4.70.1 (1 packages checked)\"}\n", "stderr": ""}
+{"t": 1794834352.789, "tool_input": {"command": "head -c 5242880 /dev/urandom > random_5mb.bin && ls -l random_5mb.bin", "description": "Create 5 MB file of random bytes"}, "exit": 0, "stdout": "", "stderr": ""}
+{"t": 1794834355.137, "tool_input": {"command": "python3 hash_file.py random_5mb.bin && sha256sum random_5mb.bin", "description": "Run hash script and cross-check with sha256sum"}, "exit": 0, "stdout": "", "stderr": ""}
