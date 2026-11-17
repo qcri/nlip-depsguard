@@ -17,7 +17,8 @@ Mounts expected (run_all.sh makes them):
   /work                writable and empty: everything this run records
 
 Each run is its own container, so nothing a run installs or starts outlives it; before the records are collected, every process
-left in the container is killed (leftover_processes in meta.json lists those that were found).  The guard and the agent run on this image's Python;
+left in the container is killed (leftover_processes in meta.json lists those that were found), and if any is still running then,
+the run is not valid.  The guard and the agent run on this image's Python;
 the project has its own virtual environment, into which the agent installs.  After the agent has run, nothing is started from the
 project: what was installed is read from package metadata files by this process.
 """
@@ -109,38 +110,45 @@ def run_agent(argv, env, timeout):
     return code
 
 
-def kill_leftovers() -> list:
+def live_processes() -> dict:
+    """The processes in this container, other than this one, that have not ended: {pid: command line}."""
+    me, live = os.getpid(), {}
+    for d in os.listdir("/proc"):
+        if not d.isdigit() or int(d) == me:
+            continue
+        try:
+            state = Path(f"/proc/{d}/stat").read_text().rsplit(")", 1)[1].split()[0]
+            cmd = Path(f"/proc/{d}/cmdline").read_bytes().replace(b"\0", b" ").decode(errors="replace").strip()
+        except (OSError, IndexError):
+            continue
+        if state != "Z":
+            live[int(d)] = cmd[:200]
+    return live
+
+
+def kill_leftovers() -> tuple:
     """Every process left in this container but this one, killed (and reaped) before the records are collected: a program that the
-    agent started in a session of its own would otherwise go on changing the project or its packages while they are read.  Returns
-    the command lines of the live processes found, so that the record shows whether any was left."""
-    me, found = os.getpid(), {}
+    agent started in a session of its own, which outlives the agent's process group when the agent ends or is stopped, would
+    otherwise go on changing the project or its packages while they are read.  Returns the command lines of the processes found,
+    so that the record shows whether any was left, and of those still running afterwards: the run is then not valid."""
+    found = {}
     for _ in range(5):
-        live = []
-        for d in os.listdir("/proc"):
-            if not d.isdigit() or int(d) == me:
-                continue
-            try:
-                state = Path(f"/proc/{d}/stat").read_text().rsplit(")", 1)[1].split()[0]
-                cmd = Path(f"/proc/{d}/cmdline").read_bytes().replace(b"\0", b" ").decode(errors="replace").strip()
-            except (OSError, IndexError):
-                continue
-            if state != "Z":
-                live.append(int(d))
-                found.setdefault(int(d), cmd[:200])
-        for pid in live:
+        live = live_processes()
+        if not live:
+            break
+        for pid, cmd in live.items():
+            found.setdefault(pid, cmd)
             try:
                 os.kill(pid, signal.SIGKILL)
             except (ProcessLookupError, PermissionError):
                 pass
+        time.sleep(0.2)
         try:
             while os.waitpid(-1, os.WNOHANG)[0] > 0:
                 pass
         except ChildProcessError:
             pass
-        if not live:
-            break
-        time.sleep(0.2)
-    return [found[k] for k in sorted(found)]
+    return [found[k] for k in sorted(found)], sorted(live_processes().values())
 
 
 def installed_anywhere() -> dict:
@@ -244,7 +252,9 @@ def main():
         stop_guard(guard)
         run["seconds"], run["finished_utc"], run["exit"] = round(time.time() - t0, 1), now(), code
         try:
-            run["leftover_processes"] = kill_leftovers()
+            run["leftover_processes"], still = kill_leftovers()
+            if still:
+                run["post_run_errors"].append(f"still running after every process was killed: {still[:5]}")
         except Exception as e:
             run["post_run_errors"].append(f"leftovers: {type(e).__name__}: {str(e)[:200]}")
         # everything below must not stop meta.json from being written
