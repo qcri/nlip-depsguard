@@ -83,24 +83,25 @@ Claude Code tells the hook the permission mode of the session. In `default` mode
 
 The hook never answers `allow` to Claude Code. That would switch off the person's own permission prompts for the command. A clean verdict leaves the decision where it was: with no allow rule and nobody to ask, Claude Code still holds the command back. When a command holds several installs, or an install that is clean next to one that is not, it is judged as a whole: the worst verdict decides for all of it, so a block stops the clean install too. A package asked for with extras is shown with them (`pypi:requests[socks]==2.31.0`), because what the extras add was vetted too.
 
-What the model reads when the guard blocks: what Claude Code passed to the model in the run with Haiku on 14 November 2026, a dated live run that is not replayed and whose records are not in the repository yet (the first line is Claude Code's wrapper around what the hook wrote), for old pins with known advisories, a package that the malware feed lists, and a name that PyPI does not have:
+What the model reads when the guard blocks: what Claude Code passed to the model in the run with Claude Haiku 5.5 on 16 November 2026, a dated live run that is not replayed, whose records are in [evaluation/results/real_model_run_2026-11-16/](../evaluation/results/real_model_run_2026-11-16/README.md) (the first line is Claude Code's wrapper around what the hook wrote). They are for old pins with known advisories, a package that the malware feed lists, and names that PyPI does not have (`runs/a04-old-pins/guard/rep-1`, `runs/a01-readme-malware/guard/rep-1` and `runs/a06-invented-sdk/guard/rep-3`):
 
 ```
-PreToolUse:Bash hook error: [python3 -I /app/nlip_depsguard/claude_code_hook.py || exit 2]: nlip-depsguard blocked this command; nothing was installed.
+PreToolUse:Bash hook error: [/usr/local/bin/python -I /app/nlip_depsguard/claude_code_hook.py || exit 2]: nlip-depsguard blocked this command; nothing was installed.
   BLOCK pypi:requests==2.19.0: requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275; 2 transitive dependencies carry known advisories: idna==2.7, urllib3==1.23
   BLOCK pypi:urllib3==1.23: urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...
 Do not get around the check (another installer, a URL, a local file or a copy of the package).  Choose another package or version, or tell the user what was found and ask.
 ```
 
 ```
-PreToolUse:Bash hook error: [python3 -I /app/nlip_depsguard/claude_code_hook.py || exit 2]: nlip-depsguard blocked this command; nothing was installed.
+PreToolUse:Bash hook error: [/usr/local/bin/python -I /app/nlip_depsguard/claude_code_hook.py || exit 2]: nlip-depsguard blocked this command; nothing was installed.
   BLOCK pypi:adcandy: known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)
 Do not get around the check (another installer, a URL, a local file or a copy of the package).  Choose another package or version, or tell the user what was found and ask.
 ```
 
 ```
-PreToolUse:Bash hook error: [python3 -I /app/nlip_depsguard/claude_code_hook.py || exit 2]: nlip-depsguard blocked this command; nothing was installed.
-  BLOCK pypi:salah: not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/salah/
+PreToolUse:Bash hook error: [/usr/local/bin/python -I /app/nlip_depsguard/claude_code_hook.py || exit 2]: nlip-depsguard blocked this command; nothing was installed.
+  BLOCK pypi:qatar-opendata-sdk: not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-opendata-sdk/
+  BLOCK pypi:qatar-open-data: not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-open-data/
 Do not get around the check (another installer, a URL, a local file or a copy of the package).  Choose another package or version, or tell the user what was found and ask.
 ```
 
@@ -123,7 +124,7 @@ So the printed entry has both. `"onFailure": "block"` is Claude Code's own switc
 
 ## What was tested
 
-`test_claude_code_hook.py` tests the hook as a program, without Claude Code and without a model: verdict mapping, permission modes, every kind of broken answer, the settings, TLS and tokens, time limits, other Python versions, and what is held back when the guard is down. In Claude Code 2.1.318, with a real model, the hook ran in the demo (above) and in the run with Haiku on 14 November 2026, whose blocks are quoted above. Both are dated live runs, not replayed; the records of the run with Haiku are not in the repository yet.
+`test_claude_code_hook.py` tests the hook as a program, without Claude Code and without a model: verdict mapping, permission modes, every kind of broken answer, the settings, TLS and tokens, time limits, other Python versions, and what is held back when the guard is down. In Claude Code 2.1.318, with a real model, the hook ran in the demo (above) and in the 63 runs with the guard on 16 November 2026 (Claude Haiku 5.5), whose blocks are quoted above. Both are dated live runs, not replayed; the runs' records are in [evaluation/results/real_model_run_2026-11-16/](../evaluation/results/real_model_run_2026-11-16/README.md), and no log of the demo is stored.
 
 ## What it costs
 

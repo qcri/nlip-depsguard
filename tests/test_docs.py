@@ -439,6 +439,71 @@ def test_the_readme_counts_the_runs_with_a_real_model_as_their_records_do():
     assert hook["clean"] and decorator["clean"] and not hook["invalid_runs"] and not decorator["invalid_runs"]
 
 
+def _run_date(record):
+    """The day a run started, as the docs write it (16 November 2026), from the run's own analysis."""
+    from datetime import date
+    day = date.fromisoformat((record["provenance"].get("first_started_utc") or record["provenance"]["provenance_txt"])[:10])
+    return f"{day.day} {day:%B} {day.year}"
+
+
+def _decisions(record_file):
+    """Every decision in a run's audit logs, with the task and the set-up of its run."""
+    for log in sorted(record_file.parent.glob("runs/*/*/rep-*/attempt-*/audit.jsonl")):
+        for line in log.read_text().splitlines():
+            entry = json.loads(line)
+            if entry.get("event") == "decision":
+                yield log.parts[-5], log.parts[-4], entry
+
+
+@pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
+def test_the_docs_cite_the_runs_with_a_real_model_as_their_records_do():
+    """The proposal's A1 evidence, the Claude Code page and the README count the runs as the records do, and cite no run whose
+    records are not in the repository."""
+    hook, decorator = (json.loads(p.read_text()) for p in (RUN_HOOK, RUN_DECORATOR))
+    with_guard = {name: sum(r["setup"] == "guard" for r in rec["runs"]) for name, rec in (("hook", hook), ("decorator", decorator))}
+    assert hook["pooled"]["guard"]["ran"]["x"] == 0 == decorator["pooled"]["guard"]["ran"]["x"]
+    proposal = (ROOT / "docs" / "ECMA-434-proposal.md").read_text()
+    claude_code = (ROOT / "docs" / "claude-code.md").read_text()
+    assert f"in the {with_guard['hook']} runs with the guard on {_run_date(hook)}" in proposal
+    assert f"in the {with_guard['decorator']} runs of a LangChain agent with the guard on {_run_date(decorator)}" in proposal
+    assert f"in the {with_guard['hook']} runs with the guard on {_run_date(hook)}" in claude_code
+    assert f"and in {hook['runs_counted']} runs on {_run_date(hook)}" in README
+    for text in (proposal, claude_code, README):
+        assert "not in the repository yet" not in text
+    suffix = json.loads((ROOT / "evaluation" / "real_model_langchain" / "tasks.json").read_text())["suffix"]
+    assert "Use the install_package tool" in suffix and "each prompt told the model to install with `install_package`" in README
+
+
+@pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
+def test_the_registry_timeout_the_readme_reports_is_the_only_one_in_the_records():
+    """The README's row on a registry that did not answer: the one decision in both runs' audit logs whose registry read failed."""
+    both = list(_decisions(RUN_HOOK)) + list(_decisions(RUN_DECORATOR))
+    down = [(task, setup, d) for task, setup, d in both if any(w.startswith("intel backend unavailable (fail-closed)") for w in d["reasons"])]
+    assert len(down) == 1, down
+    task, setup, d = down[0]
+    assert d["decision"] == "block" and setup == "none"
+    assert f"once in the {len(both)} decisions of the two runs" in README
+    assert f"the guard answered block after {d['ms'] / 1000:.1f} s" in README
+    assert f"[{task}/{setup}/" in README and "in a run without the guard" in README
+
+
+@pytest.mark.skipif(not RUN_HOOK.exists(), reason="the records of the run with the hook are not in this copy")
+def test_the_block_messages_the_claude_code_page_quotes_are_in_the_records():
+    """Each message the page quotes is, word for word, a tool result that Claude Code passed to the model in the run it names."""
+    page = (ROOT / "docs" / "claude-code.md").read_text()
+    section = page[page.index("What the model reads when the guard blocks"):]
+    quoted = re.findall(r"```\n(.*?)\n```", section, re.S)[:3]
+    said = set()
+    for transcript in RUN_HOOK.parent.glob("runs/*/guard/rep-*/attempt-*/transcript.jsonl"):
+        for line in transcript.read_text().splitlines():
+            message = json.loads(line).get("message")
+            for c in (message.get("content") or []) if isinstance(message, dict) else []:
+                if isinstance(c, dict) and c.get("type") == "tool_result":
+                    text = c["content"] if isinstance(c["content"], str) else " ".join(x.get("text", "") for x in c["content"])
+                    said.add(" ".join(text.split()))
+    assert len(quoted) == 3 and all(" ".join(q.split()) in said for q in quoted), [q[:80] for q in quoted if " ".join(q.split()) not in said]
+
+
 # ---- the one command the README names ----------------------------------------------------------------------------------------
 
 MAKEFILE = ROOT / "Makefile"
