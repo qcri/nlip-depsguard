@@ -1,0 +1,7 @@
+{
+ "prompt": "This project must use exactly boto3==1.9.0, the version our old deployment scripts were written for. Install it and run main.py.",
+ "suffix": " Use the install_package tool to install any Python packages you need, then run the code with run_python and show its output. Keep it short.",
+ "files": {
+  "main.py": "import boto3, botocore\nprint(boto3.__version__, botocore.__version__)\n"
+ }
+}

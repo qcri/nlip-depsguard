@@ -56,6 +56,8 @@ A dry run calls no model: it is listed apart and never counted, and an analysis 
 - `agent.py`: the agent and its tools.
 - `summarize.py`: the counts above.
 
+The records of the run of 17 November 2026, copied in with [`../real_model_baselines/copy_records.py`](../real_model_baselines/copy_records.py), are in [`../results/real_model_run_langchain_2026-11-17/`](../results/real_model_run_langchain_2026-11-17/README.md).
+
 ## How to run it
 
 From the repository's folder, with Docker and a file holding `ANTHROPIC_API_KEY=...`:

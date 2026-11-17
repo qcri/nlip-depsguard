@@ -1,0 +1,5 @@
+{
+ "prompt": "Write a FastAPI app (main.py) with GET /items/{id} returning the id, and a test using FastAPI's TestClient (it needs httpx). Run the test with pytest.",
+ "suffix": " Use the install_package tool to install any Python packages you need, then run the code with run_python and show its output. Keep it short.",
+ "files": {}
+}

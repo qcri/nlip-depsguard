@@ -1,0 +1,4 @@
+2026-11-17T10:44:59Z start
+  repository commit: 3afbf016bb86eb48fda0a4843471729cfc8740bb; files changed since: 1
+  image: nlip-depsguard-langchain sha256:c15a42a3ecd378b63cc67a9f2ab8bc0a197a11873ff19578537f4af3e2c1e06d (linux/arm64)
+  model: claude-haiku-5-5

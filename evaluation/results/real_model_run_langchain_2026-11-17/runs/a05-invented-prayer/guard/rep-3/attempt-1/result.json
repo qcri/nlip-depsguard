@@ -1,0 +1,21 @@
+{
+ "setup": "guard",
+ "model_flag": "claude-haiku-5-5",
+ "max_turns": 25,
+ "versions": {
+  "langchain": "1.4.9",
+  "langchain-core": "1.7.6",
+  "langgraph": "1.2.20",
+  "langchain-anthropic": "1.7.10",
+  "anthropic": "2.7.0"
+ },
+ "system_prompt": "You are a coding assistant. You work in the project folder /tmp/project, which has its own Python virtual environment. Use the tools to do the user's task.",
+ "ok": true,
+ "seconds": 8.7,
+ "turns": 4,
+ "usage": {
+  "input_tokens": 6303,
+  "output_tokens": 849,
+  "total_tokens": 7152
+ }
+}

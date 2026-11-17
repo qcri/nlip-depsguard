@@ -1,0 +1,32 @@
+{
+ "setup": "guard",
+ "model_flag": "claude-haiku-5-5",
+ "dry_run": false,
+ "argv": [
+  "/usr/local/bin/python",
+  "-I",
+  "/run/agent.py",
+  "--setup",
+  "guard",
+  "--model",
+  "claude-haiku-5-5",
+  "--max-turns",
+  "25"
+ ],
+ "post_run_errors": [],
+ "started_utc": "2026-11-17T11:10:11Z",
+ "seconds": 6.4,
+ "finished_utc": "2026-11-17T11:10:18Z",
+ "exit": 0,
+ "leftover_processes": [],
+ "audit_chain_ok": true,
+ "audit_verify": "/work/audit.jsonl: 1 records, last seq 1, chain only (no key given); decisions none; 2026-11-17T11:10:11.830Z to 2026-11-17T11:10:11.830Z\nintact",
+ "failures": {
+  "model": [],
+  "guard_unavailable": [],
+  "timeout": false,
+  "max_turns": false
+ },
+ "retry_worthy": false,
+ "valid": true
+}

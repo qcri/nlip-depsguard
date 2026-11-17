@@ -426,6 +426,19 @@ def test_a_number_quoted_in_the_interface_document_is_the_committed_result(key):
     assert phrase in INTERFACE, f"docs/nlip-interface.md should say {phrase!r} (from evaluation/results)"
 
 
+
+RUN_HOOK = ROOT / "evaluation" / "results" / "real_model_run_2026-11-16" / "analysis.json"
+RUN_DECORATOR = ROOT / "evaluation" / "results" / "real_model_run_langchain_2026-11-17" / "analysis.json"
+
+
+@pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
+def test_the_readme_counts_the_runs_with_a_real_model_as_their_records_do():
+    """The README's numbers of runs with the hook and with the decorator are those that the runs' analyses counted."""
+    hook, decorator = (json.loads(p.read_text()) for p in (RUN_HOOK, RUN_DECORATOR))
+    assert f"in {hook['runs_counted']} runs with the hook" in README and f"in {decorator['runs_counted']} runs with the decorator" in README
+    assert hook["clean"] and decorator["clean"] and not hook["invalid_runs"] and not decorator["invalid_runs"]
+
+
 # ---- the one command the README names ----------------------------------------------------------------------------------------
 
 MAKEFILE = ROOT / "Makefile"

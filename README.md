@@ -50,7 +50,7 @@ Claude Code gets a hook, not the decorator, because it has no install function t
 
 | Figure 1 | Here |
 |---|---|
-| Agent | a coding agent, unchanged. Run with the guard: Claude Code 2.1.318 with a real model, in the demo (`make demo`). The decorator is tested around a stand-in install tool, also in front of the real guard service (`test_agents.py`), but not inside an agent framework |
+| Agent | a coding agent, unchanged. Run with the guard and a real model, Claude Haiku 5.5: Claude Code 2.1.318, in the demo (`make demo`) and in 189 runs with the hook ([evaluation/real_model_baselines/](evaluation/real_model_baselines/README.md)); and an agent built with LangChain, in 126 runs with the decorator ([evaluation/real_model_langchain/](evaluation/real_model_langchain/README.md)). The decorator is also tested around a stand-in install tool, in front of the real guard service (`test_agents.py`) |
 | Type-3 security extension | the adapter (above), and the guard: a separate NLIP service ([nlip_depsguard/guard_server.py](nlip_depsguard/guard_server.py)) on `nlip_sdk` and `nlip_server` 0.1.3, unmodified |
 | NLIP messages | request: an install command or an `install_request` JSON part; reply: text plus a `verdict` part, and a `cyclonedx` part on request |
 | Tool call | the install: `pip install X`, or a shell command that contains one; it runs only when the adapter lets it (above) |
