@@ -5,8 +5,8 @@
 #   OUT=/another/empty/folder sh evaluation/real_model_langchain/run_all.sh --dry-run        no model, no key, no network
 #
 # Optional: IMAGE (default nlip-depsguard-langchain, from Dockerfile.langchain); TASKS, SETUPS and REPS to run a part (for
-# example TASKS=a09-old-dependency REPS=1); RESUME=1 to go on with an interrupted OUT (a run whose last attempt left a meta.json
-# that asks for no second attempt is skipped).
+# example TASKS=a09-old-dependency REPS=1); RESUME=1 to go on with an interrupted OUT, in the mode it was started in (a run whose
+# last attempt left a meta.json that asks for no second attempt is skipped).
 #
 # At the start, the scripts are copied to OUT/harness/, and every run uses those copies: an edit during the runs changes nothing.
 # Each container sees an empty /app holding only the guard's code and data (nlip_depsguard/, snapshot_data/), its own task at
@@ -29,11 +29,15 @@ fi
 mkdir -p "$OUT"
 OUT=$(cd "$OUT" && pwd -P)
 case "$OUT/" in "$REPO"/*) echo "OUT is inside the repository" >&2; exit 1 ;; esac
+MODE=${DRY:+dry run}; MODE=${MODE:-model}           # a folder holds dry runs or runs of the model, never both
 if [ "${RESUME:-}" = 1 ]; then
     [ -f "$OUT/plan.txt" ] || { echo "RESUME=1, but OUT has no plan.txt" >&2; exit 1; }
+    WAS=$(cat "$OUT/mode.txt" 2>/dev/null || echo "$MODE")
+    [ "$WAS" = "$MODE" ] || { echo "OUT holds a $WAS pass: RESUME=1 goes on with it in the same mode only" >&2; exit 1; }
 else
     [ -z "$(ls -A "$OUT")" ] || { echo "OUT is not empty (RESUME=1 goes on with it)" >&2; exit 1; }
     mkdir "$OUT/harness" "$OUT/tasks" "$OUT/w" "$OUT/t" "$OUT/runs"
+    echo "$MODE" > "$OUT/mode.txt"
     cp "$HERE/run_all.sh" "$HERE/run_one.py" "$HERE/agent.py" "$HERE/summarize.py" "$HERE/tasks.json" "$HERE/README.md" "$OUT/harness/"
     cp "$HERE/tasks.json" "$OUT/tasks.json"
     # One file per task (its prompt, the suffix and its files only), the model, and the plan, made in a container from tasks.json

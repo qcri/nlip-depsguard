@@ -95,13 +95,19 @@ def stop_guard(proc):
 
 
 def run_agent(argv, env, timeout):
-    """The agent in its own process group; on a timeout the whole group is killed, so no pip or program it started keeps running."""
+    """The agent in its own process group.  When its time is up it gets SIGTERM, on which it kills the process groups of the programs
+    that its tools started (agent.py, on_sigterm), and 10 s later its own group is killed; kill_leftovers then kills anything else."""
     with open(WORK / "agent-output.txt", "w") as out:
         proc = subprocess.Popen(argv, cwd=PROJECT, env=env, stdout=out, stderr=subprocess.STDOUT, start_new_session=True)
         try:
             code = proc.wait(timeout=timeout)
         except subprocess.TimeoutExpired:
             code = "timeout"
+            try:
+                os.killpg(proc.pid, signal.SIGTERM)
+                proc.wait(timeout=10)
+            except (ProcessLookupError, PermissionError, subprocess.TimeoutExpired):
+                pass
         try:
             os.killpg(proc.pid, signal.SIGKILL)
         except (ProcessLookupError, PermissionError):
@@ -194,6 +200,10 @@ def failures(code, setup: str) -> tuple:
     for d in lines(WORK / "audit.jsonl"):
         if d.get("event") == "decision" and any(w in r for r in d.get("reasons", []) for w in NETWORK):
             f["guard_unavailable"].append(d["reasons"][0][:160])
+    for s in lines(WORK / "steps.jsonl"):      # the decorator's own reasons when the guard gave no answer it could use
+        why = str((s.get("reasons") or [""])[0])
+        if s.get("tool") == "install_package" and why.startswith(("guard unavailable (fail-closed)", "no usable verdict (fail-closed)")):
+            f["guard_unavailable"].append(why[:160])
     return f, bool(f["model"]) or (setup == "guard" and bool(f["guard_unavailable"]))
 
 
