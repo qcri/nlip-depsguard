@@ -456,6 +456,21 @@ def _decisions(record_file):
 
 
 @pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
+def test_the_readme_commands_rebuild_both_analyses_from_the_records_byte_for_byte(tmp_path):
+    """The README's "Reproducing the paper's results" runs each run's summarize.py on its records; what comes out is the committed analysis.json."""
+    section = README[README.index("## Reproducing the paper's results"):]
+    section = section[:section.index("\n## ", 1)]
+    for script, analysis in (("evaluation/real_model_baselines/summarize.py", RUN_HOOK), ("evaluation/real_model_langchain/summarize.py", RUN_DECORATOR)):
+        folder = analysis.parent.relative_to(ROOT).as_posix()
+        assert f"python -B {script} {folder} /app --json" in section and f"{folder}/analysis.json" in section
+        out = tmp_path / f"{analysis.parent.name}.json"
+        done = subprocess.run([sys.executable, "-B", str(ROOT / script), str(analysis.parent), str(ROOT), "--json", str(out)],
+                              capture_output=True, text=True, cwd=ROOT)
+        assert done.returncode == 0, done.stderr[-2000:]
+        assert out.read_bytes() == analysis.read_bytes(), f"{script} on {folder} does not give its committed analysis.json"
+
+
+@pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
 def test_the_docs_cite_the_runs_with_a_real_model_as_their_records_do():
     """The proposal's A1 evidence, the Claude Code page and the README count the runs as the records do, and cite no run whose
     records are not in the repository."""
