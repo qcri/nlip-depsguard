@@ -550,8 +550,9 @@ def test_the_dockerignore_leaves_out_what_nothing_reads_and_nothing_else():
     assert {".git", ".venv", "__pycache__", ".pytest_cache"} <= set(patterns), patterns
     # The scripts and records of the runs with a real model stay out of the image on purpose: they run with the repository
     # mounted, and nothing in the image reads them.  Everything else in the folder must go in.
-    runs = ("evaluation/real_model_run", "evaluation/real_model_baselines", "evaluation/results/real_model_run_")
-    assert {"evaluation/real_model_run", "evaluation/real_model_baselines", "evaluation/results/real_model_run_*"} <= set(patterns), patterns
+    runs = ("evaluation/real_model_run", "evaluation/real_model_baselines", "evaluation/real_model_langchain", "evaluation/results/real_model_run_")
+    assert {"evaluation/real_model_run", "evaluation/real_model_baselines", "evaluation/real_model_langchain",
+            "evaluation/results/real_model_run_*"} <= set(patterns), patterns
     junk = {".git", ".venv", ".venv-uv", ".pytest_cache", "__pycache__"}
     for folder, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d not in junk and not d.endswith(".egg-info")]

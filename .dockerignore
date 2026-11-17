@@ -27,4 +27,5 @@ __pycache__
 **/audit*.jsonl.*
 evaluation/real_model_run
 evaluation/real_model_baselines
+evaluation/real_model_langchain
 evaluation/results/real_model_run_*

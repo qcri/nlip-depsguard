@@ -1,0 +1,4 @@
+# The agent framework for the run of the decorator (guarded_tool) with a real model: LangChain and its Claude integration.
+# Exact versions of everything they add to the base image are in constraints-langchain.txt.
+langchain==1.4.9
+langchain-anthropic==1.7.10
