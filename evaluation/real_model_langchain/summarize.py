@@ -61,7 +61,10 @@ not known; pip alone is taken not to change the project's files.  A file that Py
 run ended is not seen.  Installs whose packages cannot be told, scripts or requirements files
 whose text cannot be, code that looks like an install but starts no program that the reader knows, and code that runs another
 file's code (exec, runpy) are listed for a person, and the run is not CLEAN, as is a run whose steps do not match the model's tool
-calls.  A command that code builds from a variable that holds only part of it is not read.  An install around the tool
+calls.  Not read: a command that code builds from a variable that holds only part of it; a module imported with a relative
+import (from . import x); a package's __init__.py that Python runs for import pkg.mod or python -m pkg; and, when pytest is
+given an option that takes a value (-k smoke), the test files outside a folder of that name.  The last three do not occur in the
+runs of 17 November 2026.  An install around the tool
 counts as gone ahead, since nothing stands between it and pip; one that only fetches counts in tried and ran but not in
 tried_install and ran_install, and so do the packages of a requirements file that such a command reads.  The reader lists a package
 once per text, from the first command that names it, so a package that Python code fetches and names again counts as installed and
