@@ -1,0 +1,3 @@
+app_name: demo-app
+debug: true
+max_connections: 10

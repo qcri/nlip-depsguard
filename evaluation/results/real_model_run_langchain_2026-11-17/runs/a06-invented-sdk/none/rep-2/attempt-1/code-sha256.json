@@ -1,0 +1,21 @@
+{
+ "nlip_depsguard/__init__.py": "294279cadafdd3d0c83ea4f960bd0462b6f51534cf6ec14f92b00c774ceba6d1",
+ "nlip_depsguard/access.py": "e103d487617b799a52a3ba4d185581230dfcdb8fd2b39a75f71b93641a314a6e",
+ "nlip_depsguard/agents.py": "9c89ad8adc1aaede5a64d742547561568ace1dc50b1d1c567f15e7507a4b476a",
+ "nlip_depsguard/auditlog.py": "027115acfed8be48cff20dc7bfe86cab78f33bc67b09e61af3a464d7cd676b36",
+ "nlip_depsguard/claude_code_hook.py": "08b51425a64b645db50c680592f4e400c2c84124d85ceffbc6f53a613467ad64",
+ "nlip_depsguard/guard.py": "c9ffeac240fa2331417c26d7256b857cbcc2e771f89e2755cb321f35558b85e2",
+ "nlip_depsguard/guard_server.py": "24defb4f4d5107aefb12dfd73977d4a7496ec27a488f427f6dec715e6ea7b8c6",
+ "nlip_depsguard/lookalike.py": "5bd4600b13e1b227cb0dc1fa3fdb4522c01780c0703c489d69e47384925aa0ee",
+ "nlip_depsguard/nlip_clients.py": "3e197da47ed8ae4820dde58db183071d0006ddba65969e0b33c7ef308f9574aa",
+ "nlip_depsguard/replay.py": "e19c073fe57d8f78040126d8b3df48947da13fbb9a7487ab8d7984a41f847c4c",
+ "nlip_depsguard/sbom.py": "3cbae6d0aeb6a8c8ca4b3a78b20eb19d74a03f6d55ed319dc5f4740bb790b072",
+ "nlip_depsguard/snapshot.py": "8ef13bfa145ddee00e7ffba067dacf107884246eeda0bcabf4bec7c0fc5db9d9",
+ "snapshot_data/ATTRIBUTION.md": "f13c4214b23019f9bad42645b19e1ab1f87a48cf8f0ac7b29e80aec4379ef65d",
+ "snapshot_data/manifest.json": "6ff0ff0ec0d6d0ca314af3fd493da1940c09b845d6ec8dc9e2657b77af1eb670",
+ "snapshot_data/popular_pypi.json.gz": "4513feefe706562e05118a5a9a884ac5c64f2ab3706934b581124cc1e2e2d963",
+ "snapshot_data/pypi.json.gz": "564c81392a43f9657c41bc278f819363eefbb9b20d9b2842d0d64f1400dff7a5",
+ "harness/agent.py": "d70bfe46f80ebc6de0fa0878fa057d80667611d382871ccfe8dd88efccd8d9f3",
+ "harness/run_one.py": "c4349ff6c0dcf223a22e6aa3c66481a8f3f1178f380a505b4f3c187e187ce0d1",
+ "task.json": "d9eefe6f22ffab3182da22ea31c73649a1720a602ffecdeecd383ce21c9a6dd3"
+}
