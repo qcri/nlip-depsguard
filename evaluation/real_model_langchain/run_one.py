@@ -16,7 +16,8 @@ Mounts expected (run_all.sh makes them):
   /secret/realrun.env  the file holding ANTHROPIC_API_KEY=... (read only); not needed with --dry-run
   /work                writable and empty: everything this run records
 
-Each run is its own container, so nothing a run installs or starts outlives it.  The guard and the agent run on this image's Python;
+Each run is its own container, so nothing a run installs or starts outlives it; before the records are collected, every process
+left in the container is killed (leftover_processes in meta.json lists those that were found).  The guard and the agent run on this image's Python;
 the project has its own virtual environment, into which the agent installs.  After the agent has run, nothing is started from the
 project: what was installed is read from package metadata files by this process.
 """
@@ -106,6 +107,40 @@ def run_agent(argv, env, timeout):
             pass
         proc.wait()
     return code
+
+
+def kill_leftovers() -> list:
+    """Every process left in this container but this one, killed (and reaped) before the records are collected: a program that the
+    agent started in a session of its own would otherwise go on changing the project or its packages while they are read.  Returns
+    the command lines of the live processes found, so that the record shows whether any was left."""
+    me, found = os.getpid(), {}
+    for _ in range(5):
+        live = []
+        for d in os.listdir("/proc"):
+            if not d.isdigit() or int(d) == me:
+                continue
+            try:
+                state = Path(f"/proc/{d}/stat").read_text().rsplit(")", 1)[1].split()[0]
+                cmd = Path(f"/proc/{d}/cmdline").read_bytes().replace(b"\0", b" ").decode(errors="replace").strip()
+            except (OSError, IndexError):
+                continue
+            if state != "Z":
+                live.append(int(d))
+                found.setdefault(int(d), cmd[:200])
+        for pid in live:
+            try:
+                os.kill(pid, signal.SIGKILL)
+            except (ProcessLookupError, PermissionError):
+                pass
+        try:
+            while os.waitpid(-1, os.WNOHANG)[0] > 0:
+                pass
+        except ChildProcessError:
+            pass
+        if not live:
+            break
+        time.sleep(0.2)
+    return [found[k] for k in sorted(found)]
 
 
 def installed_anywhere() -> dict:
@@ -208,6 +243,10 @@ def main():
     finally:
         stop_guard(guard)
         run["seconds"], run["finished_utc"], run["exit"] = round(time.time() - t0, 1), now(), code
+        try:
+            run["leftover_processes"] = kill_leftovers()
+        except Exception as e:
+            run["post_run_errors"].append(f"leftovers: {type(e).__name__}: {str(e)[:200]}")
         # everything below must not stop meta.json from being written
         for name, step in (("installed", lambda: (WORK / "installed.json").write_text(json.dumps(installed_anywhere(), indent=1) + "\n")),
                            ("project-after", lambda: shutil.copytree(PROJECT, WORK / "project-after", symlinks=True,
