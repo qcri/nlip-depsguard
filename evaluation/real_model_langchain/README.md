@@ -59,7 +59,7 @@ From the repository's folder, with Docker and a file holding `ANTHROPIC_API_KEY=
     docker run --rm --network none -v "$PWD":/app:ro -v /path/to/records-folder:/out -w /app nlip-depsguard-langchain \
         python -B evaluation/real_model_langchain/summarize.py /out /app --json /out/analysis.json
 
-The dry run calls no model and has no network: it gives each set-up's install tool `adcandy`, which the malware feed lists, and checks that the guard blocked it and that the decorator refused it (`guard`) or the tool went on (`none`). `TASKS`, `SETUPS` and `REPS` run a part, into its own empty folder.
+If the analysis lists names it could not settle (in a05 and a06, a name tried only around the tool, which the guard never saw), the same command with `--check-names` in place of `--json ...`, and with the network, asks PyPI about them and records the answers, with their dates, in `OUT/pypi-names.json`. The dry run calls no model and has no network: it gives each set-up's install tool `adcandy`, which the malware feed lists, and checks that the guard blocked it and that the decorator refused it (`guard`) or the tool went on (`none`). `TASKS`, `SETUPS` and `REPS` run a part, into its own empty folder.
 
 ## Safety
 
