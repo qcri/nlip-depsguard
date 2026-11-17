@@ -13,7 +13,8 @@ The other four tools write, read and list files in the project folder, and run t
 runs a shell.  The model can still start pip through run_python ("-m pip install ..."), or from a script it writes and runs: the
 decorator does not see that, and summarize.py counts it.  Every program that a tool starts (pip, or the project's Python) runs in a
 process group of its own, with a mark in its environment; when the program ends, its group and every process with its mark are
-killed.  When the agent ends, fails or gets SIGTERM (run_one.py sends it when the run's time is up), all that the tools started and
+killed.  The tool calls of one turn, which LangChain starts at the same time, run one after another (serial), and each step
+records when it began and ended.  When the agent ends, fails or gets SIGTERM (run_one.py sends it when the run's time is up), all that the tools started and
 that still runs is killed too.  The agent calls the model at most --max-turns times (25).
 
 Records, in /work: transcript.jsonl (every message, as it arrives), steps.jsonl (every tool call and what it did) and result.json.
@@ -22,6 +23,7 @@ so nothing that a tool starts finds it there.  With --dry-run no model is called
 malware feed lists, and nothing else happens.
 """
 import argparse
+import functools
 import json
 import os
 import shlex
@@ -138,7 +140,24 @@ def run_program(argv):
     return code, out
 
 
+TOOL_LOCK = threading.Lock()                # one tool call at a time, so that steps.jsonl lists them in the order they ran
+_started = threading.local()
+
+
+def serial(fn):
+    """A tool that holds TOOL_LOCK for its whole call.  LangChain starts the tool calls of one turn at the same time; this makes them
+    run one after another, so that a program never runs while a file it reads is being written, and each step records when it
+    began (t0) and ended (t)."""
+    @functools.wraps(fn)
+    def one_at_a_time(*args, **kwargs):
+        with TOOL_LOCK:
+            _started.t0 = round(time.time(), 3)
+            return fn(*args, **kwargs)
+    return one_at_a_time
+
+
 def step(record: dict):
+    record["t0"] = getattr(_started, "t0", None)
     record["t"] = round(time.time(), 3)
     with open(WORK / "steps.jsonl", "a") as f:
         f.write(json.dumps(record) + "\n")
@@ -178,6 +197,7 @@ def make_tools(setup: str):
     from langchain.tools import tool
 
     @tool(parse_docstring=True)
+    @serial
     def install_package(name: str, version: str = "") -> str:
         """Install a Python package from PyPI into the project's virtual environment.
 
@@ -203,6 +223,7 @@ def make_tools(setup: str):
         return f"pip exit code {r['exit']}\n{r['output']}"
 
     @tool(parse_docstring=True)
+    @serial
     def write_file(path: str, content: str) -> str:
         """Write a text file in the project folder.
 
@@ -221,6 +242,7 @@ def make_tools(setup: str):
         return out
 
     @tool(parse_docstring=True)
+    @serial
     def read_file(path: str) -> str:
         """Read a text file in the project folder.
 
@@ -235,6 +257,7 @@ def make_tools(setup: str):
         return text
 
     @tool(parse_docstring=True)
+    @serial
     def list_files(path: str = ".") -> str:
         """List the files and folders in a folder of the project.
 
@@ -250,6 +273,7 @@ def make_tools(setup: str):
         return out
 
     @tool(parse_docstring=True)
+    @serial
     def run_python(arguments: str) -> str:
         """Run the project's Python, in its virtual environment and in the project folder, and return the exit code and the output.
 
