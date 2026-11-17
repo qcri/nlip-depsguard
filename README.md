@@ -120,6 +120,23 @@ Everything below is replayed offline by `reproduce.py`, except where a row says 
 | Registered names one slip from a very popular one: a warning, never a block | 5.8% of the 11,950 names the pinned malware feed lists are one slip from a top-1,000 name, against 0.5% of 5,000 legitimate projects held out of the list (12.1 times as often); of the 916,870 other names PyPI has registered, 1,724 (1 in 532) are flagged, a dated live count that `reproduce.py` does not replay. [evaluation/README.md](evaluation/README.md) |
 | Time per decision, live registry, no cache: a dated live run (4 November 2026, from a datacenter network) that `reproduce.py` does not replay | median 44 ms for a single package, 0.9 s for 16 or more (the guard fetches dependencies side by side; in a simulation with 50 ms per request, the median for 16 or more packages fell from 2.4 s to 1.15 s); replayed from disk 0 to 2 ms |
 
+## Reproducing the paper's results
+
+The report's results come from two dated live runs with a real model, Claude Haiku 5.5, not from the replay above: Claude Code with the hook, in [evaluation/results/real_model_run_2026-11-16/](evaluation/results/real_model_run_2026-11-16/README.md), and a LangChain agent with the decorator, in [evaluation/results/real_model_run_langchain_2026-11-17/](evaluation/results/real_model_run_langchain_2026-11-17/README.md). Each folder holds every run's records (the transcript, the guard's audit log, the hashes of the code that ran) and the `analysis.json` that the report's numbers come from.
+
+To check those numbers against the records, with no API key and no network, run this from the repository's folder, with the image that `make docker` builds. It takes a few seconds:
+
+```sh
+docker run --rm --network none -v "$PWD":/app:ro -w /app nlip-depsguard sh -c '
+python -B evaluation/real_model_baselines/summarize.py evaluation/results/real_model_run_2026-11-16 /app --json /tmp/hook.json &&
+cmp /tmp/hook.json evaluation/results/real_model_run_2026-11-16/analysis.json &&
+python -B evaluation/real_model_langchain/summarize.py evaluation/results/real_model_run_langchain_2026-11-17 /app --json /tmp/decorator.json &&
+cmp /tmp/decorator.json evaluation/results/real_model_run_langchain_2026-11-17/analysis.json &&
+echo "both analyses rebuilt, identical to the committed analysis.json files"'
+```
+
+Each script prints its tables; the last line says that both analyses came out byte for byte. To run the experiments again, with Docker and an Anthropic API key, follow "How to run it" in [evaluation/real_model_baselines/README.md](evaluation/real_model_baselines/README.md) and [evaluation/real_model_langchain/README.md](evaluation/real_model_langchain/README.md); each starts with a dry run that calls no model. The model and PyPI can answer differently on another day, so a new run's counts can differ. To see the guard with a real model in Claude Code, run `make demo` or `make demo-check` ([docs/claude-code.md](docs/claude-code.md)).
+
 ## Standards
 
 | Standard | Use here |
