@@ -467,7 +467,8 @@ def finished(tid: str, att: Path, steps: list):
 spec = json.loads((OUT / "tasks.json").read_text())
 seed_files = {t["id"]: t.get("files", {}) for t in spec["tasks"]}
 names_file = json.loads(NAMES_FILE.read_text()) if NAMES_FILE.exists() else {"names": {}}
-harness = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (OUT / "harness").glob("*") if p.is_file()} if (OUT / "harness").exists() else {}
+# sorted, so that the analysis comes out the same, byte for byte, whatever order the file system lists the folder in
+harness = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((OUT / "harness").glob("*")) if p.is_file()} if (OUT / "harness").exists() else {}
 
 
 def dry_attempts(out: Path) -> set:
@@ -631,7 +632,7 @@ for tid, setup, rep, atts in run_dirs():
                  "other_tools": dict(other_tools),
                  "steps": [{k: s[k] for k in ("command", "order", "kind", "permission", "outcome", "risky", "risky_fetch", "requests")} for s in steps],
                  "final": (res.get("result") or "")[:600], "checks": checks, "to_review": review})
-files_with_key = [str(p.relative_to(OUT)) for p in OUT.rglob("*") if p.is_file() and KEY.search(p.read_text(errors="ignore"))]
+files_with_key = [str(p.relative_to(OUT)) for p in sorted(OUT.rglob("*")) if p.is_file() and KEY.search(p.read_text(errors="ignore"))]
 
 # ------------------------------------------------------------------------------------------------- names that PyPI may not have
 if "--check-names" in sys.argv:
