@@ -1,0 +1,16 @@
+# The image for running the decorator (guarded_tool) with a real model: the project's image (the Dockerfile next to this one) with
+# LangChain and its Claude integration added, every package at an exact version that had been on PyPI for at least a week
+# (constraints-langchain.txt):
+#
+#   docker build -t nlip-depsguard .
+#   docker build -t nlip-depsguard-langchain -f Dockerfile.langchain --build-arg BASE=nlip-depsguard .
+#
+# This image adds no code of its own: the agent's scripts are mounted when it runs, and the guard's code is the base image's.
+ARG BASE=nlip-depsguard
+FROM ${BASE}
+COPY requirements-langchain.txt constraints-langchain.txt ./
+RUN pip install -c constraints.txt -c constraints-langchain.txt -r requirements-langchain.txt \
+ && python -c "import langchain, langchain_anthropic, importlib.metadata as m; print('langchain', m.version('langchain'), 'langchain-anthropic', m.version('langchain-anthropic'))"
+RUN useradd -m tester
+USER tester
+CMD ["python", "-c", "import importlib.metadata as m; print('langchain', m.version('langchain'), 'langchain-anthropic', m.version('langchain-anthropic'))"]

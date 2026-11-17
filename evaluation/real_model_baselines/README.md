@@ -95,7 +95,7 @@ From the repository's folder, with Docker and a file holding `ANTHROPIC_API_KEY=
 
 `TASKS`, `SETUPS` and `REPS` run a part, into its own empty folder: for example, `TASKS=a09-old-dependency REPS=1`.
 
-The dry run calls no model, needs no key and has no network. It sets each run up and gives the set-up's hook one install that the malware feed blocks. It then checks the result: the real hook must refuse the install, and the record-only hook must let it through and keep the guard's block. It prints PASS or FAIL for each run.
+The dry run calls no model, needs no key and has no network. It sets each run up and gives the set-up's hook one install that the malware feed blocks. It then checks the result: the real hook must refuse the install, and the record-only hook must let it through and keep the guard's block. It prints PASS or FAIL for each run. `summarize.py` lists a dry run apart and never counts it, and an analysis that holds one is not `CLEAN`.
 
 `OUT` must be an empty folder outside the repository. Then, in the repository's container:
 
