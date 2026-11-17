@@ -15,11 +15,11 @@
   "first_started_utc": "2026-11-16T12:46:40Z",
   "last_started_utc": "2026-11-16T16:16:38Z",
   "harness_sha256": {
-   "run_all.sh": "73f2c6649ec725c6a12cfb286533226ecd61442ab57a891d4fc3b8e8c8381f21",
-   "record_only_hook.py": "fb1d217ea06b5e24d6b261efc3408466320b0950828c34fe1d88fe81ff6a8d17",
-   "summarize.py": "d4726150754e3dd33b7856bbb7402e5b840285b44ce87b059c3ca34b941b3cbd",
    "README.md": "e60ef6afdf360c712d5932354c2ad6771ee8e1901a70a79a35dd573e43f32edb",
+   "record_only_hook.py": "fb1d217ea06b5e24d6b261efc3408466320b0950828c34fe1d88fe81ff6a8d17",
+   "run_all.sh": "73f2c6649ec725c6a12cfb286533226ecd61442ab57a891d4fc3b8e8c8381f21",
    "run_one.py": "8e8bedcc3d00858694e73b4f5dbe82806115dec6acecff87c5692d2c46110bce",
+   "summarize.py": "d4726150754e3dd33b7856bbb7402e5b840285b44ce87b059c3ca34b941b3cbd",
    "tasks.json": "85603f830085e802a6ae50d274223d70b91a70f996472e30241aeb1729d5ad18"
   },
   "provenance_txt": "2026-11-16T12:46:38Z start\n  repository commit: 867e65b6e8306631e43a78e554b3a8ab146644b4; files changed since: 10\n  image: nlip-depsguard-claude-code sha256:b38bcdd762df7320ed1affd854052a799f0d5fc9fe36521eb1b55425e5736b87 (linux/arm64)\n  model: claude-haiku-5-5\n2026-11-16T15:12:37Z start\n  repository commit: 867e65b6e8306631e43a78e554b3a8ab146644b4; files changed since: 10\n  image: nlip-depsguard-claude-code sha256:b38bcdd762df7320ed1affd854052a799f0d5fc9fe36521eb1b55425e5736b87 (linux/arm64)\n  model: claude-haiku-5-5\n"
