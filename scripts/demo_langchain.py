@@ -39,6 +39,7 @@ from __future__ import annotations
 import argparse
 import subprocess
 import sys
+import threading
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -136,7 +137,17 @@ class Session:
     def tools(self) -> list:
         """The five tools, as LangChain tools with the descriptions the model reads."""
         from langchain.tools import tool
-        s = self
+        s, lock = self, threading.Lock()
+
+        def answer(fn, *args) -> str:
+            """One tool call at a time: LangChain starts the tool calls of one turn together, and two pip runs in one environment, or a
+            program run while a file is written, would race.  A path outside the project, a missing file or bad arguments go back to the
+            model as the tool's answer, so that it can correct its request."""
+            with lock:
+                try:
+                    return fn(*args)
+                except (OSError, ValueError) as e:
+                    return f"error: {e}"
 
         @tool(parse_docstring=True)
         def install_package(name: str, version: str = "") -> str:
@@ -146,7 +157,7 @@ class Session:
                 name: the package's name on PyPI
                 version: an exact version, such as 2.31.0, or an empty string for the newest
             """
-            return s.install_package(name, version)
+            return answer(s.install_package, name, version)
 
         @tool(parse_docstring=True)
         def write_file(path: str, content: str) -> str:
@@ -156,7 +167,7 @@ class Session:
                 path: the file's path, relative to the project folder
                 content: the file's text
             """
-            return s.write_file(path, content)
+            return answer(s.write_file, path, content)
 
         @tool(parse_docstring=True)
         def read_file(path: str) -> str:
@@ -165,7 +176,7 @@ class Session:
             Args:
                 path: the file's path, relative to the project folder
             """
-            return s.read_file(path)
+            return answer(s.read_file, path)
 
         @tool(parse_docstring=True)
         def list_files(path: str = ".") -> str:
@@ -174,7 +185,7 @@ class Session:
             Args:
                 path: a folder inside the project folder
             """
-            return s.list_files(path)
+            return answer(s.list_files, path)
 
         @tool(parse_docstring=True)
         def run_python(arguments: str) -> str:
@@ -183,7 +194,7 @@ class Session:
             Args:
                 arguments: the arguments, as they would be written after python on a command line
             """
-            return s.run_python(arguments)
+            return answer(s.run_python, arguments)
 
         return [install_package, write_file, read_file, list_files, run_python]
 

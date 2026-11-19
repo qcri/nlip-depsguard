@@ -78,3 +78,16 @@ def test_make_demo_langchain_builds_the_langchain_image_and_mounts_the_key_file_
     assert lines[1:3] == ["docker build -t nlip-depsguard .",
                           "docker build -t nlip-depsguard-langchain -f Dockerfile.langchain --build-arg BASE=nlip-depsguard ."], lines
     assert lines[3] == f'docker run -it --rm -v "{ROOT}/.env":/secret/.env:ro nlip-depsguard-langchain python scripts/demo_langchain.py', lines[3]
+
+
+def test_the_agents_tools_answer_a_bad_path_or_a_missing_file_with_an_error_and_take_turns(tmp_path):
+    """At the tool boundary, an error goes back to the model as the tool's answer, and the demo goes on.  Needs LangChain, which the image
+    of Dockerfile.langchain has."""
+    pytest.importorskip("langchain")
+    (tmp_path / "project").mkdir()
+    session = demo.Session(tmp_path / "project", "http://127.0.0.1:1", out=lambda s: None)
+    tools = {t.name: t for t in session.tools()}
+    assert tools["read_file"].invoke({"path": "missing.txt"}).startswith("error: ")
+    assert tools["write_file"].invoke({"path": "../outside.txt", "content": "x"}) == "error: that path is outside the project folder"
+    assert not (tmp_path / "outside.txt").exists()
+    assert tools["run_python"].invoke({"arguments": "-c 'unclosed"}).startswith("error: ")
