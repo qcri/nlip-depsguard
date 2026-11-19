@@ -1,0 +1,13 @@
+# The image for examples/agno_install.py: the project's image (the Dockerfile next to this one) with Agno and the Anthropic client added
+# (requirements-agno.txt).  `make demo-agno` builds it and runs the example in it, with the guard in the same container:
+#
+#   docker build -t nlip-depsguard .
+#   docker build -t nlip-depsguard-agno -f Dockerfile.agno --build-arg BASE=nlip-depsguard .
+#   docker run --rm -v "$PWD/.env":/secret/.env:ro nlip-depsguard-agno sh examples/agno_in_container.sh "install requests version 2.19.0"
+ARG BASE=nlip-depsguard
+FROM ${BASE}
+COPY requirements-agno.txt ./
+RUN pip install -c constraints.txt -r requirements-agno.txt \
+ && python -c "import importlib.metadata as m; print('agno', m.version('agno'), 'anthropic', m.version('anthropic'))"
+COPY examples examples/
+CMD ["sh", "examples/agno_in_container.sh"]

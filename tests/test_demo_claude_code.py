@@ -357,7 +357,7 @@ def test_the_demo_targets_mount_the_key_file_read_only_pass_no_key_and_take_the_
         assert ' -v "$(CURDIR)/.env":/secret/.env:ro ' in line and "--env-file" not in line and " -e " not in line, line
         assert "--network none" not in line and line.endswith("$(DEMO_MODEL)"), line
     assert re.search(r"^DEMO_MODEL = \$\(if \$\(filter command line,\$\(origin MODEL\)\), --model \$\(MODEL\)\)$", text, re.M)
-    assert re.search(r"^NEED_ENV = @test -f \.env \|\|", text, re.M) and text.count("\t$(NEED_ENV)\n") == 3
+    assert re.search(r"^NEED_ENV = @test -f \.env \|\|", text, re.M) and text.count("\t$(NEED_ENV)\n") == len(re.findall(r"^\tdocker run .*\.env", text, re.M))
 
 
 @pytest.mark.skipif(shutil.which("make") is None, reason="make is not installed")
