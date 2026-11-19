@@ -2,8 +2,8 @@
 """
 demo_claude_code.py - the live demo: Claude Code, with the guard in front of its shell, installing packages from PyPI.
 
-    make demo           a Claude Code session in the container: ask it to install packages, and see what the guard decides
-    make demo-check     four fixed installs, one after the other, with nobody asked; prints what the guard decided and what pip installed
+    make demo-claude           a Claude Code session in the container: ask it to install packages, and see what the guard decides
+    make demo-claude-check     four fixed installs, one after the other, with nobody asked; prints what the guard decided and what pip installed
 
 Both run this script in the demo's image (Dockerfile.claude-code: the project's image with Claude Code 2.1.318 added), with the network
 on and the key file mounted read only, for example:
@@ -23,7 +23,7 @@ What it does, all inside the container:
   5. runs Claude Code in the project folder.  Afterwards it lists the guard's decisions from the audit log and checks the log's hash chain.
 
 The key.  `.env` in the repository folder holds the line ANTHROPIC_API_KEY=... (copy .env.example to make it).  Git and `docker build`
-leave that file out (.gitignore, .dockerignore); `make demo` mounts it, read only, when the container starts, so it is never part of the
+leave that file out (.gitignore, .dockerignore); `make demo-claude` mounts it, read only, when the container starts, so it is never part of the
 image.  Claude Code reads it through apiKeyHelper, so it is in no environment variable, and the commands the agent runs (and the install
 scripts of what they install) do not get it with their environment.  With a key in the environment, this script stops.  A command could
 still read the mounted file: use a key made for the demo, with a low spending limit.
@@ -176,7 +176,7 @@ def port_taken(port: int) -> bool:
 
 def busy(port: int) -> str:
     return (f"something already listens on 127.0.0.1:{port}, where the demo starts its guard (another demo, or make serve, which uses "
-            "that port too): stop it, or run the demo in its own container (make demo)")
+            "that port too): stop it, or run the demo in its own container (make demo-claude)")
 
 
 def start_guard(demo: Path, port: int = PORT):
@@ -332,7 +332,7 @@ def run(a) -> int:
         return 0
     refuse_key_in_environment(os.environ)
     if not (a.check or a.ask or a.self_check) and not sys.stdin.isatty():
-        raise DemoError("the session needs a terminal: start the container with docker run -it (make demo does), or use --check")
+        raise DemoError("the session needs a terminal: start the container with docker run -it (make demo-claude does), or use --check")
     key_file = Path(a.key_file).expanduser().resolve()      # apiKeyHelper runs in another folder, so the path must not be relative
     if not a.self_check:
         read_key(key_file)                                  # stop now, before anything starts, if there is no key to use
@@ -475,7 +475,7 @@ def main(argv=None) -> int:
     mode.add_argument("--self-check", action="store_true", help="start the guard and ask it one question through the hook; no key needed")
     mode.add_argument("--print-key", metavar="FILE", help="print the key in FILE (what apiKeyHelper runs)")
     ap.add_argument("--model", default="haiku", help="the model Claude Code uses (default: haiku, so that a demo costs cents)")
-    ap.add_argument("--key-file", default=str(KEY_FILE), help="the .env file with the key (default: /secret/.env, where make demo mounts it)")
+    ap.add_argument("--key-file", default=str(KEY_FILE), help="the .env file with the key (default: /secret/.env, where make demo-claude mounts it)")
     ap.add_argument("--home", help="where the demo makes its folder, nlip-demo (default: the home folder)")
     a = ap.parse_args(argv)
     try:

@@ -11,7 +11,7 @@ __pycache__
 **/__pycache__
 **/*.pyc
 **/.DS_Store
-# The demo's key file, and the copies an editor leaves next to it (vim, emacs, nano): make demo hands the file to the container when it
+# The demo's key file, and the copies an editor leaves next to it (vim, emacs, nano): make demo-claude hands the file to the container when it
 # starts, so neither may ever be built into an image.
 **/.env
 **/.env~

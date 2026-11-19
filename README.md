@@ -18,10 +18,10 @@ critical flaw one level down        block     critical advisory in transitive de
 
 (Shortened output of a run on 4 November 2026. The registry part changes as PyPI changes; the advisory data is the pinned snapshot `8fd3fbe55c23`.)
 
-And inside a real agent, with a real model: you need Docker and an Anthropic API key. Put the key in `.env` (`cp .env.example .env`, then put the key after `ANTHROPIC_API_KEY=`) and run `make demo`: in a container, it starts the guard and Claude Code 2.1.318 with the hook in its settings, and opens a Claude Code session in which you ask it to install packages. `make demo-check` runs four fixed installs instead, with nobody asked:
+And inside a real agent, with a real model: you need Docker and an Anthropic API key. Put the key in `.env` (`cp .env.example .env`, then put the key after `ANTHROPIC_API_KEY=`) and run `make demo-claude`: in a container, it starts the guard and Claude Code 2.1.318 with the hook in its settings, and opens a Claude Code session in which you ask it to install packages. `make demo-claude-check` runs four fixed installs instead, with nobody asked:
 
 ```
-$ make demo-check
+$ make demo-claude-check
 [1/4] an old release with known advisories: pip install requests==2.19.0
       guard:     BLOCK requests==2.19.0: requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1...
       installed: nothing
@@ -39,6 +39,8 @@ The model's cost, as Claude Code reported it: $0.0053 for 4 request(s), with the
 
 (Shortened output of a run on 15 November 2026. Left out: the image builds before it, the lines with what Claude Code said, and, at the end, the guard's decisions as its audit log lists them and the check of the log's hash chain, which found it intact. PyPI's answers and the model's words change from day to day. No log of the run is stored.) Nothing is installed on your machine, and your own Claude Code is not touched. The key never goes into an image, and the commands the agent runs do not get it in their environment: [docs/claude-code.md](docs/claude-code.md), "The demo, in a container".
 
+`make demo-langchain` does the same for the decorator, with the same `.env`: in a container, it starts the guard and an agent built with LangChain whose install tool is wrapped by `guarded_tool`, and gives you a prompt. Each install prints what the agent asked for, the guard's decision and its first reason, and whether pip ran; on a warning the install does not run, since nobody is asked there. The model is Claude Haiku 5.5 unless `MODEL` names another (`make demo-langchain MODEL=...`). `python scripts/demo_langchain.py --dry-run` in that image calls no model: it asks the install tool for `adcandy`, a release the malware feed lists, and checks that pip did not run (`tests/test_demo_langchain.py`).
+
 ## Where it sits
 
 One security function at the tool boundary, where an agent calls outside tools and models: a Type-3 security extension, the hackathon page's name for such a check (its Figure 1). It has two parts. The guard decides. The adapter, at the tool boundary, asks the guard before each install and carries out its answer. There are two adapters, and the hook does not use the decorator:
@@ -50,7 +52,7 @@ Claude Code gets a hook, not the decorator, because it has no install function t
 
 | Figure 1 | Here |
 |---|---|
-| Agent | a coding agent, unchanged. Run with the guard and a real model, Claude Haiku 5.5: Claude Code 2.1.318, in the demo (`make demo`) and in 189 runs with the hook ([evaluation/real_model_baselines/](evaluation/real_model_baselines/README.md)); and an agent built with LangChain, in 126 runs with the decorator ([evaluation/real_model_langchain/](evaluation/real_model_langchain/README.md)). The decorator is also tested around a stand-in install tool, in front of the real guard service (`test_agents.py`) |
+| Agent | a coding agent, unchanged. Run with the guard and a real model, Claude Haiku 5.5: Claude Code 2.1.318, in the demo (`make demo-claude`) and in 189 runs with the hook ([evaluation/real_model_baselines/](evaluation/real_model_baselines/README.md)); and an agent built with LangChain, in 126 runs with the decorator ([evaluation/real_model_langchain/](evaluation/real_model_langchain/README.md)). The decorator is also tested around a stand-in install tool, in front of the real guard service (`test_agents.py`) |
 | Type-3 security extension | the adapter (above), and the guard: a separate NLIP service ([nlip_depsguard/guard_server.py](nlip_depsguard/guard_server.py)) on `nlip_sdk` and `nlip_server` 0.1.3, unmodified |
 | NLIP messages | request: an install command or an `install_request` JSON part; reply: text plus a `verdict` part, and a `cyclonedx` part on request |
 | Tool call | the install: `pip install X`, or a shell command that contains one; it runs only when the adapter lets it (above) |
@@ -67,7 +69,7 @@ docker build -t nlip-depsguard .
 docker run --rm --network none nlip-depsguard      # about three minutes, no network: every committed result must come out again, then the tests
 ```
 
-It ends with `reproduced: every committed result comes out again` and exit status 0. `make docker` runs both commands. The build needs the network once, to install the packages; the run needs none, and `--network none` shows that nothing is fetched. A few tests need a tool the image does not have (`make`, the `openssl` command, a second Python, and for one test of the demo the `claude` command) and are skipped there, each saying so. The live demo with a real model, `make demo`, runs in this image with Claude Code 2.1.318 added (`Dockerfile.claude-code`; above).
+It ends with `reproduced: every committed result comes out again` and exit status 0. `make docker` runs both commands. The build needs the network once, to install the packages; the run needs none, and `--network none` shows that nothing is fetched. A few tests need a tool the image does not have (`make`, the `openssl` command, a second Python, and for one test of the demo the `claude` command) and are skipped there, each saying so. The live demo with a real model, `make demo-claude`, runs in this image with Claude Code 2.1.318 added (`Dockerfile.claude-code`; above).
 
 `reproduce.py` replays 5,648 recorded decisions from recorded registry answers and the pinned advisory snapshot. It exits with status 0 only if each of eight checks gives exactly what is committed (decisions, install-command forms, registry outage, package identifiers and bills of materials, the documentation's example messages, the simulated time saved by fetching dependencies side by side, the look-alike measurements, summary tables). With `--tests` it then runs the test suite. The code needs Python 3.10 or newer. Before the review of our code on 10 November 2026 it was tested on 3.10, 3.12, 3.13 and 3.14 (no logs of those runs are stored); the code as changed since was replayed on 3.13, in the container of `make docker` (14 November 2026). The packages of `requirements-validate.txt`, installed in the image and by each set-up of the next section, let it also check the bills of materials against the official CycloneDX JSON schemas and the identifiers against the reference Package-URL parser; without them those two checks are skipped and the output says so.
 
@@ -135,7 +137,7 @@ cmp /tmp/decorator.json evaluation/results/real_model_run_langchain_2026-11-17/a
 echo "both analyses rebuilt, identical to the committed analysis.json files"'
 ```
 
-Each script prints its tables; the last line says that both analyses came out byte for byte. To run the experiments again, with Docker and an Anthropic API key, follow "How to run it" in [evaluation/real_model_baselines/README.md](evaluation/real_model_baselines/README.md) and [evaluation/real_model_langchain/README.md](evaluation/real_model_langchain/README.md); each starts with a dry run that calls no model. The model and PyPI can answer differently on another day, so a new run's counts can differ. To see the guard with a real model in Claude Code, run `make demo` or `make demo-check` ([docs/claude-code.md](docs/claude-code.md)).
+Each script prints its tables; the last line says that both analyses came out byte for byte. To run the experiments again, with Docker and an Anthropic API key, follow "How to run it" in [evaluation/real_model_baselines/README.md](evaluation/real_model_baselines/README.md) and [evaluation/real_model_langchain/README.md](evaluation/real_model_langchain/README.md); each starts with a dry run that calls no model. The model and PyPI can answer differently on another day, so a new run's counts can differ. To see the guard with a real model in Claude Code, run `make demo-claude` or `make demo-claude-check` ([docs/claude-code.md](docs/claude-code.md)).
 
 ## Standards
 
@@ -164,9 +166,10 @@ Each script prints its tables; the last line says that both analyses came out by
 | `docs/` | the two standards documents, the page on Claude Code and the example NLIP messages, which `docs/make_examples.py` makes from the real code |
 | `scripts/validate_snapshot.py`, `validation/` | checks of the snapshot against PyPI's and OSV's own advisory lists |
 | `scripts/live_check.py`, `scripts/demo_snapshot.py` | live comparison of the three backends (`snapshot`, `pypi`, `depsdev`), and the demo above |
-| `scripts/demo_claude_code.py`, `.env.example` | the live demo with a real model (`make demo`, `make demo-check`): the guard and Claude Code in one container, the key read from `.env`. [docs/claude-code.md](docs/claude-code.md) |
+| `scripts/demo_claude_code.py`, `.env.example` | the live demo with a real model (`make demo-claude`, `make demo-claude-check`): the guard and Claude Code in one container, the key read from `.env`. [docs/claude-code.md](docs/claude-code.md) |
+| `scripts/demo_langchain.py` | the live demo of the decorator with a real model (`make demo-langchain`): the guard and a LangChain agent whose install tool is wrapped by `guarded_tool`, in the image of `Dockerfile.langchain` |
 | `tests/` | the tests; `python -m pytest -q` runs them offline (`pytest.ini` points it there). `test_nlip_facts.py` checks what the code relies on in `nlip_sdk` and `nlip_server` |
-| `Dockerfile`, `Dockerfile.claude-code`, `Makefile`, `requirements*.txt`, `constraints.txt` | the container (`make docker`), and the same with Claude Code 2.1.318 added, for the live demo (`make demo`, `make demo-check`); `make reproduce` and `make reproduce-uv` (set up an environment and replay everything), `make test`, `make serve`, `make hook`; the requirements to run, to validate the standards output with the official checkers, and to rebuild the snapshot; the exact version of every package (`make constraints` pins them again) |
+| `Dockerfile`, `Dockerfile.claude-code`, `Makefile`, `requirements*.txt`, `constraints.txt` | the container (`make docker`), and the same with Claude Code 2.1.318 added, for the live demo (`make demo-claude`, `make demo-claude-check`); `make reproduce` and `make reproduce-uv` (set up an environment and replay everything), `make test`, `make serve`, `make hook`; the requirements to run, to validate the standards output with the official checkers, and to rebuild the snapshot; the exact version of every package (`make constraints` pins them again) |
 
 ## What it does not do
 
