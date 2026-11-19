@@ -60,6 +60,8 @@ The records of the run of 17 November 2026, copied in with [`../real_model_basel
 
 ## How to run it
 
+To try the agent by hand instead, typing the requests yourself, run `make demo-langchain` from the repository's folder (the README, "See it work"): the same decorator, with a smaller agent made for the demo (`scripts/demo_langchain.py`).
+
 From the repository's folder, with Docker and a file holding `ANTHROPIC_API_KEY=...`:
 
     docker build -t nlip-depsguard .

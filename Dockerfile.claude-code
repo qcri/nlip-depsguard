@@ -1,5 +1,5 @@
-# The image of the live demo: the project's image (the Dockerfile next to this one) with Node.js and Claude Code 2.1.318 added.  `make demo`
-# and `make demo-check` build it and run the demo in it, with the network on and the key file mounted read only
+# The image of the live demo: the project's image (the Dockerfile next to this one) with Node.js and Claude Code 2.1.318 added.  `make demo-claude`
+# and `make demo-claude-check` build it and run the demo in it, with the network on and the key file mounted read only
 # (scripts/demo_claude_code.py):
 #
 #   docker build -t nlip-depsguard .

@@ -19,9 +19,14 @@
 # .env.example).  The container gets that file, read only, when it starts, so the key is never
 # part of an image (scripts/demo_claude_code.py says how the key is kept away from the commands the agent runs):
 #
-#   make demo                             a Claude Code session in the container: ask it to install packages and see what the guard decides
-#   make demo-check                       four fixed installs, with nobody asked: what the guard decided and what pip installed
-#   make demo MODEL=sonnet                another model (the demo uses haiku unless MODEL is given on the command line)
+#   make demo-claude                      a Claude Code session in the container: ask it to install packages and see what the guard decides
+#   make demo-claude-check                four fixed installs, with nobody asked: what the guard decided and what pip installed
+#   make demo-claude MODEL=sonnet         another model (the demo uses haiku unless MODEL is given on the command line)
+#
+# The same for the decorator: a LangChain agent whose install tool is wrapped by guarded_tool, in the image of `make docker` with
+# LangChain added (Dockerfile.langchain), with the same key file:
+#
+#   make demo-langchain                   a session in the container: ask the agent to install packages and see what the guard decides
 
 PYTHON ?= python3
 VENV   ?= .venv
@@ -31,7 +36,7 @@ UVVENV ?= .venv-uv
 IMAGE  ?= nlip-depsguard
 INSTALL = -c constraints.txt -r requirements.txt -r requirements-validate.txt pytest
 
-.PHONY: help docker demo demo-check reproduce reproduce-uv test serve hook constraints clean
+.PHONY: help docker demo-claude demo-claude-check demo-langchain reproduce reproduce-uv test serve hook constraints clean
 .DEFAULT_GOAL := help
 
 help:
@@ -41,8 +46,9 @@ help:
 	@echo "make test                the test suite only (after make reproduce, or any other set-up)"
 	@echo "make serve               the NLIP service on 127.0.0.1:8765, deciding from the pinned advisory snapshot"
 	@echo "make hook                print the entry that puts the guard in front of Claude Code's shell"
-	@echo "make demo                the live demo: Claude Code 2.1.318 and a real model in a container, with the guard in front of its shell (needs .env with an Anthropic API key)"
-	@echo "make demo-check          the same container: four fixed installs with nobody asked; prints what the guard decided and what pip installed (needs .env too)"
+	@echo "make demo-claude         the live demo: Claude Code 2.1.318 and a real model in a container, with the guard in front of its shell (needs .env with an Anthropic API key)"
+	@echo "make demo-claude-check   the same container: four fixed installs with nobody asked; prints what the guard decided and what pip installed (needs .env too)"
+	@echo "make demo-langchain      the live demo of the decorator: a LangChain agent and a real model in a container, its install tool wrapped by guarded_tool (needs .env too)"
 	@echo "make constraints         for maintainers: pin the version of every package again (needs uv and the network)"
 	@echo "make clean               remove the environments and the caches"
 
@@ -55,17 +61,23 @@ NEED_ENV = @test -f .env || { echo "make $@ needs the file .env with your Anthro
 # The model only when given on the command line: make would also take a MODEL that the shell happens to export.
 DEMO_MODEL = $(if $(filter command line,$(origin MODEL)), --model $(MODEL))
 
-demo:
+demo-claude:
 	$(NEED_ENV)
 	docker build -t $(IMAGE) .
 	docker build -t $(IMAGE)-claude-code -f Dockerfile.claude-code --build-arg BASE=$(IMAGE) .
 	docker run -it --rm -v "$(CURDIR)/.env":/secret/.env:ro $(IMAGE)-claude-code python scripts/demo_claude_code.py$(DEMO_MODEL)
 
-demo-check:
+demo-claude-check:
 	$(NEED_ENV)
 	docker build -t $(IMAGE) .
 	docker build -t $(IMAGE)-claude-code -f Dockerfile.claude-code --build-arg BASE=$(IMAGE) .
 	docker run --rm -v "$(CURDIR)/.env":/secret/.env:ro $(IMAGE)-claude-code python scripts/demo_claude_code.py --check$(DEMO_MODEL)
+
+demo-langchain:
+	$(NEED_ENV)
+	docker build -t $(IMAGE) .
+	docker build -t $(IMAGE)-langchain -f Dockerfile.langchain --build-arg BASE=$(IMAGE) .
+	docker run -it --rm -v "$(CURDIR)/.env":/secret/.env:ro $(IMAGE)-langchain python scripts/demo_langchain.py$(DEMO_MODEL)
 
 $(VENV)/.installed: requirements.txt requirements-validate.txt constraints.txt
 	@$(PYTHON) -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10 or newer is needed; use make docker or make reproduce-uv (neither needs a Python), or try: make reproduce PYTHON=python3.12")'

@@ -2,9 +2,9 @@
 
 None of these tests uses a model, and none needs the network: how the key is read from .env, that it is never put in an environment or a
 settings file, that the demo stops when a key is in the environment, that it never removes a folder it did not make, what it starts
-Claude Code with, what `make demo-check` counts, that the audit log is checked at the end, that git and `docker build` leave the key file
-out, what `make demo` runs, and the demo's image.  One test needs the `claude` command, which the demo's image has.  The demo itself, with
-a real model, needs a key and the network: `make demo-check` runs it (docs/claude-code.md).
+Claude Code with, what `make demo-claude-check` counts, that the audit log is checked at the end, that git and `docker build` leave the key file
+out, what `make demo-claude` runs, and the demo's image.  One test needs the `claude` command, which the demo's image has.  The demo itself, with
+a real model, needs a key and the network: `make demo-claude-check` runs it (docs/claude-code.md).
 """
 import argparse
 import importlib.util
@@ -182,6 +182,7 @@ def test_a_second_demo_stops_on_the_guards_port_before_it_touches_the_first_ones
     running = demo.prepare(tmp_path)                        # what the first demo made
     (running / "audit.jsonl").write_text("the first demo's log\n")
     with socket.socket() as s:                              # and the port its guard holds
+        s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)   # a guard that just stopped can leave the port waiting to close
         s.bind(("127.0.0.1", demo.PORT))
         s.listen()
         p = subprocess.run([sys.executable, str(SCRIPT), "--self-check", "--home", str(tmp_path)], capture_output=True, text=True,
@@ -216,7 +217,7 @@ def test_the_session_needs_a_terminal_and_says_so_before_anything_starts(tmp_pat
     assert not (tmp_path / "home").exists()
 
 
-# ---- the session that `make demo` opens, and what `make demo-check` counts -------------------------------------------------------
+# ---- the session that `make demo-claude` opens, and what `make demo-claude-check` counts -------------------------------------------------------
 
 class Terminal:
     def isatty(self):
@@ -225,7 +226,7 @@ class Terminal:
 
 @posix_only
 def test_the_session_starts_claude_code_in_the_project_with_the_hook_the_key_helper_and_no_key(tmp_path, monkeypatch):
-    """Everything `make demo` does before Claude Code takes over the terminal, with the real guard on the pinned snapshot: where the
+    """Everything `make demo-claude` does before Claude Code takes over the terminal, with the real guard on the pinned snapshot: where the
     session would start, with what, and in which environment.  The key file is given by a relative path, which apiKeyHelper, run from the
     project folder, could not find."""
     if not port_is_free(demo.PORT):
@@ -326,7 +327,7 @@ def test_the_audit_log_is_checked_at_the_end_even_when_its_decisions_cannot_be_r
     assert f"{audit}: " in out and out.rstrip().endswith("NOT INTACT"), out
 
 
-# ---- the key file stays out of git and of every image, what make demo runs, and the demo's image ---------------------------------
+# ---- the key file stays out of git and of every image, what make demo-claude runs, and the demo's image ---------------------------------
 
 EDITOR_COPIES = [".env~", ".env.save", "#.env#", "..env.swp", "..env.swo"]     # what vim, emacs and nano leave next to a file they edit
 
@@ -350,19 +351,19 @@ def test_the_key_file_and_an_editors_copies_of_it_stay_out_of_git_and_of_every_i
 def test_the_demo_targets_mount_the_key_file_read_only_pass_no_key_and_take_the_model_only_from_the_command_line():
     """Read from the Makefile's text, so that it holds where make is not installed (the images do not have it)."""
     text = (ROOT / "Makefile").read_text()
-    runs = re.findall(r"^\tdocker run .*scripts/demo_claude_code\.py.*$", text, re.M)
-    assert len(runs) == 2, runs
+    runs = re.findall(r"^\tdocker run .*scripts/demo_(?:claude_code|langchain)\.py.*$", text, re.M)
+    assert len(runs) == 3, runs
     for line in runs:
         assert ' -v "$(CURDIR)/.env":/secret/.env:ro ' in line and "--env-file" not in line and " -e " not in line, line
         assert "--network none" not in line and line.endswith("$(DEMO_MODEL)"), line
     assert re.search(r"^DEMO_MODEL = \$\(if \$\(filter command line,\$\(origin MODEL\)\), --model \$\(MODEL\)\)$", text, re.M)
-    assert re.search(r"^NEED_ENV = @test -f \.env \|\|", text, re.M) and text.count("\t$(NEED_ENV)\n") == 2
+    assert re.search(r"^NEED_ENV = @test -f \.env \|\|", text, re.M) and text.count("\t$(NEED_ENV)\n") == 3
 
 
 @pytest.mark.skipif(shutil.which("make") is None, reason="make is not installed")
 def test_make_demo_builds_the_demos_image_and_mounts_the_key_file_read_only_and_passes_no_key():
     env = {k: v for k, v in os.environ.items() if k not in ("MAKELEVEL", "MAKEFLAGS", "MFLAGS", "MODEL")}
-    for target, interactive, mode in (("demo", True, ""), ("demo-check", False, " --check")):
+    for target, interactive, mode in (("demo-claude", True, ""), ("demo-claude-check", False, " --check")):
         p = subprocess.run(["make", "--no-print-directory", "-n", target], cwd=ROOT, capture_output=True, text=True, env=env)
         assert p.returncode == 0, p.stderr
         lines = p.stdout.splitlines()
@@ -371,9 +372,9 @@ def test_make_demo_builds_the_demos_image_and_mounts_the_key_file_read_only_and_
                               "docker build -t nlip-depsguard-claude-code -f Dockerfile.claude-code --build-arg BASE=nlip-depsguard ."], lines
         assert lines[3] == (f'docker run {"-it " if interactive else ""}--rm -v "{ROOT}/.env":/secret/.env:ro nlip-depsguard-claude-code '
                             f"python scripts/demo_claude_code.py{mode}"), lines[3]
-    p = subprocess.run(["make", "--no-print-directory", "-n", "demo-check", "MODEL=sonnet"], cwd=ROOT, capture_output=True, text=True, env=env)
+    p = subprocess.run(["make", "--no-print-directory", "-n", "demo-claude-check", "MODEL=sonnet"], cwd=ROOT, capture_output=True, text=True, env=env)
     assert p.stdout.splitlines()[3].endswith("python scripts/demo_claude_code.py --check --model sonnet"), p.stdout
-    p = subprocess.run(["make", "--no-print-directory", "-n", "demo-check"], cwd=ROOT, capture_output=True, text=True, env={**env, "MODEL": "opus"})
+    p = subprocess.run(["make", "--no-print-directory", "-n", "demo-claude-check"], cwd=ROOT, capture_output=True, text=True, env={**env, "MODEL": "opus"})
     assert p.stdout.splitlines()[3].endswith("python scripts/demo_claude_code.py --check"), "a MODEL exported by the shell is not taken"
 
 
