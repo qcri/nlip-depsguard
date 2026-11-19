@@ -105,6 +105,55 @@ verdict, bom = NLIPClient("http://127.0.0.1:8765").vet_with_bom("pypi", "request
 print(verdict["decision"], verdict["reasons"])      # block [...]; bom is a CycloneDX document
 ```
 
+### The decorator in your own agent
+
+`guarded_tool` imports no agent framework. It wraps a plain Python function that takes `(ecosystem, name, version)`: it asks the guard over NLIP and calls the function on allow only; otherwise it raises `ToolBlocked`, which carries the guard's answer. Only the few lines that hand the function to the model as a tool belong to the framework. The pattern:
+
+```python
+from nlip_depsguard.agents import guarded_tool, ToolBlocked
+
+safe_install = guarded_tool("http://127.0.0.1:8765")(pip_install)    # pip_install(ecosystem, name, version): your install code
+
+def install_for_model(name: str, version: str = "") -> str:
+    try:
+        safe_install("pypi", name, version or None)
+        return f"installed {name}"
+    except ToolBlocked as e:                     # the model reads why, and can tell the user
+        return f"Not installed: the dependency guard did not allow it.\n{e}"
+```
+
+Then register `install_for_model` as a tool, as the framework does it:
+
+```python
+# LangChain
+@tool
+def install_package(name: str, version: str = "") -> str:
+    """Install a Python package from PyPI."""
+    return install_for_model(name, version)
+
+# CrewAI
+@tool("install_package")
+def install_package(name: str, version: str = "") -> str:
+    """Install a Python package from PyPI."""
+    return install_for_model(name, version)
+
+# Langroid
+class InstallPackage(lr.agent.ToolMessage):
+    request: str = "install_package"
+    purpose: str = "Install the Python package <name>, at <version> if given."
+    name: str
+    version: str = ""
+    def handle(self) -> str:
+        return install_for_model(self.name, self.version)
+
+# Agno: a plain function is a tool (examples/agno_install.py)
+agent = Agent(model=Claude(id="claude-haiku-5-5"), tools=[install_package])
+```
+
+What has been run: the decorator in a LangChain agent (126 runs, [evaluation/real_model_langchain/](evaluation/real_model_langchain/README.md), and `make demo-langchain`) and in its own tests (`test_agents.py`). `examples/agno_install.py` was run once, on 19 November 2026, in the project's container with agno 3.2.1 and Claude Haiku 5.5: a request to install `requests` 2.19.0 was blocked and the model passed on the guard's reasons, and one to install `requests` was allowed. No log of that run is stored. The CrewAI and Langroid lines have not been run; they follow each framework's usual way of adding a tool, which can change between versions.
+
+The guard sees only the installs that go through the wrapped function. An agent that also has a shell or a tool that runs code can run pip there, unseen. So give the agent no other way to install, or check that tool's commands too, as the Claude Code hook does for its shell.
+
 ## What was measured
 
 Everything below is replayed offline by `reproduce.py`, except where a row says otherwise. The test sets are ours (built from pinned public data and a fixed seed), so the numbers show that the mechanism works, not how it performs in the field. Method, baselines and confidence intervals: [evaluation/README.md](evaluation/README.md) and [evaluation/results/summary.md](evaluation/results/summary.md).
@@ -168,6 +217,7 @@ Each script prints its tables; the last line says that both analyses came out by
 | `scripts/live_check.py`, `scripts/demo_snapshot.py` | live comparison of the three backends (`snapshot`, `pypi`, `depsdev`), and the demo above |
 | `scripts/demo_claude_code.py`, `.env.example` | the live demo with a real model (`make demo-claude`, `make demo-claude-check`): the guard and Claude Code in one container, the key read from `.env`. [docs/claude-code.md](docs/claude-code.md) |
 | `scripts/demo_langchain.py` | the live demo of the decorator with a real model (`make demo-langchain`): the guard and a LangChain agent whose install tool is wrapped by `guarded_tool`, in the image of `Dockerfile.langchain` |
+| `examples/agno_install.py` | a minimal Agno agent with the decorator around its install tool; run once ("The decorator in your own agent", above) |
 | `tests/` | the tests; `python -m pytest -q` runs them offline (`pytest.ini` points it there). `test_nlip_facts.py` checks what the code relies on in `nlip_sdk` and `nlip_server` |
 | `Dockerfile`, `Dockerfile.claude-code`, `Makefile`, `requirements*.txt`, `constraints.txt` | the container (`make docker`), and the same with Claude Code 2.1.318 added, for the live demo (`make demo-claude`, `make demo-claude-check`); `make reproduce` and `make reproduce-uv` (set up an environment and replay everything), `make test`, `make serve`, `make hook`; the requirements to run, to validate the standards output with the official checkers, and to rebuild the snapshot; the exact version of every package (`make constraints` pins them again) |
 
