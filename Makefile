@@ -27,6 +27,11 @@
 # LangChain added (Dockerfile.langchain), with the same key file:
 #
 #   make demo-langchain                   a session in the container: ask the agent to install packages and see what the guard decides
+#
+# The minimal Agno example (examples/agno_install.py), in the image of `make docker` with Agno added (Dockerfile.agno):
+#
+#   make demo-agno                        one request, install requests 2.19.0, which the guard blocks
+#   make demo-agno ASK="install requests" another request
 
 PYTHON ?= python3
 VENV   ?= .venv
@@ -36,7 +41,7 @@ UVVENV ?= .venv-uv
 IMAGE  ?= nlip-depsguard
 INSTALL = -c constraints.txt -r requirements.txt -r requirements-validate.txt pytest
 
-.PHONY: help docker demo-claude demo-claude-check demo-langchain reproduce reproduce-uv test serve hook constraints clean
+.PHONY: help docker demo-claude demo-claude-check demo-langchain demo-agno reproduce reproduce-uv test serve hook constraints clean
 .DEFAULT_GOAL := help
 
 help:
@@ -49,6 +54,7 @@ help:
 	@echo "make demo-claude         the live demo: Claude Code 2.1.318 and a real model in a container, with the guard in front of its shell (needs .env with an Anthropic API key)"
 	@echo "make demo-claude-check   the same container: four fixed installs with nobody asked; prints what the guard decided and what pip installed (needs .env too)"
 	@echo "make demo-langchain      the live demo of the decorator: a LangChain agent and a real model in a container, its install tool wrapped by guarded_tool (needs .env too)"
+	@echo "make demo-agno           the minimal Agno example in a container: one request to an Agno agent whose install tool is wrapped by guarded_tool (needs .env too)"
 	@echo "make constraints         for maintainers: pin the version of every package again (needs uv and the network)"
 	@echo "make clean               remove the environments and the caches"
 
@@ -78,6 +84,12 @@ demo-langchain:
 	docker build -t $(IMAGE) .
 	docker build -t $(IMAGE)-langchain -f Dockerfile.langchain --build-arg BASE=$(IMAGE) .
 	docker run -it --rm -v "$(CURDIR)/.env":/secret/.env:ro $(IMAGE)-langchain python scripts/demo_langchain.py$(DEMO_MODEL)
+
+demo-agno:
+	$(NEED_ENV)
+	docker build -t $(IMAGE) .
+	docker build -t $(IMAGE)-agno -f Dockerfile.agno --build-arg BASE=$(IMAGE) .
+	docker run --rm -v "$(CURDIR)/.env":/secret/.env:ro $(IMAGE)-agno sh examples/agno_in_container.sh $(if $(ASK),"$(ASK)")
 
 $(VENV)/.installed: requirements.txt requirements-validate.txt constraints.txt
 	@$(PYTHON) -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10 or newer is needed; use make docker or make reproduce-uv (neither needs a Python), or try: make reproduce PYTHON=python3.12")'

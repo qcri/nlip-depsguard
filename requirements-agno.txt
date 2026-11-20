@@ -1,0 +1,4 @@
+# The agent framework of examples/agno_install.py: Agno and the Anthropic client, at the versions it was run with on 19 November 2026.
+# Only these two are pinned; what they bring in beyond the base image is not (constraints.txt pins the base image's packages).
+agno==3.2.1
+anthropic==2.11.0
