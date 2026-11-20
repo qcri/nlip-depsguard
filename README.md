@@ -147,7 +147,7 @@ class InstallPackage(lr.agent.ToolMessage):
         return install_for_model(self.name, self.version)
 
 # Agno: a plain function is a tool (examples/agno_install.py)
-agent = Agent(model=Claude(id="claude-haiku-5-5"), tools=[install_package])
+agent = Agent(model=Claude(id="claude-haiku-5-5"), tools=[install_for_model])
 ```
 
 What has been run: the decorator in a LangChain agent (126 runs, [evaluation/real_model_langchain/](evaluation/real_model_langchain/README.md), and `make demo-langchain`) and in its own tests (`test_agents.py`). `examples/agno_install.py` was run once, on 19 November 2026, in the project's container with agno 3.2.1 and Claude Haiku 5.5: a request to install `requests` 2.19.0 was blocked and the model passed on the guard's reasons, and one to install `requests` was allowed. No log of that run is stored. To run it yourself, in a container (`Dockerfile.agno`: the project's image with `requirements-agno.txt` added; the guard runs in the same container, and the key comes from `.env`, mounted read only):
@@ -162,7 +162,7 @@ or in your own environment, after `make reproduce` (which makes `.venv`):
 ```
 make serve                                                     # terminal 1: the guard
 .venv/bin/pip install -r requirements-agno.txt                 # terminal 2
-ANTHROPIC_API_KEY=... PYTHONPATH=. .venv/bin/python examples/agno_install.py "install requests version 2.19.0"
+ANTHROPIC_API_KEY=... .venv/bin/python examples/agno_install.py "install requests version 2.19.0"
 ```
 
 The example takes the key from the environment, so pip, which its tool runs, gets it too: use a key made for trying this, with a low spending limit. The CrewAI and Langroid lines have not been run; they follow each framework's usual way of adding a tool, which can change between versions.

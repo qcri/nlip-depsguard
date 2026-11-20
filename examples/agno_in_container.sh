@@ -15,4 +15,4 @@ ANTHROPIC_API_KEY=$(sed -n 's/^ANTHROPIC_API_KEY=//p' /secret/.env | tr -d '\r"'
 [ -n "$ANTHROPIC_API_KEY" ] || { echo "/secret/.env has no ANTHROPIC_API_KEY=..." >&2; exit 2; }
 export ANTHROPIC_API_KEY
 [ "$#" -gt 0 ] || set -- "install requests version 2.19.0"
-PYTHONPATH=. exec python examples/agno_install.py "$@"
+exec python examples/agno_install.py "$@"

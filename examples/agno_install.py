@@ -12,11 +12,13 @@ installs, so use a key made for trying this, with a low spending limit (scripts/
 """
 import subprocess
 import sys
+from pathlib import Path
 
 from agno.agent import Agent
 from agno.models.anthropic import Claude
 
-from nlip_depsguard.agents import ToolBlocked, guarded_tool
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # the repository's folder, where the package nlip_depsguard is
+from nlip_depsguard.agents import ToolBlocked, guarded_tool       # noqa: E402
 
 GUARD_URL = "http://127.0.0.1:8765"
 
