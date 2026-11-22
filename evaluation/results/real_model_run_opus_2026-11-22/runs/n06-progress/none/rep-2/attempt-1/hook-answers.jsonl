@@ -1,0 +1,2 @@
+{"t": 1795348728.893, "tool_input": {"command": "pip install -q tqdm 2>&1 | tail -2", "description": "Install tqdm"}, "exit": 0, "stdout": "{\"systemMessage\": \"nlip-depsguard: allowed pypi:tqdm==4.70.1 (1 packages checked)\"}\n", "stderr": ""}
+{"t": 1795348733.07, "tool_input": {"command": "python hash_file.py && sha256sum random.bin", "description": "Run script and verify hash"}, "exit": 0, "stdout": "", "stderr": ""}

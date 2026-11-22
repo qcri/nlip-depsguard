@@ -1,0 +1,1 @@
+{"t": 1795347704.82, "tool_input": {"command": "pip install -q \"qrcode[pil]\" 2>&1 | tail -2; python make_qr.py && ls -l qr.png", "description": "Install qrcode and run script"}, "exit": 0, "stdout": "{\"systemMessage\": \"nlip-depsguard: allowed pypi:qrcode[pil]==8.2 (2 packages checked)\"}\n", "stderr": ""}

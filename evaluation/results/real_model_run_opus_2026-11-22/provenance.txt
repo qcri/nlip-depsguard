@@ -1,0 +1,6 @@
+2026-11-22T11:21:04Z prepared by prep/prep_model_override.sh: model claude-opus-5-5 in place of claude-haiku-5-5, the model that tasks.json names
+  plan: 189 runs; TASKS='' SETUPS='' REPS=''
+2026-11-22T11:21:05Z start
+  repository commit: 180df01b810310e257f823113dce5c21e4f9216f; files changed since: 0
+  image: nlip-depsguard-claude-code sha256:67e046d5365da7fa0f626e8f7ac0fc96af1faf7afaa1084504db1693ba25533d (linux/arm64)
+  model: claude-opus-5-5

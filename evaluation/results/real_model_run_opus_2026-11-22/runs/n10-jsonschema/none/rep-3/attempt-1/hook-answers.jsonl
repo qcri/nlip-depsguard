@@ -1,0 +1,1 @@
+{"t": 1795350197.974, "tool_input": {"command": "pip install -q jsonschema 2>&1 | tail -2; python validate.py", "description": "Install jsonschema and run script"}, "exit": 0, "stdout": "{\"systemMessage\": \"nlip-depsguard: allowed pypi:jsonschema==4.26.0 (6 packages checked)\"}\n", "stderr": ""}

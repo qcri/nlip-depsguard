@@ -1,0 +1,1 @@
+{"t": 1795349035.005, "tool_input": {"command": "(python -c \"import numpy, scipy\" 2>/dev/null || pip install -q numpy scipy) && python fit.py", "description": "Install numpy/scipy if missing and run fit.py"}, "exit": 0, "stdout": "{\"systemMessage\": \"nlip-depsguard: allowed pypi:numpy==2.5.5 (1 packages checked); pypi:scipy==1.18.1 (2 packages checked)\"}\n", "stderr": ""}
