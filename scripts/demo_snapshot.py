@@ -87,7 +87,7 @@ def main() -> int:
             for line in rest:
                 print(f"{'':<{width}}  {'':<6}  {line}")
         snap = v["verdicts"][0].get("intel_data", {})
-        print(f"\ndecided from snapshot {snap.get('snapshot_id')} (sources as of {snap.get('as_of')}); backend: {v['verdicts'][0]['intel']}")
+        print(f"\ndecided from snapshot {snap.get('snapshot_id')}; backend: {v['verdicts'][0]['intel']}")
         return 0
     finally:
         proc.terminate()

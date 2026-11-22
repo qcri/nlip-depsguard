@@ -28,7 +28,7 @@ pip install requests==2.19.0 tristanelbg==0.1.4
                                    2 transitive dependencies carry known advisories: idna==2.7, urllib3==1.23
                                    known malicious package: MAL-2024-6168 (matched in the malware feed by ...
 
-decided from snapshot 8fd3fbe55c23 (sources as of 2026-11-04T10:50:15Z); backend: snapshot+pypi-json
+decided from snapshot 8fd3fbe55c23; backend: snapshot+pypi-json
 ```
 
 In the `.venv` of [Quick start](#quick-start), the same demo is `python scripts/demo_snapshot.py`.

@@ -57,7 +57,7 @@ The three parts a new entry has to explain:
 
 ## 5. What a test can check, and what we measure
 
-The seven assertions below are written so that any implementation of the entry can be tested against them. The right-hand column is what our implementation does on our own test sets. The sets are ours, so the numbers show that the mechanism works, not how it performs in the field. Unless a row says otherwise, the results are replayed from recorded registry answers and a pinned advisory snapshot (id `8fd3fbe55c23`, as of 2026-11-04T10:50:15Z), so they run offline and give the same result on every machine.
+The seven assertions below are written so that any implementation of the entry can be tested against them. The right-hand column is what our implementation does on our own test sets. The sets are ours, so the numbers show that the mechanism works, not how it performs in the field. Unless a row says otherwise, the results are replayed from recorded registry answers and a pinned advisory snapshot (id `8fd3fbe55c23`), so they run offline and give the same result on every machine.
 
 | # | Assertion | How we check it | Result |
 |---|---|---|---|

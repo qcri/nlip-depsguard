@@ -316,7 +316,7 @@ The decision uses only the following.
 | Input | Where it comes from | Kind |
 |---|---|---|
 | the install request: package name, version, command text | the message | message or tool-call data |
-| advisories and the malware feed | the pinned snapshot, `snapshot_data/`, id `8fd3fbe55c23` (as of 2026-11-04T10:50:15Z), checked against recorded hashes when the server starts | earlier local state, frozen |
+| advisories and the malware feed | the pinned snapshot, `snapshot_data/`, id `8fd3fbe55c23`, checked against recorded hashes when the server starts | earlier local state, frozen |
 | the list of popular names, for the look-alike rule | `snapshot_data/popular_pypi.json.gz`, id `511773fcf8af` (15,000 names, ranked by downloads in October 2026), checked against its own id when the server starts | earlier local state, frozen |
 | answers already worked out | an in-process cache: up to 10 minutes for a vetted package (keyed by ecosystem, canonical name, resolved version, extras, and whether pre-releases are allowed for its dependencies), up to 60 seconds for a name the registry does not know; each cache keeps at most 2,048 verdicts | earlier local state |
 | thresholds and switches | the `Policy` object, echoed in each verdict | policy |
