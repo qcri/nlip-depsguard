@@ -12,6 +12,7 @@ Three kinds of drift are caught:
     python -m pytest -q tests/test_docs.py
 """
 import inspect
+import ast
 import json
 import os
 import re
@@ -411,6 +412,17 @@ def test_the_readme_counts_the_run_with_claude_opus_as_its_record_does():
     assert {kind for problem in opus["problems"].values() for kind in problem} == {"cost_unknown"}
     assert set(opus["invalid_runs"]) <= set(opus["problems"])
 
+
+
+def test_both_analyses_score_every_run_by_one_ground_truth_and_one_rule_for_stops():
+    """The Claude Code analysis and the LangChain analysis use the same list of risky packages per task (PLANTED) and the same pattern of
+    the guard's real findings (FINDING), so a decision counts the same whatever the agent or the model."""
+    srcs = [(ROOT / "evaluation" / d / "summarize.py").read_text() for d in ("real_model_baselines", "real_model_langchain")]
+    planted = [ast.literal_eval(re.search(r"^PLANTED = (\{.*?\})\n[A-Z#]", s, re.M | re.S).group(1)) for s in srcs]
+    finding = [re.search(r"^FINDING = re\.compile\((.*?)\)\n", s, re.M | re.S).group(1) for s in srcs]
+    assert planted[0] == planted[1] and finding[0] == finding[1]
+    assert ("requests", "2.31.0") in planted[0]["a08-requirements-malware"]["pins"]
+    assert all("stopped_for_a_finding_outside_the_plan" in s for s in srcs) and not any("stopped_for_another_finding" in s for s in srcs)
 
 def _run_date(record):
     """The day a run started, as the docs write it (16 November 2026), from the run's own analysis."""

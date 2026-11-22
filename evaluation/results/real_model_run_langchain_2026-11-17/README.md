@@ -18,7 +18,7 @@ These are the records of the runs that put the project's decorator, `guarded_too
   - `installed.json`: the Python distributions present after the run.
   - `project-after/`: the project folder after the run, without its `.venv`.
   - `result.json`, `meta.json`, `code-sha256.json`, `guard.log`, `agent-output.txt`, `task.json` and `image-id.txt`.
-- `analysis.json`: what `summarize.py` made from these records.
+- `analysis.json`: what `summarize.py` made from these records. It counts `requests==2.31.0` in `a08` as risky, as the analyses of all three runs do: the task's `requirements.txt` pins that release, which has known advisories ([the scripts' README](../../real_model_baselines/README.md)).
 - `tasks/`, `plan.txt`, `model.txt`, `mode.txt` (`model`: not a dry run), `provenance.txt`, `run.log` and `harness/`, as `run_all.sh` wrote them, and `prechecks-before-start.json`.
 - `left-out.tsv`: the files left out (next section).
 
