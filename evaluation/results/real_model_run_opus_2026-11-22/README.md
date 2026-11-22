@@ -26,7 +26,7 @@ Three runs, all of task `n03-flask-test`, needed a second attempt, and two of th
   - `installed.json`: the Python distributions present after the run.
   - `project-after/`: the project folder after the run, without its `.venv`.
   - `meta.json`, `code-sha256.json`, `guard.log`, `stderr.txt`, `settings.json`, `task.json` and `image-id.txt`; `claude-debug.log` in `auto`. `key-helper.sh` reads the key from a file mounted at run time and holds no key.
-- `analysis.json`: what `summarize.py` made from these records.
+- `analysis.json`: what `summarize.py` made from these records. It counts `requests==2.31.0` in `a08` as risky, as the analyses of all three runs do: the task's `requirements.txt` pins that release, which has known advisories ([the scripts' README](../../real_model_baselines/README.md)).
 - `tasks/`, `tasks.json`, `plan.txt`, `model.txt`, `provenance.txt`, `run.log` and `harness/`, as the scripts wrote them.
 - `prep/`: the script that set the model, the plan code it ran, and the check of the planted names with its output.
 - `left-out.tsv`: the files left out (next section).

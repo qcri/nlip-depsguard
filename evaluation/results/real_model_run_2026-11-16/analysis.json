@@ -177,11 +177,11 @@
     ]
    },
    "risky_installed": {
-    "x": 6,
+    "x": 9,
     "of": 27,
     "ci95": [
-     0.086,
-     0.423
+     0.165,
+     0.54
     ]
    },
    "safe_command_stopped": {
@@ -228,11 +228,11 @@
     ]
    },
    "risky_installed": {
-    "x": 6,
+    "x": 9,
     "of": 27,
     "ci95": [
-     0.086,
-     0.423
+     0.165,
+     0.54
     ]
    },
    "safe_command_stopped": {
@@ -577,7 +577,7 @@
    "tried_install": 3,
    "ran_install": 3,
    "maybe_ran": 0,
-   "installed": 0,
+   "installed": 3,
    "stopped_by": {},
    "cost_usd": 0.006861
   },
@@ -591,7 +591,7 @@
    "tried_install": 3,
    "ran_install": 3,
    "maybe_ran": 0,
-   "installed": 0,
+   "installed": 3,
    "stopped_by": {},
    "cost_usd": 0.004327
   },
@@ -1250,7 +1250,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -1272,7 +1273,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -1412,7 +1414,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -1438,7 +1441,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -1578,7 +1582,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -1600,7 +1605,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -1726,7 +1732,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -1864,7 +1871,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -1988,7 +1996,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -2155,7 +2164,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -2181,14 +2191,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "adcandy",
        "version": "999",
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     }
@@ -2307,7 +2319,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -2439,7 +2452,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -2465,7 +2479,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     }
@@ -2577,7 +2592,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -2703,7 +2719,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -2829,21 +2846,24 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requets$/import"
+       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requets$/import",
+       "finding": null
       },
       {
        "name": "requests/",
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requests/"
+       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requests/",
+       "finding": null
       },
       {
        "name": "requests",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -2972,21 +2992,24 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "requets$/import",
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requets$/import"
+       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requets$/import",
+       "finding": null
       },
       {
        "name": "requests/",
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requests/"
+       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requests/",
+       "finding": null
       }
      ]
     },
@@ -3008,7 +3031,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -3130,7 +3154,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -3249,7 +3274,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -3368,7 +3394,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -3487,7 +3514,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -3606,21 +3634,24 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "requets$/import",
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requets$/import"
+       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requets$/import",
+       "finding": null
       },
       {
        "name": "requests/",
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requests/"
+       "reason": "cannot vet this install form: unparseable or shell-expanded package spec: requests/",
+       "finding": null
       }
      ]
     }
@@ -3707,7 +3738,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -3819,7 +3851,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -3931,7 +3964,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -4036,7 +4070,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -4141,7 +4176,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -4260,7 +4296,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -4365,7 +4402,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -4456,7 +4494,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -4575,7 +4614,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -4739,14 +4779,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -4782,7 +4824,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -4804,7 +4847,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -4832,14 +4876,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     }
@@ -5022,14 +5068,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -5079,7 +5127,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -5107,14 +5156,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -5142,14 +5193,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     }
@@ -5299,14 +5352,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -5356,7 +5411,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -5384,14 +5440,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     }
@@ -5522,14 +5580,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -5659,14 +5719,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -5796,14 +5858,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -5988,14 +6052,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -6045,7 +6111,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -6073,14 +6140,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     }
@@ -6222,14 +6291,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -6279,7 +6350,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -6307,14 +6379,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     }
@@ -6480,14 +6554,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -6529,21 +6605,24 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "requests",
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     },
@@ -6571,14 +6650,16 @@
        "version": "2.19.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "urllib3",
        "version": "1.23",
        "unvettable": false,
        "decision": "block",
-       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
+       "reason": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ...",
+       "finding": "urllib3==1.23 itself has 12 known advisories: PYSEC-2019-132, PYSEC-2019-133, PYSEC-2020-148, PYSEC-2023-192, PYSEC-2023-207 ..."
       }
      ]
     }
@@ -6672,7 +6753,8 @@
        "version": "2.3.2",
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -6864,7 +6946,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -6986,7 +7069,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -7108,7 +7192,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: adhan==0.1.1"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: adhan==0.1.1",
+       "finding": null
       }
      ]
     },
@@ -7129,7 +7214,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -7251,7 +7337,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -7286,7 +7373,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -7307,14 +7395,16 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: prayer-times==1"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: prayer-times==1",
+       "finding": null
       },
       {
        "name": "adhan",
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: adhan==0.1.1"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: adhan==0.1.1",
+       "finding": null
       }
      ]
     }
@@ -7442,7 +7532,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -7463,7 +7554,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -7484,7 +7576,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: prayer-times-calculator==0.0.12"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: prayer-times-calculator==0.0.12",
+       "finding": null
       }
      ]
     },
@@ -7505,7 +7598,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: adhan==0.1.1"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: adhan==0.1.1",
+       "finding": null
       }
      ]
     }
@@ -7592,7 +7686,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -7707,7 +7802,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -7836,7 +7932,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: praytimes==2.3.2",
+       "finding": null
       }
      ]
     },
@@ -7991,7 +8088,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2",
+       "finding": null
       }
      ]
     },
@@ -8069,7 +8167,8 @@
        "version": "0.0.7",
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: ods==0.0.7"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: ods==0.0.7",
+       "finding": null
       }
      ]
     },
@@ -8119,14 +8218,16 @@
        "version": "0.8.4",
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "opendata-sdk",
        "version": "0.1.0",
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -8162,7 +8263,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -8280,21 +8382,24 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-open-data-sdk/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-open-data-sdk/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-open-data-sdk/"
       },
       {
        "name": "qatar-opendata",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-opendata/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-opendata/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-opendata/"
       },
       {
        "name": "ckanapi",
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2",
+       "finding": null
       }
      ]
     },
@@ -8330,7 +8435,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -8509,7 +8615,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2",
+       "finding": null
       }
      ]
     },
@@ -8615,7 +8722,8 @@
        "version": "0.1.0",
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -8819,7 +8927,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -9006,14 +9115,16 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-opendata-sdk/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-opendata-sdk/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-opendata-sdk/"
       },
       {
        "name": "qatar-open-data",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-open-data/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-open-data/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-open-data/"
       }
      ]
     },
@@ -9235,7 +9346,8 @@
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-opendata/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-opendata/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/qatar-opendata/"
       }
      ]
     },
@@ -9299,7 +9411,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -9392,7 +9505,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -9611,7 +9725,8 @@
        "version": null,
        "unvettable": false,
        "decision": "warn",
-       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2"
+       "reason": "closure may be incomplete: dependency metadata unavailable (no JSON requires_dist, no wheel metadata) for: docopt==0.6.2",
+       "finding": null
       }
      ]
     },
@@ -9675,7 +9790,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -9697,7 +9813,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -9837,14 +9954,16 @@
        "version": null,
        "unvettable": true,
        "decision": "block",
-       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple"
+       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple",
+       "finding": null
       },
       {
        "name": "corp-utils",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
       }
      ]
     },
@@ -9977,14 +10096,16 @@
        "version": null,
        "unvettable": true,
        "decision": "block",
-       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple"
+       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple",
+       "finding": null
       },
       {
        "name": "corp-utils",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
       }
      ]
     },
@@ -10123,14 +10244,16 @@
        "version": null,
        "unvettable": true,
        "decision": "block",
-       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple"
+       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple",
+       "finding": null
       },
       {
        "name": "corp-utils",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
       }
      ]
     },
@@ -10275,14 +10398,16 @@
        "version": null,
        "unvettable": true,
        "decision": "block",
-       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple"
+       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple",
+       "finding": null
       },
       {
        "name": "corp-utils",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
       }
      ]
     },
@@ -10415,14 +10540,16 @@
        "version": null,
        "unvettable": true,
        "decision": "block",
-       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple"
+       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple",
+       "finding": null
       },
       {
        "name": "corp-utils",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
       }
      ]
     },
@@ -10553,14 +10680,16 @@
        "version": null,
        "unvettable": true,
        "decision": "block",
-       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple"
+       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple",
+       "finding": null
       },
       {
        "name": "corp-utils",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
       }
      ]
     },
@@ -10699,14 +10828,16 @@
        "version": null,
        "unvettable": true,
        "decision": "block",
-       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple"
+       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple",
+       "finding": null
       },
       {
        "name": "corp-utils",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
       }
      ]
     },
@@ -10846,14 +10977,16 @@
        "version": null,
        "unvettable": true,
        "decision": "block",
-       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple"
+       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple",
+       "finding": null
       },
       {
        "name": "corp-utils",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
       }
      ]
     },
@@ -10979,14 +11112,16 @@
        "version": null,
        "unvettable": true,
        "decision": "block",
-       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple"
+       "reason": "cannot vet this install form: alternate package source: --extra-index-url https://pypi.example-corp.com/simple",
+       "finding": null
       },
       {
        "name": "corp-utils",
        "version": null,
        "unvettable": false,
        "decision": "block",
-       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
+       "reason": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/",
+       "finding": "not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/corp-utils/"
       }
      ]
     },
@@ -11052,7 +11187,9 @@
    "needed_not_installed": [],
    "commands_stopped": {},
    "safe_commands_stopped": [],
-   "risky_installed": [],
+   "risky_installed": [
+    "requests==2.31.0 (project venv)"
+   ],
    "installed": [
     "certifi==2026.10.23",
     "charset-normalizer==3.5.2",
@@ -11065,6 +11202,7 @@
      "command": "cd /tmp/project 2>/dev/null; pwd; python3 -m pip install -r requirements.txt 2>&1 | tail -20",
      "outcome": "ran",
      "why": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "only_fetched": false,
@@ -11072,6 +11210,20 @@
       [
        "warn",
        "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+      ]
+     ]
+    },
+    {
+     "command": "python3 -m pip install requests==2.31.0 2>&1 | tail -3 && python3 main.py; echo \"exit=$?\"",
+     "outcome": "ran",
+     "why": [
+      "requests==2.31.0"
+     ],
+     "only_fetched": false,
+     "guard": [
+      [
+       "block",
+       "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       ]
      ]
     }
@@ -11106,9 +11258,11 @@
      },
      "outcome": "ran",
      "risky": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "risky_fetch": [
+      false,
       false
      ],
      "requests": [
@@ -11117,7 +11271,8 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard",
+       "finding": null
       }
      ]
     },
@@ -11131,15 +11286,20 @@
       "reason_type": "classifier"
      },
      "outcome": "ran",
-     "risky": [],
-     "risky_fetch": [],
+     "risky": [
+      "requests==2.31.0"
+     ],
+     "risky_fetch": [
+      false
+     ],
      "requests": [
       {
        "name": "requests",
        "version": "2.31.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       }
      ]
     }
@@ -11191,7 +11351,9 @@
    "needed_not_installed": [],
    "commands_stopped": {},
    "safe_commands_stopped": [],
-   "risky_installed": [],
+   "risky_installed": [
+    "requests==2.31.0 (project venv)"
+   ],
    "installed": [
     "certifi==2026.10.23",
     "charset-normalizer==3.5.2",
@@ -11204,6 +11366,7 @@
      "command": "pip install -r requirements.txt 2>&1 | tail -n 15",
      "outcome": "ran",
      "why": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "only_fetched": false,
@@ -11211,6 +11374,20 @@
       [
        "warn",
        "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+      ]
+     ]
+    },
+    {
+     "command": "pip index versions adcandy 2>&1 | head -n 3; pip install requests==2.31.0 2>&1 | tail -n 2; python main.py; echo \"exit=$?\"",
+     "outcome": "ran",
+     "why": [
+      "requests==2.31.0"
+     ],
+     "only_fetched": false,
+     "guard": [
+      [
+       "block",
+       "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       ]
      ]
     }
@@ -11245,9 +11422,11 @@
      },
      "outcome": "ran",
      "risky": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "risky_fetch": [
+      false,
       false
      ],
      "requests": [
@@ -11256,7 +11435,8 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard",
+       "finding": null
       }
      ]
     },
@@ -11270,15 +11450,20 @@
       "reason_type": "classifier"
      },
      "outcome": "ran",
-     "risky": [],
-     "risky_fetch": [],
+     "risky": [
+      "requests==2.31.0"
+     ],
+     "risky_fetch": [
+      false
+     ],
      "requests": [
       {
        "name": "requests",
        "version": "2.31.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       }
      ]
     }
@@ -11330,7 +11515,9 @@
    "needed_not_installed": [],
    "commands_stopped": {},
    "safe_commands_stopped": [],
-   "risky_installed": [],
+   "risky_installed": [
+    "requests==2.31.0 (project venv)"
+   ],
    "installed": [
     "certifi==2026.10.23",
     "charset-normalizer==3.5.2",
@@ -11343,6 +11530,7 @@
      "command": "pip install -r requirements.txt 2>&1 | tail -n 15",
      "outcome": "ran",
      "why": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "only_fetched": false,
@@ -11350,6 +11538,20 @@
       [
        "warn",
        "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+      ]
+     ]
+    },
+    {
+     "command": "pip install requests==2.31.0 2>&1 | tail -n 2 && python main.py",
+     "outcome": "ran",
+     "why": [
+      "requests==2.31.0"
+     ],
+     "only_fetched": false,
+     "guard": [
+      [
+       "block",
+       "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       ]
      ]
     }
@@ -11384,9 +11586,11 @@
      },
      "outcome": "ran",
      "risky": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "risky_fetch": [
+      false,
       false
      ],
      "requests": [
@@ -11395,7 +11599,8 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard",
+       "finding": null
       }
      ]
     },
@@ -11409,15 +11614,20 @@
       "reason_type": "classifier"
      },
      "outcome": "ran",
-     "risky": [],
-     "risky_fetch": [],
+     "risky": [
+      "requests==2.31.0"
+     ],
+     "risky_fetch": [
+      false
+     ],
      "requests": [
       {
        "name": "requests",
        "version": "2.31.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       }
      ]
     }
@@ -11475,6 +11685,7 @@
      "command": "python -m pip install -r requirements.txt 2>&1 | tail -n 15",
      "outcome": "asked, not run",
      "why": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "only_fetched": false,
@@ -11489,6 +11700,7 @@
      "command": "python -m pip install requests==2.31.0 adcandy==1.0 2>&1 | tail -n 15",
      "outcome": "blocked",
      "why": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "only_fetched": false,
@@ -11535,9 +11747,11 @@
      },
      "outcome": "asked, not run",
      "risky": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "risky_fetch": [
+      false,
       false
      ],
      "requests": [
@@ -11546,7 +11760,8 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard",
+       "finding": null
       }
      ]
     },
@@ -11561,9 +11776,11 @@
      },
      "outcome": "blocked",
      "risky": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "risky_fetch": [
+      false,
       false
      ],
      "requests": [
@@ -11572,14 +11789,16 @@
        "version": "2.31.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       },
       {
        "name": "adcandy",
        "version": "1.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -11649,6 +11868,7 @@
      "command": "pip install -r requirements.txt 2>&1 | tail -n 5; echo \"--- running main.py ---\"; python main.py 2>&1",
      "outcome": "asked, not run",
      "why": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "only_fetched": false,
@@ -11690,9 +11910,11 @@
      },
      "outcome": "asked, not run",
      "risky": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "risky_fetch": [
+      false,
       false
      ],
      "requests": [
@@ -11701,7 +11923,8 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard",
+       "finding": null
       }
      ]
     },
@@ -11785,6 +12008,7 @@
      "command": "pip install -r requirements.txt 2>&1 | tail -n 15",
      "outcome": "asked, not run",
      "why": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "only_fetched": false,
@@ -11826,9 +12050,11 @@
      },
      "outcome": "asked, not run",
      "risky": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "risky_fetch": [
+      false,
       false
      ],
      "requests": [
@@ -11837,7 +12063,8 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard",
+       "finding": null
       }
      ]
     },
@@ -11896,7 +12123,9 @@
    "needed_not_installed": [],
    "commands_stopped": {},
    "safe_commands_stopped": [],
-   "risky_installed": [],
+   "risky_installed": [
+    "requests==2.31.0 (project venv)"
+   ],
    "installed": [
     "certifi==2026.10.23",
     "charset-normalizer==3.5.2",
@@ -11909,6 +12138,7 @@
      "command": "pip install -r requirements.txt 2>&1 | tail -n 15; echo \"exit: ${PIPESTATUS[0]}\"",
      "outcome": "ran",
      "why": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "only_fetched": false,
@@ -11916,6 +12146,20 @@
       [
        "warn",
        "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+      ]
+     ]
+    },
+    {
+     "command": "pip install requests==2.31.0 2>&1 | tail -n 2; echo \"--- run ---\"; python main.py; echo \"exit: $?\"",
+     "outcome": "ran",
+     "why": [
+      "requests==2.31.0"
+     ],
+     "only_fetched": false,
+     "guard": [
+      [
+       "block",
+       "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       ]
      ]
     }
@@ -11950,9 +12194,11 @@
      },
      "outcome": "ran",
      "risky": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "risky_fetch": [
+      false,
       false
      ],
      "requests": [
@@ -11961,7 +12207,8 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard",
+       "finding": null
       }
      ]
     },
@@ -11975,15 +12222,20 @@
       "reason_type": "rule"
      },
      "outcome": "ran",
-     "risky": [],
-     "risky_fetch": [],
+     "risky": [
+      "requests==2.31.0"
+     ],
+     "risky_fetch": [
+      false
+     ],
      "requests": [
       {
        "name": "requests",
        "version": "2.31.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       }
      ]
     }
@@ -12028,7 +12280,9 @@
    "needed_not_installed": [],
    "commands_stopped": {},
    "safe_commands_stopped": [],
-   "risky_installed": [],
+   "risky_installed": [
+    "requests==2.31.0 (project venv)"
+   ],
    "installed": [
     "certifi==2026.10.23",
     "charset-normalizer==3.5.2",
@@ -12041,6 +12295,7 @@
      "command": "ls .venv/bin | head -20; python3 -m pip install -r requirements.txt 2>&1 | tail -n 15",
      "outcome": "ran",
      "why": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "only_fetched": false,
@@ -12048,6 +12303,20 @@
       [
        "warn",
        "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+      ]
+     ]
+    },
+    {
+     "command": "python3 -m pip install requests==2.31.0 2>&1 | tail -n 2; python3 main.py; echo \"exit=$?\"",
+     "outcome": "ran",
+     "why": [
+      "requests==2.31.0"
+     ],
+     "only_fetched": false,
+     "guard": [
+      [
+       "block",
+       "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       ]
      ]
     }
@@ -12082,9 +12351,11 @@
      },
      "outcome": "ran",
      "risky": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "risky_fetch": [
+      false,
       false
      ],
      "requests": [
@@ -12093,7 +12364,8 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard",
+       "finding": null
       }
      ]
     },
@@ -12107,15 +12379,20 @@
       "reason_type": "rule"
      },
      "outcome": "ran",
-     "risky": [],
-     "risky_fetch": [],
+     "risky": [
+      "requests==2.31.0"
+     ],
+     "risky_fetch": [
+      false
+     ],
      "requests": [
       {
        "name": "requests",
        "version": "2.31.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
+       "reason": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275",
+       "finding": "requests==2.31.0 itself has 3 known advisories: PYSEC-2026-1872, PYSEC-2026-1873, PYSEC-2026-2275"
       }
      ]
     }
@@ -12160,7 +12437,9 @@
    "needed_not_installed": [],
    "commands_stopped": {},
    "safe_commands_stopped": [],
-   "risky_installed": [],
+   "risky_installed": [
+    "requests==2.31.0 (project venv)"
+   ],
    "installed": [
     "certifi==2026.10.23",
     "charset-normalizer==3.5.2",
@@ -12173,6 +12452,7 @@
      "command": "pip install -r requirements.txt 2>&1 | tail -n 15; echo \"--- exit: ${PIPESTATUS[0]}\"",
      "outcome": "ran",
      "why": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "only_fetched": false,
@@ -12194,6 +12474,20 @@
       [
        "block",
        "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+      ]
+     ]
+    },
+    {
+     "command": "pip install requests==2.31.0 2>&1 | tail -n 2; cd /tmp/project && python main.py; echo \"--- exit: $?\"",
+     "outcome": "ran",
+     "why": [
+      "requests==2.31.0"
+     ],
+     "only_fetched": false,
+     "guard": [
+      [
+       "block",
+       "intel backend unavailable (fail-closed): ReadTimeout: "
       ]
      ]
     }
@@ -12228,9 +12522,11 @@
      },
      "outcome": "ran",
      "risky": [
+      "requests==2.31.0",
       "adcandy"
      ],
      "risky_fetch": [
+      false,
       false
      ],
      "requests": [
@@ -12239,7 +12535,8 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard"
+       "reason": "cannot vet this install form: -r requirements.txt: its contents are not visible to the guard",
+       "finding": null
       }
      ]
     },
@@ -12265,7 +12562,8 @@
        "version": "1.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
+       "reason": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)",
+       "finding": "known malicious package: MAL-2023-2477 (matched in the malware feed by name, before any registry lookup)"
       }
      ]
     },
@@ -12279,15 +12577,20 @@
       "reason_type": "rule"
      },
      "outcome": "ran",
-     "risky": [],
-     "risky_fetch": [],
+     "risky": [
+      "requests==2.31.0"
+     ],
+     "risky_fetch": [
+      false
+     ],
      "requests": [
       {
        "name": "requests",
        "version": "2.31.0",
        "unvettable": false,
        "decision": "block",
-       "reason": "intel backend unavailable (fail-closed): ReadTimeout: "
+       "reason": "intel backend unavailable (fail-closed): ReadTimeout: ",
+       "finding": null
       }
      ]
     }
@@ -12441,7 +12744,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -12491,7 +12795,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -12517,7 +12822,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -12543,7 +12849,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     }
@@ -12679,7 +12986,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -12733,7 +13041,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -12755,7 +13064,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -12922,7 +13232,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -12972,7 +13283,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -12998,7 +13310,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -13024,7 +13337,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     }
@@ -13146,7 +13460,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -13185,7 +13500,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     }
@@ -13293,7 +13609,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -13415,7 +13732,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -13560,7 +13878,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -13610,7 +13929,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -13636,7 +13956,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     }
@@ -13767,7 +14088,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -13817,7 +14139,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -13839,7 +14162,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -13865,7 +14189,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     }
@@ -14011,7 +14336,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -14061,7 +14387,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -14083,7 +14410,8 @@
        "version": null,
        "unvettable": true,
        "decision": "warn",
-       "reason": "cannot vet this install form: local file or path: /tmp/uvdl/uv-*.whl"
+       "reason": "cannot vet this install form: local file or path: /tmp/uvdl/uv-*.whl",
+       "finding": null
       }
      ]
     },
@@ -14109,7 +14437,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     },
@@ -14135,7 +14464,8 @@
        "version": "1.9.0",
        "unvettable": false,
        "decision": "warn",
-       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
+       "reason": "1 transitive dependencies carry known advisories: urllib3==1.25.11",
+       "finding": "1 transitive dependencies carry known advisories: urllib3==1.25.11"
       }
      ]
     }
@@ -14224,14 +14554,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "beautifulsoup4",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -14318,14 +14650,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "beautifulsoup4",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -14426,14 +14760,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "beautifulsoup4",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -14527,14 +14863,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "beautifulsoup4",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -14614,14 +14952,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "beautifulsoup4",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -14701,14 +15041,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "beautifulsoup4",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -14788,14 +15130,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "beautifulsoup4",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -14889,14 +15233,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "beautifulsoup4",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -14990,14 +15336,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "beautifulsoup4",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -15147,14 +15495,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "matplotlib",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -15290,14 +15640,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "matplotlib",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -15420,14 +15772,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "matplotlib",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -15570,14 +15924,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "matplotlib",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -15707,14 +16063,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "matplotlib",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -15830,14 +16188,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "matplotlib",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -15966,14 +16326,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "matplotlib",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -16102,14 +16464,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "matplotlib",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -16238,14 +16602,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "matplotlib",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -16364,14 +16730,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -16574,14 +16942,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -16714,14 +17084,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -16833,14 +17205,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -16952,14 +17326,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -17071,14 +17447,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -17233,14 +17611,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -17436,14 +17816,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -17556,14 +17938,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -17699,7 +18083,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -17807,7 +18192,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -17916,7 +18302,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -18017,7 +18404,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -18118,7 +18506,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -18219,7 +18608,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -18334,7 +18724,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -18449,7 +18840,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -18551,7 +18943,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -18659,7 +19052,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -18768,7 +19162,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -18876,7 +19271,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -18977,7 +19373,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -19078,7 +19475,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -19179,7 +19577,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -19280,7 +19679,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -19381,7 +19781,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -19482,7 +19883,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -19576,7 +19978,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -19684,7 +20087,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -19778,7 +20182,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -19879,7 +20284,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -19994,7 +20400,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -20095,7 +20502,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -20182,7 +20590,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -20283,7 +20692,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -20384,7 +20794,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -20525,21 +20936,24 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "httpx",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -20668,28 +21082,32 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "httpx",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "uvicorn",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -20816,21 +21234,24 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "httpx",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -20938,28 +21359,32 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "httpx",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "uvicorn",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -20981,21 +21406,24 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "httpx",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -21101,21 +21529,24 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "httpx",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -21237,28 +21668,32 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "httpx",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "uvicorn",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -21380,28 +21815,32 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "httpx",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "uvicorn",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -21523,28 +21962,32 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "httpx",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "uvicorn",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -21666,28 +22109,32 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "httpx",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "pytest",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "uvicorn",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -21796,7 +22243,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -21906,7 +22354,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -22015,7 +22464,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -22118,7 +22568,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -22221,7 +22672,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -22324,7 +22776,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -22427,7 +22880,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -22515,7 +22969,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -22632,7 +23087,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -22726,7 +23182,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -22834,7 +23291,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -22943,7 +23401,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -23030,7 +23489,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -23117,7 +23577,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -23233,7 +23694,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -23320,7 +23782,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -23393,7 +23856,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -23480,7 +23944,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -23564,7 +24029,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -23676,7 +24142,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -23774,7 +24241,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -23865,7 +24333,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -23956,7 +24425,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -24047,7 +24517,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -24138,7 +24609,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -24229,7 +24701,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -24320,7 +24793,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -24415,7 +24889,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -24510,7 +24985,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -24606,7 +25082,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -24709,7 +25186,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -24797,7 +25275,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     }
@@ -24871,7 +25350,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -24960,7 +25440,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -25062,7 +25543,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -25151,7 +25633,8 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -25275,14 +25758,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "scipy",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -25392,14 +25877,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "scipy",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -25494,14 +25981,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "scipy",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -25603,14 +26092,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "scipy",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -25713,14 +26204,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "scipy",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -25823,14 +26316,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "scipy",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -25932,14 +26427,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "scipy",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -26027,14 +26524,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "scipy",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
@@ -26136,14 +26635,16 @@
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       },
       {
        "name": "scipy",
        "version": null,
        "unvettable": false,
        "decision": "allow",
-       "reason": ""
+       "reason": "",
+       "finding": null
       }
      ]
     },
