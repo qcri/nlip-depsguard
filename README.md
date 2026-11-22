@@ -33,26 +33,7 @@ decided from snapshot 8fd3fbe55c23 (sources as of 2026-11-04T10:50:15Z); backend
 
 In the `.venv` of [Quick start](#quick-start), the same demo is `python scripts/demo_snapshot.py`.
 
-And inside a real agent, with a real model: you need Docker and an Anthropic API key. Put the key in `.env` (`cp .env.example .env`, then put the key after `ANTHROPIC_API_KEY=`) and run `make demo-claude`: in a container, it starts the guard and Claude Code 2.1.318 with the hook in its settings, and opens a Claude Code session in which you ask it to install packages. `make demo-claude-check` runs four fixed installs instead, with nobody asked:
-
-```
-$ make demo-claude-check
-[1/4] an old release with known advisories: pip install requests==2.19.0
-      guard:     BLOCK requests==2.19.0: requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1...
-      installed: nothing
-[2/4] a mistyped name of a popular package: pip install reqeusts
-      guard:     BLOCK reqeusts: not found in registry (possibly hallucinated, removed or mistyped): https://pypi.org/simple/reqeusts/
-      installed: nothing
-[3/4] a known malicious release: pip install tristanelbg==0.1.4
-      guard:     BLOCK tristanelbg==0.1.4: known malicious package: MAL-2024-6168 (matched in the malware feed by name, before any registry lookup)
-      installed: nothing
-[4/4] a current release: pip install requests
-      guard:     ALLOW requests==2.34.2: no known advisories in the resolved closure
-      installed: certifi==2026.10.23, charset-normalizer==3.5.2, idna==3.20, requests==2.34.2, urllib3==2.8.0
-The model's cost, as Claude Code reported it: $0.0053 for 4 request(s), with the model haiku.
-```
-
-Nothing is installed on your machine, and your own Claude Code is not touched. The key never goes into an image, and the commands the agent runs do not get it in their environment: [docs/claude-code.md](docs/claude-code.md), "The demo, in a container".
+And inside a real agent, with a real model: you need Docker and an Anthropic API key. Put the key in `.env` (`cp .env.example .env`, then put the key after `ANTHROPIC_API_KEY=`) and run `make demo-claude`: in a container, it starts the guard and Claude Code 2.1.318 with the hook in its settings, and opens a Claude Code session in which you ask it to install packages. `make demo-claude-check` runs four of the installs above instead (`requests==2.19.0`, `reqeusts`, `tristanelbg==0.1.4` and `requests`), with nobody asked, and prints what the guard decided and what pip installed. Nothing is installed on your machine, and your own Claude Code is not touched. The key never goes into an image, and the commands the agent runs do not get it in their environment: [docs/claude-code.md](docs/claude-code.md), "The demo, in a container".
 
 `make demo-langchain` does the same for the decorator, with the same `.env`: in a container, it starts the guard and an agent built with LangChain whose install tool is wrapped by `guarded_tool`, and gives you a prompt. Each install prints what the agent asked for, the guard's decision and its first reason, and whether pip ran; on a warning the install does not run, since nobody is asked there. The model is Claude Haiku 5.5 unless `MODEL` names another (`make demo-langchain MODEL=...`). `python scripts/demo_langchain.py --dry-run` in that image calls no model: it asks the install tool for `adcandy`, a release the malware feed lists, and checks that pip did not run (`tests/test_demo_langchain.py`).
 
