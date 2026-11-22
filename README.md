@@ -6,10 +6,10 @@ Entry for the NDSS SafeOSE '27 Open-Source AI Security Hackathon, Focus Area 3, 
 
 ## See it work
 
-The guard's answers to nine install requests ([Quick start](#quick-start) sets up what the script needs):
+The guard's answers to nine install requests. After `docker build -t nlip-depsguard .` ([Quick start](#quick-start)), this command runs the demo in the image. It reads package data from PyPI and installs nothing.
 
 ```
-$ python scripts/demo_snapshot.py      # starts the guard and asks it; reads package data from PyPI, installs nothing
+$ docker run --rm nlip-depsguard python scripts/demo_snapshot.py
 asked about                answer  why
 requests                   allow   no known advisories in the resolved closure
 requests==2.19.0           block   requests==2.19.0 itself has 5 known advisories: PYSEC-2018-28, ...
@@ -30,6 +30,8 @@ pip install requests==2.19.0 tristanelbg==0.1.4
 
 decided from snapshot 8fd3fbe55c23 (sources as of 2026-11-04T10:50:15Z); backend: snapshot+pypi-json
 ```
+
+In the `.venv` of [Quick start](#quick-start), the same demo is `python scripts/demo_snapshot.py`.
 
 And inside a real agent, with a real model: you need Docker and an Anthropic API key. Put the key in `.env` (`cp .env.example .env`, then put the key after `ANTHROPIC_API_KEY=`) and run `make demo-claude`: in a container, it starts the guard and Claude Code 2.1.318 with the hook in its settings, and opens a Claude Code session in which you ask it to install packages. `make demo-claude-check` runs four fixed installs instead, with nobody asked:
 
