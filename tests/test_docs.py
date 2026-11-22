@@ -737,7 +737,7 @@ def test_no_checkout_changes_line_endings_because_the_reproduction_compares_byte
     for folder, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d not in {".git", ".venv", ".venv-uv", ".pytest_cache", "__pycache__"}]
         for name in files:
-            if name.endswith((".gz", ".pdf", ".png", ".pyc", ".tgz", ".xlsx", ".zip")) or name == ".DS_Store":
+            if name.endswith((".gz", ".pdf", ".png", ".pptx", ".pyc", ".tgz", ".xlsx", ".zip")) or name == ".DS_Store":
                 continue
             assert b"\r" not in (Path(folder) / name).read_bytes(), f"{name} has a carriage return"
 

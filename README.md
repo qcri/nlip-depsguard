@@ -150,7 +150,7 @@ class InstallPackage(lr.agent.ToolMessage):
 agent = Agent(model=Claude(id="claude-haiku-5-5"), tools=[install_for_model])
 ```
 
-What has been run: the decorator in a LangChain agent (126 runs, [evaluation/real_model_langchain/](evaluation/real_model_langchain/README.md), and `make demo-langchain`) and in its own tests (`test_agents.py`). `examples/agno_install.py` was run once, on 19 November 2026, in the project's container with agno 3.2.1 and Claude Haiku 5.5: a request to install `requests` 2.19.0 was blocked and the model passed on the guard's reasons, and one to install `requests` was allowed. No log of that run is stored. To run it yourself, in a container (`Dockerfile.agno`: the project's image with `requirements-agno.txt` added; the guard runs in the same container, and the key comes from `.env`, mounted read only):
+What has been run: the decorator in a LangChain agent (126 runs, [evaluation/real_model_langchain/](evaluation/real_model_langchain/README.md), and `make demo-langchain`) and in its own tests (`test_agents.py`). `examples/agno_install.py` was run twice, on 19 November 2026, in the project's container with agno 3.2.1 and Claude Haiku 5.5, one request each time: a request to install `requests` 2.19.0 was blocked and the model passed on the guard's reasons, and one to install `requests` was allowed. No log of these runs is stored. To run it yourself, in a container (`Dockerfile.agno`: the project's image with `requirements-agno.txt` added; the guard runs in the same container, and the key comes from `.env`, mounted read only):
 
 ```
 make demo-agno                              # one request: install requests 2.19.0, which the guard blocks
