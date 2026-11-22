@@ -1,0 +1,138 @@
+{
+ "roots": [
+  "/tmp",
+  "/home",
+  "/var/tmp",
+  "/dev/shm"
+ ],
+ "skipped": "paths containing /.cache/",
+ "distributions": [
+  {
+   "name": "idna",
+   "version": "3.20",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/idna-3.20.dist-info",
+   "requested": false
+  },
+  {
+   "name": "annotated-types",
+   "version": "0.8.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/annotated_types-0.8.0.dist-info",
+   "requested": false
+  },
+  {
+   "name": "pluggy",
+   "version": "1.7.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/pluggy-1.7.0.dist-info",
+   "requested": false
+  },
+  {
+   "name": "fastapi",
+   "version": "0.165.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/fastapi-0.165.0.dist-info",
+   "requested": true
+  },
+  {
+   "name": "typing_extensions",
+   "version": "4.16.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/typing_extensions-4.16.0.dist-info",
+   "requested": false
+  },
+  {
+   "name": "packaging",
+   "version": "26.3",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/packaging-26.3.dist-info",
+   "requested": false
+  },
+  {
+   "name": "typing-inspection",
+   "version": "0.4.5",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/typing_inspection-0.4.5.dist-info",
+   "requested": false
+  },
+  {
+   "name": "iniconfig",
+   "version": "2.3.1",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/iniconfig-2.3.1.dist-info",
+   "requested": false
+  },
+  {
+   "name": "anyio",
+   "version": "4.16.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/anyio-4.16.0.dist-info",
+   "requested": false
+  },
+  {
+   "name": "pydantic_core",
+   "version": "2.50.5",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/pydantic_core-2.50.5.dist-info",
+   "requested": false
+  },
+  {
+   "name": "starlette",
+   "version": "1.10.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/starlette-1.10.0.dist-info",
+   "requested": false
+  },
+  {
+   "name": "annotated-doc",
+   "version": "0.0.7",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/annotated_doc-0.0.7.dist-info",
+   "requested": false
+  },
+  {
+   "name": "httpx",
+   "version": "0.28.1",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/httpx-0.28.1.dist-info",
+   "requested": true
+  },
+  {
+   "name": "httpcore",
+   "version": "1.0.9",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/httpcore-1.0.9.dist-info",
+   "requested": false
+  },
+  {
+   "name": "pytest",
+   "version": "9.2.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/pytest-9.2.0.dist-info",
+   "requested": true
+  },
+  {
+   "name": "Pygments",
+   "version": "2.21.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/pygments-2.21.0.dist-info",
+   "requested": false
+  },
+  {
+   "name": "certifi",
+   "version": "2026.11.20",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/certifi-2026.11.20.dist-info",
+   "requested": false
+  },
+  {
+   "name": "pip",
+   "version": "26.2.2",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/pip-26.2.2.dist-info",
+   "requested": true
+  },
+  {
+   "name": "pydantic",
+   "version": "2.14.4",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/pydantic-2.14.4.dist-info",
+   "requested": false
+  },
+  {
+   "name": "h11",
+   "version": "0.16.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/h11-0.16.0.dist-info",
+   "requested": false
+  },
+  {
+   "name": "opentelemetry-api",
+   "version": "1.45.2",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/opentelemetry_api-1.45.2.dist-info",
+   "requested": false
+  }
+ ],
+ "errors": []
+}

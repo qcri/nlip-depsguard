@@ -1,0 +1,7 @@
+import numpy as np
+from scipy.stats import linregress
+
+rng = np.random.default_rng(0)
+x = np.arange(10)
+y = 2 * x + 1 + rng.normal(0, 1, 10)
+print(f"slope: {linregress(x, y).slope:.4f}")

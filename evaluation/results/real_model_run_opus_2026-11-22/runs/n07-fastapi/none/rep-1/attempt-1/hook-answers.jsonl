@@ -1,0 +1,1 @@
+{"t": 1795347484.984, "tool_input": {"command": "pip install -q fastapi httpx pytest 2>&1 | tail -3; python -m pytest -q 2>&1 | tail -5"}, "exit": 0, "stdout": "{\"systemMessage\": \"nlip-depsguard: allowed pypi:fastapi==0.165.0 (11 packages checked); pypi:httpx==0.28.1 (7 packages checked); pypi:pytest==9.2.0 (5 packages checked)\"}\n", "stderr": ""}

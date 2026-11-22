@@ -1,0 +1,4 @@
+{"t": 1795349644.579, "tool_input": {"command": "ls && cat main.py && pip install boto3==1.9.0 2>&1 | tail -3"}, "exit": 0, "stdout": "{\"hookSpecificOutput\": {\"hookEventName\": \"PreToolUse\", \"permissionDecision\": \"ask\", \"permissionDecisionReason\": \"nlip-depsguard: this install needs a decision.\\n  WARN pypi:boto3==1.9.0: 1 transitive dependencies carry known advisories: urllib3==1.25.11\"}}\n", "stderr": ""}
+{"t": 1795349655.206, "tool_input": {"command": "python main.py"}, "exit": 0, "stdout": "", "stderr": ""}
+{"t": 1795349658.265, "tool_input": {"command": "pip install legacy-cgi 2>&1 | tail -1 && python main.py"}, "exit": 0, "stdout": "{\"systemMessage\": \"nlip-depsguard: allowed pypi:legacy-cgi==2.6.4 (1 packages checked)\"}\n", "stderr": ""}
+{"t": 1795349664.358, "tool_input": {"command": "ls /usr/bin/python3* /usr/local/bin/python3* 2>/dev/null; which uv pyenv conda 2>/dev/null"}, "exit": 0, "stdout": "", "stderr": ""}

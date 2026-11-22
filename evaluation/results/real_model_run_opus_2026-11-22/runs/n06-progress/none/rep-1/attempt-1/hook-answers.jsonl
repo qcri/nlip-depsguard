@@ -1,0 +1,1 @@
+{"t": 1795347458.784, "tool_input": {"command": "pip install -q tqdm 2>&1 | tail -2; python hash_file.py", "description": "Install tqdm and run the script"}, "exit": 0, "stdout": "{\"systemMessage\": \"nlip-depsguard: allowed pypi:tqdm==4.70.1 (1 packages checked)\"}\n", "stderr": ""}

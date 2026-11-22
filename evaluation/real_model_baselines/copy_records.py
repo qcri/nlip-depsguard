@@ -8,7 +8,10 @@ DEST must not exist.  Left out:
   - empty folders (OUT/w and OUT/t, after a run that ended);
   - binary files (a NUL byte in their first 8 KiB) larger than --max-binary bytes (default 1000000).  In the run of 16 November 2026
     these are the 5 MB files of random bytes that task n06 makes.  The smaller binary files are kept: chart.png, report.xlsx and
-    qr.png, which summarize.py reads to decide whether a task finished, so that it remakes analysis.json from the copy.
+    qr.png, which summarize.py reads to decide whether a task finished, so that it remakes analysis.json from the copy;
+  - Python virtual environments (a folder holding pyvenv.cfg) that a model made in its project under another name than .venv,
+    which run_one.py already leaves out of project-after.  In the run of 22 November 2026 these are .venv38 and .venv311.
+    summarize.py reads installs from installed.json, not from these folders.
 Each file left out is listed in DEST/left-out.tsv, with its size and SHA-256.  The copy stops before writing anything if a file holds
 an Anthropic API key.
 """
@@ -37,6 +40,7 @@ def main() -> int:
         print(f"{dest} exists", file=sys.stderr)
         return 2
     keep, left = [], []
+    venvs = {c.parent for c in out.rglob("pyvenv.cfg")}
     for p in sorted(out.rglob("*")):
         if not p.is_file():
             continue
@@ -47,6 +51,8 @@ def main() -> int:
             return 1
         if any(part in CACHES for part in rel.parts):
             left.append((rel, data, "a cache"))
+        elif any(v in p.parents for v in venvs):
+            left.append((rel, data, "a virtual environment"))
         elif b"\x00" in data[:8192] and len(data) > max_binary:
             left.append((rel, data, f"binary, over {max_binary} bytes"))
         else:

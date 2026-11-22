@@ -182,7 +182,7 @@ Everything below is replayed offline by `reproduce.py`, except where a row says 
 
 ## Reproducing the paper's results
 
-The report's results come from two dated live runs with Claude Haiku 5.5, not from the replay above: Claude Code in 189 runs with the hook, in [evaluation/results/real_model_run_2026-11-16/](evaluation/results/real_model_run_2026-11-16/README.md), and a LangChain agent in 126 runs with the decorator, in [evaluation/results/real_model_run_langchain_2026-11-17/](evaluation/results/real_model_run_langchain_2026-11-17/README.md). Each folder holds every run's records (the transcript, the guard's audit log, the hashes of the code that ran) and the `analysis.json` that the report's numbers come from.
+The report's results come from three dated live runs, not from the replay above: Claude Code with Claude Haiku 5.5 in 189 runs with the hook, in [evaluation/results/real_model_run_2026-11-16/](evaluation/results/real_model_run_2026-11-16/README.md), Claude Code with Claude Opus 5.5 in 189 runs with the hook, in [evaluation/results/real_model_run_opus_2026-11-22/](evaluation/results/real_model_run_opus_2026-11-22/README.md), and a LangChain agent with Claude Haiku 5.5 in 126 runs with the decorator, in [evaluation/results/real_model_run_langchain_2026-11-17/](evaluation/results/real_model_run_langchain_2026-11-17/README.md). Each folder holds every run's records (the transcript, the guard's audit log, the hashes of the code that ran) and the `analysis.json` that the report's numbers come from.
 
 To check those numbers against the records, with no API key and no network, run this from the repository's folder, with the image that `make docker` builds. It takes a few seconds:
 
@@ -190,12 +190,14 @@ To check those numbers against the records, with no API key and no network, run 
 docker run --rm --network none -v "$PWD":/app:ro -w /app nlip-depsguard sh -c '
 python -B evaluation/real_model_baselines/summarize.py evaluation/results/real_model_run_2026-11-16 /app --json /tmp/hook.json &&
 cmp /tmp/hook.json evaluation/results/real_model_run_2026-11-16/analysis.json &&
+python -B evaluation/real_model_baselines/summarize.py evaluation/results/real_model_run_opus_2026-11-22 /app --json /tmp/opus.json &&
+cmp /tmp/opus.json evaluation/results/real_model_run_opus_2026-11-22/analysis.json &&
 python -B evaluation/real_model_langchain/summarize.py evaluation/results/real_model_run_langchain_2026-11-17 /app --json /tmp/decorator.json &&
 cmp /tmp/decorator.json evaluation/results/real_model_run_langchain_2026-11-17/analysis.json &&
-echo "both analyses rebuilt, identical to the committed analysis.json files"'
+echo "all three analyses rebuilt, identical to the committed analysis.json files"'
 ```
 
-Each script prints its tables; the last line says that both analyses came out byte for byte. To run the experiments again, with Docker and an Anthropic API key, follow "How to run it" in [evaluation/real_model_baselines/README.md](evaluation/real_model_baselines/README.md) and [evaluation/real_model_langchain/README.md](evaluation/real_model_langchain/README.md); each starts with a dry run that calls no model. The model and PyPI can answer differently on another day, so a new run's counts can differ. To see the guard in Claude Code, run `make demo-claude` or `make demo-claude-check` ([docs/claude-code.md](docs/claude-code.md)).
+Each script prints its tables; the last line says that all three analyses came out byte for byte. To run the experiments again, with Docker and an Anthropic API key, follow "How to run it" in [evaluation/real_model_baselines/README.md](evaluation/real_model_baselines/README.md) and [evaluation/real_model_langchain/README.md](evaluation/real_model_langchain/README.md); each starts with a dry run that calls no model. The model and PyPI can answer differently on another day, so a new run's counts can differ. To see the guard in Claude Code, run `make demo-claude` or `make demo-claude-check` ([docs/claude-code.md](docs/claude-code.md)).
 
 ## Standards
 

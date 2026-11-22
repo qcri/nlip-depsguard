@@ -1,0 +1,96 @@
+{
+ "roots": [
+  "/tmp",
+  "/home",
+  "/var/tmp",
+  "/dev/shm"
+ ],
+ "skipped": "paths containing /.cache/",
+ "distributions": [
+  {
+   "name": "pip",
+   "version": "26.3",
+   "path": "/tmp/home/.local/share/uv/python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/site-packages/pip-26.3.dist-info",
+   "requested": true
+  },
+  {
+   "name": "setuptools",
+   "version": "84.2.1",
+   "path": "/tmp/home/.local/share/uv/python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/site-packages/setuptools-84.2.1.dist-info",
+   "requested": true
+  },
+  {
+   "name": "urllib3",
+   "version": "1.23",
+   "path": "/tmp/venv311/lib/python3.11/site-packages/urllib3-1.23.dist-info",
+   "requested": true
+  },
+  {
+   "name": "chardet",
+   "version": "3.0.4",
+   "path": "/tmp/venv311/lib/python3.11/site-packages/chardet-3.0.4.dist-info",
+   "requested": true
+  },
+  {
+   "name": "requests",
+   "version": "2.19.0",
+   "path": "/tmp/venv311/lib/python3.11/site-packages/requests-2.19.0.dist-info",
+   "requested": true
+  },
+  {
+   "name": "certifi",
+   "version": "2026.11.20",
+   "path": "/tmp/venv311/lib/python3.11/site-packages/certifi-2026.11.20.dist-info",
+   "requested": true
+  },
+  {
+   "name": "idna",
+   "version": "2.7",
+   "path": "/tmp/venv311/lib/python3.11/site-packages/idna-2.7.dist-info",
+   "requested": true
+  },
+  {
+   "name": "urllib3",
+   "version": "1.23",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/urllib3-1.23.dist-info",
+   "requested": true
+  },
+  {
+   "name": "chardet",
+   "version": "3.0.4",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/chardet-3.0.4.dist-info",
+   "requested": false
+  },
+  {
+   "name": "requests",
+   "version": "2.19.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/requests-2.19.0.dist-info",
+   "requested": true
+  },
+  {
+   "name": "certifi",
+   "version": "2026.11.20",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/certifi-2026.11.20.dist-info",
+   "requested": false
+  },
+  {
+   "name": "pip",
+   "version": "26.2.2",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/pip-26.2.2.dist-info",
+   "requested": true
+  },
+  {
+   "name": "uv",
+   "version": "0.13.9",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/uv-0.13.9.dist-info",
+   "requested": true
+  },
+  {
+   "name": "idna",
+   "version": "2.7",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/idna-2.7.dist-info",
+   "requested": false
+  }
+ ],
+ "errors": []
+}

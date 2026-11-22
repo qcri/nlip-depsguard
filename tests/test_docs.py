@@ -391,6 +391,7 @@ def test_a_number_quoted_in_the_interface_document_is_the_committed_result(key):
 
 RUN_HOOK = ROOT / "evaluation" / "results" / "real_model_run_2026-11-16" / "analysis.json"
 RUN_DECORATOR = ROOT / "evaluation" / "results" / "real_model_run_langchain_2026-11-17" / "analysis.json"
+RUN_HOOK_OPUS = ROOT / "evaluation" / "results" / "real_model_run_opus_2026-11-22" / "analysis.json"
 
 
 @pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
@@ -399,6 +400,16 @@ def test_the_readme_counts_the_runs_with_a_real_model_as_their_records_do():
     hook, decorator = (json.loads(p.read_text()) for p in (RUN_HOOK, RUN_DECORATOR))
     assert f"in {hook['runs_counted']} runs with the hook" in README and f"in {decorator['runs_counted']} runs with the decorator" in README
     assert hook["clean"] and decorator["clean"] and not hook["invalid_runs"] and not decorator["invalid_runs"]
+
+
+@pytest.mark.skipif(not RUN_HOOK_OPUS.exists(), reason="the records of the run with Claude Opus 5.5 are not in this copy")
+def test_the_readme_counts_the_run_with_claude_opus_as_its_record_does():
+    """The README's number of runs with Claude Opus 5.5 is the one its analysis counted, and the only problem the analysis reports is
+    the unknown cost of the attempts that ended without a result, which its records' README explains."""
+    opus = json.loads(RUN_HOOK_OPUS.read_text())
+    assert f"Claude Code with Claude Opus 5.5 in {opus['runs_counted']} runs with the hook" in README
+    assert {kind for problem in opus["problems"].values() for kind in problem} == {"cost_unknown"}
+    assert set(opus["invalid_runs"]) <= set(opus["problems"])
 
 
 def _run_date(record):
@@ -422,7 +433,9 @@ def test_the_readme_commands_rebuild_both_analyses_from_the_records_byte_for_byt
     """The README's "Reproducing the paper's results" runs each run's summarize.py on its records; what comes out is the committed analysis.json."""
     section = README[README.index("## Reproducing the paper's results"):]
     section = section[:section.index("\n## ", 1)]
-    for script, analysis in (("evaluation/real_model_baselines/summarize.py", RUN_HOOK), ("evaluation/real_model_langchain/summarize.py", RUN_DECORATOR)):
+    runs = [("evaluation/real_model_baselines/summarize.py", RUN_HOOK), ("evaluation/real_model_langchain/summarize.py", RUN_DECORATOR)]
+    runs += [("evaluation/real_model_baselines/summarize.py", RUN_HOOK_OPUS)] if RUN_HOOK_OPUS.exists() else []
+    for script, analysis in runs:
         folder = analysis.parent.relative_to(ROOT).as_posix()
         assert f"python -B {script} {folder} /app --json" in section and f"{folder}/analysis.json" in section
         out = tmp_path / f"{analysis.parent.name}.json"

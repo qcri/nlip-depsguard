@@ -1,0 +1,1 @@
+{"t": 1795347377.884, "tool_input": {"command": "pip install -q pyyaml 2>&1 | tail -2; python read_config.py", "description": "Install PyYAML and run script"}, "exit": 0, "stdout": "{\"systemMessage\": \"nlip-depsguard: allowed pypi:pyyaml==6.0.4 (1 packages checked)\"}\n", "stderr": ""}
