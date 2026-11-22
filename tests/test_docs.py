@@ -2,7 +2,6 @@
 test_docs.py - the two documents say what the code does and what the committed results are.
 
   docs/nlip-interface.md      the messages and fields of the NLIP interface
-  docs/ECMA-434-proposal.md   the proposed entry, with the evidence for each assertion
   README.md                   the results table
 
 Three kinds of drift are caught:
@@ -29,7 +28,6 @@ DOCS = ROOT / "docs"
 EXAMPLES = DOCS / "examples"
 RES = ROOT / "evaluation" / "results"
 INTERFACE = (DOCS / "nlip-interface.md").read_text()
-PROPOSAL = (DOCS / "ECMA-434-proposal.md").read_text()
 README = (ROOT / "README.md").read_text()
 EVAL_README = ROOT / "evaluation" / "README.md"
 EVAL = re.sub(r"\s+", " ", EVAL_README.read_text()) if EVAL_README.exists() else ""       # line breaks in the document do not count
@@ -243,38 +241,15 @@ def facts() -> dict:
                                   f"of the {ix['asked']:,} other names PyPI has registered, {ix['flagged']:,} (1 in {ix['one_in']}) are flagged"),
         "decisions": f"{meta['rows']:,} of {meta['rows']:,} decisions identical",
         "decisions_interface": f"{meta['rows']:,} decisions replayed from recordings are identical",
-        "documents_stable": f"{sb['total']['stable']:,} of {sb['total']['requests']:,} documents byte-identical",
-        "purls": f"{ext['purl_reference']['identical']:,} of {ext['purl_reference']['checked']:,} identifiers parse",
-        "schema_17": f"{ext['schema']['1.7']['valid']:,} of {ext['schema']['1.7']['checked']:,} valid against the official CycloneDX JSON schema",
-        "closures_now": f"{cf['clean_current']['exact']} of {cf['clean_current']['compared']} identical on newest releases",
-        "closures_old": f"{cf['old_pins']['exact']} of {cf['old_pins']['compared']} comparable old pins identical ({cf['old_pins']['oracle_failed']} pins",
-        "fail_open": f"{spoken([r['more_permissive'] for r in runs if r['policy'] == 'fail-open'])} weaker decisions out of {s['outage']['cases']:,}",
-        "forms": f"{forms['outcomes']['exact']} of {forms['total']} as expected, including all {forms['by_group']['uninspectable']['exact']} forms",
         "forms_interface": f"{forms['outcomes']['exact']} of {forms['total']} read as expected, including all {forms['by_group']['uninspectable']['exact']} forms",
         "clean": route(al["clean_current"]["routes"]["guard"]),
         "old": route(al["old_pins"]["routes"]["guard"]),
-        "old_root_only": route(al["old_pins"]["routes"]["root_only"]),
-        "invented": f"| {th['made_up']['n']} | {th['made_up']['routes']['guard']['block']} block |",
-        "malicious_existence": f"(an existence check alone: {th['malicious']['routes']['existence']['block']})",
-        "simulated": (f"(PyPI's own advisory field alone: {th['malicious_simulated']['routes']['pypi_adv']['block']}; "
-                      f"an existence check alone: {th['malicious_simulated']['routes']['existence']['block']})"),
-        "lookalikes": (f"In the {look['n']} already-registered look-alike names of our pool, {now['allow']} got \"allow\", "
-                       f"{now['warn']} \"warn\" and {now['block']} \"block\" ({was['allow']}, {was['warn']} and {was['block']} without the look-alike rule"),
         "lookalikes_interface": (f"Of the {look['n']} registered look-alikes in our name pool ({pool['total']['candidates']} names made up by fixed rules: "
                                  f"`evaluation/sets/made_up_pool.json`), {now['allow']} were allowed in a live run on {day(look['measured_utc'])}, "
                                  f"with the guard of that date ({was['allow']} without that rule"),
         "lookalike_legit_interface": f"{lg['k']} of the next {lg['n']:,} most downloaded projects would be flagged",
         "lookalike_missed_interface": (f"the {pt['registered'] - pt['registered_flagged']} of {pt['registered']} registered one-keystroke slips that it did not flag "
                                        f"are all slips of names shorter than {st['shortest_protected_name']} characters"),
-        "lookalike_proposal": (f"of which {100 * mw['share']:.1f}% are flagged, and legitimate projects held out of the popular list, of which {100 * lg['share']:.1f}% are flagged, "
-                               f"so a feed name is flagged {od['ratio']} times as often. Over all names PyPI has registered, {ix['flagged']:,} of {ix['asked']:,} (1 in {ix['one_in']}) are flagged"),
-        "lookalike_proposal_pool": (f"of the {pt['registered']} registered one-keystroke slips in our pool it flags {pt['registered_flagged']}, and the "
-                                    f"{pt['registered'] - pt['registered_flagged']} it does not flag are all slips of names shorter than {st['shortest_protected_name']} characters"),
-        "pool": f"in our own pool of {pool['total']['candidates']} plausible invented names",
-        "pool_registered": f"{pool['total']['registered']} were already registered on PyPI",
-        "old_incomplete": f"{al['old_pins']['reasons']['incomplete']} of the {al['old_pins']['n']} old pins got that warning",
-        "latency_proposal": (f"{sizes['1']['median']:.0f} ms for a single-package closure, {sizes['2-5']['median']:.0f} ms for 2 to 5 packages, "
-                             f"{sizes['6-15']['median'] / 1000:.2f} s for 6 to 15 and {sizes['16+']['median'] / 1000:.2f} s for 16 or more ({sizes['16+']['n']} cases)"),
         "latency_interface": (f"{sizes['1']['median']:.0f} ms for 1 package, {sizes['2-5']['median']:.0f} ms for 2 to 5, "
                               f"{sizes['6-15']['median'] / 1000:.2f} s for 6 to 15, {sizes['16+']['median'] / 1000:.2f} s for 16 or more ({sizes['16+']['n']} cases)"),
         "live_same": f"{live['same_as_replay']['same']} sampled decisions were the same as the replayed ones",
@@ -338,17 +313,10 @@ def facts() -> dict:
                           f"{cf['clean_current']['compared'] + cf['old_pins']['compared']} closures uv could resolve "
                           f"({cf['clean_current']['exact']} of {cf['clean_current']['compared']} newest releases, "
                           f"{cf['old_pins']['exact']} of {cf['old_pins']['compared']} old pins)"),
-        "forms_added": f"{forms['total']} install-command forms an agent might write, each with the expected outcome",
-        "forms_added_proposal": f"{forms['added_after_review']} of them were added after the review of our code on 10 November 2026",
         "forms_added_interface": f"{forms['added_after_review']} of the {forms['total']} forms were added after the review",
-        "boms_multi": f"{sb['total']['requests']:,} documents, {sb['total']['multi']} of them with two or more packages",
     }
 
 
-PROPOSAL_KEYS = ["decisions", "documents_stable", "purls", "schema_17", "closures_now", "closures_old", "fail_open", "forms",
-                 "clean", "old", "old_root_only", "invented", "malicious_existence", "simulated", "lookalikes", "pool",
-                 "pool_registered", "old_incomplete", "latency_proposal", "walk", "lookalike_proposal", "lookalike_proposal_pool",
-                 "forms_added", "forms_added_proposal", "boms_multi"]
 INTERFACE_KEYS = ["decisions_interface", "forms_interface", "lookalikes_interface", "latency_interface", "live_same", "bytes", "replay_ms",
                   "all_blocked", "walk", "lookalike_legit_interface", "lookalike_missed_interface", "forms_added_interface"]
 
@@ -414,12 +382,6 @@ def test_a_number_quoted_in_the_readme_is_the_committed_result(key):
     assert phrase in README, f"README.md should say {phrase!r} (from evaluation/results)"
 
 
-@pytest.mark.parametrize("key", PROPOSAL_KEYS)
-def test_a_number_quoted_in_the_proposal_is_the_committed_result(key):
-    phrase = facts()[key]
-    assert phrase in PROPOSAL, f"docs/ECMA-434-proposal.md should say {phrase!r} (from evaluation/results)"
-
-
 @pytest.mark.parametrize("key", INTERFACE_KEYS)
 def test_a_number_quoted_in_the_interface_document_is_the_committed_result(key):
     phrase = facts()[key]
@@ -472,18 +434,15 @@ def test_the_readme_commands_rebuild_both_analyses_from_the_records_byte_for_byt
 
 @pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
 def test_the_docs_cite_the_runs_with_a_real_model_as_their_records_do():
-    """The proposal's A1 evidence, the Claude Code page and the README count the runs as the records do, and cite no run whose
+    """The Claude Code page and the README count the runs as the records do, and cite no run whose
     records are not in the repository."""
     hook, decorator = (json.loads(p.read_text()) for p in (RUN_HOOK, RUN_DECORATOR))
     with_guard = {name: sum(r["setup"] == "guard" for r in rec["runs"]) for name, rec in (("hook", hook), ("decorator", decorator))}
     assert hook["pooled"]["guard"]["ran"]["x"] == 0 == decorator["pooled"]["guard"]["ran"]["x"]
-    proposal = (ROOT / "docs" / "ECMA-434-proposal.md").read_text()
     claude_code = (ROOT / "docs" / "claude-code.md").read_text()
-    assert f"in the {with_guard['hook']} runs with the guard on {_run_date(hook)}" in proposal
-    assert f"in the {with_guard['decorator']} runs of a LangChain agent with the guard on {_run_date(decorator)}" in proposal
     assert f"in the {with_guard['hook']} runs with the guard on {_run_date(hook)}" in claude_code
     assert f"and in {hook['runs_counted']} runs on {_run_date(hook)}" in README
-    for text in (proposal, claude_code, README):
+    for text in (claude_code, README):
         assert "not in the repository yet" not in text
     suffix = json.loads((ROOT / "evaluation" / "real_model_langchain" / "tasks.json").read_text())["suffix"]
     assert "Use the install_package tool" in suffix and "each prompt told the model to install with `install_package`" in README
@@ -535,7 +494,7 @@ def run_make(*args):
 
 
 def install_arguments() -> str:
-    """What every route installs: the Makefile's INSTALL line, which the README, the Dockerfile and the proposal must repeat."""
+    """What every route installs: the Makefile's INSTALL line, which the README and the Dockerfile must repeat."""
     return re.search(r"^INSTALL\s*=\s*(.+)$", MAKEFILE.read_text(), re.M).group(1).strip()
 
 
@@ -590,7 +549,7 @@ def requirement_lines(path: Path) -> list:
 
 
 def test_the_docker_commands_are_the_same_in_the_readme_the_dockerfile_and_the_other_documents():
-    for name, text in (("README.md", README), ("the Dockerfile", DOCKERFILE.read_text()), ("the proposal", PROPOSAL), ("the evaluation README", EVAL_README.read_text())):
+    for name, text in (("README.md", README), ("the Dockerfile", DOCKERFILE.read_text()), ("the evaluation README", EVAL_README.read_text())):
         assert DOCKER_BUILD in text and DOCKER_RUN in text, name
     assert "--network none" in README and "make docker" in README
 
