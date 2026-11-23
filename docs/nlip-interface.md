@@ -22,6 +22,17 @@ This page documents the messages. Every example under [docs/examples/](examples/
 
 In the hackathon's vocabulary the guard and its adapter together are a Type-3 security extension: the hackathon page's name for a check at the tool boundary (Focus Area 3). It has two parts. The guard decides. The adapter, at the tool boundary, asks the guard before each install and carries out its answer. There are two adapters (section 6): `guarded_tool`, a Python decorator in `agents.py`, and `claude_code_hook.py`, a Claude Code hook. The hook does not use `guarded_tool`. The hackathon's vocabulary is not in the standards: ECMA-434 never uses the word *extension* or the terms Type 1, 2 and 3, and ECMA-430 uses *extension* once, in the `generic` row of its format table. The NLIP SDK (`nlip_sdk` 0.1.3) has no extension interface either. So the guard defines its request and response as an ordinary NLIP message exchange, using only what ECMA-430 provides: a text message with labelled structured JSON submessages.
 
+How nlip-depsguard fills the hackathon's reference architecture (Focus Area 3); the paper points here (Section 4, footnote):
+
+| Reference architecture | nlip-depsguard |
+|---|---|
+| Agent | An AI coding agent and its model. Neither is modified beyond the adapter. |
+| Control point, Type-3 SE | The adapter, in the agent's tool path, and the guard, a separate NLIP service. |
+| NLIP messages | An install request, and a verdict with reasons. |
+| Tool call | The install command. |
+| SE actions | allow → allow, block → reject, warn → tag, then ask the person, or reject where nobody can answer. |
+| LLM calls | None. |
+
 | Standard | What the guard uses it for |
 |---|---|
 | ECMA-430 NLIP (message model) | A first message of `format: text` plus `submessages` of `format: structured`, `subformat: JSON`, each with a `label` (clause 5, 5.2.1). Clause 5.2.1 leaves labels free ("its example uses could be to carry its submessage's sequence number or the 'role' information in a LLM chat"), so the four labels below are this guard's own convention. |

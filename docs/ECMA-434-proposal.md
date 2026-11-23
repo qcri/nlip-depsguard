@@ -23,6 +23,20 @@ We propose one new entry, **7.3.4 Third-Party Component Vetting** (alternative p
 
 None of these clauses says what an agent should check before it obtains software from outside the deployment, or what it should do with the answer. The word *vulnerability* does occur three times in the text (the red-teaming definition in 4.3, the Overview in 6, and the disclosure-policy line of Annex A), each time about the agent system itself and never about software the agent obtains from elsewhere.
 
+### Every item of ECMA-434 against the threats
+
+The report (its Section 3) links to this table. The table sets each item of ECMA-434 against the report's five threats: T1 invented or mistyped names, T2 known-malicious packages, T3 known-vulnerable components, direct and transitive, T4 look-alike names, and T5 installs whose packages cannot be read from the command. A dash means that an item does not address the threat, and *part* means that it stops the threat only in some cases.
+
+| Item of ECMA-434 | T1 | T2 | T3 | T4 | T5 | Why it falls short |
+|---|---|---|---|---|---|---|
+| 7.1.1 Transport Layer Security, 7.1.2 NLIP Agent Authentication, 7.1.3 Ethical-by-Design, 7.2.1 NLIP Client Authentication, 7.2.5 Client Throttling and DoS, 7.2.6 Data Governance and Privacy, 7.3.3 Information Leakage | – | – | – | – | – | These items protect transport, identity, ethics, availability, personal data and outputs. None concerns what an agent installs. |
+| 7.2.2 NLIP Client Authorization | – | – | – | – | – | It decides whether a client may ask for an action, not whether the package is safe to fetch. |
+| 7.2.3 Privilege Misuse Prevention | – | – | – | – | – | It concerns actions on behalf of low-privileged clients. The threats arise for any client. |
+| 7.2.4 Agent Behaviours, under observability and audit | – | – | – | – | – | It makes behaviour traceable and auditable. It stops no install. |
+| 7.2.7 Secure-by-Design Disclosure | – | – | – | – | – | It asks developers to disclose their security practices. Its template names SSDF, which covers the agent's own development. |
+| 7.3.1 Prevention of Prompt Injection | part | part | part | part | part | It stops an install only when injected text asked for it. |
+| 7.3.2 Runtime Agent Behaviour Controls | part | part | part | part | part | It asks to validate behaviour but does not say what to check. |
+
 ## 2. Threats the entry is about
 
 **Invented names.** A model recommends a package that does not exist, and whoever registers the name first gets code executed on the developer's machine. This is usually called slopsquatting. Spracklen et al. measured how often code-generating models recommend packages that do not exist (see Sources). An existence check blocks the names nobody has registered. It cannot tell a registered squat from a real project. A registered one-keystroke slip of a popular name is the old typosquatting form.
@@ -59,15 +73,17 @@ The three parts a new entry has to explain:
 
 Each assertion below can be tested against any implementation of the entry.
 
-| # | Assertion |
-|---|---|
-| A1 | The decision is available before anything is downloaded or installed, and the caller acts on it. |
-| A2 | The decision covers the whole dependency closure. |
-| A3 | Same inputs, same decision. |
-| A4 | When the vetting cannot complete, the result is not "allow". |
-| A5 | Acquisitions that cannot be inspected are reported, not passed. |
-| A6 | Decision, reasons and data version are recorded. |
-| A7 | Components are identified unambiguously. |
+| # | Assertion | Threats | How a test checks it | In our runs |
+|---|---|---|---|---|
+| A1 | The decision is available before anything is downloaded or installed, and the caller acts on it. | T1–T5 | Run the agent with the countermeasure, ask for installs that must not happen, and check that none runs. | *Shown.* No install that the guard stopped ran, in the 63 runs with the hook or the 63 with the decorator. |
+| A2 | The decision covers the whole dependency tree. | T2, T3 | Compare the components vetted with those an independent resolver would install. | *In part.* A dependency without a dependency list (`docopt`, under `ckanapi`) gave warn. |
+| A3 | The same inputs give the same decision. | T1–T5 | Repeat requests with the same inputs and compare the decisions. | *In part.* Each of the 39 requests asked more than once with the same tree got the same decision. |
+| A4 | When the vetting cannot be completed, the result is not allow. | T1–T3 | Make the vetting fail (source unreachable, dependency list missing) and check that no decision is allow. | *In part.* None of the 37 decisions on an incomplete tree was allow. |
+| A5 | An acquisition that cannot be inspected is reported, not passed. | T5 | Ask for installs whose contents cannot be seen and check that each is reported. | *Shown.* None of the 6 installs the guard could not inspect ran. It warned on 3 and blocked 3. |
+| A6 | Decision, reasons and data version are recorded. | T1–T5 | Check that each decision is recorded with its reasons and the identifier of the data used. | *Shown.* All 315 audit logs record every decision and verify. |
+| A7 | Components are identified unambiguously. | T2, T3 | Check that each component carries an unambiguous identifier, such as a Package-URL (ECMA-427). | *Shown.* 505 of 530 decisions name the package by Package-URL. The other 25 had none to name. |
+
+The threats are those of the table in section 1. *In our runs* covers the report's runs with Claude Haiku 5.5, both agents and all five set-ups together.
 
 The entry requires neither Package-URL (ECMA-427) nor CycloneDX (ECMA-424), but both fit it. A Package-URL names a component unambiguously (A7). A CycloneDX bill of materials can record the vetted closure together with the decision (A6). Our implementation is described in [docs/nlip-interface.md](nlip-interface.md). Its results on our own test sets are in the [README](../README.md#what-was-measured) and [evaluation/README.md](../evaluation/README.md).
 
