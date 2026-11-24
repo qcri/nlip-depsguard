@@ -1,8 +1,9 @@
 """
-test_docs.py - the two documents say what the code does and what the committed results are.
+test_docs.py - the documents say what the code does and what the committed results are.
 
   docs/nlip-interface.md      the messages and fields of the NLIP interface
   README.md                   the results table
+  docs/per-task-results.md    what became of every run with a real model, task by task (docs/make_per_task_results.py --check)
 
 Three kinds of drift are caught:
   * an example message that is not what the code makes now (docs/make_examples.py --check)
@@ -48,6 +49,12 @@ def verdict_of(response: dict) -> dict:
 @pytest.mark.skipif(not FIXTURES.exists(), reason="fixtures/live (the recorded registry answers) is missing")
 def test_examples_are_what_the_code_makes_now():
     p = subprocess.run([sys.executable, str(DOCS / "make_examples.py"), "--check"], capture_output=True, text=True,
+                       env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"})
+    assert p.returncode == 0, p.stdout + p.stderr
+
+
+def test_the_per_task_results_are_what_the_records_of_the_runs_give():
+    p = subprocess.run([sys.executable, str(DOCS / "make_per_task_results.py"), "--check"], capture_output=True, text=True,
                        env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"})
     assert p.returncode == 0, p.stdout + p.stderr
 
