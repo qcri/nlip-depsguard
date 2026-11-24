@@ -3,7 +3,7 @@ agno_install.py - a minimal Agno agent whose only install tool is wrapped by gua
 
 The pattern in the README ("The decorator in your own agent"); only the few lines that register the tool are Agno's.  Run twice, on
 19 November 2026, in the project's container with agno 3.2.1, anthropic 2.11.0 and Claude Haiku 5.5, one request each time: "install requests version 2.19.0"
-was blocked and the model passed on the guard's reasons; "install requests" was allowed.  No log of these runs is stored.
+was blocked; "install requests" was allowed.  No log of these runs is stored.
 
 Needs `pip install agno anthropic`, the guard running (`make serve`), and ANTHROPIC_API_KEY in the environment.  The key in the environment is inherited by pip and by the install scripts of what pip
 installs, so use a key made for trying this, with a low spending limit (scripts/demo_langchain.py shows how to keep it out).

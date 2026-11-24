@@ -54,7 +54,7 @@ unless it is PyPI's own; pip's options that change neither the packages nor thei
 requirement's own line, and anything else in it (-c, -e, a URL, a local folder, an environment variable, an environment marker, an
 option that pip does not take there) is unresolved.  A file is read as it was at that step: the task's, or what write_file last
 wrote to that path (relative to the project folder).  The tool calls of one model turn may have run at the same time (LangChain
-starts them together; agent.py now runs them one after another and records when each began and ended): unless the steps show that
+starts them together; agent.py runs them one after another and records when each began and ended): unless the steps show that
 they did not overlap, a call is read in every order of its turn's writes, the orders that its own output rules out are dropped, and
 if the rest differ in what it installs it is listed for a person, with the packages of all of them.  If Python code that may have
 changed the file ran after that write, the text is used only if the file was not written again and is the same after the run.
