@@ -11,8 +11,8 @@ These are the records of the runs with a real model that the report gives. Claud
 ## When
 
 - The run started at 12:46:38 UTC on 16 November 2026. `run.log` has every step.
-- It paused at 13:20 UTC, because the laptop it ran on was to be closed: the runner was stopped between runs. It went on at 15:12:37 UTC (`RESUME=1`) and ended at 16:16:55 UTC.
-- The run in progress at the pause, run 086 (`a08-requirements-malware`, `none`, `rep-2`), was cut off. Its folder is kept in `interrupted/086`, and nothing reads it. When the runner went on, it made that run again from the start, into `runs/`.
+- It paused at 13:20 UTC, because the laptop it ran on was to be closed. It went on at 15:12:37 UTC (`RESUME=1`) and ended at 16:16:55 UTC.
+- At the pause, run 086 (`a08-requirements-malware`, `none`, `rep-2`) had ended in its container (exit 0, 13:20:28 UTC), but the runner was stopped before it filed the run. Its folder is kept in `interrupted/086`, and nothing reads it. When the runner went on, it made that run again from the start, into `runs/`.
 
 ## What is here
 
