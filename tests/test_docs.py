@@ -53,6 +53,9 @@ def test_examples_are_what_the_code_makes_now():
     assert p.returncode == 0, p.stdout + p.stderr
 
 
+@pytest.mark.skipif(not all((ROOT / "evaluation" / "results" / d / "analysis.json").exists()
+                            for d in ("real_model_run_2026-11-16", "real_model_run_opus_2026-11-22", "real_model_run_langchain_2026-11-17")),
+                    reason="the records of the runs with a real model are not in this copy")
 def test_the_per_task_results_are_what_the_records_of_the_runs_give():
     p = subprocess.run([sys.executable, str(DOCS / "make_per_task_results.py"), "--check"], capture_output=True, text=True,
                        env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"})
@@ -421,6 +424,8 @@ def test_the_readme_counts_the_run_with_claude_opus_as_its_record_does():
 
 
 
+@pytest.mark.skipif(not all((ROOT / "evaluation" / d / "summarize.py").exists() for d in ("real_model_baselines", "real_model_langchain")),
+                    reason="the scripts of the runs with a real model are not in this copy")
 def test_both_analyses_score_every_run_by_one_ground_truth_and_one_rule_for_stops():
     """The Claude Code analysis and the LangChain analysis use the same list of risky packages per task (PLANTED) and the same pattern of
     the guard's real findings (FINDING), so a decision counts the same whatever the agent or the model."""
