@@ -382,6 +382,7 @@ def test_the_hint_has_words_for_each_of_the_five_kinds():
     assert said == {"substitution": " Did you mean requests? (one letter differs)", "insertion": " Did you mean requests? (one letter more)",
                     "deletion": " Did you mean requests? (one letter fewer)", "transposition": " Did you mean requests? (two letters swapped)",
                     "separator": " Did you mean requests? (only the hyphens differ)"}
+    assert hook.KIND_WORDS == guard.LOOKALIKE_KINDS, "claude_code_hook.py says this file keeps the two tables equal"
 
 
 def test_a_finding_that_is_not_well_formed_never_makes_the_hook_fail_or_refuse_less():
@@ -543,7 +544,7 @@ HELD_BACK_WHEN_THE_GUARD_IS_DOWN = [
     # more forms of the kinds above, which the guard's reader reads since 12 November 2026
     "pip'' install badlib", "npm innit vite", "npm init -y vite", "npm udpate", "yarn up lodash", "yarn upgrade-interactive", "pipenv upgrade",
     "conda upgrade numpy", "pixi upgrade", "go run -tags netgo example.com/x@v1.2.3", 'subprocess.run(["python", "setup.py", "install"])',
-    # the review panel of 12 Nov 2026: an installer's name or verb built when the command runs, which this check let through too
+    # found on 12 Nov 2026: an installer's name or verb built when the command runs, which this check let through too
     "p$(true)ip install badlib", "p`true`ip install badlib", "p${EMPTY}ip install badlib", "pi${X:-}p install badlib",
     "pi$(printf '')p install badlib", "$(printf p)ip install badlib", "pip in$(true)stall badlib", "pip inst${x}all badlib",
     "$'\\x70ip' install badlib", "$'\\160ip' install badlib", "printf 'pip\\x20install\\x20badlib\\n' | sh",
@@ -578,7 +579,7 @@ NOT_HELD_BACK = ["uv run pytest", "uv run x.py", "uv lock --upgrade", "uv tree",
 
 
 def reader_cases() -> list:
-    """Every command test_reader_gaps.py gives the guard's reader: the forms it was taught on 10 and 11 November 2026."""
+    """Every command test_reader_gaps.py gives the guard's reader: the forms it was taught from 10 to 12 November 2026."""
     import test_reader_gaps
     texts = []
     for name in dir(test_reader_gaps):
@@ -763,7 +764,7 @@ def test_a_token_may_go_over_plain_http_to_a_loopback_address_written_in_ipv6_fo
     ({"NLIP_GUARD_URL": "https://guard.example", "NLIP_GUARD_CA_FILE": "/no/such/file"}, "certificate authority file"),
     ({"NLIP_GUARD_HOOK_TIMEOUT": "0"}, "between 1 and 55"), ({"NLIP_GUARD_HOOK_TIMEOUT": "0.5"}, "between 1 and 55"), ({"NLIP_GUARD_HOOK_TIMEOUT": "soon"}, "between 1 and 55"),
     ({"NLIP_GUARD_HOOK_TIMEOUT": "nan"}, "between 1 and 55"), ({"NLIP_GUARD_HOOK_TIMEOUT": "inf"}, "between 1 and 55"), ({"NLIP_GUARD_HOOK_TIMEOUT": "5000"}, "between 1 and 55"),
-    # CC-13: a wait as long as Claude Code's own for the hook, or longer, let a Claude Code before 2.1.295 run the command unchecked
+    # A wait as long as Claude Code's own for the hook, or longer, let a Claude Code before 2.1.295 run the command unchecked
     ({"NLIP_GUARD_HOOK_TIMEOUT": "60"}, "between 1 and 55"), ({"NLIP_GUARD_HOOK_TIMEOUT": "3600"}, "between 1 and 55"),
     ({"NLIP_GUARD_HOOK_TIMEOUT": "55.5"}, "between 1 and 55"),
     ({"NLIP_GUARD_HOOK_WARN": "allow"}, 'neither "ask" nor "deny"'), ({"NLIP_GUARD_HOOK_WARN": "maybe"}, 'neither "ask" nor "deny"'),
@@ -778,14 +779,14 @@ def test_a_setting_that_cannot_work_holds_back_installs_and_says_which_one(env, 
 
 
 def test_the_longest_wait_that_can_be_set_ends_before_claude_code_stops_waiting_for_the_hook():
-    """CC-13: the settings tell Claude Code to wait SETTINGS_TIMEOUT for the hook; on a Claude Code before 2.1.295 (no onFailure), a
+    """The settings tell Claude Code to wait SETTINGS_TIMEOUT for the hook; on a Claude Code before 2.1.295 (no onFailure), a
     hook that it stops waiting for lets the command run.  So the hook's own wait must end first, with time to answer."""
     assert hook.MAX_WAIT < hook.SETTINGS_TIMEOUT == hook.settings_entry("x")["hooks"]["PreToolUse"][0]["hooks"][0]["timeout"]
     assert hook.settings({"NLIP_GUARD_HOOK_TIMEOUT": str(hook.MAX_WAIT)})["wait"] == hook.MAX_WAIT
 
 
 def test_a_command_started_with_the_monitor_tool_is_checked_and_a_monitor_on_a_websocket_is_not():
-    """CC-12: Claude Code's Monitor tool runs a shell command in the background.  The hook took only Bash and PowerShell, and the matcher
+    """Claude Code's Monitor tool runs a shell command in the background.  The hook took only Bash and PowerShell, and the matcher
     it printed named only those: on Claude Code 2.1.295 to 2.1.313 a Monitor command ran with no hook at all, and on 2.1.318 a matcher
     that names Monitor hands the call over as tool_name "Monitor", which the hook passed (tried in a container on 12 Nov 2026)."""
     monitor = {"tool_name": "Monitor", "tool_input": {"command": "pip install badlib==1.0", "description": "x", "timeout_ms": 20000},
@@ -1104,7 +1105,7 @@ def test_the_command_in_the_settings_makes_every_failure_to_run_a_refusal(tmp_pa
     assert run_it(wrapper.replace(str(HOOK), str(syntax))).returncode == 2, "a hook that does not even parse"
     wrong = subprocess.run(["sh", "-c", wrapper], input=json.dumps(event("pip install x", hook_event_name="PostToolUse")).encode(),
                            capture_output=True, env={**os.environ, "NLIP_GUARD_URL": "http://127.0.0.1:9"})
-    assert wrong.returncode == 2 and b"is for PreToolUse" in wrong.stderr, "CC-14: wired to the wrong event, the entry exits 2, not 1"
+    assert wrong.returncode == 2 and b"is for PreToolUse" in wrong.stderr, "wired to the wrong event, the entry exits 2, not 1"
 
 
 def test_check_says_whether_the_setup_works(tmp_path, monkeypatch):
@@ -1133,6 +1134,6 @@ def test_print_settings_prints_what_goes_in_the_settings_file_and_the_help_says_
 
 
 def test_the_help_of_the_makefile_lines_up_every_target_with_its_description():
-    """CC-18: every target's description starts in the same column, whatever the length of the target's name."""
+    """Every target's description starts in the same column, whatever the length of the target's name."""
     lines = re.findall(r'^\t@echo "make (\S+ +)\S', (ROOT / "Makefile").read_text(), re.M)
     assert len(lines) >= 8 and len({len(target) for target in lines}) == 1, lines

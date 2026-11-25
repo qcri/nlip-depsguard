@@ -6,9 +6,10 @@ analyze.py - turn results/cases.jsonl.gz (written by run_eval.py) into the evalu
     python evaluation/analyze.py --check    writes nothing; exits 1 if the committed summary is not what the committed rows give
 
 Everything here is computed from the recorded decisions and the uv oracle; nothing is fetched.  Timings are the only
-part that differs between machines (decisions never do); they are labelled with the machine that produced them.  The
-install-command table (install_forms.py) and the outage test (outage.py) write their own files in results/; when they
-exist, their numbers are folded into the same summary.
+part that differs between machines (decisions never do); they are labelled with the machine that produced them.  The other
+scripts write their own files (install_forms.json, outage.json, sbom.json, lookalike.json, and the dated live measurements
+live_latency.json, lookalike_index.json and lookalikes_live.json in results/; made_up_pool.json in sets/); when they exist,
+their numbers are folded into the same summary.  walk_speed.json is not.
 """
 from __future__ import annotations
 
@@ -274,12 +275,13 @@ def render(a: dict) -> str:
         c, y = P["by_kind"]["composed"], P["by_kind"]["typo"]
         text = (f"These names are the ones PyPI did not have. The generator produced {t['candidates']} candidates (asked on {P['checked_utc'][:10]}); "
                 f"{t['registered']} ({100 * t['registered'] / t['candidates']:.1f}%) were already registered: {c['registered']} of {c['candidates']} composed names "
-                f"and {y['registered']} of {y['candidates']} one-keystroke slips. A registered look-alike passes an existence check; the guard then has only "
-                f"advisories, the malware feed and the dependency closure to go on, so it allows the name unless one of those objects. "
+                f"and {y['registered']} of {y['candidates']} one-keystroke slips. A registered look-alike passes an existence check. The guard then "
+                f"decides it by advisories, the malware feed, the dependency closure and the look-alike rule of section 8, which only warns. "
                 f"{t['free_but_in_malware_feed']} of the unregistered candidates are removed packages that the malware feed lists.")
         if "live" in P:
             L_, d_ = P["live"], P["live"]["decisions"]
-            text += (f" Vetted against the live registry on {L_['measured_utc'][:10]} (results/lookalikes_live.json, not part of the reproduction): "
+            text += (f" Vetted against the live registry on {L_['measured_utc'][:10]} with the look-alike rule off (results/lookalikes_live.json, "
+                     f"not part of the reproduction; section 8 gives the decisions with the rule on): "
                      f"{d_.get('allow', 0)} of the {L_['n']} registered look-alikes allowed, {d_.get('warn', 0)} warned, {d_.get('block', 0)} blocked "
                      f"(block reasons {L_['block_reasons']}; warn reasons {L_['warn_reasons']}).")
         o.append(text + "\n")
@@ -397,8 +399,8 @@ def render(a: dict) -> str:
                  f"{lg['n']} | {pct(lg['k'], lg['n'])} |")
         o.append(f"\nWith the list cut at the same place for both, a name from the malware feed is flagged {od['ratio']} times as often as a legitimate project. "
                  f"The {mw['k']} flagged feed names differ from the popular name by {mw['by_kind']}; most imitated: " +
-                 ", ".join(f"{t} ({c})" for t, c in mw["most_imitated"]) + ". The feed already blocks these names; the figure says how much of the real squatting is of a kind the rule "
-                 "can see at all. It is a share of names a feed has listed, so it describes squats that someone noticed; the other "
+                 ", ".join(f"{t} ({c})" for t, c in mw["most_imitated"]) + ". The feed already blocks these names; the figure says what share of known malicious names is of a kind the "
+                 "rule can see at all. It is a share of names a feed has listed, so it describes malicious packages that someone noticed; the other "
                  f"{100 - 100 * mw['share']:.0f}% are not one slip from a protected name.\n")
         o.append("| protected names | shortest name | list cut at rank | feed names flagged | legitimate flagged |\n|---|---|---|---|---|")
         for g in K["settings_table"]:
@@ -407,7 +409,7 @@ def render(a: dict) -> str:
         o.append("\nWhat a step down in the shortest protected name adds (flags among the same feed names and the same legitimate projects): " +
                  "; ".join(f"{x['from_min_length']} to {x['to_min_length']} characters: {x['added_malware_names']} feed names and {x['added_legitimate_names']} legitimate "
                            f"(ratio {x['malware_to_legitimate']})" for x in K["shorter_names"]) +
-                 ". Below 6 characters the added flags are nearly as likely to be legitimate as to be squats, which is why the shipped rule stops at 6.\n")
+                 ". Below 6 characters the added flags tell squats from legitimate projects hardly better than chance, which is why the shipped rule stops at 6.\n")
         o.append("| set | names | in the popular list | flagged |\n|---|---|---|---|")
         for name, v in K["sets"].items():
             o.append(f"| {name} | {v['names']} | {v['established']} | {v['flagged']} |")

@@ -25,7 +25,3 @@ audit*.jsonl.*
 !evaluation/results/real_model_run_2026-11-16/**/audit.jsonl
 !evaluation/results/real_model_run_langchain_2026-11-17/**/audit.jsonl
 !evaluation/results/real_model_run_opus_2026-11-22/**/audit.jsonl
-
-# not part of the public repository
-writeup/
-CLAUDE.md

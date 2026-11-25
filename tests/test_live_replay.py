@@ -7,7 +7,6 @@ to the fields the guard reads) through the current code, with no network.  Four 
     equal those in the verbatim report of the live run (wording and alias merging may change; these may not);
   * the decisions that matter are what they should be on real data;
   * the recordings keep only the fields the guard reads, and no e-mail address.
-Skipped when fixtures/live is missing or was recorded by an older live_check.py (re-run it to re-record).
 """
 import asyncio
 import gzip
@@ -34,11 +33,8 @@ MAL_FACTS = ("package", "expected", "found", "guard_decision")
 
 
 def _recorded():
-    if not REPORT.exists():
-        pytest.skip("fixtures/live not present: run live_check.py once on a machine that can reach deps.dev and OSV")
     rec = json.loads(REPORT.read_text())
-    if rec.get("format") != live_check.FORMAT:
-        pytest.skip(f"fixtures/live has format {rec.get('format')}, live_check.py writes {live_check.FORMAT}: re-run it live")
+    assert rec.get("format") == live_check.FORMAT, "fixtures/live is from another live_check.py: record it again"
     return rec
 
 
@@ -49,8 +45,6 @@ def replayed():
 
 
 def test_replay_reproduces_the_baseline(replayed):
-    if not BASELINE.exists():
-        pytest.skip("no replay_baseline.json: python scripts/live_check.py --replay fixtures/live --update-baseline")
     base = json.loads(BASELINE.read_text())
     assert base.get("format") == live_check.FORMAT, "baseline is from an older live_check.py: refresh it"
     diff = live_check.differences(base, replayed)
@@ -140,8 +134,7 @@ EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-
 
 def _recordings(folder: Path) -> list:
     files = sorted(folder.glob("*.json.gz"))
-    if not files:
-        pytest.skip(f"no recordings in {folder}")
+    assert files, f"no recordings in {folder}"
     return [(p.name, json.loads(gzip.decompress(p.read_bytes()))) for p in files]
 
 
@@ -212,7 +205,7 @@ def test_live_recordings_hold_no_email_address():
 
 
 def test_slim_body_leaves_every_committed_recording_as_it_is():
-    """SR-2: the committed deps.dev and OSV answers were slimmed by a script outside the repository.  slim_body now does the same, so
+    """The committed deps.dev and OSV answers were slimmed by a script outside the repository.  slim_body now does the same, so
     every committed recording (fixtures/live and evaluation/recordings) is already what it would store."""
     import gzip
     from nlip_depsguard import replay
@@ -227,7 +220,7 @@ def test_slim_body_leaves_every_committed_recording_as_it_is():
 
 
 def test_a_new_live_recording_of_deps_dev_and_osv_keeps_only_what_the_guard_reads(monkeypatch, tmp_path):
-    """SR-2: live_check.py recorded whole answers (slim was off), and slim_body passed deps.dev and OSV answers through, so a new live
+    """live_check.py recorded whole answers (slim was off), and slim_body passed deps.dev and OSV answers through, so a new live
     run would have stored author e-mail addresses and long advisory texts again."""
     import argparse
     import live_check

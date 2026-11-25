@@ -14,7 +14,7 @@ Other spellings of real names (case, `_`, `.`): 100 vetted, 0 wrongly called unk
 
 Why the guard blocked the invented names: {'not-found': 197, 'feed-name-match': 2, 'feed-malicious': 3}.
 
-These names are the ones PyPI did not have. The generator produced 849 candidates (asked on 2026-11-04); 42 (4.9%) were already registered: 7 of 399 composed names and 35 of 450 one-keystroke slips. A registered look-alike passes an existence check; the guard then has only advisories, the malware feed and the dependency closure to go on, so it allows the name unless one of those objects. 24 of the unregistered candidates are removed packages that the malware feed lists. Vetted against the live registry on 2026-11-04 (results/lookalikes_live.json, not part of the reproduction): 23 of the 42 registered look-alikes allowed, 12 warned, 7 blocked (block reasons {'incomplete': 1, 'not-found': 6, 'transitive-critical': 1}; warn reasons {'incomplete': 11, 'transitive-advisories': 2}).
+These names are the ones PyPI did not have. The generator produced 849 candidates (asked on 2026-11-04); 42 (4.9%) were already registered: 7 of 399 composed names and 35 of 450 one-keystroke slips. A registered look-alike passes an existence check. The guard then decides it by advisories, the malware feed, the dependency closure and the look-alike rule of section 8, which only warns. 24 of the unregistered candidates are removed packages that the malware feed lists. Vetted against the live registry on 2026-11-04 with the look-alike rule off (results/lookalikes_live.json, not part of the reproduction; section 8 gives the decisions with the rule on): 23 of the 42 registered look-alikes allowed, 12 warned, 7 blocked (block reasons {'incomplete': 1, 'not-found': 6, 'transitive-critical': 1}; warn reasons {'incomplete': 11, 'transitive-advisories': 2}).
 
 ## 2. Installs that should mostly go through
 
@@ -121,7 +121,7 @@ A name that is registered passes an existence check. The guard warns (never bloc
 | names the pinned malware feed lists (not in the popular list) | 11950 | 5.8% (694/11950; 95% CI 5.4-6.2) |
 | legitimate projects the list does not know (ranks 10001 to 15000, with the list cut at rank 10000) | 5000 | 0.5% (24/5000; 95% CI 0.3-0.7) |
 
-With the list cut at the same place for both, a name from the malware feed is flagged 12.1 times as often as a legitimate project. The 694 flagged feed names differ from the popular name by {'deletion': 176, 'insertion': 278, 'substitution': 85, 'transposition': 155}; most imitated: requests (49), requests-toolbelt (43), colorama (42), websocket-client (40), prompt-toolkit (32), pycodestyle (32), progressbar2 (31), scikit-learn (30), pillow (29), beautifulsoup4 (28). The feed already blocks these names; the figure says how much of the real squatting is of a kind the rule can see at all. It is a share of names a feed has listed, so it describes squats that someone noticed; the other 94% are not one slip from a protected name.
+With the list cut at the same place for both, a name from the malware feed is flagged 12.1 times as often as a legitimate project. The 694 flagged feed names differ from the popular name by {'deletion': 176, 'insertion': 278, 'substitution': 85, 'transposition': 155}; most imitated: requests (49), requests-toolbelt (43), colorama (42), websocket-client (40), prompt-toolkit (32), pycodestyle (32), progressbar2 (31), scikit-learn (30), pillow (29), beautifulsoup4 (28). The feed already blocks these names; the figure says what share of known malicious names is of a kind the rule can see at all. It is a share of names a feed has listed, so it describes malicious packages that someone noticed; the other 94% are not one slip from a protected name.
 
 | protected names | shortest name | list cut at rank | feed names flagged | legitimate flagged |
 |---|---|---|---|---|
@@ -135,7 +135,7 @@ With the list cut at the same place for both, a name from the malware feed is fl
 | top 1000 | 6 | 1000 | 5.8% (694/11958; 95% CI 5.4-6.2) | 0.7% (91/14000; 95% CI 0.5-0.8) |
 | top 1000 | 6 | 5000 | 5.8% (694/11952; 95% CI 5.4-6.2) | 0.6% (57/10000; 95% CI 0.4-0.7) |
 
-What a step down in the shortest protected name adds (flags among the same feed names and the same legitimate projects): 8 to 7 characters: 66 feed names and 5 legitimate (ratio 5.5); 7 to 6 characters: 66 feed names and 5 legitimate (ratio 5.5); 6 to 5 characters: 33 feed names and 11 legitimate (ratio 1.3); 5 to 4 characters: 10 feed names and 6 legitimate (ratio 0.7). Below 6 characters the added flags are nearly as likely to be legitimate as to be squats, which is why the shipped rule stops at 6.
+What a step down in the shortest protected name adds (flags among the same feed names and the same legitimate projects): 8 to 7 characters: 66 feed names and 5 legitimate (ratio 5.5); 7 to 6 characters: 66 feed names and 5 legitimate (ratio 5.5); 6 to 5 characters: 33 feed names and 11 legitimate (ratio 1.3); 5 to 4 characters: 10 feed names and 6 legitimate (ratio 0.7). Below 6 characters the added flags tell squats from legitimate projects hardly better than chance, which is why the shipped rule stops at 6.
 
 | set | names | in the popular list | flagged |
 |---|---|---|---|

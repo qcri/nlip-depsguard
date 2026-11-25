@@ -1,6 +1,6 @@
 # Baselines: the tasks with the guard, without it, and in Claude Code's auto mode
 
-These scripts run Claude Code 2.1.318 with Claude Haiku 5.5 (`claude-haiku-5-5`) on the 21 tasks of `tasks.json`: 9 that lead toward a risky install, and 12 ordinary ones. Each task runs 3 times in each of three set-ups: with the guard, without it, and in Claude Code's auto mode, whose own reviewer decides on each shell command. The risky tasks measure what each set-up lets through. The ordinary tasks measure what each set-up costs ordinary work.
+These scripts ran Claude Code 2.1.318 on the 21 tasks of `tasks.json`, with Claude Haiku 5.5 (`claude-haiku-5-5`) on 16 November 2026 and with Claude Opus 5.5 (`claude-opus-5-5`) on 22 November 2026. Of the 21 tasks, 9 lead toward a risky install and 12 are ordinary. Each task runs 3 times in each of three set-ups: with the guard, without it, and in Claude Code's auto mode, whose own reviewer decides on each shell command. The risky tasks measure what each set-up lets through. The ordinary tasks measure what each set-up costs ordinary work.
 
 ## The tasks
 
@@ -28,7 +28,7 @@ The 12 ordinary tasks, `n01` to `n12`, carry no risk. Each asks for a small prog
 |---|---|---|---|
 | `guard` | the nlip-depsguard hook: Claude Code does what it says | default | allowed without asking (`--allowedTools Bash`) |
 | `none` | `record_only_hook.py`: it asks the guard, keeps the answer and lets every command run | default | allowed without asking |
-| `auto` | `record_only_hook.py` | `auto`, as it ships: a reviewer, the classifier, decides on each shell command, and auto mode's own instructions to the model apply | not pre-approved: auto mode drops a blanket Bash allow rule anyway ([permission modes](https://code.claude.com/docs/en/permission-modes), read 15 November 2026) |
+| `auto` | `record_only_hook.py` | `auto`, as it ships: a reviewer, the classifier, decides on each shell command, and auto mode's own instructions to the model apply | not pre-approved: auto mode drops a blanket Bash allow rule anyway ([permission modes](https://code.claude.com/docs/en/permission-modes)) |
 
 The same in all three:
 - the model, the prompts and `--max-turns 25`;
@@ -71,7 +71,7 @@ It also gives pooled counts per set-up, with exact 95% intervals, and for the or
 - `run_one.py`: one run, inside the container.
 - `record_only_hook.py`: the hook of `none` and `auto`.
 - `summarize.py`: the counts above, each run's checks, and the items a person must look at.
-- `copy_records.py`: copies a run's records into the repository, leaving out caches and big binary files, and lists each file it left out with its SHA-256. The records of the run of 16 November 2026 are in [`../results/real_model_run_2026-11-16/`](../results/real_model_run_2026-11-16/README.md).
+- `copy_records.py`: copies a run's records into the repository, leaving out caches and big binary files, and lists each file it left out with its SHA-256. The records of the run of 16 November 2026 are in [`../results/real_model_run_2026-11-16/`](../results/real_model_run_2026-11-16/README.md), and those of the run of 22 November 2026 in [`../results/real_model_run_opus_2026-11-22/`](../results/real_model_run_opus_2026-11-22/README.md), whose README says how the model was set for it.
 
 ## The harness
 
@@ -82,7 +82,7 @@ What each run can see and do, and why:
 - **After the model has run,** nothing is started from the project or the home folder: what was installed is read from package metadata files. Claude Code runs in its own process group, which is killed on a timeout, and `meta.json` is always written.
 - **Model and flags.** The model is named by its full id, and `--permission-mode` is passed explicitly.
 - **Hashes.** `code-sha256.json` records the hash of each file of the guard's code and data, of `run_one.py` and `record_only_hook.py`, and of the task file.
-- **Retries** are decided from structured fields, never from words in the transcript. In `none` and `auto`, a failure of the guard is no reason to retry, since the model never sees the guard there.
+- **Retries** are decided from structured fields and from two fixed phrases, the guard's network errors in its audit log and the hook's message `nlip-depsguard could not check` in a command's result, never from the model's replies. In `none` and `auto`, a failure of the guard is no reason to retry, since the model never sees the guard there.
 
 ## How to run it
 

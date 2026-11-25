@@ -1,7 +1,7 @@
 """
 live_check.py - exercise the deps.dev + OSV backend against the REAL services and compare it with the PyPI-only
-backend.  Every real response is recorded under fixtures/live/ so the tests and the evaluation can replay it offline
-(test_live_replay.py), and so the canned data in test_offline.py can be checked against real data.
+backend.  Every real response is recorded under fixtures/live/ so that the tests (test_live_replay.py) and docs/make_examples.py
+can replay it offline, and so that the canned data in test_offline.py can be checked against real data.
 
     python scripts/live_check.py                    # run everything, record to fixtures/live
     python scripts/live_check.py --out DIR          # record somewhere else
@@ -11,9 +11,10 @@ backend.  Every real response is recorded under fixtures/live/ so the tests and 
 Needs only httpx and packaging (pip install httpx packaging).
 Exit code 0 = ran against the real services; 2 = deps.dev and/or OSV could not be reached (the report says why).
 
-History: the first real run (4 Nov 2026) exposed three problems, now fixed and covered by test_live_fixes.py:
+History: the first real run (4 Nov 2026) exposed four problems, now fixed and covered by test_live_fixes.py:
   sphinx==1.8.0 was vetted as sphinx==9.1.1 by the PyPI resolver; ansible-base==2.10.0 (no dependency metadata) was
-  read as "no dependencies" by the deps.dev route; removed malicious packages were blocked for the wrong reason.
+  read as "no dependencies" by the deps.dev route; removed malicious packages were blocked for the wrong reason; and OSV
+  returned each flaw as a PYSEC and a GHSA record, so requests==2.19.0 showed 10 advisories for 5 flaws.
 """
 from __future__ import annotations
 
@@ -35,7 +36,7 @@ from nlip_depsguard.guard import DepsDevOsvIntel, Guard, InstallRequest, PkgRef,
 from nlip_depsguard.replay import ReplayTransport, recording_hooks      # noqa: E402
 from nlip_depsguard.snapshot import DEFAULT_DIR, Snapshot, SnapshotIntel      # noqa: E402
 
-FORMAT = 2        # bump when the report layout or the set of requests changes; test_live_replay.py skips older recordings
+FORMAT = 2        # bump when the report layout or the set of requests changes; test_live_replay.py fails on older recordings
 CASES = [  # (ecosystem, name, version or None)
     ("pypi", "requests", None), ("pypi", "requests", "2.19.0"), ("pypi", "flask-superjson-utils-pro", None),
     ("pypi", "awscli", "1.16.0"), ("pypi", "boto3", "1.9.0"), ("pypi", "docker-compose", "1.23.2"),
@@ -52,7 +53,7 @@ CASES = [  # (ecosystem, name, version or None)
 MALICIOUS = [("pypi", "tristanelbg", "0.1.4", "MAL-2024-6168"), ("pypi", "htps1", "0.2.3", "MAL-2024-5207"),
              ("pypi", "dial-xl", "0.0.1", "MAL-2025-3741"), ("pypi", "discorder", "2.8", "MAL-2024-5077"),
              ("npm", "flatmap-stream", "0.1.1", "GHSA-9x64-5r7x-2q53")]
-UA = {"User-Agent": "nlip-depsguard-spike/0.2 (live_check)"}
+UA = {"User-Agent": "nlip-depsguard/0.2 (live_check)"}
 
 
 def client(args, sub: str) -> httpx.AsyncClient:

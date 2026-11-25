@@ -8,8 +8,8 @@ name_pool.py - how many of the names an assistant might plausibly invent are sti
 The made_up set holds only names PyPI answered 404 for, so an existence check blocks all of them by construction.  This file
 records the other side: of the candidates the generator produced (a popular project plus a topic and a suffix, and
 one-keystroke slips of popular names), how many were already registered on the day, and how many of those the pinned
-malware feed lists.  A registered name passes an existence check; the guard then has only advisories, the malware feed and
-the dependency closure to go on.  The names come from fixed rules, not from a language model, so the shares describe the
+malware feed lists.  A registered name passes an existence check.  The guard then decides it by advisories, the malware feed,
+the dependency closure and the look-alike rule (nlip_depsguard/lookalike.py), which only warns.  The names come from fixed rules, not from a language model, so the shares describe the
 generator and are not an estimate of what a model hallucinates.
 """
 from __future__ import annotations

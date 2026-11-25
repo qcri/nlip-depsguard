@@ -1,6 +1,6 @@
 # What requirements-langchain.txt adds to the base image, at exact versions.  Resolved on 16 November 2026 with pip 26.2.2 in the
 # nlip-depsguard image, against constraints.txt, with --uploaded-prior-to 2026-11-10T00:00:00Z: every package here had been on PyPI for
-# at least a week when it was chosen.
+# at least six days when it was chosen, and for a week by the runs of 17 November 2026.
 anthropic==2.7.0
 distro==1.9.0
 docstring-parser==0.18.0

@@ -6,10 +6,14 @@ reproduce.py - one command: do the committed evaluation results come out again?
     python evaluation/reproduce.py --tests    ... and then the whole test suite
 
 No network, no LLM, nothing is written.  Everything is replayed from the recorded registry answers
-(evaluation/recordings/pypi), the pinned advisory snapshot (snapshot_data/) and the committed test sets (evaluation/sets/):
+(evaluation/recordings/pypi, and fixtures/live for step 5), the pinned data in snapshot_data/ (the advisory snapshot and
+the list of popular names) and the committed test sets (evaluation/sets/):
 
-  1. run_eval.py --check       the guard and its baselines decide all 5,648 cases again; every decision, reason, closure and
-                               registry-call count must equal results/cases.jsonl.gz (timings are the one thing allowed to differ)
+  1. run_eval.py --check       the guard and its baselines decide all 5,648 cases again; each stored field must equal
+                               results/cases.jsonl.gz: the decision, the kinds of its reasons and the first reason (to 220
+                               characters), the closure's size and completeness, the version vetted, the registry-call count,
+                               and the closure itself in the 2,048 rows of the guard and uv routes (timings are the one thing
+                               allowed to differ)
   2. install_forms.py --check  the install-command forms of the table are read again
   3. outage.py --check         the 1,100 cases are re-run with registry requests dropped (1, 5, 20, 100%), fail-closed and not
   4. sbom_check.py --check     the 1,200 requests get their Package-URLs and CycloneDX documents again; same bytes, valid structure

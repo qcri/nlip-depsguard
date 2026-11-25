@@ -5,6 +5,8 @@ advisory list (the `vulnerabilities` field of https://pypi.org/pypi/NAME/VERSION
     python scripts/validate_snapshot.py                        # ask PyPI about a deterministic sample, compare, save the answers
     python scripts/validate_snapshot.py --truth validation/pypi_answers.json.gz   # compare against saved answers (no network)
     python scripts/validate_snapshot.py --packages 150 --seed 7
+    python scripts/validate_snapshot.py --osv   # also ask api.osv.dev about the same versions; writes osv_answers.json.gz and
+                                                # osv_report.json (prepared, not yet run)
 
 The sample: packages that have at least one vulnerability in the snapshot (a fixed set of well-known ones plus a seeded
 random draw); for each, versions just below and at/after every range boundary, a few random versions, and the latest.
@@ -36,7 +38,7 @@ HERE = ROOT      # validation/ stays at the root
 OUT = HERE / "validation"
 ALWAYS = ["django", "pillow", "urllib3", "requests", "flask", "jinja2", "numpy", "cryptography", "pyyaml", "werkzeug",
           "tensorflow", "setuptools", "certifi", "aiohttp", "sqlalchemy", "paramiko", "lxml", "pip", "twisted", "scrapy"]
-UA = {"User-Agent": "nlip-depsguard-spike/0.1 (validate_snapshot)"}
+UA = {"User-Agent": "nlip-depsguard/0.1 (validate_snapshot)"}
 OSV = "https://api.osv.dev/v1"
 
 
@@ -276,7 +278,7 @@ def main(argv=None) -> int:
         pairs_src = Path(a.truth) if a.truth else default_truth
         if not a.osv_answers and not pairs_src.exists():
             print(f"ERROR: {pairs_src} not found (the saved PyPI answers end in .json.gz; "
-                  f"without --truth, {default_truth.name} next to this script is used)")
+                  f"without --truth, validation/{default_truth.name} is used)")
             return 2
         if a.osv_answers:
             osv = json.loads(gzip.decompress(Path(a.osv_answers).read_bytes()))

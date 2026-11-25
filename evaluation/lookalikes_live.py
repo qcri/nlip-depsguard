@@ -5,8 +5,8 @@ lookalikes_live.py - what does the guard say about look-alike names that are alr
     python evaluation/lookalikes_live.py          needs network access to pypi.org; writes results/lookalikes_live.json
 
 The made_up set holds only names PyPI did not have.  sets/made_up_pool.json (name_pool.py) lists the generated candidates
-that were registered when asked.  This vets each of them against the live registry with the guard as shipped, and records
-decision, closure and reason.  A dated measurement, not part of the reproduction: names get registered, yanked and removed
+that were registered when asked.  This vets each of them against the live registry, twice (below), and records decision,
+closure and reason.  A dated measurement, not part of the reproduction: names get registered, yanked and removed
 over time.  There is no ground truth here (a registered look-alike can be a harmless project or a squat); the point is how
 often the guard's own rules (advisories, malware feed, dependency closure, installable release) have anything to say.
 

@@ -5,9 +5,12 @@ A cold check of a big dependency tree used to take one registry round trip after
 version list, then the release record).  The walk now starts the requests for the packages it is about to pick as soon
 as it has read a release's requirements.  What must not change: the closure (same packages, notes, edges), the set of
 requests (only ones the strictly sequential walk makes too), and fail-closed behaviour.  evaluation/run_eval.py --check
-verifies the first two on all 5,648 recorded decisions; these tests pin them on small registries that contain the awkward
-cases (version clashes, an exact pin, a cycle back to the root, extras, two lines for one package, a requirement whose
-marker is false here), and show that the requests really do overlap.
+finds, for all 5,648 recorded decisions, the same closure size and completeness and the same number of registry requests
+(and the same closure in the 2,048 rows that keep it), and evaluation/walk_speed.py --check the same decision, closure,
+notes and number of requests both ways for its 284 closures of two or more packages.  These tests check the closure, its
+edges and the requests themselves on small registries that contain the awkward cases (version clashes, an exact pin, a
+cycle back to the root, extras, two lines for one package, a requirement whose marker is false here), and show that the
+requests really do overlap.
 """
 import asyncio
 

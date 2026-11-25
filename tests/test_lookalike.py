@@ -560,7 +560,7 @@ def test_the_evaluation_gives_the_look_alike_rule_to_the_guard_routes_only():
 
 
 def test_the_list_of_popular_names_and_the_evaluations_top_list_say_the_same_of_their_source():
-    """R10: build_sets.py was corrected to "the calendar month before last_update" (what hugovk/top-pypi-packages counts), and
+    """build_sets.py was corrected to "the calendar month before last_update" (what hugovk/top-pypi-packages counts), and
     lookalike.py, which builds the list the guard reads from the same source, still said "the last 30 days"."""
     import inspect
     import sys

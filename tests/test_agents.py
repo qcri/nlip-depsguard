@@ -182,7 +182,7 @@ def test_under_a_fail_open_policy_a_warning_without_vetting_runs_the_tool_only_w
 
 
 def test_under_a_fail_open_policy_a_warning_about_what_the_guard_cannot_vet_at_all_still_stops_the_tool(monkeypatch):
-    """R7: a fail-open policy is about a registry that cannot be reached.  An ecosystem the backend does not support (npm, cargo)
+    """A fail-open policy is about a registry that cannot be reached.  An ecosystem the backend does not support (npm, cargo)
     or a misspelt one (pipy) is not an outage, and its install ran unvetted under that policy."""
     ran = []
     guard_says(monkeypatch, reply("warn", version=None, closure_complete=None, fail_closed=False))
@@ -293,7 +293,7 @@ def test_in_front_of_the_real_guard_an_install_it_cannot_vet_does_not_run(monkey
 
 
 def test_in_front_of_the_real_guard_the_packages_an_extra_adds_are_vetted_before_a_tool_that_takes_extras_runs(monkeypatch):
-    """R2: the adapter passed extras on to the tool, which installed app[x], but asked the guard about app alone.  The extra x adds
+    """The adapter passed extras on to the tool, which installed app[x], but asked the guard about app alone.  The extra x adds
     aaiohttp, which the pinned snapshot's malware feed names (MAL-2023-1574)."""
     ran = []
 
@@ -378,7 +378,7 @@ def test_the_egress_check_cuts_out_a_command_split_over_lines_whole(monkeypatch,
 
 
 def test_the_egress_check_cuts_out_the_install_on_the_line_after_a_comment_that_ends_in_a_backslash(monkeypatch):
-    """X1: a comment ends at its line, a backslash at its end included.  The guard's reader joined the next line to the comment, and
+    """A comment ends at its line, a backslash at its end included.  The guard's reader joined the next line to the comment, and
     so read no install in it, and the egress check took both lines for one command: the install went out."""
     with real_guard(monkeypatch) as loop:
         out, tag = through_egress(loop, "pip install six  # a note \\\npip install evil-pkg\npython app.py")
@@ -420,7 +420,7 @@ def test_the_egress_check_cuts_out_the_installs_past_the_guards_limit_for_one_me
 
 def test_the_egress_check_pairs_a_verdict_the_guard_answered_from_its_cache(monkeypatch):
     """The guard's cache answers "Six==1.17.0" with the decision it made a moment ago for an unpinned "six".  Paired by place in the
-    answer, the allowed install stays.  (Since R9 the cached verdict names the request as it was made this time: Six.)"""
+    answer, the allowed install stays.  (The cached verdict now names the request as it was made this time: Six.)"""
     with real_guard(monkeypatch) as loop:
         through_egress(loop, "pip install six")
         out, tag = through_egress(loop, "pip install Six==1.17.0\npip install evil-pkg")

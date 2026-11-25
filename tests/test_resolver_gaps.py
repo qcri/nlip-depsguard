@@ -8,7 +8,6 @@ closed.  No network: fake registries, and the shipped snapshot where a test says
   * A request started early (to make the walk quicker) that fails because the registry could not be reached no longer decides
     anything: a walk that was waiting for that answer asks again itself.  So timing cannot turn an allow into a block.
   * The decision cache and the cache of unknown names drop what has expired and hold at most Guard.CACHE_MAX verdicts each.
-  * Guard.stats, which nothing read, is gone.
   * A range bound in the snapshot that is not PEP 440 ("4.1.0-NA", "2.6.0-cu124") made its range match nothing: 28 records
     could never match.  Lookups now read such a bound as a PEP 440 version; building the snapshot is unchanged.
   * The deps.dev + OSV backend answers for PyPI and npm only: cargo and Go were never run, not even against a mock.
@@ -89,7 +88,7 @@ def test_when_no_release_installs_the_reason_says_so_and_the_answer_fails_closed
     assert not any("not found" in r or "hallucinated" in r for r in v["reasons"])
     assert v["request"]["version_resolved"] is None and v["request"]["purl"] == "pkg:pypi/nopy"
     assert not g._neg, "not an unknown name: nothing goes into the cache of unknown names"
-    # R6: under a fail-open policy this was a warn, and guarded_tool then ran the install with no version, so that pip on another
+    # Under a fail-open policy this was a warn, and guarded_tool then ran the install with no version, so that pip on another
     # Python picked a release the guard never looked at.  It is a definite answer, not an outage: block_not_found decides it.
     soft, _ = vet(InstallRequest("pypi", "nopy"), policy=Policy(fail_closed=False))
     assert soft["decision"] == "block" and soft["reasons"][0].startswith("no release to vet (blocked as not found): the name is on the")
@@ -174,7 +173,7 @@ def walk_with_a_brief_outage(look_ahead: bool, missing: bool = False, lasting: b
 
 
 def test_a_request_started_early_that_cannot_reach_the_registry_does_not_decide_the_walk():
-    """REVIEW C-20 (probe work-design-limits/p7_timing.py): the walk used to take the failure of the early request for b, which
+    """The walk used to take the failure of the early request for b, which
     it was waiting for, and block; the walk that starts nothing early asked later, got an answer and allowed."""
     early, asked_early = walk_with_a_brief_outage(look_ahead=True)
     plain, asked_plain = walk_with_a_brief_outage(look_ahead=False)
@@ -223,7 +222,7 @@ def test_once_hands_a_waiter_every_failure_except_a_request_that_could_not_reach
         return [r if isinstance(r, str) else type(r).__name__ for r in results], len(calls), kept
     assert run_sync(go(IntelError("down"), early=True)) == (["IntelError", "fetched again"], 2, {"k": "fetched again"})
     assert run_sync(go(IntelError("down"), early=False)) == (["IntelError", "fetched again"], 2, {"k": "fetched again"}), \
-        "R4: another decision's failure to reach the registry is not shared either: the waiter asks itself"
+        "another decision's failure to reach the registry is not shared either: the waiter asks itself"
     assert run_sync(go(NotFound("404"), early=True)) == (["NotFound", "NotFound"], 1, {}), "a 404 is an answer"
     assert run_sync(go(ValueError("bug"), early=True)) == (["ValueError", "ValueError"], 1, {})
 
@@ -252,7 +251,7 @@ def test_the_caches_hold_at_most_cache_max_verdicts_and_a_dropped_one_is_decided
 
 
 def test_expired_verdicts_do_not_pile_up():
-    """REVIEW (claims-design, missed item 7): 3,001 distinct unknown names with a TTL of 1 ms left 3,001 entries behind."""
+    """Expired verdicts used to stay in the caches: 3,001 distinct unknown names with a TTL of 1 ms left 3,001 entries behind."""
     async def go():
         async with httpx.AsyncClient(transport=httpx.MockTransport(make_pypi({"p": {"1.0": []}}))) as c:
             g = Guard(PyPIIntel(c), cache_ttl=0.0, neg_ttl=0.0)                       # nothing may be kept at all
@@ -271,15 +270,10 @@ def test_expired_verdicts_do_not_pile_up():
     assert left == ["ghost-late"], left
 
 
-def test_guard_stats_is_gone():
-    """It was written on every request and never read."""
-    assert not hasattr(Guard(PyPIIntel(None)), "stats")
-
-
 # ---- snapshot range bounds that are not PEP 440 ---------------------------------------------------------------------
 
 def test_a_record_with_a_date_for_a_bound_matches_releases_numbered_by_date_only():
-    """R1: "2018-04-22b" was read as 20180422, above every release of a package numbered 1.x or 2.x, so every release of dokuwiki,
+    """The date "2018-04-22b" was read as 20180422, above every release of a package numbered 1.x or 2.x, so every release of dokuwiki,
     a Python client, was blocked under a record about the PHP wiki of that name.  chuanhuchatgpt numbers its releases by date, and
     its dated records still match."""
     sn = Snapshot.load(DEFAULT_DIR)
@@ -299,7 +293,7 @@ def test_a_range_bound_that_is_not_pep_440_is_read_as_the_version_it_stands_for(
     assert [version_affected(v, debian, []) for v in ("7.1", "7.2.0", "7.3", "8.3.0", "8.4")] == [True, True, False, True, False]
     dated = [E(("introduced", "0"), ("last_affected", "2024-09-25"))]       # chuanhuchatgpt PYSEC-2025-93; its other records say 20240918
     assert version_affected("20240918", dated, []) and not version_affected("20241001", dated, []) and version_affected("2024.9.18", dated, [])
-    # R1: a date bound says nothing about a release numbered otherwise (it was read as 20240925, above every such release)
+    # A date bound says nothing about a release numbered otherwise (it was read as 20240925, above every such release)
     assert not any(version_affected(v, dated, []) for v in ("3.2.5", "99.0", "2030.1.1", "1.3.3"))
     assert snapshot._readable("2018-04-22b") == "20180422+b" and snapshot._readable("2.9.0-beta1") == "2.9.0-beta1"
     # a bound that cannot be read even so still disables its range (test_snapshot.py pins the same case)
@@ -360,7 +354,7 @@ def test_rust_and_go_advisory_ids_are_no_longer_named_as_their_own_databases():
 # ---- the Package-URL of a request the guard did not vet -------------------------------------------------------------
 
 def test_a_request_the_guard_does_not_vet_keeps_the_version_asked_for_in_its_package_url():
-    """REVIEW B-27 and E3: npm install lodash@4.17.21 was recorded as pkg:npm/lodash.  The version goes into the purl only:
+    """npm install lodash@4.17.21 was recorded as pkg:npm/lodash.  The version goes into the purl only:
     version_resolved stays empty, because nothing was vetted, and the one-line summary does not name a version."""
     async def go():
         async with httpx.AsyncClient(transport=httpx.MockTransport(registry(REG))) as c:
@@ -390,7 +384,7 @@ def test_a_decision_that_runs_out_of_time_keeps_the_version_asked_for_in_its_pac
 
 @pytest.mark.parametrize("look_ahead", [False, True])
 def test_a_failed_request_that_another_decision_was_waiting_for_does_not_decide_that_one(look_ahead):
-    """R4: two decisions in one message (pip install a b) share the request for d.  It failed once, briefly: a, which made it,
+    """Two decisions in one message (pip install a b) share the request for d.  It failed once, briefly: a, which made it,
     blocked (fail-closed), and so did b, which was only waiting for that answer, although its own request a moment later is
     answered.  One after the other, b was allowed: timing decided.  Now b asks itself, in both orders."""
     reg, asked = {"a": {"1.0": ["d"]}, "b": {"1.0": ["d"]}, "d": {"1.0": []}}, []
@@ -419,7 +413,7 @@ def test_a_failed_request_that_another_decision_was_waiting_for_does_not_decide_
 
 
 def test_the_registry_caches_drop_what_has_expired_and_hold_at_most_cache_max_entries(monkeypatch):
-    """R5: the version lists and release records PyPIIntel looked up stayed in memory for good (only the verdict caches were
+    """The version lists and release records PyPIIntel looked up stayed in memory for good (only the verdict caches were
     bounded), so a long-running service grew with every package it was asked about."""
     reg = {f"p{i}": {"1.0": []} for i in range(120)}
     monkeypatch.setattr(PyPIIntel, "CACHE_MAX", 50)
@@ -438,7 +432,7 @@ def test_the_registry_caches_drop_what_has_expired_and_hold_at_most_cache_max_en
 
 @pytest.mark.parametrize("marker", ['extra ~= "a"', 'python_version ~= "x"'])
 def test_a_requirement_whose_marker_cannot_be_evaluated_is_a_gap_not_an_error(marker):
-    """R8: packaging raises UndefinedComparison for such a marker, and it came out of Guard.vet: no verdict, no audit line, and in the
+    """packaging raises UndefinedComparison for such a marker, and it came out of Guard.vet: no verdict, no audit line, and in the
     service the whole message failed.  Now the requirement is a gap of the walk: a note, and an incomplete tree (warn)."""
     reg = {"odd": {"1.0": [f"dep; {marker}"]}, "dep": {"1.0": []}}
 
@@ -451,7 +445,7 @@ def test_a_requirement_whose_marker_cannot_be_evaluated_is_a_gap_not_an_error(ma
 
 
 def test_a_verdict_from_the_cache_names_the_request_that_was_made_in_the_answer_and_in_the_audit_log(tmp_path):
-    """R9: a cache hit handed back the first request's fields, and the audit log recorded them: six, Six==1.17.0 and SIX>=1.16 gave
+    """A cache hit handed back the first request's fields, and the audit log recorded them: six, Six==1.17.0 and SIX>=1.16 gave
     three verdicts and three audit lines that all said {"name": "six", "version_requested": null}."""
     from nlip_depsguard.auditlog import AuditLog
     path = tmp_path / "audit.jsonl"
