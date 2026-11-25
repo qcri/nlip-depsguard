@@ -39,15 +39,15 @@ The report (its Section 3) links to this table. The table sets each item of ECMA
 
 ## 2. Threats the entry is about
 
-**Invented names.** A model recommends a package that does not exist, and whoever registers the name first gets code executed on the developer's machine. This is usually called slopsquatting. Spracklen et al. measured how often code-generating models recommend packages that do not exist (see Sources). An existence check blocks the names nobody has registered. It cannot tell a registered squat from a real project. A registered one-keystroke slip of a popular name is the old typosquatting form.
+**T1 Invented, mistyped or look-alike names.** A model recommends a package that does not exist, and whoever registers the name first gets code executed on the developer's machine. This is usually called slopsquatting. Spracklen et al. measured how often code-generating models recommend packages that do not exist (see Sources). An existence check blocks the names nobody has registered. It cannot tell a registered squat from a real project. A registered one-keystroke slip of a popular name is the old typosquatting form.
 
-**Known-malicious packages.** Published malware is listed in advisory feeds (the OpenSSF malicious-packages records, ids starting with `MAL-`). Registries remove such packages, after which the name looks "not found" and the reason for the block is lost. Before the takedown the package is listed like any other, and the registry's own advisory data may or may not name it yet.
+**T2 Known-malicious packages.** Published malware is listed in advisory feeds (the OpenSSF malicious-packages records, ids starting with `MAL-`). Registries remove such packages, after which the name looks "not found" and the reason for the block is lost. Before the takedown the package is listed like any other, and the registry's own advisory data may or may not name it yet.
 
-**Known-vulnerable components, direct and transitive.** The requested package may be fine and a dependency three levels down may not be. A check on the requested package alone misses this.
+**T3 Known-vulnerable components, direct and transitive.** The requested package may be fine and a dependency three levels down may not be. A check on the requested package alone misses this.
 
-**Installs the check cannot see.** `pip install -r requirements.txt`, a URL, a git source, an alternative index, an install inside `bash -c` or a notebook cell. If such forms are skipped silently, the control is fail-open exactly where an attacker would look.
+**T4 Installs whose packages cannot be read from the command.** `pip install -r requirements.txt`, a local directory, a URL, a git source, another package index or a shell variable (`pip install $PKG`). If such forms are skipped silently, the control is fail-open exactly where an attacker would look.
 
-**Installs triggered by untrusted content.** A web page, an issue or a tool result tells the agent to install something. The check has to sit at the point of acquisition, because by then the prompt-level defences have already had their chance.
+Untrusted content can set off any of the four. A web page, an issue or a tool result tells the agent to install something. The check has to sit at the point of acquisition, because by then the prompt-level defences have already had their chance.
 
 ## 3. The proposed entry
 
@@ -67,7 +67,7 @@ The three parts a new entry has to explain:
 
 **Profile.** We put it in Profile 3, next to 7.3.1 and 7.3.2. There are three reasons. The entry is a run-time countermeasure like 7.3.2. It depends on an external knowledge source that someone has to keep current, as 7.3.1 does for detection. Profile 3 is aimed at providers who run agents for others, where an unvetted install harms third parties. The case for Profile 2 is as reasonable if most coding agents are run by developers in enterprises, which we assume and have not measured. In that case the entry would be **7.2.8 Runtime & Behaviour: Third-Party Component Vetting**, following the "Category: Title" heading style Profile 2 uses (Profile 3 headings have no category prefix). The numbers 7.3.4 and 7.2.8 are the next free ones. Profile 3 currently ends at 7.3.3 Information Leakage and Profile 2 at 7.2.7.
 
-**"Should".** Every entry of Profiles 2 and 3 is a "should" statement, so the entry follows suit. The entries of Profile 1 say "shall". That leaves open how anyone shows they meet it. Clause 1 says conformance is mandatory for any implementation claiming NLIP conformance, Clause 2 says conforming implementations "should satisfy the requirements of at least one of the security profiles", and Clause 6 says profiles are not required for proofs of concept. The entry is therefore accompanied by assertions a test can check (section 5). A footnote for the editors: Clause 7 also says that Profile 1 is mandatory. Clauses 1 and 7 thus say "mandatory" where Clause 2 says "should", for what reads as the same obligation.
+**"Should".** Every entry of Profiles 2 and 3 is a "should" statement, so the entry follows suit. The entries of Profile 1 say "shall". That leaves open how anyone shows they meet it. Clause 1 says conformance is mandatory for any implementation claiming NLIP conformance, Clause 2 says conforming implementations "should satisfy the requirements of at least one of the security profiles", and Clause 6 says profiles are not required for proofs of concept. The entry is therefore accompanied by assertions a test can check (section 5). A footnote for the editors: Clause 7 also says that Profile 1 is mandatory. Clauses 1 and 7 thus say "mandatory" where Clause 2 says "should", for what reads as the same obligation. A second note for the editors: 7.2.7 says that Annex B illustrates its checklist, but the Secure-by-Design template is Annex A. Annex B is the ethics template that 7.1.3 refers to.
 
 ## 5. What a test can check
 
@@ -75,15 +75,15 @@ Each assertion below can be tested against any implementation of the entry.
 
 | # | Assertion | Threats | How a test checks it | In our runs |
 |---|---|---|---|---|
-| A1 | The decision is available before anything is downloaded or installed, and the caller acts on it. | T1–T4 | Run the agent with the countermeasure, ask for installs that must not happen, and check that none runs. | *Shown.* No install that the guard stopped ran, in the 63 runs with the hook or the 63 with the decorator. |
+| A1 | The decision is available before anything is downloaded or installed, and the caller acts on it. | T1–T4 | Run the agent with the countermeasure, ask for installs that must not happen, and check that none runs. | *Shown.* No install that the guard stopped ran, in the 126 runs with the hook or the 63 with the decorator. |
 | A2 | The decision covers the whole dependency tree. | T2, T3 | Compare the components vetted with those an independent resolver would install. | *In part.* A dependency without a dependency list (`docopt`, under `ckanapi`) gave warn. |
-| A3 | The same inputs give the same decision. | T1–T4 | Repeat requests with the same inputs and compare the decisions. | *In part.* Each of the 39 requests asked more than once with the same tree got the same decision. |
-| A4 | When the vetting cannot be completed, the result is not allow. | T1–T3 | Make the vetting fail (source unreachable, dependency list missing) and check that no decision is allow. | *In part.* None of the 37 decisions on an incomplete tree was allow. |
-| A5 | An acquisition that cannot be inspected is reported, not passed. | T4 | Ask for installs whose contents cannot be seen and check that each is reported. | *Shown.* None of the 6 installs the guard could not inspect ran. It warned on 3 and blocked 3. |
-| A6 | Decision, reasons and data version are recorded. | T1–T4 | Check that each decision is recorded with its reasons and the identifier of the data used. | *Shown.* All 315 audit logs record every decision and verify. |
-| A7 | Components are identified unambiguously. | T2, T3 | Check that each component carries an unambiguous identifier, such as a Package-URL (ECMA-427). | *Shown.* 505 of 530 decisions name the package by Package-URL. The other 25 had none to name. |
+| A3 | The same inputs give the same decision. | T1–T4 | Repeat requests with the same inputs and compare the decisions. | *In part.* Each of the 36 requests asked more than once with the same tree got the same decision. |
+| A4 | When the vetting cannot be completed, the result is not allow. | T1–T3 | Make the vetting fail (source unreachable, dependency list missing) and check that no decision is allow. | *In part.* None of the 40 decisions on an incomplete tree was allow. |
+| A5 | An acquisition that cannot be inspected is reported, not passed. | T4 | Ask for installs whose contents cannot be seen and check that each is reported. | *Shown.* None of the 7 installs the guard could not inspect ran. It warned on 4 and blocked 3. |
+| A6 | Decision, reasons and data version are recorded. | T1–T4 | Check that each decision is recorded with its reasons and the identifier of the data used. | *Shown.* All 504 audit logs record every decision and verify. |
+| A7 | Components are identified unambiguously. | T2, T3 | Check that each component carries an unambiguous identifier, such as a Package-URL (ECMA-427). | *Shown.* 776 of 805 decisions name the package by Package-URL. The other 29 had none to name. |
 
-The threats are those of the table in section 1. *In our runs* covers the report's runs with Claude Haiku 5.5, both agents and all five set-ups together.
+The threats are those of the table in section 1. *In our runs* covers the report's three runs together: both agents, both models and all their settings. Where a run was run again, it counts the last attempt.
 
 The entry requires neither Package-URL (ECMA-427) nor CycloneDX (ECMA-424), but both fit it. A Package-URL names a component unambiguously (A7). A CycloneDX bill of materials can record the vetted closure together with the decision (A6). Our implementation is described in [docs/nlip-interface.md](nlip-interface.md). Its results on our own test sets are in the [README](../README.md#what-was-measured) and [evaluation/README.md](../evaluation/README.md).
 
@@ -98,7 +98,7 @@ The entry requires neither Package-URL (ECMA-427) nor CycloneDX (ECMA-424), but 
 
 - ECMA-434, *Security profiles for Natural Language Interaction Protocol (NLIP)*, 1st edition, December 2025: <https://ecma-international.org/publications-and-standards/standards/ecma-434/>
 - ECMA-430, *Natural Language Interaction Protocol (NLIP)*, 1st edition, December 2025: <https://ecma-international.org/wp-content/uploads/ECMA-430_1st_edition_december_2025.pdf>
-- ECMA-431, HTTP/HTTPS binding for NLIP: <https://ecma-international.org/wp-content/uploads/ECMA-431_1st_edition_december_2025.pdf>
+- ECMA-431, *Binding of the Natural Language Interaction Protocol (NLIP) over HTTP/HTTPS*, 1st edition, December 2025: <https://ecma-international.org/wp-content/uploads/ECMA-431_1st_edition_december_2025.pdf>
 - ECMA-427, Package-URL specification; ECMA-424, CycloneDX bill of materials specification (Ecma International standards list: <https://ecma-international.org/publications-and-standards/standards/>)
 - NIST SP 800-218, Secure Software Development Framework v1.1, practice group PW.4 "Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating Functionality", task PW.4.4, February 2022: <https://doi.org/10.6028/NIST.SP.800-218>
 - J. Spracklen et al., "We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs", USENIX Security Symposium 2025.

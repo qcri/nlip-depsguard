@@ -3,8 +3,9 @@
 oracle_uv.py - an independent answer to "what does installing this pull in?", from uv's resolver.
 
 For every case in clean_current and old_pins it runs `uv pip compile` for Python 3.12 on x86_64 Linux (the environment
-the guard assumes) and stores the resolved closure.  run_eval.py compares the guard's closures with these: where they
-differ, one of the two resolvers is wrong or the registry changed in between, which is what the evaluation reports.
+the guard assumes) and stores the resolved closure.  run_eval.py runs the guard's rules on these closures (route oracle),
+and analyze.py compares them with the guard's own closures: where they differ, one of the two resolvers is wrong or the
+registry changed in between, which is what the evaluation reports.
 
     python evaluation/oracle_uv.py                 # resolve what is missing, stop starting new jobs after --budget seconds
     python evaluation/oracle_uv.py --only old_pins

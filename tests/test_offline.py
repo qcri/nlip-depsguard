@@ -1,7 +1,9 @@
 """
 test_offline.py - checks that need no network:
-  * install-command parsing
-  * the deps.dev + OSV backend against canned responses.
+  * install-command parsing, and the forms the guard cannot vet, with the policy for them
+  * malware detection from advisory text, and CVSS scoring
+  * the deps.dev + OSV backend against canned responses
+  * the cache lifetimes and the cache of unknown names, record and replay, and the check of outgoing messages failing closed.
 The canned deps.dev / OSV response shapes here follow the public API docs and were confirmed against real responses
 recorded on 4 Nov 2026 (fixtures/live, replayed in test_live_replay.py); the mocks only add edge cases (paging,
 outages) that are hard to provoke on the real services.
@@ -39,7 +41,7 @@ def test_malicious_detection():
     assert guard.is_malicious("MAL-2025-1", "anything")
     assert guard.is_malicious("GHSA-x", "Malicious Package in flatmap-stream")
     assert guard.is_malicious("GHSA-y", "Malicious code in evil-pkg (npm)")
-    # regression: this advisory text caused a false 'malicious package' block in the first spike run
+    # regression: this advisory text caused a false 'malicious package' block in an early run of the guard
     assert not guard.is_malicious("PYSEC-2025-185", "In python-jose 3.3.0 a vulnerability allows DoS by crafting a malicious JSON Web Encryption (JWE) token")
     print("malicious detection: ok")
 
@@ -280,7 +282,7 @@ async def run_egress_fail_closed():
     Session.fail_closed = False
     kept = await Session().egress(NLIP_Factory.create_text("pip install six"))
     assert kept.content == "pip install six"
-    print("egress hook fails closed: ok")
+    print("egress check fails closed: ok")
 
 
 def test_depsdev_backend_mocked():
@@ -305,17 +307,3 @@ def test_replay():
 
 def test_egress_fail_closed():
     asyncio.run(run_egress_fail_closed())
-
-
-if __name__ == "__main__":
-    test_parse()
-    test_malicious_detection()
-    test_unvettable_forms()
-    test_cvss3()
-    asyncio.run(run())
-    asyncio.run(run_unvettable())
-    asyncio.run(run_depsdev_details())
-    asyncio.run(run_ttl_and_negative_cache())
-    asyncio.run(run_replay())
-    asyncio.run(run_egress_fail_closed())
-    print("all offline checks passed")

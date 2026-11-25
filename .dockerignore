@@ -11,8 +11,8 @@ __pycache__
 **/__pycache__
 **/*.pyc
 **/.DS_Store
-# The demo's key file, and the copies an editor leaves next to it (vim, emacs, nano): make demo-claude hands the file to the container when it
-# starts, so neither may ever be built into an image.
+# The demos' key file, and the copies an editor leaves next to it (vim, emacs, nano): the make demo-* targets hand the file to their container
+# when it starts, so neither may ever be built into an image.
 **/.env
 **/.env~
 **/.env.save
@@ -25,7 +25,6 @@ __pycache__
 **/*.pem
 **/audit*.jsonl
 **/audit*.jsonl.*
-evaluation/real_model_run
 evaluation/real_model_baselines
 evaluation/real_model_langchain
 evaluation/results/real_model_run_*

@@ -4,9 +4,9 @@ test_snapshot.py - checks for the pinned snapshot (snapshot.py); no network need
   * version matching: OSV range semantics over PEP 440
   * building from small synthetic source trees (merging, severity, withdrawn, determinism, tamper detection)
   * the guard deciding from a snapshot while a fake registry supplies package metadata
-  * a few facts about the shipped snapshot_data/ (skipped when it has not been built)
+  * a few facts about the shipped snapshot_data/
 
-    python -m pytest -q tests/test_snapshot.py        or        python test_snapshot.py
+    python -m pytest -q tests/test_snapshot.py
 """
 import asyncio
 import contextlib
@@ -279,9 +279,6 @@ def test_guard_on_snapshot():
 
 
 def test_shipped_snapshot():
-    if not (snapshot.DEFAULT_DIR / "manifest.json").exists():
-        print("shipped snapshot: skipped (not built)")
-        return
     sn = Snapshot.load(snapshot.DEFAULT_DIR)               # also verifies the hash
     for k, s in sn.manifest["sources"].items():
         assert len(s["commit"]) == 40 and s["records_read"] > 0, (k, s)
@@ -298,9 +295,6 @@ def test_agreement_with_saved_pypi_answers():
     """PyPI's own per-release advisory lists, asked once and saved (validate_snapshot.py), against the shipped snapshot.
     If the snapshot is rebuilt from newer commits, re-run validate_snapshot.py and save fresh answers."""
     truth_path = Path(__file__).resolve().parent.parent / "validation" / "pypi_answers.json.gz"
-    if not truth_path.exists() or not (snapshot.DEFAULT_DIR / "manifest.json").exists():
-        print("agreement with saved PyPI answers: skipped")
-        return
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
     import validate_snapshot
     rep = validate_snapshot.compare(Snapshot.load(snapshot.DEFAULT_DIR), json.loads(gzip.decompress(truth_path.read_bytes())))
@@ -347,15 +341,3 @@ def test_osv_comparison_and_paging():
         assert rep["osv_only_source_gap"] == 1 and rep["snapshot_only_range_difference"] == 0, rep
         assert rep["flag_agreement_pct"] == 100.0 and rep["pairs_snapshot_flags_any"] == 2
     print("osv comparison and paging: ok")
-
-
-if __name__ == "__main__":
-    test_version_matching()
-    test_build_merge_and_severity()
-    test_extrapolation()
-    test_determinism_and_tamper_detection()
-    test_guard_on_snapshot()
-    test_shipped_snapshot()
-    test_agreement_with_saved_pypi_answers()
-    test_osv_comparison_and_paging()
-    print("all snapshot checks passed")

@@ -133,7 +133,7 @@ def test_a_structured_request_can_name_extras_and_one_in_a_form_that_cannot_be_r
 
 @pytest.mark.parametrize("bad", ["x,y", "x y", "x]", ["x", "y]"], ["x,evil"]])
 def test_a_structured_extra_that_is_no_extras_name_is_refused_not_taken_as_one_name(snap, bad):
-    """R3: "x,y" was kept as one extra, which no requirement names, so the guard allowed app==1.0 alone, while an installer given
+    """The extras "x,y" were kept as one extra, which no requirement names, so the guard allowed app==1.0 alone, while an installer given
     app[x,y] installs what both extras add."""
     [req] = requests_from_struct({"ecosystem": "pypi", "name": "app", "version": "1.0", "extras": bad})
     v = vet(snap, req)
@@ -152,7 +152,7 @@ def test_an_extra_that_pulls_in_known_malware_is_blocked_with_a_reason_that_name
 
 
 def test_with_the_shipped_snapshot_known_malware_behind_an_extra_is_blocked():
-    """The reviewers' case on the real data: in the shipped snapshot MAL-2023-1574 marks every release of aaiohttp."""
+    """On the real data: in the shipped snapshot MAL-2023-1574 marks every release of aaiohttp."""
     reg = {"extras-demo-app": {"1.0": ["six", "aaiohttp; extra == 'x'"]}, "six": {"1.17.0": []}, "aaiohttp": {"1.0": []}}
     shipped = Snapshot.load(DEFAULT_DIR)
     v = vet(shipped, 'pip install "extras-demo-app[x]==1.0"', reg)

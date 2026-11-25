@@ -1,5 +1,6 @@
 """
-test_live_fixes.py - regression tests for what the first real run (4 Nov 2026, recorded in fixtures/live) revealed.
+test_live_fixes.py - regression tests for what the first real run (4 Nov 2026, recorded in fixtures/live) and the evaluation's
+outage test revealed.
 All registry, deps.dev and OSV traffic is mocked here; test_live_replay.py replays the real recorded responses.
 
   1. PyPI resolver: sphinx==1.8.0 was vetted as sphinx==9.1.1.  The newest sphinxcontrib-websupport needs a newer
@@ -10,6 +11,8 @@ All registry, deps.dev and OSV traffic is mocked here; test_live_replay.py repla
   3. deps.dev: removed malicious packages were blocked as "not found" without saying the malware feed knows them.
   4. OSV: one flaw comes back as a PYSEC and a GHSA record that list each other, so 'requests==2.19.0 has 10 advisories'
      meant 5.  Records that share an id or alias are merged.
+  5. PyPI's file server: a wheel's .metadata file that could not be fetched was read as "no dependency list" (warn), so a
+     dropped request could hide a dependency.  Found by evaluation/outage.py.  It now blocks (fail-closed).
 """
 import asyncio
 import json
@@ -373,21 +376,3 @@ def test_second_wheel_can_answer_when_the_first_is_unreachable():
     v = run_sync(vet_pypi(metadata_server(reg, urls=urls, down=(B_META,)), "leafy", "1.0"))
     assert v["decision"] == "block" and "fail-closed" in v["reasons"][0], v
     print("one reachable wheel answers; unreachable plus absent still blocks: ok")
-
-
-if __name__ == "__main__":
-    test_resolver_keeps_the_requested_root()
-    test_resolver_flags_unavoidable_conflicts()
-    test_resolver_marks_requirements_it_cannot_follow()
-    test_wheel_metadata_counts_as_known()
-    test_depsdev_missing_dependency_data_is_not_read_as_none()
-    test_depsdev_cross_check_asks_only_about_leaves()
-    test_depsdev_registry_outage_fails_closed()
-    test_removed_malicious_package_is_explained()
-    test_malware_feed_outage_is_not_hidden_or_cached()
-    test_merge_aliases_counts_one_flaw_once()
-    test_depsdev_route_merges_records_that_are_the_same_flaw()
-    test_unreachable_wheel_metadata_fails_closed()
-    test_missing_wheel_metadata_is_still_only_a_warning()
-    test_second_wheel_can_answer_when_the_first_is_unreachable()
-    print("all live-fix checks passed")

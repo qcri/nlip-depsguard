@@ -442,7 +442,7 @@ def test_every_caller_has_a_bucket_of_its_own_and_the_table_cannot_grow_without_
     assert t.take("a")[0] > 0 and t.take("b") == (0.0, False), "a is out of requests; b has not asked yet"
     for caller in ("c", "d"):
         t.take(caller)
-    assert len(t._buckets) == 3 and list(t._buckets) == ["a", "b", "c", "d"][-3:] or list(t._buckets) == ["b", "c", "d"]
+    assert list(t._buckets) == ["b", "c", "d"]
     assert "a" not in t._buckets, "the caller that was quiet longest is the one that is forgotten"
     assert t.take("a") == (0.0, False), "and starts over with a full bucket"
 
@@ -905,7 +905,7 @@ def test_a_failure_is_described_without_a_path_or_a_secret():
     assert nlip_clients.describe_failure(wrapped) == "the guard's certificate is not trusted (NLIP_GUARD_CA_FILE)"
 
 
-def test_the_tool_boundary_hook_says_when_the_guard_wanted_a_token_and_does_not_run_the_tool(monkeypatch):
+def test_the_decorator_says_when_the_guard_wanted_a_token_and_does_not_run_the_tool(monkeypatch):
     ran = []
 
     def refused(self, msg):
@@ -924,7 +924,7 @@ def test_the_tool_boundary_hook_says_when_the_guard_wanted_a_token_and_does_not_
         agents.guarded_tool("http://10.0.0.5:8765", token=A)
 
 
-def test_the_egress_hook_removes_install_lines_when_it_may_not_send_its_token(monkeypatch):
+def test_the_egress_check_removes_install_lines_when_it_may_not_send_its_token(monkeypatch):
     class Session(agents.EgressGuardMixin):
         guard_url, guard_token = "http://10.0.0.5:8765", A           # a token that would cross the network in clear: not sent
 

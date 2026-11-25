@@ -18,7 +18,6 @@ from pathlib import Path
 from types import SimpleNamespace
 
 import httpx
-import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 EVAL = ROOT / "evaluation"
@@ -35,8 +34,6 @@ from nlip_depsguard.snapshot import DEFAULT_DIR, Snapshot      # noqa: E402
 
 
 def committed() -> list:
-    if not (RESULTS / "cases.jsonl.gz").exists():
-        pytest.skip("evaluation/results is missing: python evaluation/run_eval.py")
     return run_eval.load_committed()
 
 

@@ -1,14 +1,19 @@
 """
-test_docs.py - the documents say what the code does and what the committed results are.
+test_docs.py - the documents say what the code does and what the committed results are, and the files that set the project
+up agree with them.
 
-  docs/nlip-interface.md      the messages and fields of the NLIP interface
-  README.md                   the results table
-  docs/per-task-results.md    what became of every run with a real model, task by task (docs/make_per_task_results.py --check)
+  docs/nlip-interface.md            the messages, fields, settings and limits of the NLIP interface
+  docs/claude-code.md               the hook's settings, the installs it reads, and the block messages it quotes from a run
+  README.md, evaluation/README.md   the numbers they quote from evaluation/results/ and from the runs with a real model
+  docs/per-task-results.md          what became of every run with a real model, task by task (docs/make_per_task_results.py --check)
+  Makefile, Dockerfile, .dockerignore, constraints.txt, LICENSE, .gitattributes
+                                    the commands the README names, what goes into the image, the pinned versions, the licence
+                                    and the line endings
 
-Three kinds of drift are caught:
-  * an example message that is not what the code makes now (docs/make_examples.py --check)
-  * a field in a real verdict that the interface document does not describe, or a message shown in the document that is not the example file
-  * a number quoted in a document that is not the number in evaluation/results/ (the documents quote results; they do not compute them)
+It fails on an example message that is not what the code makes now (docs/make_examples.py --check), a field or setting the
+documents do not describe, a number quoted in a document that is not the number in the committed results, a make target,
+image or pin that does not match the documents, a carriage return in a text file, and an unused import or a User-Agent that
+does not name this project in one of the project's Python files.
 
     python -m pytest -q tests/test_docs.py
 """
@@ -32,8 +37,7 @@ RES = ROOT / "evaluation" / "results"
 INTERFACE = (DOCS / "nlip-interface.md").read_text()
 README = (ROOT / "README.md").read_text()
 EVAL_README = ROOT / "evaluation" / "README.md"
-EVAL = re.sub(r"\s+", " ", EVAL_README.read_text()) if EVAL_README.exists() else ""       # line breaks in the document do not count
-FIXTURES = ROOT / "fixtures" / "live" / "live_check_report.json"
+EVAL = re.sub(r"\s+", " ", EVAL_README.read_text())       # line breaks in the document do not count
 
 
 def load(path: Path):
@@ -46,7 +50,6 @@ def verdict_of(response: dict) -> dict:
 
 # ---- the examples and the messages shown in the interface document -----------------------------------------------------
 
-@pytest.mark.skipif(not FIXTURES.exists(), reason="fixtures/live (the recorded registry answers) is missing")
 def test_examples_are_what_the_code_makes_now():
     p = subprocess.run([sys.executable, str(DOCS / "make_examples.py"), "--check"], capture_output=True, text=True,
                        env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"})
@@ -345,14 +348,12 @@ EVAL_KEYS = ["eval_decisions", "eval_invented", "eval_malicious", "eval_clean", 
              "eval_malicious_kinds"]
 
 
-@pytest.mark.skipif(not EVAL, reason="evaluation/README.md is not in this copy")
 @pytest.mark.parametrize("key", EVAL_KEYS)
 def test_a_number_quoted_in_the_evaluation_readme_is_the_committed_result(key):
     phrase = facts()[key]
     assert phrase in EVAL, f"evaluation/README.md should say {phrase!r} (from evaluation/results)"
 
 
-@pytest.mark.skipif(not EVAL, reason="evaluation/README.md is not in this copy")
 def test_the_evaluation_readme_claims_that_hold_for_every_row_hold_for_every_row():
     """The README says "all" for the identifiers, the schema checks and the repeat run: the counts must really be equal."""
     ext, tot = load(RES / "sbom.json")["external"], load(RES / "sbom.json")["total"]
@@ -361,7 +362,6 @@ def test_the_evaluation_readme_claims_that_hold_for_every_row_hold_for_every_row
     assert tot["advisories_match"] == tot["closure_match"] == tot["structure_ok"] == tot["stable"] == tot["requests"]
 
 
-@pytest.mark.skipif(not EVAL, reason="evaluation/README.md is not in this copy")
 def test_the_walk_speed_claims_that_say_the_same_both_ways_hold_in_every_row():
     """"Same decision, closure, notes and number of requests both ways" is a count over all closures; "250 ms both ways" is a median."""
     walk = load(RES / "walk_speed.json")
@@ -409,7 +409,8 @@ RUN_HOOK_OPUS = ROOT / "evaluation" / "results" / "real_model_run_opus_2026-11-2
 def test_the_readme_counts_the_runs_with_a_real_model_as_their_records_do():
     """The README's numbers of runs with the hook and with the decorator are those that the runs' analyses counted."""
     hook, decorator = (json.loads(p.read_text()) for p in (RUN_HOOK, RUN_DECORATOR))
-    assert f"in {hook['runs_counted']} runs with the hook" in README and f"in {decorator['runs_counted']} runs with the decorator" in README
+    assert f"Claude Code with Claude Haiku 5.5 in {hook['runs_counted']} runs, {_guarded(hook)} of them with the guard's hook" in README
+    assert f"in {decorator['runs_counted']} runs, {_guarded(decorator)} of them with the decorator" in README
     assert hook["clean"] and decorator["clean"] and not hook["invalid_runs"] and not decorator["invalid_runs"]
 
 
@@ -418,7 +419,7 @@ def test_the_readme_counts_the_run_with_claude_opus_as_its_record_does():
     """The README's number of runs with Claude Opus 5.5 is the one its analysis counted, and the only problem the analysis reports is
     the unknown cost of the attempts that ended without a result, which its records' README explains."""
     opus = json.loads(RUN_HOOK_OPUS.read_text())
-    assert f"Claude Code with Claude Opus 5.5 in {opus['runs_counted']} runs with the hook" in README
+    assert f"Claude Code with Claude Opus 5.5 in {opus['runs_counted']} runs, {_guarded(opus)} of them with the guard's hook" in README
     assert {kind for problem in opus["problems"].values() for kind in problem} == {"cost_unknown"}
     assert set(opus["invalid_runs"]) <= set(opus["problems"])
 
@@ -441,6 +442,11 @@ def _run_date(record):
     from datetime import date
     day = date.fromisoformat((record["provenance"].get("first_started_utc") or record["provenance"]["provenance_txt"])[:10])
     return f"{day.day} {day:%B} {day.year}"
+
+
+def _guarded(record):
+    """How many of a run's runs had the guard in control (setting guard), from the run's own analysis."""
+    return sum(r["setup"] == "guard" for r in record["runs"])
 
 
 def _decisions(record_file):
@@ -485,15 +491,16 @@ def test_the_docs_cite_the_runs_with_a_real_model_as_their_records_do():
     assert "Use the install_package tool" in suffix and "each prompt told the model to install with `install_package`" in README
 
 
-@pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
+@pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists() and RUN_HOOK_OPUS.exists()),
+                    reason="the records of the runs with a real model are not in this copy")
 def test_the_registry_timeout_the_readme_reports_is_the_only_one_in_the_records():
-    """The README's row on a registry that did not answer: the one decision in both runs' audit logs whose registry read failed."""
-    both = list(_decisions(RUN_HOOK)) + list(_decisions(RUN_DECORATOR))
-    down = [(task, setup, d) for task, setup, d in both if any(w.startswith("intel backend unavailable (fail-closed)") for w in d["reasons"])]
+    """The README's row on a registry that did not answer: the one decision in the three runs' audit logs whose registry read failed."""
+    every = list(_decisions(RUN_HOOK)) + list(_decisions(RUN_DECORATOR)) + list(_decisions(RUN_HOOK_OPUS))
+    down = [(task, setup, d) for task, setup, d in every if any(w.startswith("intel backend unavailable (fail-closed)") for w in d["reasons"])]
     assert len(down) == 1, down
     task, setup, d = down[0]
     assert d["decision"] == "block" and setup == "none"
-    assert f"once in the {len(both)} decisions of the two runs" in README
+    assert f"once in the {len(every)} decisions of the three runs" in README
     assert f"the guard answered block after {d['ms'] / 1000:.1f} s" in README
     assert f"[{task}/{setup}/" in README and "in a run without the guard" in README
 
@@ -639,8 +646,8 @@ def test_the_dockerignore_leaves_out_what_nothing_reads_and_nothing_else():
     assert {".git", ".venv", "__pycache__", ".pytest_cache"} <= set(patterns), patterns
     # The scripts and records of the runs with a real model stay out of the image on purpose: they run with the repository
     # mounted, and nothing in the image reads them.  Everything else in the folder must go in.
-    runs = ("evaluation/real_model_run", "evaluation/real_model_baselines", "evaluation/real_model_langchain", "evaluation/results/real_model_run_")
-    assert {"evaluation/real_model_run", "evaluation/real_model_baselines", "evaluation/real_model_langchain",
+    runs = ("evaluation/real_model_baselines", "evaluation/real_model_langchain", "evaluation/results/real_model_run_")
+    assert {"evaluation/real_model_baselines", "evaluation/real_model_langchain",
             "evaluation/results/real_model_run_*"} <= set(patterns), patterns
     junk = {".git", ".venv", ".venv-uv", ".pytest_cache", "__pycache__"}
     for folder, dirs, files in os.walk(ROOT):

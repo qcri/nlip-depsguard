@@ -27,7 +27,7 @@ def test_the_table_has_no_silent_bypass_and_no_noise():
 
 
 def test_a_form_is_exact_only_when_what_is_flagged_its_kind_the_extras_and_the_ranges_are_the_ones_expected():
-    """The review of 10 Nov 2026 (D-66): a form counted as exact when its packages, their pinned versions and the number of flags
+    """The review of 10 Nov 2026: a form counted as exact when its packages, their pinned versions and the number of flags
     matched, whatever was flagged, of what kind, and with whatever extras and ranges.  Each of these must now match."""
     def outcome(text, vetted, flags):
         saved = install_forms.FORMS

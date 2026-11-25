@@ -1,9 +1,11 @@
 """Tests of scripts/demo_langchain.py, the live demo of the decorator: a LangChain agent whose install tool is wrapped by guarded_tool.
 
-None of these tests uses a model, and none needs the network or LangChain: the dry run, in which the install tool is asked for adcandy (a
-release the pinned malware feed lists) in front of the real guard on the pinned snapshot, and pip must not run; that pip and the
-project's Python get no key; that the demo stops on a key in the environment; and what `make demo-langchain` runs.  The demo itself, with a
-real model, needs a key and the network: `make demo-langchain` runs it.
+None of these tests uses a model or the network: the dry run, in which the install tool is asked for adcandy (a package the
+pinned malware feed lists for every release) in front of the real guard on the pinned snapshot, and pip must not run; that pip
+and the project's Python get no key; that the file tools stay inside the project folder; that the demo stops on a key in the
+environment; what `make demo-langchain` runs; and, where LangChain is installed (the image of Dockerfile.langchain), that a
+tool's error goes back to the model as the tool's answer.  The demo itself, with a real model, needs a key and the network:
+`make demo-langchain` runs it.
 """
 import importlib.util
 import os
@@ -80,7 +82,7 @@ def test_make_demo_langchain_builds_the_langchain_image_and_mounts_the_key_file_
     assert lines[3] == f'docker run -it --rm -v "{ROOT}/.env":/secret/.env:ro nlip-depsguard-langchain python scripts/demo_langchain.py', lines[3]
 
 
-def test_the_agents_tools_answer_a_bad_path_or_a_missing_file_with_an_error_and_take_turns(tmp_path):
+def test_the_agents_tools_answer_a_bad_path_a_missing_file_or_bad_arguments_with_an_error(tmp_path):
     """At the tool boundary, an error goes back to the model as the tool's answer, and the demo goes on.  Needs LangChain, which the image
     of Dockerfile.langchain has."""
     pytest.importorskip("langchain")

@@ -10,12 +10,12 @@ that few people download.  It never blocks.  Everything below is worked out from
 names, the pinned advisory snapshot, the committed test sets), so the result is the same on every machine.  Five measurements:
 
   1. malware names     the PyPI names the pinned malware feed lists.  How many look like a top-1,000 name?  The feed already blocks these
-                       names; the figure says what share of real squats are of the kind the rule can see at all, which is the share
-                       that a new squat of the same kind, not yet in any feed, could be caught as
+                       names; the figure says what share of known malicious names are of the kind the rule can see at all, which is
+                       the share that a new malicious name of the same kind, not yet in any feed, could be caught as
   2. legitimate names  the rule on projects that are not squats.  The list's own ranks 10,001 to 15,000 are held out: the list is
                        treated as if it stopped at rank 10,000, and the rule is asked about the next 5,000 most downloaded projects.
                        Every project in the real list is established and never flagged, so this is a leave-out estimate of how
-                       often a small legitimate project would be flagged.  (The whole PyPI name list: lookalike_index.py, live.)
+                       often a legitimate project just outside the list would be flagged.  (The whole PyPI name list: lookalike_index.py, live.)
   3. odds              how much more often the malware names are flagged than the legitimate ones
   4. test sets         what the rule says about the names of the committed evaluation sets and of the name pool
   5. settings          how the two shares above move with the rule's settings (how many names are protected, how short a name may be,

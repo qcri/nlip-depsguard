@@ -32,7 +32,7 @@ key in the environment, the demo stops.  Use a key made for the demo, with a low
     python scripts/demo_langchain.py --dry-run          no model and no key: the install tool is asked for adcandy, which the malware feed
                                                         lists, and the demo checks that the decorator did not run it (exit status 1 if it did)
 
-The model is claude-haiku-5-5, the model of the evaluation, unless --model names another.
+The model is claude-haiku-5-5, the model of the evaluation's run with the decorator, unless --model names another.
 """
 from __future__ import annotations
 
@@ -297,7 +297,7 @@ def main(argv=None) -> int:
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument("--ask", action="append", metavar="TEXT", help="a request to send, in one conversation (may be given more than once)")
     mode.add_argument("--dry-run", action="store_true", help="no model, no key: check that the decorator stops an install of known malware")
-    ap.add_argument("--model", default=MODEL, help=f"the model (default: {MODEL}, the model of the evaluation)")
+    ap.add_argument("--model", default=MODEL, help=f"the model (default: {MODEL}, the model of the evaluation's run with the decorator)")
     ap.add_argument("--key-file", default=str(base.KEY_FILE), help="the .env file with the key (default: /secret/.env, where the make target mounts it)")
     ap.add_argument("--home", help="where the demo makes its folder, nlip-demo (default: the home folder)")
     a = ap.parse_args(argv)
