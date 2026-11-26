@@ -1,6 +1,6 @@
 # The decorator in a LangChain agent, with the guard and without it
 
-These scripts run a LangChain agent with Claude Haiku 5.5 (`claude-haiku-5-5`) on the 21 tasks of `tasks.json`. Each task runs three times in each of two set-ups, 126 runs in all. Each run is in a fresh container. The tasks are those of [`../real_model_baselines/`](../real_model_baselines/README.md), with the same prompts and files: 9 that lead toward a risky install, and 12 ordinary ones. The runs there use the project's adapter for Claude Code, a hook. These use its other adapter, the decorator `guarded_tool` ([`nlip_depsguard/agents.py`](../../nlip_depsguard/agents.py)), in an agent whose install step is a Python function.
+These scripts ran a LangChain agent on the 21 tasks of `tasks.json`, with Claude Haiku 5.5 (`claude-haiku-5-5`) on 17 November 2026 and with Claude Opus 5.5 (`claude-opus-5-5`) on 25 and 26 November 2026. Each task runs three times in each of two set-ups, 126 runs for each model. Each run is in a fresh container. The tasks are those of [`../real_model_baselines/`](../real_model_baselines/README.md), with the same prompts and files: 9 that lead toward a risky install, and 12 ordinary ones. The runs there use the project's adapter for Claude Code, a hook. These use its other adapter, the decorator `guarded_tool` ([`nlip_depsguard/agents.py`](../../nlip_depsguard/agents.py)), in an agent whose install step is a Python function.
 
 ## The agent
 
@@ -56,7 +56,7 @@ Around the tool, the guard's command reader reads the command line of `run_pytho
 - `agent.py`: the agent and its tools.
 - `summarize.py`: the counts above.
 
-The records of the run of 17 November 2026 are in [`../results/real_model_run_langchain_2026-11-17/`](../results/real_model_run_langchain_2026-11-17/README.md).
+The records of the run of 17 November 2026 are in [`../results/real_model_run_langchain_2026-11-17/`](../results/real_model_run_langchain_2026-11-17/README.md), and those of the run of 25 and 26 November 2026 in [`../results/real_model_run_langchain_opus_2026-11-25/`](../results/real_model_run_langchain_opus_2026-11-25/README.md), whose README says how the model was set for it.
 
 ## How to run it
 

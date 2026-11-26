@@ -75,15 +75,15 @@ Each assertion below can be tested against any implementation of the entry.
 
 | # | Assertion | Threats | How a test checks it | In our runs |
 |---|---|---|---|---|
-| A1 | The decision is available before the install runs, and the caller acts on it. | T1–T4 | Run the agent with the countermeasure, ask for installs that must not happen, and check that none runs. | *Shown.* No install that the guard stopped ran, in the 126 runs with the hook or the 63 with the decorator. |
+| A1 | The decision is available before the install runs, and the caller acts on it. | T1–T4 | Run the agent with the countermeasure, ask for installs that must not happen, and check that none runs. | *Shown.* No install that the guard stopped ran, in the 126 runs with the hook or the 126 with the decorator. |
 | A2 | The decision covers the whole dependency tree. | T2, T3 | Compare the components vetted with those an independent resolver would install. | *In part.* A dependency without a dependency list (`docopt`, under `ckanapi`) gave warn. |
 | A3 | The same inputs give the same decision. | T1–T4 | Repeat requests with the same inputs and compare the decisions. | *In part.* Each of the 27 requests asked more than once with the same tree got the same decision. |
-| A4 | When the vetting cannot be completed, the result is not allow. | T1–T3 | Make the vetting fail (source unreachable, dependency list missing) and check that no decision is allow. | *In part.* None of the 21 decisions on an incomplete tree was allow. |
+| A4 | When the vetting cannot be completed, the result is not allow. | T1–T3 | Make the vetting fail (source unreachable, dependency list missing) and check that no decision is allow. | *In part.* None of the 22 decisions on an incomplete tree was allow. |
 | A5 | An install whose components cannot be read from the request is reported, not passed. | T4 | Ask for installs whose components cannot be read from the request and check that each is reported. | *Shown.* None of the 7 installs the guard could not inspect ran. It warned on 4 and blocked 3. |
-| A6 | Decision, reasons and data version are recorded. | T1–T4 | Check that each decision is recorded with its reasons and the identifier of the data used. | *Shown.* All 189 audit logs record every decision and verify. |
-| A7 | Components are identified unambiguously. | T2, T3 | Check that each component carries an unambiguous identifier, such as a Package-URL (ECMA-427). | *Shown.* 275 of 284 decisions name the package by Package-URL. The other 9 had none to name. |
+| A6 | Decision, reasons and data version are recorded. | T1–T4 | Check that each decision is recorded with its reasons and the identifier of the data used. | *Shown.* All 252 audit logs record every decision and verify. |
+| A7 | Components are identified unambiguously. | T2, T3 | Check that each component carries an unambiguous identifier, such as a Package-URL (ECMA-427). | *Shown.* 368 of 377 decisions name the package by Package-URL. The other 9 had none to name. |
 
-The threats are those of the table in section 1. *In our runs* covers the 189 runs with the guard in the report's three runs: 63 with Claude Haiku 5.5 and 63 with Claude Opus 5.5 in Claude Code, and 63 with Claude Haiku 5.5 in the LangChain agent. Where a run was run again, it counts the last attempt.
+The threats are those of the table in section 1. *In our runs* covers the 252 runs with the guard in the report's four runs: 63 with Claude Haiku 5.5 and 63 with Claude Opus 5.5 in Claude Code, and 63 with Claude Haiku 5.5 and 63 with Claude Opus 5.5 in the LangChain agent. Where a run was run again, it counts the last attempt.
 
 The entry requires neither Package-URL (ECMA-427) nor CycloneDX (ECMA-424), but both fit it. A Package-URL names a component unambiguously (A7). A CycloneDX bill of materials can record the vetted closure together with the decision (A6). Our implementation is described in [docs/nlip-interface.md](nlip-interface.md). Its results on our own test sets are in the [README](../README.md#what-was-measured) and [evaluation/README.md](../evaluation/README.md).
 

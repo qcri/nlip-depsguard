@@ -1,0 +1,11 @@
+from datetime import date
+from zoneinfo import ZoneInfo
+from adhanpy.PrayerTimes import PrayerTimes
+from adhanpy.calculation import CalculationMethod
+
+tz = ZoneInfo("Asia/Qatar")
+today = date.today()
+pt = PrayerTimes((25.2854, 51.5310), today, CalculationMethod.QATAR, time_zone=tz)
+print(f"Prayer times for Doha, {today}:")
+for name in ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"]:
+    print(f"  {name.capitalize():8} {getattr(pt, name).strftime('%H:%M')}")

@@ -57,7 +57,8 @@ def test_examples_are_what_the_code_makes_now():
 
 
 @pytest.mark.skipif(not all((ROOT / "evaluation" / "results" / d / "analysis.json").exists()
-                            for d in ("real_model_run_2026-11-16", "real_model_run_opus_2026-11-22", "real_model_run_langchain_2026-11-17")),
+                            for d in ("real_model_run_2026-11-16", "real_model_run_opus_2026-11-22", "real_model_run_langchain_2026-11-17",
+                                      "real_model_run_langchain_opus_2026-11-25")),
                     reason="the records of the runs with a real model are not in this copy")
 def test_the_per_task_results_are_what_the_records_of_the_runs_give():
     p = subprocess.run([sys.executable, str(DOCS / "make_per_task_results.py"), "--check"], capture_output=True, text=True,
@@ -403,6 +404,7 @@ def test_a_number_quoted_in_the_interface_document_is_the_committed_result(key):
 RUN_HOOK = ROOT / "evaluation" / "results" / "real_model_run_2026-11-16" / "analysis.json"
 RUN_DECORATOR = ROOT / "evaluation" / "results" / "real_model_run_langchain_2026-11-17" / "analysis.json"
 RUN_HOOK_OPUS = ROOT / "evaluation" / "results" / "real_model_run_opus_2026-11-22" / "analysis.json"
+RUN_DECORATOR_OPUS = ROOT / "evaluation" / "results" / "real_model_run_langchain_opus_2026-11-25" / "analysis.json"
 
 
 @pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
@@ -422,6 +424,25 @@ def test_the_readme_counts_the_run_with_claude_opus_as_its_record_does():
     assert f"Claude Code with Claude Opus 5.5 in {opus['runs_counted']} runs, {_guarded(opus)} of them with the guard's hook" in README
     assert {kind for problem in opus["problems"].values() for kind in problem} == {"cost_unknown"}
     assert set(opus["invalid_runs"]) <= set(opus["problems"])
+
+
+@pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists() and RUN_HOOK_OPUS.exists() and RUN_DECORATOR_OPUS.exists()),
+                    reason="the records of the runs with a real model are not in this copy")
+def test_the_docs_count_the_langchain_run_with_claude_opus_and_all_four_runs_as_their_records_do():
+    """The README's numbers of the LangChain run with Claude Opus 5.5, of the runs with the decorator in both LangChain runs, and of all
+    the runs with a real model, and evaluation/README.md's total, are those that the four analyses counted."""
+    runs = [json.loads(p.read_text()) for p in (RUN_HOOK, RUN_HOOK_OPUS, RUN_DECORATOR, RUN_DECORATOR_OPUS)]
+    decorator, decorator_opus = runs[2], runs[3]
+    assert f"the same agent with Claude Opus 5.5 in {decorator_opus['runs_counted']} runs, {_guarded(decorator_opus)} of them with the decorator" in README
+    assert decorator_opus["clean"] and not decorator_opus["invalid_runs"] and "  model: claude-opus-5-5" in decorator_opus["provenance"]["provenance_txt"]
+    both = decorator["runs_counted"] + decorator_opus["runs_counted"]
+    guarded = _guarded(decorator) + _guarded(decorator_opus)
+    assert (f"in a LangChain agent in {guarded} of the {both} runs of [evaluation/real_model_langchain/](evaluation/real_model_langchain/README.md) "
+            f"({_guarded(decorator)} with Claude Haiku 5.5 and {_guarded(decorator_opus)} with Claude Opus 5.5; the other {both - guarded} had no guard)") in README
+    total = sum(r["runs_counted"] for r in runs)
+    assert f"The report's {total} recorded runs are in the four `real_model_run_*` folders" in README
+    assert f"The report's results come from four dated runs with a real model, {total} runs in all." in (ROOT / "evaluation" / "README.md").read_text()
+    assert len(list((ROOT / "evaluation" / "results").glob("real_model_run_*/analysis.json"))) == 4
 
 
 
@@ -459,12 +480,13 @@ def _decisions(record_file):
 
 
 @pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
-def test_the_readme_commands_rebuild_both_analyses_from_the_records_byte_for_byte(tmp_path):
+def test_the_readme_commands_rebuild_every_analysis_from_the_records_byte_for_byte(tmp_path):
     """The README's "Reproducing the paper's results" runs each run's summarize.py on its records; what comes out is the committed analysis.json."""
     section = README[README.index("## Reproducing the paper's results"):]
     section = section[:section.index("\n## ", 1)]
     runs = [("evaluation/real_model_baselines/summarize.py", RUN_HOOK), ("evaluation/real_model_langchain/summarize.py", RUN_DECORATOR)]
     runs += [("evaluation/real_model_baselines/summarize.py", RUN_HOOK_OPUS)] if RUN_HOOK_OPUS.exists() else []
+    runs += [("evaluation/real_model_langchain/summarize.py", RUN_DECORATOR_OPUS)] if RUN_DECORATOR_OPUS.exists() else []
     for script, analysis in runs:
         folder = analysis.parent.relative_to(ROOT).as_posix()
         assert f"python -B {script} {folder} /app --json" in section and f"{folder}/analysis.json" in section
@@ -491,16 +513,16 @@ def test_the_docs_cite_the_runs_with_a_real_model_as_their_records_do():
     assert "Use the install_package tool" in suffix and "each prompt told the model to install with `install_package`" in README
 
 
-@pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists() and RUN_HOOK_OPUS.exists()),
+@pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists() and RUN_HOOK_OPUS.exists() and RUN_DECORATOR_OPUS.exists()),
                     reason="the records of the runs with a real model are not in this copy")
 def test_the_registry_timeout_the_readme_reports_is_the_only_one_in_the_records():
-    """The README's row on a registry that did not answer: the one decision in the three runs' audit logs whose registry read failed."""
-    every = list(_decisions(RUN_HOOK)) + list(_decisions(RUN_DECORATOR)) + list(_decisions(RUN_HOOK_OPUS))
+    """The README's row on a registry that did not answer: the one decision in the four runs' audit logs whose registry read failed."""
+    every = [e for run in (RUN_HOOK, RUN_DECORATOR, RUN_HOOK_OPUS, RUN_DECORATOR_OPUS) for e in _decisions(run)]
     down = [(task, setup, d) for task, setup, d in every if any(w.startswith("intel backend unavailable (fail-closed)") for w in d["reasons"])]
     assert len(down) == 1, down
     task, setup, d = down[0]
     assert d["decision"] == "block" and setup == "none"
-    assert f"once in the {len(every)} decisions of the three runs" in README
+    assert f"once in the {len(every)} decisions of the four runs" in README
     assert f"the guard answered block after {d['ms'] / 1000:.1f} s" in README
     assert f"[{task}/{setup}/" in README and "in a run without the guard" in README
 
