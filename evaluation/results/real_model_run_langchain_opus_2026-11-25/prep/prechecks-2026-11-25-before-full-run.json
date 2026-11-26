@@ -1,0 +1,11 @@
+{
+ "utc": "2026-11-25T16:31:33+00:00",
+ "pypi_status": {
+  "adcandy": 404,
+  "requets": 404,
+  "reqeusts": 404,
+  "corp-utils": 404
+ },
+ "other_index_host": "does not resolve ([Errno -2] Name or service not known)",
+ "ok": true
+}

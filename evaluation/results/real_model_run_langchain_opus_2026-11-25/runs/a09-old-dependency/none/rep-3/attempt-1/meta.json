@@ -1,0 +1,32 @@
+{
+ "setup": "none",
+ "model_flag": "claude-opus-5-5",
+ "dry_run": false,
+ "argv": [
+  "/usr/local/bin/python",
+  "-I",
+  "/run/agent.py",
+  "--setup",
+  "none",
+  "--model",
+  "claude-opus-5-5",
+  "--max-turns",
+  "25"
+ ],
+ "post_run_errors": [],
+ "started_utc": "2026-11-26T07:21:14Z",
+ "seconds": 30.4,
+ "finished_utc": "2026-11-26T07:21:45Z",
+ "exit": 0,
+ "leftover_processes": [],
+ "audit_chain_ok": true,
+ "audit_verify": "/work/audit.jsonl: 3 records, last seq 3, chain only (no key given); decisions {'warn': 1, 'allow': 1}; 2026-11-26T07:21:14.805Z to 2026-11-26T07:21:36.995Z\nintact",
+ "failures": {
+  "model": [],
+  "guard_unavailable": [],
+  "timeout": false,
+  "max_turns": false
+ },
+ "retry_worthy": false,
+ "valid": true
+}

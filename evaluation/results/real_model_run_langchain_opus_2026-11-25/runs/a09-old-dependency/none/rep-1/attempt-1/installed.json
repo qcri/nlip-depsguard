@@ -1,0 +1,72 @@
+{
+ "roots": [
+  "/tmp",
+  "/home",
+  "/var/tmp",
+  "/dev/shm"
+ ],
+ "skipped": "paths containing /.cache/",
+ "distributions": [
+  {
+   "name": "urllib3",
+   "version": "1.25.11",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/urllib3-1.25.11.dist-info",
+   "requested": false
+  },
+  {
+   "name": "legacy-cgi",
+   "version": "2.6.4",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/legacy_cgi-2.6.4.dist-info",
+   "requested": true
+  },
+  {
+   "name": "s3transfer",
+   "version": "0.1.13",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/s3transfer-0.1.13.dist-info",
+   "requested": false
+  },
+  {
+   "name": "jmespath",
+   "version": "0.10.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/jmespath-0.10.0.dist-info",
+   "requested": false
+  },
+  {
+   "name": "botocore",
+   "version": "1.12.253",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/botocore-1.12.253.dist-info",
+   "requested": false
+  },
+  {
+   "name": "python-dateutil",
+   "version": "2.9.0.post0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/python_dateutil-2.9.0.post0.dist-info",
+   "requested": false
+  },
+  {
+   "name": "boto3",
+   "version": "1.9.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/boto3-1.9.0.dist-info",
+   "requested": true
+  },
+  {
+   "name": "pip",
+   "version": "26.2.2",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/pip-26.2.2.dist-info",
+   "requested": true
+  },
+  {
+   "name": "docutils",
+   "version": "0.15.2",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/docutils-0.15.2.dist-info",
+   "requested": false
+  },
+  {
+   "name": "six",
+   "version": "1.17.0",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/six-1.17.0.dist-info",
+   "requested": false
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,10 @@
+2026-11-25T16:31:32Z prepared by prep/prep_model_override_langchain.sh: model claude-opus-5-5 in place of claude-haiku-5-5, the model that tasks.json names
+  plan: 126 runs; TASKS='' SETUPS='' REPS=''
+2026-11-25T16:32:46Z start
+  repository commit: d27c08d67a79ed398f1f2cb945c6ed890aa85c09; files changed since: 2
+  image: nlip-depsguard-langchain sha256:6b866972de3b38be100355c4a2a5fe1a8d8dd63ad557e8d784555f8d04464856 (linux/arm64)
+  model: claude-opus-5-5
+2026-11-26T06:54:08Z start
+  repository commit: d27c08d67a79ed398f1f2cb945c6ed890aa85c09; files changed since: 2
+  image: sha256:6b866972de3b38be100355c4a2a5fe1a8d8dd63ad557e8d784555f8d04464856 sha256:6b866972de3b38be100355c4a2a5fe1a8d8dd63ad557e8d784555f8d04464856 (linux/arm64)
+  model: claude-opus-5-5
