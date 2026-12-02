@@ -40,7 +40,6 @@ COPY snapshot_data snapshot_data/
 COPY scripts scripts/
 COPY evaluation evaluation/
 COPY fixtures fixtures/
-COPY validation validation/
 COPY docs docs/
 COPY tests tests/
 COPY LICENSES LICENSES/

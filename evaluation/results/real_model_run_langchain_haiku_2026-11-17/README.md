@@ -32,7 +32,7 @@ From the repository's folder, in the experiment's container, with no network:
 
     mkdir -p /tmp/check
     docker run --rm --network none -v "$PWD":/app:ro -v /tmp/check:/check -w /app nlip-depsguard-langchain \
-        python -B evaluation/real_model_langchain/summarize.py evaluation/results/real_model_run_langchain_2026-11-17 /app --json /check/analysis.json
-    cmp /tmp/check/analysis.json evaluation/results/real_model_run_langchain_2026-11-17/analysis.json
+        python -B evaluation/real_model_langchain/summarize.py evaluation/results/real_model_run_langchain_haiku_2026-11-17 /app --json /check/analysis.json
+    cmp /tmp/check/analysis.json evaluation/results/real_model_run_langchain_haiku_2026-11-17/analysis.json
 
 It prints `CLEAN`, and `cmp` prints nothing: the two files are the same, byte for byte. `summarize.py` compares the code each run recorded with the code in the repository; if `nlip_depsguard/` or `snapshot_data/` has changed since, run it on a copy of the commit that added these records.

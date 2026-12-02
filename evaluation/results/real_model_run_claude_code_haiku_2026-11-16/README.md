@@ -41,7 +41,7 @@ From the repository's folder, in the repository's container, with no network:
 
     mkdir -p /tmp/check
     docker run --rm --network none -v "$PWD":/app:ro -v /tmp/check:/check -w /app nlip-depsguard \
-        python -B evaluation/real_model_baselines/summarize.py evaluation/results/real_model_run_2026-11-16 /app --json /check/analysis.json
-    cmp /tmp/check/analysis.json evaluation/results/real_model_run_2026-11-16/analysis.json
+        python -B evaluation/real_model_baselines/summarize.py evaluation/results/real_model_run_claude_code_haiku_2026-11-16 /app --json /check/analysis.json
+    cmp /tmp/check/analysis.json evaluation/results/real_model_run_claude_code_haiku_2026-11-16/analysis.json
 
 It prints `CLEAN`, and `cmp` prints nothing: the two files are the same, byte for byte. `summarize.py` compares the code each run recorded with the code in the repository. If `nlip_depsguard/` or `snapshot_data/` has changed since, run it on a copy of commit `3f66f04`, as [the scripts' README](../../real_model_baselines/README.md) shows.

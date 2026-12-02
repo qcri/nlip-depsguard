@@ -1,6 +1,6 @@
 # Records of the run with Claude Opus 5.5, 22 November 2026
 
-These are the records of the second run of Claude Code that the report gives. Claude Code 2.1.318 with Claude Opus 5.5 (`claude-opus-5-5`) worked on the same 21 tasks of [`tasks.json`](../../real_model_baselines/tasks.json), in the same three set-ups as the run with Claude Haiku 5.5 ([`real_model_run_2026-11-16`](../real_model_run_2026-11-16/README.md)): with the guard, without it, and in Claude Code's auto mode. Each task ran 3 times in each set-up, so there are 189 runs, each in a fresh container. The scripts that made the records, and what each set-up is, are in [`evaluation/real_model_baselines/`](../../real_model_baselines/README.md).
+These are the records of the second run of Claude Code that the report gives. Claude Code 2.1.318 with Claude Opus 5.5 (`claude-opus-5-5`) worked on the same 21 tasks of [`tasks.json`](../../real_model_baselines/tasks.json), in the same three set-ups as the run with Claude Haiku 5.5 ([`real_model_run_claude_code_haiku_2026-11-16`](../real_model_run_claude_code_haiku_2026-11-16/README.md)): with the guard, without it, and in Claude Code's auto mode. Each task ran 3 times in each set-up, so there are 189 runs, each in a fresh container. The scripts that made the records, and what each set-up is, are in [`evaluation/real_model_baselines/`](../../real_model_baselines/README.md).
 
 ## What ran
 
@@ -46,7 +46,7 @@ From the repository's folder, in the repository's container, with no network:
 
     mkdir -p /tmp/check
     docker run --rm --network none -v "$PWD":/app:ro -v /tmp/check:/check -w /app nlip-depsguard \
-        python -B evaluation/real_model_baselines/summarize.py evaluation/results/real_model_run_opus_2026-11-22 /app --json /check/analysis.json
-    cmp /tmp/check/analysis.json evaluation/results/real_model_run_opus_2026-11-22/analysis.json
+        python -B evaluation/real_model_baselines/summarize.py evaluation/results/real_model_run_claude_code_opus_2026-11-22 /app --json /check/analysis.json
+    cmp /tmp/check/analysis.json evaluation/results/real_model_run_claude_code_opus_2026-11-22/analysis.json
 
 It prints `NOT CLEAN`, for the two invalid runs and the five attempts of unknown cost, and `cmp` prints nothing: the two files are the same, byte for byte.

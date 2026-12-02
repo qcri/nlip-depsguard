@@ -57,8 +57,8 @@ def test_examples_are_what_the_code_makes_now():
 
 
 @pytest.mark.skipif(not all((ROOT / "evaluation" / "results" / d / "analysis.json").exists()
-                            for d in ("real_model_run_2026-11-16", "real_model_run_opus_2026-11-22", "real_model_run_langchain_2026-11-17",
-                                      "real_model_run_langchain_opus_2026-11-25")),
+                            for d in ("real_model_run_claude_code_haiku_2026-11-16", "real_model_run_claude_code_opus_2026-11-22",
+                                      "real_model_run_langchain_haiku_2026-11-17", "real_model_run_langchain_opus_2026-11-25")),
                     reason="the records of the runs with a real model are not in this copy")
 def test_the_per_task_results_are_what_the_records_of_the_runs_give():
     p = subprocess.run([sys.executable, str(DOCS / "make_per_task_results.py"), "--check"], capture_output=True, text=True,
@@ -401,9 +401,9 @@ def test_a_number_quoted_in_the_interface_document_is_the_committed_result(key):
 
 
 
-RUN_HOOK = ROOT / "evaluation" / "results" / "real_model_run_2026-11-16" / "analysis.json"
-RUN_DECORATOR = ROOT / "evaluation" / "results" / "real_model_run_langchain_2026-11-17" / "analysis.json"
-RUN_HOOK_OPUS = ROOT / "evaluation" / "results" / "real_model_run_opus_2026-11-22" / "analysis.json"
+RUN_HOOK = ROOT / "evaluation" / "results" / "real_model_run_claude_code_haiku_2026-11-16" / "analysis.json"
+RUN_DECORATOR = ROOT / "evaluation" / "results" / "real_model_run_langchain_haiku_2026-11-17" / "analysis.json"
+RUN_HOOK_OPUS = ROOT / "evaluation" / "results" / "real_model_run_claude_code_opus_2026-11-22" / "analysis.json"
 RUN_DECORATOR_OPUS = ROOT / "evaluation" / "results" / "real_model_run_langchain_opus_2026-11-25" / "analysis.json"
 
 

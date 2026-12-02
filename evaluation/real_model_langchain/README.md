@@ -56,7 +56,7 @@ Around the tool, the guard's command reader reads the command line of `run_pytho
 - `agent.py`: the agent and its tools.
 - `summarize.py`: the counts above.
 
-The records of the run of 17 November 2026 are in [`../results/real_model_run_langchain_2026-11-17/`](../results/real_model_run_langchain_2026-11-17/README.md), and those of the run of 25 and 26 November 2026 in [`../results/real_model_run_langchain_opus_2026-11-25/`](../results/real_model_run_langchain_opus_2026-11-25/README.md), whose README says how the model was set for it.
+The records of the run of 17 November 2026 are in [`../results/real_model_run_langchain_haiku_2026-11-17/`](../results/real_model_run_langchain_haiku_2026-11-17/README.md), and those of the run of 25 and 26 November 2026 in [`../results/real_model_run_langchain_opus_2026-11-25/`](../results/real_model_run_langchain_opus_2026-11-25/README.md), whose README says how the model was set for it.
 
 ## How to run it
 

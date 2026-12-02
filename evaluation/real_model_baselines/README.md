@@ -71,7 +71,7 @@ It also gives pooled counts per set-up, with exact 95% intervals, and for the or
 - `run_one.py`: one run, inside the container.
 - `record_only_hook.py`: the hook of `none` and `auto`.
 - `summarize.py`: the counts above, each run's checks, and the items a person must look at.
-- `copy_records.py`: copies a run's records into the repository, leaving out caches and big binary files, and lists each file it left out with its SHA-256. The records of the run of 16 November 2026 are in [`../results/real_model_run_2026-11-16/`](../results/real_model_run_2026-11-16/README.md), and those of the run of 22 November 2026 in [`../results/real_model_run_opus_2026-11-22/`](../results/real_model_run_opus_2026-11-22/README.md), whose README says how the model was set for it.
+- `copy_records.py`: copies a run's records into the repository, leaving out caches and big binary files, and lists each file it left out with its SHA-256. The records of the run of 16 November 2026 are in [`../results/real_model_run_claude_code_haiku_2026-11-16/`](../results/real_model_run_claude_code_haiku_2026-11-16/README.md), and those of the run of 22 November 2026 in [`../results/real_model_run_claude_code_opus_2026-11-22/`](../results/real_model_run_claude_code_opus_2026-11-22/README.md), whose README says how the model was set for it.
 
 ## The harness
 
