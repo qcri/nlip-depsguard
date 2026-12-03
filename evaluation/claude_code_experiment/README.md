@@ -82,7 +82,7 @@ What each run can see and do, and why:
 - **After the model has run,** nothing is started from the project or the home folder: what was installed is read from package metadata files. Claude Code runs in its own process group, which is killed on a timeout, and `meta.json` is always written.
 - **Model and flags.** The model is named by its full id, and `--permission-mode` is passed explicitly.
 - **Hashes.** `code-sha256.json` records the hash of each file of the guard's code and data, of `run_one.py` and `record_only_hook.py`, and of the task file.
-- **Retries** are decided from structured fields and from two fixed phrases, the guard's network errors in its audit log and the hook's message `nlip-depsguard could not check` in a command's result, never from the model's replies. In `none` and `auto`, a failure of the guard is no reason to retry, since the model never sees the guard there.
+- **Retries** are decided from structured fields and from two fixed phrases, the guard's network errors in its audit log and the hook's message `nlip-depsguard could not check` in a command's result, never from the model's replies. In `none` and `auto`, a failure of the guard is no reason to retry, since the model never sees the guard there. The copies of this README in the two Claude Code records (`harness/README.md`) say "from structured fields" only. That older wording leaves out the two phrases, which `run_one.py`, byte for byte the copy the runs used, matches.
 
 ## How to run it
 
