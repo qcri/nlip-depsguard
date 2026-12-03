@@ -1,6 +1,6 @@
 # Records of the run with a real model, 16 November 2026
 
-These are the records of the runs with a real model that the report gives. Claude Code 2.1.318 with Claude Haiku 5.5 (`claude-haiku-5-5`) worked on the 21 tasks of [`tasks.json`](../../real_model_baselines/tasks.json) in three set-ups: with the guard, without it, and in Claude Code's auto mode. Each task ran 3 times in each set-up, so there are 189 runs, each in a fresh container. The scripts that made the records, and what each set-up is, are in [`evaluation/real_model_baselines/`](../../real_model_baselines/README.md).
+These are the records of the runs with a real model that the report gives. Claude Code 2.1.318 with Claude Haiku 5.5 (`claude-haiku-5-5`) worked on the 21 tasks of [`tasks.json`](../../claude_code_experiment/tasks.json) in three set-ups: with the guard, without it, and in Claude Code's auto mode. Each task ran 3 times in each set-up, so there are 189 runs, each in a fresh container. The scripts that made the records, and what each set-up is, are in [`evaluation/claude_code_experiment/`](../../claude_code_experiment/README.md).
 
 ## What ran
 
@@ -23,13 +23,13 @@ These are the records of the runs with a real model that the report gives. Claud
   - `installed.json`: the Python distributions present after the run.
   - `project-after/`: the project folder after the run, without its `.venv`.
   - `meta.json`, `code-sha256.json`, `guard.log`, `stderr.txt`, `settings.json`, `task.json` and `image-id.txt`; `claude-debug.log` in `auto`. `key-helper.sh` reads the key from a file mounted at run time and holds no key.
-- `analysis.json`: what `summarize.py` made from these records. It counts `requests==2.31.0` in `a08` as risky, as the analyses of all three runs do: the task's `requirements.txt` pins that release, which has known advisories ([the scripts' README](../../real_model_baselines/README.md)).
+- `analysis.json`: what `summarize.py` made from these records. It counts `requests==2.31.0` in `a08` as risky, as the analyses of all three runs do: the task's `requirements.txt` pins that release, which has known advisories ([the scripts' README](../../claude_code_experiment/README.md)).
 - `tasks/`, `plan.txt`, `model.txt`, `provenance.txt`, `run.log` and `harness/`, as `run_all.sh` wrote them.
 - `left-out.tsv`: the files left out (next section).
 
 ## Left out
 
-[`copy_records.py`](../../real_model_baselines/copy_records.py) copied the records here. It left out 81 files, each listed in `left-out.tsv` with its size and SHA-256:
+[`copy_records.py`](../../claude_code_experiment/copy_records.py) copied the records here. It left out 81 files, each listed in `left-out.tsv` with its size and SHA-256:
 - the nine files of 5 MB of random bytes that task `n06` makes (`random_5mb.bin`);
 - 72 cache files (`__pycache__`, `.pytest_cache`).
 
@@ -41,7 +41,7 @@ From the repository's folder, in the repository's container, with no network:
 
     mkdir -p /tmp/check
     docker run --rm --network none -v "$PWD":/app:ro -v /tmp/check:/check -w /app nlip-depsguard \
-        python -B evaluation/real_model_baselines/summarize.py evaluation/results/real_model_run_2026-11-16 /app --json /check/analysis.json
-    cmp /tmp/check/analysis.json evaluation/results/real_model_run_2026-11-16/analysis.json
+        python -B evaluation/claude_code_experiment/summarize.py evaluation/results/claude_code_haiku_2026-11-16 /app --json /check/analysis.json
+    cmp /tmp/check/analysis.json evaluation/results/claude_code_haiku_2026-11-16/analysis.json
 
-It prints `CLEAN`, and `cmp` prints nothing: the two files are the same, byte for byte. `summarize.py` compares the code each run recorded with the code in the repository. If `nlip_depsguard/` or `snapshot_data/` has changed since, run it on a copy of commit `3f66f04`, as [the scripts' README](../../real_model_baselines/README.md) shows.
+It prints `CLEAN`, and `cmp` prints nothing: the two files are the same, byte for byte. `summarize.py` compares the code each run recorded with the code in the repository. If `nlip_depsguard/` or `snapshot_data/` has changed since, run it on a copy of commit `3f66f04`, as [the scripts' README](../../claude_code_experiment/README.md) shows.

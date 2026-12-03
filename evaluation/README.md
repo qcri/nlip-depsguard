@@ -4,14 +4,16 @@ How well does the dependency guard do its job, what does it cost, and what does 
 of results.
 
 The report's results come from four dated runs with a real model, 630 runs in all.
-[`real_model_baselines/`](real_model_baselines/README.md) holds the scripts of the two Claude Code runs, with Claude Haiku 5.5
+[`claude_code_experiment/`](claude_code_experiment/README.md) holds the scripts of the two Claude Code runs, with Claude Haiku 5.5
 and with Claude Opus 5.5, each with the guard's hook, with no guard and in auto mode.
-[`real_model_langchain/`](real_model_langchain/README.md) holds the scripts of the two runs of a LangChain agent, with Claude
+[`langchain_experiment/`](langchain_experiment/README.md) holds the scripts of the two runs of a LangChain agent, with Claude
 Haiku 5.5 and with Claude Opus 5.5, each with the decorator and with no guard. The records and the `analysis.json` of each
-run are in `results/real_model_run_*/`, and
+run are in `results/claude_code_*/` and `results/langchain_*/`, and
 [`../docs/per-task-results.md`](../docs/per-task-results.md) gives the outcome of every run. "Reproducing the paper's results"
 in the [repository's README](../README.md#reproducing-the-papers-results) rebuilds the four analyses from the records, with no
-network.
+network. Two kinds of files keep the folders' earlier names (`real_model_baselines/`, `real_model_langchain/`,
+`real_model_run_*`) inside them: the records, which stay as the runs wrote them, and the files that ran the runs (both
+`run_all.sh` scripts and the LangChain `tasks.json`), which stay byte for byte as the runs copied them.
 
 Everything else here is replayed from recorded registry answers and can be re-run offline with one command:
 
@@ -107,9 +109,8 @@ Read these before quoting a result.
   project or a squat cannot be told from a name or from advisories.
 - **Invented names are synthetic.** They come from fixed rules (`build_sets.py`), not from a language model, so the shares
   describe the generator, not what a model hallucinates.
-- **Advisory data is checked against itself first.** The guard and the labels use the same snapshot. Independent checks:
-  the snapshot agrees with PyPI's own per-version advisory lists on flagged versus not flagged for 98.94% of 1,416 package
-  versions; the same check against OSV.dev is prepared (`scripts/validate_snapshot.py --osv`) and not yet run.
+- **Advisory data is checked against itself.** The guard and the labels use the same snapshot, so these results do not
+  show whether the snapshot's advisories and affected versions are right.
 - **A frozen snapshot is a trade-off.** It makes every decision reproducible and lets the guard run offline, and it does not
   know advisories published after 2026-11-04. `python -m nlip_depsguard.snapshot reproduce` rebuilds it from the pinned commits.
 - **The resolver is greedy, with a fixed environment** (Python 3.12, Linux x86_64) and no backtracking. It matched uv on 543
@@ -160,12 +161,12 @@ sets/               test sets, uv answers, name pool
 recordings/pypi/    recorded registry answers (one gzip-compressed JSON file per exchange)
 results/            cases.jsonl.gz (5,648 decisions), summary.md/json, install_forms.json, outage.json, sbom.json,
                     live_latency.json, lookalike.json, lookalike_index.json, lookalikes_live.json, walk_speed.json, meta.json;
-                    real_model_run_2026-11-16/, real_model_run_opus_2026-11-22/, real_model_run_langchain_2026-11-17/,
-                    real_model_run_langchain_opus_2026-11-25/: the dated records of the four runs with a real model, each with
-                    its analysis.json (reproduce.py does not replay them)
-real_model_baselines/
+                    claude_code_haiku_2026-11-16/, claude_code_opus_2026-11-22/,
+                    langchain_haiku_2026-11-17/, langchain_opus_2026-11-25/: the dated records
+                    of the four runs with a real model, each with its analysis.json (reproduce.py does not replay them)
+claude_code_experiment/
                     the scripts of the two Claude Code runs with a real model: with the guard's hook, with no guard, in auto mode
-real_model_langchain/
+langchain_experiment/
                     the scripts of the two LangChain runs: install_package wrapped by guarded_tool, and the same tool without it
 ../docs/            the interface description, the ECMA-434 proposal, the page on Claude Code, and per-task-results.md (the
                     outcome of every run with a real model, made by ../docs/make_per_task_results.py); ../docs/make_examples.py

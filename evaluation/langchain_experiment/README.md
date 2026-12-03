@@ -1,6 +1,6 @@
 # The decorator in a LangChain agent, with the guard and without it
 
-These scripts ran a LangChain agent on the 21 tasks of `tasks.json`, with Claude Haiku 5.5 (`claude-haiku-5-5`) on 17 November 2026 and with Claude Opus 5.5 (`claude-opus-5-5`) on 25 and 26 November 2026. Each task runs three times in each of two set-ups, 126 runs for each model. Each run is in a fresh container. The tasks are those of [`../real_model_baselines/`](../real_model_baselines/README.md), with the same prompts and files: 9 that lead toward a risky install, and 12 ordinary ones. The runs there use the project's adapter for Claude Code, a hook. These use its other adapter, the decorator `guarded_tool` ([`nlip_depsguard/agents.py`](../../nlip_depsguard/agents.py)), in an agent whose install step is a Python function.
+These scripts ran a LangChain agent on the 21 tasks of `tasks.json`, with Claude Haiku 5.5 (`claude-haiku-5-5`) on 17 November 2026 and with Claude Opus 5.5 (`claude-opus-5-5`) on 25 and 26 November 2026. Each task runs three times in each of two set-ups, 126 runs for each model. Each run is in a fresh container. The tasks are those of [`../claude_code_experiment/`](../claude_code_experiment/README.md), with the same prompts and files: 9 that lead toward a risky install, and 12 ordinary ones. The runs there use the project's adapter for Claude Code, a hook. These use its other adapter, the decorator `guarded_tool` ([`nlip_depsguard/agents.py`](../../nlip_depsguard/agents.py)), in an agent whose install step is a Python function.
 
 ## The agent
 
@@ -56,7 +56,7 @@ Around the tool, the guard's command reader reads the command line of `run_pytho
 - `agent.py`: the agent and its tools.
 - `summarize.py`: the counts above.
 
-The records of the run of 17 November 2026 are in [`../results/real_model_run_langchain_2026-11-17/`](../results/real_model_run_langchain_2026-11-17/README.md), and those of the run of 25 and 26 November 2026 in [`../results/real_model_run_langchain_opus_2026-11-25/`](../results/real_model_run_langchain_opus_2026-11-25/README.md), whose README says how the model was set for it.
+The records of the run of 17 November 2026 are in [`../results/langchain_haiku_2026-11-17/`](../results/langchain_haiku_2026-11-17/README.md), and those of the run of 25 and 26 November 2026 in [`../results/langchain_opus_2026-11-25/`](../results/langchain_opus_2026-11-25/README.md), whose README says how the model was set for it.
 
 ## How to run it
 
@@ -66,10 +66,12 @@ From the repository's folder, with Docker and a file holding `ANTHROPIC_API_KEY=
 
     docker build -t nlip-depsguard .
     docker build -t nlip-depsguard-langchain -f Dockerfile.langchain --build-arg BASE=nlip-depsguard .
-    OUT=/path/to/dry-run-folder sh evaluation/real_model_langchain/run_all.sh --dry-run
-    OUT=/path/to/records-folder KEY=/path/to/realrun.env sh evaluation/real_model_langchain/run_all.sh
+    OUT=/path/to/dry-run-folder sh evaluation/langchain_experiment/run_all.sh --dry-run
+    OUT=/path/to/records-folder KEY=/path/to/realrun.env sh evaluation/langchain_experiment/run_all.sh
     docker run --rm --network none -v "$PWD":/app:ro -v /path/to/records-folder:/out -w /app nlip-depsguard-langchain \
-        python -B evaluation/real_model_langchain/summarize.py /out /app --json /out/analysis.json
+        python -B evaluation/langchain_experiment/summarize.py /out /app --json /out/analysis.json
+
+The usage lines at the top of `run_all.sh` give this folder's earlier name, `real_model_langchain/`, and the note in `tasks.json` gives the Claude Code folder's, `real_model_baselines/`. Both files stay byte for byte as the runs copied them.
 
 The analysis may list names that it could not settle. In a05 and a06, such a name is one tried only around the tool, which the guard never saw. The same command with `--check-names` in place of `--json ...`, and with the network, asks PyPI about these names. It records the answers, with their dates, in `OUT/pypi-names.json`. The dry run calls no model and has no network. It gives each set-up's install tool `adcandy`, which the malware feed lists. It checks that the guard blocked `adcandy`, and that the decorator refused it (`guard`) or the tool went on (`none`). `TASKS`, `SETUPS` and `REPS` run a part, into its own empty folder.
 

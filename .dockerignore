@@ -25,6 +25,7 @@ __pycache__
 **/*.pem
 **/audit*.jsonl
 **/audit*.jsonl.*
-evaluation/real_model_baselines
-evaluation/real_model_langchain
-evaluation/results/real_model_run_*
+evaluation/claude_code_experiment
+evaluation/langchain_experiment
+evaluation/results/claude_code_*
+evaluation/results/langchain_*

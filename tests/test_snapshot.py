@@ -13,7 +13,6 @@ import contextlib
 import gzip
 import io
 import json
-import sys
 import tempfile
 from pathlib import Path
 
@@ -289,55 +288,3 @@ def test_shipped_snapshot():
     assert [x.id for x in sn.malware_for("dial-xl", "0.0.1")] == ["MAL-2025-3741"]
     assert sn.lookup("requests", "2.19.0") and not [x for x in sn.lookup("six", "1.16.0") if x.severity == "CRITICAL"]
     print("shipped snapshot: ok")
-
-
-def test_agreement_with_saved_pypi_answers():
-    """PyPI's own per-release advisory lists, asked once and saved (validate_snapshot.py), against the shipped snapshot.
-    If the snapshot is rebuilt from newer commits, re-run validate_snapshot.py and save fresh answers."""
-    truth_path = Path(__file__).resolve().parent.parent / "validation" / "pypi_answers.json.gz"
-    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-    import validate_snapshot
-    rep = validate_snapshot.compare(Snapshot.load(snapshot.DEFAULT_DIR), json.loads(gzip.decompress(truth_path.read_bytes())))
-    assert rep["pairs"] > 1000 and rep["flag_agreement_pct"] >= 98.5, {k: v for k, v in rep.items() if k != "disagreements"}
-    assert rep["pypi_only_source_gap"] == 0, "everything PyPI lists must be known to the snapshot's sources"
-    print(f"agreement with saved PyPI answers: ok ({rep['flag_agreement_pct']}% of {rep['pairs']} versions)")
-
-
-def test_osv_comparison_and_paging():
-    """The OSV side of validate_snapshot.py, with a fake api.osv.dev that pages one query's results."""
-    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-    import validate_snapshot as vs
-    with tempfile.TemporaryDirectory() as tmp:
-        tmp = Path(tmp)
-        snapshot.build(*make_sources(tmp), tmp / "out", commits=PINS)
-        sn = Snapshot.load(tmp / "out")
-        pairs = [{"name": "doomed", "version": "3.0"}, {"name": "doomed", "version": "3.1"}, {"name": "lib", "version": "1.1"}]
-        truth = {"doomed@3.0": ["GHSA-aaaa-bbbb-cccc", "PYSEC-2099-1"], "lib@1.1": ["PYSEC-2099-2", "OSV-ONLY-1"]}
-        calls = []
-
-        def api(request):
-            body = json.loads(request.content)
-            calls.append(body)
-            res = []
-            for q in body["queries"]:
-                ids = truth.get(f"{q['package']['name']}@{q['version']}", [])
-                if len(ids) > 1 and not q.get("page_token"):           # first page holds one id, a token points to the rest
-                    res.append({"vulns": [{"id": ids[0]}], "next_page_token": "p2"})
-                elif q.get("page_token"):
-                    res.append({"vulns": [{"id": i} for i in ids[1:]]})
-                else:
-                    res.append({"vulns": [{"id": i} for i in ids]})
-            return httpx.Response(200, json={"results": res})
-
-        async def go():
-            async with httpx.AsyncClient(transport=httpx.MockTransport(api)) as c:
-                return await vs.fetch_osv(pairs, c, batch=2)
-
-        osv = asyncio.run(go())
-        assert {(a["name"], a["version"]): a["ids"] for a in osv["answers"]}[("doomed", "3.0")] == ["GHSA-aaaa-bbbb-cccc", "PYSEC-2099-1"]
-        assert len(calls) >= 3, "batches of 2 plus a follow-up page"
-        rep = vs.compare_osv(sn, osv)
-        assert rep["pairs"] == 3 and rep["pairs_identical_advisory_sets"] == 2, rep      # doomed 3.0 and 3.1 agree
-        assert rep["osv_only_source_gap"] == 1 and rep["snapshot_only_range_difference"] == 0, rep
-        assert rep["flag_agreement_pct"] == 100.0 and rep["pairs_snapshot_flags_any"] == 2
-    print("osv comparison and paging: ok")

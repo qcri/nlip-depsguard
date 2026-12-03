@@ -7,7 +7,7 @@
 #   docker run -it --rm -v "$PWD/.env":/secret/.env:ro nlip-depsguard-claude-code python scripts/demo_claude_code.py
 #
 # This image adds no code of its own: the code the demo runs is the base image's.  Build the base again first (the first command), or the
-# demo runs the code that image was built from.  evaluation/real_model_baselines/run_all.sh runs the runs with a real model in this image
+# demo runs the code that image was built from.  evaluation/claude_code_experiment/run_all.sh runs the runs with a real model in this image
 # too.  It mounts the repository's nlip_depsguard/ and snapshot_data/ over an empty /app, so in those runs the guard's code is the
 # repository's.  Run with no command, it checks itself, with no key and no network: the guard starts, the hook
 # reaches it, and Claude Code is there (docker run --rm --network none nlip-depsguard-claude-code).
