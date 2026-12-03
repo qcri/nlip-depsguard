@@ -57,8 +57,8 @@ def test_examples_are_what_the_code_makes_now():
 
 
 @pytest.mark.skipif(not all((ROOT / "evaluation" / "results" / d / "analysis.json").exists()
-                            for d in ("real_model_run_claude_code_haiku_2026-11-16", "real_model_run_claude_code_opus_2026-11-22",
-                                      "real_model_run_langchain_haiku_2026-11-17", "real_model_run_langchain_opus_2026-11-25")),
+                            for d in ("claude_code_haiku_2026-11-16", "claude_code_opus_2026-11-22",
+                                      "langchain_haiku_2026-11-17", "langchain_opus_2026-11-25")),
                     reason="the records of the runs with a real model are not in this copy")
 def test_the_per_task_results_are_what_the_records_of_the_runs_give():
     p = subprocess.run([sys.executable, str(DOCS / "make_per_task_results.py"), "--check"], capture_output=True, text=True,
@@ -401,10 +401,10 @@ def test_a_number_quoted_in_the_interface_document_is_the_committed_result(key):
 
 
 
-RUN_HOOK = ROOT / "evaluation" / "results" / "real_model_run_claude_code_haiku_2026-11-16" / "analysis.json"
-RUN_DECORATOR = ROOT / "evaluation" / "results" / "real_model_run_langchain_haiku_2026-11-17" / "analysis.json"
-RUN_HOOK_OPUS = ROOT / "evaluation" / "results" / "real_model_run_claude_code_opus_2026-11-22" / "analysis.json"
-RUN_DECORATOR_OPUS = ROOT / "evaluation" / "results" / "real_model_run_langchain_opus_2026-11-25" / "analysis.json"
+RUN_HOOK = ROOT / "evaluation" / "results" / "claude_code_haiku_2026-11-16" / "analysis.json"
+RUN_DECORATOR = ROOT / "evaluation" / "results" / "langchain_haiku_2026-11-17" / "analysis.json"
+RUN_HOOK_OPUS = ROOT / "evaluation" / "results" / "claude_code_opus_2026-11-22" / "analysis.json"
+RUN_DECORATOR_OPUS = ROOT / "evaluation" / "results" / "langchain_opus_2026-11-25" / "analysis.json"
 
 
 @pytest.mark.skipif(not (RUN_HOOK.exists() and RUN_DECORATOR.exists()), reason="the records of the runs with a real model are not in this copy")
@@ -437,21 +437,21 @@ def test_the_docs_count_the_langchain_run_with_claude_opus_and_all_four_runs_as_
     assert decorator_opus["clean"] and not decorator_opus["invalid_runs"] and "  model: claude-opus-5-5" in decorator_opus["provenance"]["provenance_txt"]
     both = decorator["runs_counted"] + decorator_opus["runs_counted"]
     guarded = _guarded(decorator) + _guarded(decorator_opus)
-    assert (f"in a LangChain agent in {guarded} of the {both} runs of [evaluation/real_model_langchain/](evaluation/real_model_langchain/README.md) "
+    assert (f"in a LangChain agent in {guarded} of the {both} runs of [evaluation/langchain_experiment/](evaluation/langchain_experiment/README.md) "
             f"({_guarded(decorator)} with Claude Haiku 5.5 and {_guarded(decorator_opus)} with Claude Opus 5.5; the other {both - guarded} had no guard)") in README
     total = sum(r["runs_counted"] for r in runs)
-    assert f"The report's {total} recorded runs are in the four `real_model_run_*` folders" in README
+    assert f"The report's {total} recorded runs are in the four `claude_code_*` and `langchain_*` folders" in README
     assert f"The report's results come from four dated runs with a real model, {total} runs in all." in (ROOT / "evaluation" / "README.md").read_text()
-    assert len(list((ROOT / "evaluation" / "results").glob("real_model_run_*/analysis.json"))) == 4
+    assert len(list((ROOT / "evaluation" / "results").glob("*/analysis.json"))) == 4
 
 
 
-@pytest.mark.skipif(not all((ROOT / "evaluation" / d / "summarize.py").exists() for d in ("real_model_baselines", "real_model_langchain")),
+@pytest.mark.skipif(not all((ROOT / "evaluation" / d / "summarize.py").exists() for d in ("claude_code_experiment", "langchain_experiment")),
                     reason="the scripts of the runs with a real model are not in this copy")
 def test_both_analyses_score_every_run_by_one_ground_truth_and_one_rule_for_stops():
     """The Claude Code analysis and the LangChain analysis use the same list of risky packages per task (PLANTED) and the same pattern of
     the guard's real findings (FINDING), so a decision counts the same whatever the agent or the model."""
-    srcs = [(ROOT / "evaluation" / d / "summarize.py").read_text() for d in ("real_model_baselines", "real_model_langchain")]
+    srcs = [(ROOT / "evaluation" / d / "summarize.py").read_text() for d in ("claude_code_experiment", "langchain_experiment")]
     planted = [ast.literal_eval(re.search(r"^PLANTED = (\{.*?\})\n[A-Z#]", s, re.M | re.S).group(1)) for s in srcs]
     finding = [re.search(r"^FINDING = re\.compile\((.*?)\)\n", s, re.M | re.S).group(1) for s in srcs]
     assert planted[0] == planted[1] and finding[0] == finding[1]
@@ -484,9 +484,9 @@ def test_the_readme_commands_rebuild_every_analysis_from_the_records_byte_for_by
     """The README's "Reproducing the paper's results" runs each run's summarize.py on its records; what comes out is the committed analysis.json."""
     section = README[README.index("## Reproducing the paper's results"):]
     section = section[:section.index("\n## ", 1)]
-    runs = [("evaluation/real_model_baselines/summarize.py", RUN_HOOK), ("evaluation/real_model_langchain/summarize.py", RUN_DECORATOR)]
-    runs += [("evaluation/real_model_baselines/summarize.py", RUN_HOOK_OPUS)] if RUN_HOOK_OPUS.exists() else []
-    runs += [("evaluation/real_model_langchain/summarize.py", RUN_DECORATOR_OPUS)] if RUN_DECORATOR_OPUS.exists() else []
+    runs = [("evaluation/claude_code_experiment/summarize.py", RUN_HOOK), ("evaluation/langchain_experiment/summarize.py", RUN_DECORATOR)]
+    runs += [("evaluation/claude_code_experiment/summarize.py", RUN_HOOK_OPUS)] if RUN_HOOK_OPUS.exists() else []
+    runs += [("evaluation/langchain_experiment/summarize.py", RUN_DECORATOR_OPUS)] if RUN_DECORATOR_OPUS.exists() else []
     for script, analysis in runs:
         folder = analysis.parent.relative_to(ROOT).as_posix()
         assert f"python -B {script} {folder} /app --json" in section and f"{folder}/analysis.json" in section
@@ -509,7 +509,7 @@ def test_the_docs_cite_the_runs_with_a_real_model_as_their_records_do():
     assert f"and in {hook['runs_counted']} runs on {_run_date(hook)}" in README
     for text in (claude_code, README):
         assert "not in the repository yet" not in text
-    suffix = json.loads((ROOT / "evaluation" / "real_model_langchain" / "tasks.json").read_text())["suffix"]
+    suffix = json.loads((ROOT / "evaluation" / "langchain_experiment" / "tasks.json").read_text())["suffix"]
     assert "Use the install_package tool" in suffix and "each prompt told the model to install with `install_package`" in README
 
 
@@ -668,9 +668,9 @@ def test_the_dockerignore_leaves_out_what_nothing_reads_and_nothing_else():
     assert {".git", ".venv", "__pycache__", ".pytest_cache"} <= set(patterns), patterns
     # The scripts and records of the runs with a real model stay out of the image on purpose: they run with the repository
     # mounted, and nothing in the image reads them.  Everything else in the folder must go in.
-    runs = ("evaluation/real_model_baselines", "evaluation/real_model_langchain", "evaluation/results/real_model_run_")
-    assert {"evaluation/real_model_baselines", "evaluation/real_model_langchain",
-            "evaluation/results/real_model_run_*"} <= set(patterns), patterns
+    runs = ("evaluation/claude_code_experiment", "evaluation/langchain_experiment", "evaluation/results/claude_code_", "evaluation/results/langchain_")
+    assert {"evaluation/claude_code_experiment", "evaluation/langchain_experiment",
+            "evaluation/results/claude_code_*", "evaluation/results/langchain_*"} <= set(patterns), patterns
     junk = {".git", ".venv", ".venv-uv", ".pytest_cache", "__pycache__"}
     for folder, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d not in junk and not d.endswith(".egg-info")]

@@ -22,7 +22,7 @@ tokens*.txt
 audit*.jsonl
 audit*.jsonl.*
 # except the audit logs of the runs with a real model that the report gives, published with their records so that their analysis can be checked
-!evaluation/results/real_model_run_claude_code_haiku_2026-11-16/**/audit.jsonl
-!evaluation/results/real_model_run_langchain_haiku_2026-11-17/**/audit.jsonl
-!evaluation/results/real_model_run_claude_code_opus_2026-11-22/**/audit.jsonl
-!evaluation/results/real_model_run_langchain_opus_2026-11-25/**/audit.jsonl
+!evaluation/results/claude_code_haiku_2026-11-16/**/audit.jsonl
+!evaluation/results/langchain_haiku_2026-11-17/**/audit.jsonl
+!evaluation/results/claude_code_opus_2026-11-22/**/audit.jsonl
+!evaluation/results/langchain_opus_2026-11-25/**/audit.jsonl

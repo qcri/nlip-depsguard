@@ -1,7 +1,7 @@
 # The image of the decorator (guarded_tool) with a real model: the project's image (the Dockerfile next to this one) with LangChain
 # and its Claude integration added, every added package at an exact version uploaded before 10 November 2026
 # (constraints-langchain.txt).  `make demo-langchain` builds it and runs scripts/demo_langchain.py in it, with the network on and the
-# key file mounted read only.  evaluation/real_model_langchain/run_all.sh runs the 126 runs with a real model in it:
+# key file mounted read only.  evaluation/langchain_experiment/run_all.sh runs the 126 runs with a real model in it:
 #
 #   docker build -t nlip-depsguard .
 #   docker build -t nlip-depsguard-langchain -f Dockerfile.langchain --build-arg BASE=nlip-depsguard .
