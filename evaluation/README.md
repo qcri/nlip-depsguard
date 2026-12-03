@@ -11,9 +11,9 @@ Haiku 5.5 and with Claude Opus 5.5, each with the decorator and with no guard. T
 run are in `results/claude_code_*/` and `results/langchain_*/`, and
 [`../docs/per-task-results.md`](../docs/per-task-results.md) gives the outcome of every run. "Reproducing the paper's results"
 in the [repository's README](../README.md#reproducing-the-papers-results) rebuilds the four analyses from the records, with no
-network. Inside the scripts and the records, the folders keep their earlier names: `real_model_baselines/`,
-`real_model_langchain/` and `real_model_run_*`. The records stay as the runs wrote them, and the scripts stay byte for byte
-as the runs copied them.
+network. Two kinds of files keep the folders' earlier names (`real_model_baselines/`, `real_model_langchain/`,
+`real_model_run_*`) inside them: the records, which stay as the runs wrote them, and the files that ran the runs (both
+`run_all.sh` scripts and the LangChain `tasks.json`), which stay byte for byte as the runs copied them.
 
 Everything else here is replayed from recorded registry answers and can be re-run offline with one command:
 
