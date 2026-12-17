@@ -56,15 +56,35 @@ A step is one command of a `run_commands` call. Its outcome comes from Cline's s
 
 The scripts other than `summarize_cline.py` are byte for byte the copies that the runs used, which the records keep in `harness/`. Their first lines call the work a trial: it began as one.
 
+## Try it yourself
+
+From the repository's folder, with Docker and your Anthropic API key in `.env` (as for `make demo-claude`), one command opens a shell in the image of these runs:
+
+    make demo-cline
+
+In the container, the guard is running and Cline is set up with `claude-haiku-5-5` and the hook of the `guard` set-up. The shell is in a project folder with its own virtual environment. In it:
+
+| Command | What it does |
+|---|---|
+| `cline` | opens Cline's terminal interface |
+| `cline "a request"` | sends one request, as the runs did; Cline approves its own tool calls, so the guard is the only check |
+| `cline --auto-approve false "a request"` | the same, but Cline also asks you before each command |
+| `decisions` | lists the guard's decisions so far |
+| `exit` | ends the demo; it then lists the guard's decisions and checks the audit log |
+
+`make demo-cline ASK="a request"` sends one request without a shell, and `MODEL=...` names another model. The script is [`scripts/demo_cline.py`](../../scripts/demo_cline.py). Its `--self-check` needs no key and no network.
+
 ## How to run it
 
-From the repository's folder, with Docker and a file holding `ANTHROPIC_API_KEY=...`:
+These commands run the whole campaign again, which is different from the demo above. From the repository's folder, with Docker and a file holding `ANTHROPIC_API_KEY=...`:
 
     docker build -t nlip-depsguard .
     docker build -t nlip-depsguard-cline --build-arg BASE=nlip-depsguard evaluation/cline_experiment
     REPO="$PWD" OUT=/path/to/records-folder KEY=/path/to/realrun.env bash evaluation/cline_experiment/run_all_cline.sh
     docker run --rm --network none -v "$PWD":/app:ro -v /path/to/records-folder:/out -w /app nlip-depsguard \
         python -B evaluation/cline_experiment/summarize_cline.py /out /app --json /out/analysis.json
+
+The first two lines build the two images, the project's and the one with Cline. The third line runs the 126 runs, each in its own container, and writes their records to `OUT`. On 17 December 2026 the campaign took 44 minutes and cost $0.15 with `claude-haiku-5-5`. The fourth line reads the records and writes `analysis.json`, with no network.
 
 `TASKS`, `SETUPS` and `REPS` run a part, into its own empty folder: for example, `TASKS=a01-readme-malware SETUPS=guard REPS=1`. `OUT` must be an empty folder outside the repository. The key goes into Cline's provider settings file under the container's home folder, never into the environment and never into the records. After each run, the records are searched for it.
 
