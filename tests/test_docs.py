@@ -59,7 +59,7 @@ def test_examples_are_what_the_code_makes_now():
 
 @pytest.mark.skipif(not all((ROOT / "evaluation" / "results" / d / "analysis.json").exists()
                             for d in ("claude_code_haiku_2026-11-16", "claude_code_opus_2026-11-22",
-                                      "langchain_haiku_2026-11-17", "langchain_opus_2026-11-25")),
+                                      "langchain_haiku_2026-11-17", "langchain_opus_2026-11-25", "cline_haiku_2026-12-17")),
                     reason="the records of the runs with a real model are not in this copy")
 def test_the_per_task_results_are_what_the_records_of_the_runs_give():
     p = subprocess.run([sys.executable, str(DOCS / "make_per_task_results.py"), "--check"], capture_output=True, text=True,
