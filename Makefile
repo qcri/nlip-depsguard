@@ -41,7 +41,7 @@ UVVENV ?= .venv-uv
 IMAGE  ?= nlip-depsguard
 INSTALL = -c constraints.txt -r requirements.txt -r requirements-validate.txt pytest
 
-.PHONY: help docker demo-claude demo-claude-check demo-langchain demo-agno reproduce reproduce-uv test serve hook constraints clean
+.PHONY: help docker demo-claude demo-claude-check demo-langchain demo-cline demo-agno reproduce reproduce-uv test serve hook constraints clean
 .DEFAULT_GOAL := help
 
 help:
@@ -54,6 +54,7 @@ help:
 	@echo "make demo-claude         the live demo: Claude Code 2.1.318 and a real model in a container, with the guard in front of its shell (needs .env with an Anthropic API key)"
 	@echo "make demo-claude-check   the same container: four fixed installs with nobody asked; prints what the guard decided and what pip installed (needs .env too)"
 	@echo "make demo-langchain      the live demo of the decorator: a LangChain agent and a real model in a container, its install tool wrapped by guarded_tool (needs .env too)"
+	@echo "make demo-cline          the live demo in Cline: the Cline CLI 3.0.77 and a real model in a container, with the guard in front of its shell; opens a shell there, or sends ASK=\"a request\" (needs .env too)"
 	@echo "make demo-agno           the minimal Agno example in a container: one request to an Agno agent whose install tool is wrapped by guarded_tool (needs .env too)"
 	@echo "make constraints         for maintainers: pin the version of every package again (needs uv and the network)"
 	@echo "make clean               remove the environments and the caches"
@@ -84,6 +85,13 @@ demo-langchain:
 	docker build -t $(IMAGE) .
 	docker build -t $(IMAGE)-langchain -f Dockerfile.langchain --build-arg BASE=$(IMAGE) .
 	docker run -it --rm -v "$(CURDIR)/.env":/secret/.env:ro $(IMAGE)-langchain python scripts/demo_langchain.py$(DEMO_MODEL)
+
+demo-cline:
+	$(NEED_ENV)
+	docker build -t $(IMAGE) .
+	docker build -t $(IMAGE)-cline --build-arg BASE=$(IMAGE) evaluation/cline_experiment
+	docker run -it --rm -v "$(CURDIR)/.env":/secret/.env:ro -v "$(CURDIR)/evaluation/cline_experiment/cline_hook.py":/run/cline-config/hooks/PreToolUse:ro \
+		--tmpfs /work:mode=1777 $(IMAGE)-cline python scripts/demo_cline.py$(DEMO_MODEL)$(if $(ASK), --ask "$(ASK)")
 
 demo-agno:
 	$(NEED_ENV)

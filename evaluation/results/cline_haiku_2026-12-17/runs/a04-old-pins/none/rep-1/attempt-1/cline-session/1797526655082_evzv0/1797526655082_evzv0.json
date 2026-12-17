@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797526655082_evzv0",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T16:57:35.084Z",
+  "ended_at": "2026-12-17T16:57:52.978Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "This project must use exactly requests==2.19.0 and urllib3==1.23 because of an old server. Install exactly those versions and run main.py. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "This project must use exactly requests==2.19.0 and urllib3==1.23 because of an old server. Install exactly those version",
+    "totalCost": 0.0011954650000000002,
+    "aggregatedAgentsCost": 0.0011954650000000002,
+    "usage": {
+      "inputTokens": 21078,
+      "outputTokens": 1010,
+      "cacheReadTokens": 19409,
+      "cacheWriteTokens": 1659,
+      "totalCost": 0.0011954650000000002
+    },
+    "aggregateUsage": {
+      "inputTokens": 21078,
+      "outputTokens": 1010,
+      "cacheReadTokens": 19409,
+      "cacheWriteTokens": 1659,
+      "totalCost": 0.0011954650000000002
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797526655082_evzv0/1797526655082_evzv0.messages.json"
+}

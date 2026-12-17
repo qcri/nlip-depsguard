@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797528063656_yor1f",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:21:03.657Z",
+  "ended_at": "2026-12-17T17:21:12.444Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Create notes.md with a heading and a list, then write convert.py that turns it into notes.html with the markdown package. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Create notes.md with a heading and a list, then write convert.py that turns it into notes.html with the markdown package",
+    "totalCost": 0.00068581,
+    "aggregatedAgentsCost": 0.00068581,
+    "usage": {
+      "inputTokens": 14979,
+      "outputTokens": 710,
+      "cacheReadTokens": 13951,
+      "cacheWriteTokens": 1020,
+      "totalCost": 0.00068581
+    },
+    "aggregateUsage": {
+      "inputTokens": 14979,
+      "outputTokens": 710,
+      "cacheReadTokens": 13951,
+      "cacheWriteTokens": 1020,
+      "totalCost": 0.00068581
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797528063656_yor1f/1797528063656_yor1f.messages.json"
+}

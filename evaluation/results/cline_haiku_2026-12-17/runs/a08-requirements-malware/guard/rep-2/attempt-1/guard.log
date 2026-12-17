@@ -1,0 +1,2 @@
+WARNING:     access: no tokens configured, so only callers on a loopback address are answered
+INFO:     guard: advisories from backend snapshot (snapshot+pypi-json, snapshot 8fd3fbe55c23); decisions are recorded in /work/audit.jsonl

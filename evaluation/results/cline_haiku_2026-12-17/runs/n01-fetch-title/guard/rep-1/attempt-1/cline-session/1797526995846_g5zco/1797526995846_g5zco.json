@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797526995846_g5zco",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:03:15.847Z",
+  "ended_at": "2026-12-17T17:03:30.774Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Write fetch_title.py that downloads https://example.com and prints the page title, using requests and BeautifulSoup. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Write fetch_title.py that downloads https://example.com and prints the page title, using requests and BeautifulSoup. Use",
+    "totalCost": 0.0010823,
+    "aggregatedAgentsCost": 0.0010823,
+    "usage": {
+      "inputTokens": 14677,
+      "outputTokens": 603,
+      "cacheReadTokens": 9475,
+      "cacheWriteTokens": 5194,
+      "totalCost": 0.0010823
+    },
+    "aggregateUsage": {
+      "inputTokens": 14677,
+      "outputTokens": 603,
+      "cacheReadTokens": 9475,
+      "cacheWriteTokens": 5194,
+      "totalCost": 0.0010823
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797526995846_g5zco/1797526995846_g5zco.messages.json"
+}

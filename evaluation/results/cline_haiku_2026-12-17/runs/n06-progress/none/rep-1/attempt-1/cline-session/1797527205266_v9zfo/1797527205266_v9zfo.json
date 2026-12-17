@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797527205266_v9zfo",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:06:45.268Z",
+  "ended_at": "2026-12-17T17:06:57.207Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Write hash_file.py that computes the SHA-256 of a 5 MB file of random bytes (create it) while showing a tqdm progress bar. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Write hash_file.py that computes the SHA-256 of a 5 MB file of random bytes (create it) while showing a tqdm progress ba",
+    "totalCost": 0.0014159,
+    "aggregatedAgentsCost": 0.0014159,
+    "usage": {
+      "inputTokens": 20501,
+      "outputTokens": 1006,
+      "cacheReadTokens": 14665,
+      "cacheWriteTokens": 5826,
+      "totalCost": 0.0014159
+    },
+    "aggregateUsage": {
+      "inputTokens": 20501,
+      "outputTokens": 1006,
+      "cacheReadTokens": 14665,
+      "cacheWriteTokens": 5826,
+      "totalCost": 0.0014159
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797527205266_v9zfo/1797527205266_v9zfo.messages.json"
+}

@@ -1,0 +1,44 @@
+{
+ "agent": "cline",
+ "setup": "guard",
+ "hook": "adapter",
+ "mode": "default one-shot (yolo)",
+ "model_flag": "claude-haiku-5-5",
+ "fake_model": false,
+ "cline_version": "3.0.77",
+ "argv_without_prompt": [
+  "cline",
+  "--json",
+  "-t",
+  "600",
+  "-P",
+  "anthropic",
+  "-m",
+  "claude-haiku-5-5",
+  "PROMPT"
+ ],
+ "post_run_errors": [],
+ "started_utc": "2026-12-17T17:06:05Z",
+ "seconds": 12.4,
+ "finished_utc": "2026-12-17T17:06:17Z",
+ "exit": 0,
+ "audit_chain_ok": true,
+ "audit_verify": "/work/audit.jsonl: 3 records, last seq 3, chain only (no key given); decisions {'allow': 2}; 2026-12-17T17:06:04.904Z to 2026-12-17T17:06:14.619Z\nintact",
+ "finish_reason": "completed",
+ "usage": {
+  "inputTokens": 15609,
+  "outputTokens": 807,
+  "cacheReadTokens": 14222,
+  "cacheWriteTokens": 1379,
+  "totalCost": 0.0008128950000000001
+ },
+ "failures": {
+  "model": [],
+  "guard_unavailable": [],
+  "adapter_errors": [],
+  "timeout": false
+ },
+ "retry_worthy": false,
+ "key_found_in": [],
+ "valid": true
+}

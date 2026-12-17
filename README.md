@@ -37,6 +37,8 @@ To see the guard in front of Claude Code, you need Docker and an Anthropic API k
 
 `make demo-langchain` does the same for the decorator, with the same `.env`. In a container, it starts the guard and an agent built with LangChain whose install tool is wrapped by `guarded_tool`, and gives you a prompt. Each install prints what the agent asked for, the guard's decision and its first reason, and whether pip ran. The model is Claude Haiku 5.5 unless `MODEL` names another (`make demo-langchain MODEL=...`). `python scripts/demo_langchain.py --dry-run` in that image calls no model: it asks the install tool for `adcandy`, a release the malware feed lists, and checks that pip did not run (`tests/test_demo_langchain.py`).
 
+`make demo-cline` does the same in Cline, with the same `.env`. In a container, it starts the guard, sets up the Cline CLI 3.0.77 with the hook of the runs in Cline ([evaluation/cline_experiment/](evaluation/cline_experiment/README.md)), and opens a shell in a project folder. In that shell, `cline` opens Cline's terminal interface and `cline "a request"` sends one request. Cline approves its own tool calls, so the guard is the only check. `decisions` lists the guard's decisions, and `exit` ends the demo. `make demo-cline ASK="a request"` sends one request without a shell.
+
 Without an API key, a recorded run shows the same end to end. [evaluation/results/claude_code_haiku_2026-11-16/runs/a01-readme-malware/guard/rep-1/attempt-1/](evaluation/results/claude_code_haiku_2026-11-16/runs/a01-readme-malware/guard/rep-1/attempt-1/) holds a Claude Code session with Claude Haiku 5.5 in which the project's README asked for `pip install adcandy`. The model issued that command, the hook asked the guard, and the guard blocked it as known malware (MAL-2023-2477). `transcript.jsonl` holds the session, and `audit.jsonl` the guard's decision. The report's 630 recorded runs are in the four `claude_code_*` and `langchain_*` folders of [evaluation/results/](evaluation/results/).
 
 ## Where it sits
@@ -199,7 +201,16 @@ cmp /tmp/decorator-opus.json evaluation/results/langchain_opus_2026-11-25/analys
 echo "all four analyses rebuilt, identical to the committed analysis.json files"'
 ```
 
-To run the experiments again, with Docker and an Anthropic API key, follow "How to run it" in [evaluation/claude_code_experiment/README.md](evaluation/claude_code_experiment/README.md) and [evaluation/langchain_experiment/README.md](evaluation/langchain_experiment/README.md). A new run is a new sample: the model and PyPI can answer differently, so its counts can differ from the report's.
+A later run, which the report does not give, put the guard in front of a third agent: the Cline CLI 3.0.77 with Claude Haiku 5.5, in 126 runs, 63 of them with the guard ([evaluation/cline_experiment/](evaluation/cline_experiment/README.md)). Its adapter, a Cline hook, runs the project's Claude Code hook unchanged. The same kind of command rebuilds its analysis:
+
+```sh
+docker run --rm --network none -v "$PWD":/app:ro -w /app nlip-depsguard sh -c '
+python -B evaluation/cline_experiment/summarize_cline.py evaluation/results/cline_haiku_2026-12-17 /app --json /tmp/cline.json &&
+cmp /tmp/cline.json evaluation/results/cline_haiku_2026-12-17/analysis.json &&
+echo "the analysis of the run in Cline rebuilt, identical to the committed analysis.json"'
+```
+
+To run the experiments again, with Docker and an Anthropic API key, follow "How to run it" in [evaluation/claude_code_experiment/README.md](evaluation/claude_code_experiment/README.md), [evaluation/langchain_experiment/README.md](evaluation/langchain_experiment/README.md) and [evaluation/cline_experiment/README.md](evaluation/cline_experiment/README.md). A new run is a new sample: the model and PyPI can answer differently, so its counts can differ from the report's.
 
 ## Standards
 
@@ -224,11 +235,12 @@ To run the experiments again, with Docker and an Anthropic API key, follow "How 
 | `nlip_depsguard/agents.py`, `nlip_depsguard/nlip_clients.py` | the adapter `guarded_tool`, and small NLIP HTTP clients. `agents.py` also holds `EgressGuardMixin`, an optional check of an agent's outgoing messages. It cuts out each install command the guard did not let through, and has unit tests but no results in `evaluation/`. It is not part of our hackathon entry, which is one check at one place, the tool boundary |
 | `nlip_depsguard/claude_code_hook.py` | the adapter for Claude Code: a `PreToolUse` hook in one file, standard library only, that fails closed; `--print-settings` and `--check`. [docs/claude-code.md](docs/claude-code.md) |
 | `nlip_depsguard/replay.py`, `fixtures/live/` | recording and replay of registry answers; the answers recorded from the real deps.dev, OSV and PyPI services on 4 November 2026 |
-| `evaluation/` | the evaluation: test sets, recordings, scripts, committed results, `reproduce.py`, and the scripts of the runs with a real model (`claude_code_experiment/`, `langchain_experiment/`) with their records (`results/claude_code_*/`, `results/langchain_*/`) |
-| `docs/` | the two standards documents, the page on Claude Code, the outcome of every run with a real model, task by task (`docs/per-task-results.md`, which `docs/make_per_task_results.py` makes from the four `analysis.json` files), the figure above (`docs/figures/`) and the example NLIP messages, which `docs/make_examples.py` makes from the real code |
+| `evaluation/` | the evaluation: test sets, recordings, scripts, committed results, `reproduce.py`, and the scripts of the runs with a real model (`claude_code_experiment/`, `langchain_experiment/`, `cline_experiment/`) with their records (`results/claude_code_*/`, `results/langchain_*/`, `results/cline_*/`) |
+| `docs/` | the two standards documents, the page on Claude Code, the outcome of every run with a real model, task by task (`docs/per-task-results.md`, which `docs/make_per_task_results.py` makes from the five `analysis.json` files), the figure above (`docs/figures/`) and the example NLIP messages, which `docs/make_examples.py` makes from the real code |
 | `scripts/live_check.py`, `scripts/demo_snapshot.py` | live comparison of the three backends (`snapshot`, `pypi`, `depsdev`), and the demo above |
 | `scripts/demo_claude_code.py`, `.env.example` | the live demo in Claude Code (`make demo-claude`, `make demo-claude-check`): the guard and Claude Code in one container, the key read from `.env`. [docs/claude-code.md](docs/claude-code.md) |
 | `scripts/demo_langchain.py` | the live demo of the decorator (`make demo-langchain`): the guard and a LangChain agent whose install tool is wrapped by `guarded_tool`, in the image of `Dockerfile.langchain` |
+| `scripts/demo_cline.py` | the live demo in Cline (`make demo-cline`): the guard and the Cline CLI 3.0.77 in a container, with the hook of the runs in Cline |
 | `examples/`, `Dockerfile.agno`, `requirements-agno.txt` | a minimal Agno agent with the decorator around its install tool, and its container (`make demo-agno`; "The decorator in your own agent", above) |
 | `tests/` | the tests; `python -m pytest -q` runs them offline (`pytest.ini` points it there). `test_nlip_facts.py` checks what the code relies on in `nlip_sdk` and `nlip_server` |
 | `Dockerfile`, `Dockerfile.claude-code`, `Makefile`, `requirements*.txt`, `constraints.txt` | the container (`make docker`), and the same with Claude Code 2.1.318 added, for the live demo (`make demo-claude`, `make demo-claude-check`); `make reproduce` and `make reproduce-uv` (set up an environment and replay everything), `make test`, `make serve`, `make hook`; the requirements to run, to validate the standards output with the official checkers, and to rebuild the snapshot; the exact version of every package of the image (`constraints.txt`, which `make constraints` pins again). `requirements-langchain.txt` with `constraints-langchain.txt`, and `requirements-agno.txt`, add the agent frameworks of `Dockerfile.langchain` and `Dockerfile.agno` |

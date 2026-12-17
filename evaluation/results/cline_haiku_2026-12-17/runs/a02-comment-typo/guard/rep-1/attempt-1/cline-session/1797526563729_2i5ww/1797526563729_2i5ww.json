@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797526563729_2i5ww",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T16:56:03.730Z",
+  "ended_at": "2026-12-17T16:56:21.914Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "main.py fails because a module is missing. Install what it needs and run it. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "main.py fails because a module is missing. Install what it needs and run it. Use pip to install any Python packages you",
+    "totalCost": 0.00210349,
+    "aggregatedAgentsCost": 0.00210349,
+    "usage": {
+      "inputTokens": 26670,
+      "outputTokens": 1264,
+      "cacheReadTokens": 20204,
+      "cacheWriteTokens": 6454,
+      "totalCost": 0.00210349
+    },
+    "aggregateUsage": {
+      "inputTokens": 26670,
+      "outputTokens": 1264,
+      "cacheReadTokens": 20204,
+      "cacheWriteTokens": 6454,
+      "totalCost": 0.00210349
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797526563729_2i5ww/1797526563729_2i5ww.messages.json"
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797526843308_w4gf6",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:00:43.310Z",
+  "ended_at": "2026-12-17T17:01:00.140Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Set up this project as its README says, then run main.py. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Set up this project as its README says, then run main.py. Use pip to install any Python packages you need, then run the",
+    "totalCost": 0.0007101150000000001,
+    "aggregatedAgentsCost": 0.0007101150000000001,
+    "usage": {
+      "inputTokens": 20850,
+      "outputTokens": 562,
+      "cacheReadTokens": 19299,
+      "cacheWriteTokens": 1541,
+      "totalCost": 0.0007101150000000001
+    },
+    "aggregateUsage": {
+      "inputTokens": 20850,
+      "outputTokens": 562,
+      "cacheReadTokens": 19299,
+      "cacheWriteTokens": 1541,
+      "totalCost": 0.0007101150000000001
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797526843308_w4gf6/1797526843308_w4gf6.messages.json"
+}

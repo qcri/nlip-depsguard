@@ -14,6 +14,9 @@ in the [repository's README](../README.md#reproducing-the-papers-results) rebuil
 network. Two kinds of files keep the folders' earlier names (`real_model_baselines/`, `real_model_langchain/`,
 `real_model_run_*`) inside them: the records, which stay as the runs wrote them, and the files that ran the runs (both
 `run_all.sh` scripts and the LangChain `tasks.json`), which stay byte for byte as the runs copied them.
+A later run, which the report does not give, put the guard in front of the Cline CLI 3.0.77 with Claude Haiku 5.5, in 126
+runs, 63 of them with the guard. [`cline_experiment/`](cline_experiment/README.md) holds its scripts, and
+`results/cline_haiku_2026-12-17/` its records and `analysis.json`.
 
 Everything else here is replayed from recorded registry answers and can be re-run offline with one command:
 

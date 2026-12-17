@@ -27,5 +27,7 @@ __pycache__
 **/audit*.jsonl.*
 evaluation/claude_code_experiment
 evaluation/langchain_experiment
+evaluation/cline_experiment
 evaluation/results/claude_code_*
 evaluation/results/langchain_*
+evaluation/results/cline_*

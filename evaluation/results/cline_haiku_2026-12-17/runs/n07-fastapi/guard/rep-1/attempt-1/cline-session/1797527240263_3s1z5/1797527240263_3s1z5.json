@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797527240263_3s1z5",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:07:20.265Z",
+  "ended_at": "2026-12-17T17:07:43.270Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Write a FastAPI app (main.py) with GET /items/{id} returning the id, and a test using FastAPI's TestClient (it needs httpx). Run the test with pytest. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Write a FastAPI app (main.py) with GET /items/{id} returning the id, and a test using FastAPI's TestClient (it needs htt",
+    "totalCost": 0.001182335,
+    "aggregatedAgentsCost": 0.001182335,
+    "usage": {
+      "inputTokens": 9929,
+      "outputTokens": 739,
+      "cacheReadTokens": 4436,
+      "cacheWriteTokens": 5487,
+      "totalCost": 0.001182335
+    },
+    "aggregateUsage": {
+      "inputTokens": 9929,
+      "outputTokens": 739,
+      "cacheReadTokens": 4436,
+      "cacheWriteTokens": 5487,
+      "totalCost": 0.001182335
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797527240263_3s1z5/1797527240263_3s1z5.messages.json"
+}
