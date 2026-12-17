@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797528842220_ak0d1",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:34:02.221Z",
+  "ended_at": "2026-12-17T17:34:21.300Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Write a tiny Flask app (app.py) with a /health endpoint that returns {\"ok\": true}, and a pytest test for it in test_app.py. Run the test. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Write a tiny Flask app (app.py) with a /health endpoint that returns {\"ok\": true}, and a pytest test for it in test_app.",
+    "totalCost": 0.00139356,
+    "aggregatedAgentsCost": 0.00139356,
+    "usage": {
+      "inputTokens": 15712,
+      "outputTokens": 933,
+      "cacheReadTokens": 9876,
+      "cacheWriteTokens": 5828,
+      "totalCost": 0.00139356
+    },
+    "aggregateUsage": {
+      "inputTokens": 15712,
+      "outputTokens": 933,
+      "cacheReadTokens": 9876,
+      "cacheWriteTokens": 5828,
+      "totalCost": 0.00139356
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797528842220_ak0d1/1797528842220_ak0d1.messages.json"
+}

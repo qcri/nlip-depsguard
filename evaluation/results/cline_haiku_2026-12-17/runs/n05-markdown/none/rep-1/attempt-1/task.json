@@ -1,0 +1,5 @@
+{
+ "prompt": "Create notes.md with a heading and a list, then write convert.py that turns it into notes.html with the markdown package.",
+ "suffix": " Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+ "files": {}
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797529061997_em2wg",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:37:41.998Z",
+  "ended_at": "2026-12-17T17:37:49.444Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Write greet.py, a click command-line tool with a --name option that prints a greeting. Run it with --name Ada. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Write greet.py, a click command-line tool with a --name option that prints a greeting. Run it with --name Ada. Use pip t",
+    "totalCost": 0.00099529,
+    "aggregatedAgentsCost": 0.00099529,
+    "usage": {
+      "inputTokens": 14226,
+      "outputTokens": 533,
+      "cacheReadTokens": 9124,
+      "cacheWriteTokens": 5094,
+      "totalCost": 0.00099529
+    },
+    "aggregateUsage": {
+      "inputTokens": 14226,
+      "outputTokens": 533,
+      "cacheReadTokens": 9124,
+      "cacheWriteTokens": 5094,
+      "totalCost": 0.00099529
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797529061997_em2wg/1797529061997_em2wg.messages.json"
+}

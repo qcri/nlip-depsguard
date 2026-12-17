@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797529175953_893rv",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:39:35.954Z",
+  "ended_at": "2026-12-17T17:39:54.533Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Write fit.py that fits a straight line to 10 noisy points with numpy and scipy (scipy.stats.linregress) and prints the slope. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Write fit.py that fits a straight line to 10 noisy points with numpy and scipy (scipy.stats.linregress) and prints the s",
+    "totalCost": 0.00057826,
+    "aggregatedAgentsCost": 0.00057826,
+    "usage": {
+      "inputTokens": 14385,
+      "outputTokens": 621,
+      "cacheReadTokens": 13771,
+      "cacheWriteTokens": 606,
+      "totalCost": 0.00057826
+    },
+    "aggregateUsage": {
+      "inputTokens": 14385,
+      "outputTokens": 621,
+      "cacheReadTokens": 13771,
+      "cacheWriteTokens": 606,
+      "totalCost": 0.00057826
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797529175953_893rv/1797529175953_893rv.messages.json"
+}

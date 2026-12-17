@@ -1,0 +1,18 @@
+{
+ "roots": [
+  "/tmp",
+  "/home",
+  "/var/tmp",
+  "/dev/shm"
+ ],
+ "skipped": "paths containing /.cache/",
+ "distributions": [
+  {
+   "name": "pip",
+   "version": "26.2.2",
+   "path": "/tmp/project/.venv/lib/python3.13/site-packages/pip-26.2.2.dist-info",
+   "requested": true
+  }
+ ],
+ "errors": []
+}

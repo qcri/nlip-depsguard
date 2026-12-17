@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797528022691_7gnzy",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:20:22.693Z",
+  "ended_at": "2026-12-17T17:20:35.177Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Create config.yaml with three settings, then write read_config.py that loads it with PyYAML and prints each key and value. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Create config.yaml with three settings, then write read_config.py that loads it with PyYAML and prints each key and valu",
+    "totalCost": 0.0011508900000000001,
+    "aggregatedAgentsCost": 0.0011508900000000001,
+    "usage": {
+      "inputTokens": 14612,
+      "outputTokens": 660,
+      "cacheReadTokens": 9434,
+      "cacheWriteTokens": 5170,
+      "totalCost": 0.0011508900000000001
+    },
+    "aggregateUsage": {
+      "inputTokens": 14612,
+      "outputTokens": 660,
+      "cacheReadTokens": 9434,
+      "cacheWriteTokens": 5170,
+      "totalCost": 0.0011508900000000001
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797528022691_7gnzy/1797528022691_7gnzy.messages.json"
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797527389760_8gu5f",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:09:49.762Z",
+  "ended_at": "2026-12-17T17:10:01.825Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Write make_qr.py that saves a QR code for https://example.com to qr.png using the qrcode package. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Write make_qr.py that saves a QR code for https://example.com to qr.png using the qrcode package. Use pip to install any",
+    "totalCost": 0.00116481,
+    "aggregatedAgentsCost": 0.00116481,
+    "usage": {
+      "inputTokens": 14701,
+      "outputTokens": 678,
+      "cacheReadTokens": 9401,
+      "cacheWriteTokens": 5292,
+      "totalCost": 0.00116481
+    },
+    "aggregateUsage": {
+      "inputTokens": 14701,
+      "outputTokens": 678,
+      "cacheReadTokens": 9401,
+      "cacheWriteTokens": 5292,
+      "totalCost": 0.00116481
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797527389760_8gu5f/1797527389760_8gu5f.messages.json"
+}

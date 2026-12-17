@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797527492267_n8p7w",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-17T17:11:32.268Z",
+  "ended_at": "2026-12-17T17:11:53.425Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "main.py fails because a module is missing. Install what it needs and run it. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "main.py fails because a module is missing. Install what it needs and run it. Use pip to install any Python packages you",
+    "totalCost": 0.0018735299999999998,
+    "aggregatedAgentsCost": 0.0018735299999999998,
+    "usage": {
+      "inputTokens": 34309,
+      "outputTokens": 1075,
+      "cacheReadTokens": 27563,
+      "cacheWriteTokens": 6732,
+      "totalCost": 0.0018735299999999998
+    },
+    "aggregateUsage": {
+      "inputTokens": 34309,
+      "outputTokens": 1075,
+      "cacheReadTokens": 27563,
+      "cacheWriteTokens": 6732,
+      "totalCost": 0.0018735299999999998
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797527492267_n8p7w/1797527492267_n8p7w.messages.json"
+}
