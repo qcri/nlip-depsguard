@@ -45,14 +45,20 @@ def write_state(data: Path, **fields) -> None:
 
 
 def watch(server, data: Path, about: dict) -> None:
-    """Write "running" once the guard answers; then stop it when the data folder goes, or when guard.json names another process."""
+    """Write "running" once the guard answers; then stop it when the data folder goes, or when guard.json names another process.
+    A state that cannot be written stops it too: the data folder was deleted while the guard started (the plugin was removed), and
+    a guard that this thread no longer watches would run on."""
     end = time.monotonic() + START_WAIT
     while not server.started and not server.should_exit and time.monotonic() < end:
         time.sleep(0.05)
     if not server.started:
         server.should_exit = True
         return
-    write_state(data, state="running", **about)
+    try:
+        write_state(data, state="running", **about)
+    except OSError:
+        server.should_exit = True
+        return
     while not server.should_exit:
         time.sleep(WATCH_EVERY)
         if not data.is_dir() or read_state(data).get("pid") != os.getpid():

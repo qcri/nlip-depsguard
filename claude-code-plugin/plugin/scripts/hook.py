@@ -703,11 +703,38 @@ def session_file(env, event):
     return os.path.join(folder, "sessions", name + ".jsonl")
 
 
+# A verdict can quote a URL of the command, in its package and its reasons, and a URL can hold a user name and password
+# (pip install --index-url https://user:password@host/simple x).  What looks like a credential is taken out of every string of a
+# verdict before its line is made, and so before anything is shortened.  The patterns are those of the guard's audit log
+# (depsguard/auditlog.py), and the filter is best effort, as there.
+_AUTH_HEADER = re.compile(r"(?i)\b(authorization\s*[:=]\s*)\S+(?:\s+\S+)?")
+_BEARER = re.compile(r"(?i)\b(bearer\s+)(?=[A-Za-z0-9._~+/=-]*\d)[A-Za-z0-9._~+/=-]{16,}")
+_USERINFO = re.compile(r"(?<=://)[^/\s@]+@")
+_SECRET_PARAM = re.compile(r"(?i)((?:^|[?&;\s])[\w.-]*(?:token|secret|password|passwd|pwd|apikey|api_key|api-key|auth|signature|sig|key)=)[^&\s#]+")
+_TOKEN_FORMS = re.compile(r"\b(?:pypi-[A-Za-z0-9_-]{16,}|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|glpat-[A-Za-z0-9_-]{16,}"
+                          r"|npm_[A-Za-z0-9]{30,}|xox[abprs]-[A-Za-z0-9-]{10,}|AKIA[0-9A-Z]{16})\b")
+
+
+def redacted(obj):
+    """A copy of obj in which no string holds what looks like a credential."""
+    if isinstance(obj, str):
+        s = _AUTH_HEADER.sub(r"\1***", obj)
+        s = _BEARER.sub(r"\1***", s)
+        s = _USERINFO.sub("***@", s)
+        s = _SECRET_PARAM.sub(r"\1***", s)
+        return _TOKEN_FORMS.sub("***", s)
+    if isinstance(obj, dict):
+        return {k: redacted(x) for k, x in obj.items()}
+    if isinstance(obj, list):
+        return [redacted(x) for x in obj]
+    return obj
+
+
 def stats_line(event: dict, note: dict) -> dict:
     """The line for one command.  A package that was not allowed keeps the first reason, and the popular name it looks like."""
     verdicts = note.get("verdicts") or []
     rows = []
-    for v in verdicts[:SHOWN_VERDICTS]:
+    for v in (redacted(x) for x in verdicts[:SHOWN_VERDICTS]):
         row = {"package": label(v), "decision": v["decision"]}
         if v["decision"] != "allow":
             reasons = [x for x in (v.get("reasons") if isinstance(v.get("reasons"), list) else []) if isinstance(x, str)]

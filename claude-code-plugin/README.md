@@ -198,7 +198,7 @@ command in `/nlip-depsguard:stats`) and start a new session.
   | `venv/` | the guard's Python packages |
   | `guard.log` | what the installer and the guard printed. The one before is kept as `guard.log.1`. |
   | `audit.jsonl` | a tamper-evident record of each decision: the package, the decision, its reasons and the advisories found |
-  | `sessions/` | the counts, one file per session |
+  | `sessions/` | the counts, one file per session: for each shell command, what the hook did and the packages named, never the command itself. What looks like a password or a token is taken out. |
   | `host.lock` | held by the process that runs the guard |
 
 The guard listens on 127.0.0.1 only, so other computers cannot reach it. Other programs on your computer can ask it about
@@ -209,6 +209,12 @@ packages, as the hook does.
 - The plugin checks the commands that Claude Code runs with its shell tools. It does not check what you run yourself in a terminal.
 - It reads the command line only. It does not see an install that a script or a build tool starts, such as `./setup.sh` or `make`.
 - It checks PyPI and npm packages. For other package managers it asks you.
+- For npm it checks the exact version named. A range or a tag, such as `lodash@^3.0.0` or `lodash@next`, is checked as the release
+  that deps.dev marks as the default, which may not be the release that npm installs.
+- It checks a dependency tree worked out for one environment, not for your machine. With the default data it is the tree that
+  deps.dev resolves, which deps.dev describes as similar to an install "on a generic 64-bit Linux system". With
+  `NLIP_GUARD_BACKEND=pypi`, the guard works it out for Python 3.12 on Linux x86_64. A dependency that only macOS or another Python
+  version pulls in can be missing from that tree, and is then not checked.
 - A package that is malicious but is not yet in the malware feed or the advisory data passes.
 - While the guard is starting, or when it does not answer, installs are refused. Other commands run, with a note.
 - When the guard stops during a session, the plugin starts it again at the next session start: a new session, a resume or `/clear`.

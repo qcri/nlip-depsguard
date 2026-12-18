@@ -184,9 +184,35 @@ def base_python(version=None) -> str:
     raise RuntimeError("no Python 3.10 to 3.13 was found and uv is not installed: install one of them, then start a new session")
 
 
+class Stopped(BaseException):
+    """The host was told to stop (SIGTERM, as `session.py stop` sends it) while it installed the guard's packages."""
+
+
+def stopped(signum, frame):
+    raise Stopped()
+
+
 def run(cmd) -> None:
+    """One step of the install, in a process group of its own.  When the step takes too long, or the host is told to stop, the step
+    and every process that it started are ended, and the host waits until the step has ended.  So no installer still writes into
+    venv/ once the host has let go of the lock, where the next host would delete it and make it again."""
     print("$ " + " ".join(cmd), flush=True)
-    subprocess.run(cmd, check=True, stdin=subprocess.DEVNULL, timeout=INSTALL_WAIT)
+    step = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, start_new_session=True)
+    try:
+        code = step.wait(timeout=INSTALL_WAIT)
+    except BaseException:
+        try:
+            os.killpg(step.pid, signal.SIGKILL)
+        except OSError:
+            pass
+        while step.returncode is None:
+            try:
+                step.wait()
+            except Stopped:                                          # told to stop again: the step is ending already
+                pass
+        raise
+    if code:
+        raise subprocess.CalledProcessError(code, cmd)
 
 
 def ensure_venv(data: Path, v: str) -> Path:
@@ -227,13 +253,19 @@ def spawn_host(data: Path) -> None:
 
 
 def host(data: Path) -> int:
-    """Install the guard's packages if needed, then become the guard (serve.py), which keeps the lock for as long as it runs."""
+    """Install the guard's packages if needed, then become the guard (serve.py), which keeps the lock for as long as it runs.
+    Told to stop while it installs, the host ends the installer and waits for it (run), and only then lets go of the lock."""
     fd = take_lock(data)
     if fd is None:
         return 0                                                     # another process installs or runs the guard
     v = version()
+    signal.signal(signal.SIGTERM, stopped)
     try:
         python = ensure_venv(data, v)
+        signal.signal(signal.SIGTERM, signal.SIG_DFL)                # from here on no installer runs: SIGTERM ends the host at once
+    except Stopped:
+        os.close(fd)
+        return 0
     except Exception as e:
         write_state(data, state="failed", version=v, root=str(ROOT), pid=os.getpid(),
                     why=hook.clean(f"installing the guard's packages failed ({e}); guard.log has the installer's output", 300))

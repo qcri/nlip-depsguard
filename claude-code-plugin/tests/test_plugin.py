@@ -25,7 +25,7 @@ import pytest
 
 import hook
 import session
-from depsguard import lookalike
+from depsguard import auditlog, guard, lookalike
 from test_hook import answer, event, main_of, served, verdict
 from test_live_fixes import MAL, make_world
 
@@ -191,6 +191,38 @@ def test_a_failure_inside_the_hook_is_counted_as_one(tmp_path, monkeypatch):
     monkeypatch.setattr(hook, "decide", lambda *a, **k: 1 / 0)
     code, out, err = main_of(event("pip install x"), plugin_env(tmp_path))
     assert code == 2 and [x["kind"] for x in lines(tmp_path)] == ["failed"]
+
+
+def test_a_credential_that_a_verdict_quotes_is_never_kept_in_the_counts(tmp_path):
+    """The guard names an install from another index by the option and its URL, so the package and the reason quote the URL, and
+    a URL can hold a user name and password.  The counts keep neither, also where a reason is cut short, and stats shows neither."""
+    command = "pip install --index-url https://user:hunter2@example.org/simple clean"
+    source = next(r for r in guard.requests_from_text(command) if r.unvettable)
+    assert "hunter2" in source.name and "hunter2" in source.unvettable, "as the guard's reader names the index"
+    cut = "y" * 180 + "https://user:hunter2@example.org/simple"         # cut at 200 characters, inside the password
+    token = "pypi-" + "A" * 40
+    reply = answer(verdict("block", name=source.name, version=None, reasons=[source.unvettable]),
+                   verdict("block", name="other", version=None, reasons=[cut]),
+                   verdict("warn", name="third", version=None, reasons=[f"token {token}, https://h.example/s?api_key=abc123&x=1"]))
+    data = tmp_path / "data"
+    hook.post, saved = (lambda *a: reply), hook.post
+    try:
+        main_of(event(command), plugin_env(data, NLIP_GUARD_URL="http://127.0.0.1:9"))
+    finally:
+        hook.post = saved
+    raw = (data / "sessions" / "s-1.jsonl").read_text()
+    for secret in ("hunt", token, "abc123"):
+        assert secret not in raw, secret
+    assert lines(data)[0]["packages"][0] == {"package": "pypi:--index-url https://***@example.org/simple", "decision": "block",
+                                             "reason": "alternate package source: --index-url https://***@example.org/simple"}
+    assert "hunter2" not in session.stats(data, None, False)
+
+
+def test_the_counts_take_credentials_out_with_the_patterns_of_the_audit_log():
+    for name in ("_AUTH_HEADER", "_BEARER", "_USERINFO", "_SECRET_PARAM", "_TOKEN_FORMS"):
+        assert getattr(hook, name).pattern == getattr(auditlog, name).pattern, name
+    text = "Authorization: Bearer abcdefghij0123456789 https://u:p@h.example/x?token=t ghp_" + "B" * 24
+    assert hook.redacted({"r": [text, 5, None]}) == {"r": [auditlog.redact(text), 5, None]}
 
 
 # ---- the line after each response, and /nlip-depsguard:stats ------------------------------------------------------------------
@@ -390,6 +422,57 @@ def test_without_uv_and_without_python_3_10_to_3_13_the_install_says_what_to_do(
         session.base_python((3, 14))
 
 
+def alive(pid: int) -> bool:
+    """Whether a process runs.  A zombie, which has ended but has not been waited for, does not."""
+    try:
+        return Path(f"/proc/{pid}/stat").read_text().rsplit(")", 1)[1].split()[0] != "Z"
+    except (OSError, IndexError):
+        pass
+    try:
+        os.kill(pid, 0)
+    except ProcessLookupError:
+        return False
+    except PermissionError:
+        pass
+    return True
+
+
+def test_stop_while_the_packages_install_ends_the_installer_before_the_lock_goes(data, tmp_path):
+    """`session.py stop` during the first install: the host ends the installer and what it started, waits for the installer, and only
+    then lets go of the lock.  An installer left running would write into the venv/ that the next host deletes and makes again."""
+    folder = tmp_path / "bin"
+    folder.mkdir()
+    pids = {name: tmp_path / f"{name}.pid" for name in ("installer", "child")}
+    fake_uv = folder / "uv"
+    fake_uv.write_text(f'#!/bin/sh\necho $$ > "{pids["installer"]}"\nsleep 300 &\necho $! > "{pids["child"]}.tmp"\n'
+                       f'mv "{pids["child"]}.tmp" "{pids["child"]}"\nwait\n')
+    fake_uv.chmod(0o755)
+    env = {k: v for k, v in os.environ.items() if not k.startswith("NLIP_")}
+    env["PATH"] = f"{folder}{os.pathsep}{env.get('PATH', '')}"
+    with open(tmp_path / "host.log", "ab") as log:
+        proc = subprocess.Popen([sys.executable, "-I", str(SESSION), "host", "--data", str(data)], stdin=subprocess.DEVNULL,
+                                stdout=log, stderr=log, env=env)
+    try:
+        wait_for(lambda: pids["child"].exists() or proc.poll() is not None, what="the installer")
+        installer, child = int(pids["installer"].read_text()), int(pids["child"].read_text())
+        assert session.read_state(data)["state"] == "installing" and session.hosted(data) and alive(installer)
+        assert session.stop(data).startswith("nlip-depsguard: the guard is stopped.")
+        assert not alive(installer), "the host waited for the installer before it let go of the lock"
+        wait_for(lambda: not alive(child), seconds=10, what="what the installer started")
+        assert proc.wait(timeout=30) == 0 and not session.hosted(data) and session.read_state(data)["state"] == "stopped"
+    finally:
+        for path in pids.values():                                   # a failed run leaves them: end them, and nothing else
+            try:
+                pid = int(path.read_text())
+                if alive(pid) and ("sleep 300" in session.command_line(pid) or str(fake_uv) in session.command_line(pid)):
+                    os.kill(pid, signal.SIGKILL)
+            except (OSError, ValueError):
+                pass
+        if proc.poll() is None:
+            proc.kill()
+            proc.wait()
+
+
 def test_the_hook_commands_never_fail_and_say_at_most_one_line(tmp_path):
     def call(*args, stdin=b"", **env):
         clean = {k: v for k, v in os.environ.items() if k not in ("CLAUDE_PLUGIN_DATA", "XDG_STATE_HOME", "HOME", "NLIP_GUARD_URL")}
@@ -470,6 +553,20 @@ def test_a_setting_that_cannot_work_leaves_the_state_failed_with_why(data):
     state = session.read_state(data)
     assert state["state"] == "failed" and "NLIP_GUARD_BACKEND is 'snapshot'" in state["why"], state
     assert hook.decide(event("pip install x"), env=plugin_env(data)).code == 2
+
+
+def test_a_guard_that_cannot_write_that_it_runs_stops_rather_than_run_unwatched(tmp_path):
+    """The plugin was removed while its guard started: the data folder is gone before the guard can write "running".  The guard
+    stops, as it does when the folder goes later."""
+    data = tmp_path / "removed"                                      # never made: deleted before the guard answered
+    proc = guard_process(data, NLIP_GUARD_AUDIT="")
+    try:
+        assert proc.wait(timeout=30) == 0
+    finally:
+        if proc.poll() is None:
+            proc.kill()
+            proc.wait()
+    assert not data.exists()
 
 
 def test_start_host_and_stop_run_the_guard_end_to_end_with_packages_already_installed(data):
