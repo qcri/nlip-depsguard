@@ -1,7 +1,8 @@
 """
 test_plugin.py - what the plugin adds to the copied guard and hook: how the hook finds the plugin's own guard (guard.json), the
 session's counts that the hook writes, the plugin's commands (scripts/session.py), the guard that the plugin runs (depsguard/serve.py),
-and the files that Claude Code reads (the plugin's manifest, its hooks, its skill, the marketplace).
+the one rule in which the plugin's guard differs from the repository's (an npm version range or tag), and the files that Claude
+Code reads (the plugin's manifest, its hooks, its skill, the marketplace).
 
 Nothing here touches the network except the loopback interface.  The guard is started for real, in its own process, with the
 Python that runs the tests standing in for the plugin's own environment.
@@ -9,6 +10,7 @@ Python that runs the tests standing in for the plugin's own environment.
     python -m pytest -q tests/test_plugin.py
 """
 import ast
+import asyncio
 import json
 import os
 import re
@@ -21,11 +23,13 @@ import sys
 import time
 from pathlib import Path
 
+import httpx
 import pytest
 
 import hook
 import session
 from depsguard import auditlog, guard, lookalike
+from depsguard.guard import DepsDevOsvIntel, Guard
 from test_hook import answer, event, main_of, served, verdict
 from test_live_fixes import MAL, make_world
 
@@ -616,6 +620,94 @@ def test_with_live_advisory_data_the_hook_allows_a_clean_package_and_blocks_a_mi
         code, out, err = main_of(event("pip install gone-evil==0.1"), env)
         assert code == 2 and "malware feed also lists this name (MAL-2026-1)" in err, err
     assert [x["kind"] for x in lines(tmp_path)] == ["allowed", "blocked", "blocked"]
+
+
+# ---- the plugin's own rule: an npm version range or tag ------------------------------------------------------------------------
+
+def npm_world(releases: dict, malicious=()):
+    """deps.dev and OSV for npm packages.  releases maps a name to (its default release, all its releases); a (name, release) in
+    `malicious` has a malware record in OSV.  A name not in releases is not on the registry."""
+    prefix = "/v3/systems/NPM/packages/"
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        host, path = request.url.host, request.url.path
+        if host == "api.deps.dev" and path.startswith(prefix):
+            name, _, rest = path[len(prefix):].partition("/versions/")
+            if name not in releases:
+                return httpx.Response(404, json={"error": "not found"})
+            default, known = releases[name]
+            if not rest:
+                return httpx.Response(200, json={"versions": [{"versionKey": {"system": "NPM", "name": name, "version": v},
+                                                               "isDefault": v == default} for v in known]})
+            vk = {"system": "NPM", "name": name, "version": rest.rsplit(":", 1)[0]}
+            return httpx.Response(200, json={"nodes": [{"versionKey": vk, "relation": "SELF"}], "edges": []})
+        if host == "api.osv.dev" and path == "/v1/querybatch":
+            queries = json.loads(request.content)["queries"]
+            return httpx.Response(200, json={"results": [{"vulns": [{"id": "MAL-2026-" + q["package"]["name"]}]}
+                                                         if (q["package"]["name"], q["version"]) in malicious else {} for q in queries]})
+        if host == "api.osv.dev" and path.startswith("/v1/vulns/MAL-2026-"):
+            name = path[len("/v1/vulns/MAL-2026-"):]
+            return httpx.Response(200, json={"id": "MAL-2026-" + name, "summary": f"Malicious code in {name} (npm)", "aliases": [],
+                                             "affected": []})
+        if host == "api.osv.dev" and path == "/v1/query":
+            return httpx.Response(200, json={})
+        return httpx.Response(500, json={"error": "unexpected " + host + path})
+    return handler
+
+
+@pytest.mark.parametrize("command, name, version, spec", [
+    ("npm install lodash@^3.0.0", "lodash", None, "^3.0.0"),
+    ("npm install lodash@~3.10.0", "lodash", None, "~3.10.0"),
+    ('npm install "lodash@>=3 <4"', "lodash", None, ">=3 <4"),
+    ("npm install lodash@3.x", "lodash", None, "3.x"),
+    ("yarn add lodash@next", "lodash", None, "next"),
+    ("pnpm add @types/node@^20", "@types/node", None, "^20"),
+    ("npm install lodash@3.10.1", "lodash", "3.10.1", ""),
+    ("npm install lodash@v3.10.1", "lodash", "3.10.1", ""),
+    ("npm install lodash@latest", "lodash", None, ""),
+    ("npm install lodash", "lodash", None, ""),
+])
+def test_the_reader_keeps_an_npm_version_range_or_tag_for_the_guard(command, name, version, spec):
+    (req,) = guard.requests_from_text(command)
+    assert (req.ecosystem, req.name, req.version, req.specifier) == ("npm", name, version, spec)
+
+
+def test_the_guard_answers_at_least_warn_for_an_npm_range_or_tag_and_keeps_every_other_answer():
+    """npm installs the newest release that a range allows, or the release that a tag names, and the guard does not work that
+    out: it vets the default release.  So an allow becomes a warn.  A block stays a block, a name that is not on the registry is
+    still not found, and the answers to a bare name, @latest and an exact version do not change, also from the cache."""
+    world = npm_world({"lodash": ("4.17.21", ["3.10.1", "4.17.21"]), "evil": ("1.0.0", ["1.0.0"])}, malicious={("evil", "1.0.0")})
+
+    async def vet_all(commands):
+        async with httpx.AsyncClient(transport=httpx.MockTransport(world)) as client:
+            one = Guard(DepsDevOsvIntel(client))
+            return [await one.vet(guard.requests_from_text(c)[0]) for c in commands]
+    ranged, bare, latest, exact, tagged, evil, missing = asyncio.run(vet_all([
+        "npm install lodash@^3.0.0", "npm install lodash", "npm install lodash@latest", "npm install lodash@4.17.21",
+        "npm install lodash@next", "npm install evil@^1.0.0", "npm install no-such-name@^1.0.0"]))
+    assert ranged["decision"] == "warn" and ranged["reasons"] == [
+        "the guard does not resolve npm version ranges or tags: for '^3.0.0' it vetted 4.17.21, the default release, which may "
+        "not be the release that npm installs"]
+    for v in (bare, latest, exact):
+        assert v["decision"] == "allow" and v["reasons"] == [] and v["request"]["version_resolved"] == "4.17.21", v["reasons"]
+    assert bare["cache"] == "hit", "the cache holds the answer without the rule"
+    assert tagged["decision"] == "warn" and "for 'next' it vetted 4.17.21" in tagged["reasons"][-1]
+    assert evil["decision"] == "block" and evil["reasons"][0].startswith("malicious-package advisory: MAL-2026-evil")
+    assert evil["reasons"][-1].startswith("the guard does not resolve npm version ranges or tags: for '^1.0.0' it vetted 1.0.0")
+    assert missing["decision"] == "block" and len(missing["reasons"]) == 1 and missing["reasons"][0].startswith("not found in registry")
+
+
+def test_through_the_hook_an_npm_range_needs_the_persons_decision_and_a_bare_name_runs(monkeypatch, tmp_path):
+    with served(monkeypatch, env={"NLIP_GUARD_BACKEND": "depsdev"}, registry=npm_world({"lodash": ("4.17.21", ["3.10.1", "4.17.21"])})) as url:
+        env = plugin_env(tmp_path, NLIP_GUARD_URL=url, NLIP_GUARD_STATS="on")
+        code, out, err = main_of(event("npm install lodash@^3.0.0"), env)
+        asked = out["hookSpecificOutput"]
+        assert code == 0 and asked["permissionDecision"] == "ask", (out, err)
+        assert "WARN npm:lodash==4.17.21: the guard does not resolve npm version ranges or tags: for '^3.0.0' it vetted 4.17.21" \
+            in asked["permissionDecisionReason"], asked
+        code, out, err = main_of(event("npm install lodash"), env)
+        assert code == 0 and out["systemMessage"].startswith("nlip-depsguard: allowed npm:lodash==4.17.21"), (out, err)
+    assert [x["kind"] for x in lines(tmp_path)] == ["asked", "allowed"]
 
 
 # ---- the files that Claude Code reads ----------------------------------------------------------------------------------------

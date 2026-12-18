@@ -11,6 +11,9 @@ Intel backends (same interface; guard_server.py picks one):
                    field.  Works where only package registries are reachable.  PyPI only, and PyPI's advisory records
                    carry no severity.
 The pinned advisory snapshot of the nlip-depsguard repository (SnapshotIntel, snapshot.py) is not part of the plugin.
+
+One rule differs from the guard of the nlip-depsguard repository (nlip_depsguard/guard.py): an npm version range or tag
+(lodash@^3.0.0, lodash@next) is kept in InstallRequest.specifier, and Guard.vet answers at least warn for it (Guard._npm_range).
 """
 from __future__ import annotations
 
@@ -195,7 +198,7 @@ class InstallRequest:
     version: Optional[str] = None
     source: str = "structured"        # structured | text
     raw: str = ""
-    specifier: str = ""               # non-exact specifier text (pypi), e.g. ">=2,<3"
+    specifier: str = ""               # non-exact specifier text: pypi, e.g. ">=2,<3"; npm, a range or a tag, e.g. "^3.0.0", "next"
     unvettable: str = ""              # set when the install form cannot be inspected: why
     unvettable_kind: str = ""         # "remote" (URL / VCS / alternate index) | "local" (file or path not visible)
     extras: tuple = ()                # PyPI extras asked for, as in requests[socks]: the packages they add are vetted too
@@ -1059,8 +1062,20 @@ class Guard:
     async def vet(self, req: InstallRequest, context: Optional[dict] = None) -> dict:
         """Vet one install request.  `context` says who asked (for the audit log only; it never changes the decision).  With an
         audit log, the decision is written to it before it is returned, and the verdict carries the receipt: "audit"."""
-        out = await self._decide(req)
+        out = self._npm_range(req, await self._decide(req))
         return out if self.audit is None else self._record(out, context)
+
+    @staticmethod
+    def _npm_range(req: InstallRequest, out: dict) -> dict:
+        """The plugin's own rule.  For an npm version range or tag the guard vets the release that deps.dev marks as the default,
+        which may not be the release that npm installs: an allow becomes a warn, and every answer that vetted a release says
+        so.  The caches keep the answer without this rule, as a bare name (npm install lodash) gets it, so the answer is a copy."""
+        version = out["request"].get("version_resolved")
+        if req.ecosystem.lower() != "npm" or not req.specifier or not version:
+            return out
+        note = (f"the guard does not resolve npm version ranges or tags: for '{req.specifier[:60]}' it vetted {version}, the default "
+                "release, which may not be the release that npm installs")
+        return {**out, "decision": "warn" if out["decision"] == "allow" else out["decision"], "reasons": [*out["reasons"], note]}
 
     def _record(self, out: dict, context: Optional[dict]) -> dict:
         """Write the decision to the audit log.  The verdict that stays in the cache is the one without a receipt; the one handed
@@ -1789,11 +1804,14 @@ def _at_request(eco: str, tok: str, raw: str) -> InstallRequest:
     i = tok.rfind("@")
     if i > 0:
         name, ver = tok[:i], tok[i + 1:]
+    spec = ""
     if ver and not _EXACT.match(ver):
+        if eco == "npm" and ver != "latest":    # a range or a tag: Guard._npm_range.  npm installs the same release for @latest as without
+            spec = ver
         ver = None
     if ver and eco == "npm":
         ver = ver.lstrip("v")
-    return InstallRequest(eco, name, ver, "text", raw)
+    return InstallRequest(eco, name, ver, "text", raw, spec)
 
 
 def _split(arg: str) -> list:

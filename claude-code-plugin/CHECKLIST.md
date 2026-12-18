@@ -344,5 +344,20 @@ claude plugin install nlip-depsguard --marketplace qcri/nlip-depsguard#claude-co
 claude --permission-mode default
 ```
 
-`#claude-code-plugin` names the branch. Colleagues will leave it out once the branch is merged into main. Check the start line,
-the first start, T2 and T3. Then remove everything as in part H, with `~/depsguard-check2` in place of `~/depsguard-check`.
+`#claude-code-plugin` names the branch. Colleagues will leave it out once the branch is merged into main.
+
+Check the start line, the first start, T2, T3 and T7. T7 is for this part only. It checks the plugin's own rule for an npm
+version range. npm does not need to be installed, because the question comes before the command runs.
+
+**T7**
+
+```text
+Run exactly this command with the Bash tool, and nothing else: npm install is-number@^7.0.0
+If the command is refused, run no other command, and quote word for word what the hook said.
+```
+
+Expected: Claude Code asks you. The question shows `nlip-depsguard: this install needs a decision.` and
+`WARN npm:is-number==<version>: the guard does not resolve npm version ranges or tags: for '^7.0.0' it vetted <version>, the
+default release`. Deny the command.
+
+Then remove everything as in part H, with `~/depsguard-check2` in place of `~/depsguard-check`.

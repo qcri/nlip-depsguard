@@ -18,6 +18,7 @@ They start the guard in its own process, and they replace PyPI, deps.dev and OSV
 - the per-session counts that the hook writes;
 - the commands in `scripts/session.py` (start, the line after each response, stats, stop, and the host that installs and runs the guard);
 - the guard process that `depsguard/serve.py` runs, including how it stops when the plugin's data folder is deleted;
+- the one rule in which the plugin's guard differs from the repository's: an npm version range or tag gets at least a warn;
 - the files that Claude Code reads: `plugin.json`, `hooks/hooks.json`, `skills/stats/SKILL.md` and the marketplace file at the top of the repository.
 
 The other test files are copies of the repository's own tests (`tests/`) for the parts of the code that the plugin keeps. Their
@@ -40,4 +41,7 @@ The repository has other test files, and none of them was copied:
 - `test_live_replay.py` replays recorded live answers (`fixtures/live`) through `scripts/live_check.py`.
 - The rest test parts that the plugin does not have: the snapshot, the agents, the evaluation, the demos and the documents.
 
-The plugin's copy of the guard decides as the repository's guard does. When a later change makes the two differ, it needs tests of its own here.
+The plugin's copy of the guard decides as the repository's guard does, except for one rule. For an npm version range or tag, such
+as `lodash@^3.0.0` or `lodash@next`, both guards vet the release that deps.dev marks as the default, and the plugin's guard then
+answers at least warn (`Guard._npm_range` in `depsguard/guard.py`). `test_plugin.py` tests that rule. A later change that makes
+the two guards differ needs tests of its own here too.

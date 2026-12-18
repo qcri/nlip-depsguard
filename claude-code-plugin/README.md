@@ -15,6 +15,7 @@ others), the plugin checks each package named and every package it pulls in. The
 | Dependencies with other known vulnerabilities | Claude Code asks you |
 | A name one slip from a very popular PyPI package (a possible typosquat) | Claude Code asks you |
 | A dependency tree that could not be checked in full (extras, `--pre`, missing metadata) | Claude Code asks you |
+| An npm version range or tag, such as `lodash@^3.0.0`: the plugin checks the default release, which may not be the one npm installs | Claude Code asks you |
 | An install from a local file, a folder or a requirements file, which the guard does not read | Claude Code asks you |
 | A package manager whose packages it cannot check (cargo, go, conda and others) | Claude Code asks you |
 | Nothing of the above | runs, with one line that names what was checked |
@@ -209,8 +210,9 @@ packages, as the hook does.
 - The plugin checks the commands that Claude Code runs with its shell tools. It does not check what you run yourself in a terminal.
 - It reads the command line only. It does not see an install that a script or a build tool starts, such as `./setup.sh` or `make`.
 - It checks PyPI and npm packages. For other package managers it asks you.
-- For npm it checks the exact version named. A range or a tag, such as `lodash@^3.0.0` or `lodash@next`, is checked as the release
-  that deps.dev marks as the default, which may not be the release that npm installs.
+- For npm, the plugin does not work out which release a version range or a tag selects. For `lodash@^3.0.0` or `lodash@next` it
+  checks the release that deps.dev marks as the default, and an install that would otherwise run needs your decision.
+  `lodash@latest` is checked as `lodash` is.
 - It checks a dependency tree worked out for one environment, not for your machine. With the default data it is the tree that
   deps.dev resolves, which deps.dev describes as similar to an install "on a generic 64-bit Linux system". With
   `NLIP_GUARD_BACKEND=pypi`, the guard works it out for Python 3.12 on Linux x86_64. A dependency that only macOS or another Python
@@ -236,7 +238,8 @@ Run `/nlip-depsguard:stats` first. Its line "The guard:" gives the guard's state
 
 This folder stands alone. It carries its own copy of the guard (`plugin/depsguard/`, from `nlip_depsguard/`) and of the Claude
 Code hook (`plugin/scripts/hook.py`, from `nlip_depsguard/claude_code_hook.py`). The copy decides as the repository's guard does,
-with live advisory data as its default. The repository's README describes the guard and how it was evaluated.
+with live advisory data as its default and with one more rule: an npm version range or tag needs your decision (Limits, above).
+The repository's README describes the guard and how it was evaluated.
 [tests/README.md](tests/README.md) says how to run this folder's tests and which tests were copied.
 
 The plugin's files:
