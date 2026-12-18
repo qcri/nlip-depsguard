@@ -1,0 +1,12 @@
+{
+  "name": "nlip-depsguard",
+  "version": "0.1.0",
+  "description": "Checks each package that Claude Code is about to install with pip, npm, uv and other installers, and every package it pulls in: blocks versions with known vulnerabilities, malicious packages and names that do not exist, asks you about names one slip from a popular package, and counts what it checked in each session.",
+  "author": {
+    "name": "The nlip-depsguard authors"
+  },
+  "homepage": "https://github.com/qcri/nlip-depsguard/tree/main/claude-code-plugin",
+  "repository": "https://github.com/qcri/nlip-depsguard",
+  "license": "MIT",
+  "keywords": ["security", "supply-chain", "dependencies", "pip", "npm", "nlip"]
+}
