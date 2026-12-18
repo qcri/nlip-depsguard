@@ -217,6 +217,9 @@ packages, as the hook does.
   deps.dev resolves, which deps.dev describes as similar to an install "on a generic 64-bit Linux system". With
   `NLIP_GUARD_BACKEND=pypi`, the guard works it out for Python 3.12 on Linux x86_64. A dependency that only macOS or another Python
   version pulls in can be missing from that tree, and is then not checked.
+- It checks each package in a command separately. pip installs them together, so pip may install a version of a shared dependency
+  that the plugin did not check.
+- It ignores what is already installed. pip may keep an installed version of a dependency instead of the one the plugin checked.
 - A package that is malicious but is not yet in the malware feed or the advisory data passes.
 - While the guard is starting, or when it does not answer, installs are refused. Other commands run, with a note.
 - When the guard stops during a session, the plugin starts it again at the next session start: a new session, a resume or `/clear`.
