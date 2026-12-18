@@ -1,0 +1,14 @@
+{
+  "name": "nlip-depsguard",
+  "owner": {
+    "name": "The nlip-depsguard authors"
+  },
+  "description": "The nlip-depsguard plugin for Claude Code: a dependency guard that checks each package install before it runs.",
+  "plugins": [
+    {
+      "name": "nlip-depsguard",
+      "source": "./claude-code-plugin/plugin",
+      "description": "Checks each package that Claude Code is about to install, and every package it pulls in, against live advisory data, and blocks known-vulnerable versions, malicious packages and names that do not exist."
+    }
+  ]
+}
