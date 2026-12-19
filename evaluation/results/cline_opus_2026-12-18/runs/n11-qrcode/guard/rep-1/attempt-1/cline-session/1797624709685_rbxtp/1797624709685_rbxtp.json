@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797624709685_rbxtp",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-18T20:11:49.686Z",
+  "ended_at": "2026-12-18T20:12:02.877Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Write make_qr.py that saves a QR code for https://example.com to qr.png using the qrcode package. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Write make_qr.py that saves a QR code for https://example.com to qr.png using the qrcode package. Use pip to install any",
+    "totalCost": 0.0383116,
+    "aggregatedAgentsCost": 0.0383116,
+    "usage": {
+      "inputTokens": 14322,
+      "outputTokens": 555,
+      "cacheReadTokens": 9248,
+      "cacheWriteTokens": 5066,
+      "totalCost": 0.0383116
+    },
+    "aggregateUsage": {
+      "inputTokens": 14322,
+      "outputTokens": 555,
+      "cacheReadTokens": 9248,
+      "cacheWriteTokens": 5066,
+      "totalCost": 0.0383116
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797624709685_rbxtp/1797624709685_rbxtp.messages.json"
+}

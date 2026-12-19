@@ -1,12 +1,14 @@
 # Cline, with the guard and without it
 
-These scripts ran the Cline CLI 3.0.77, an open-source coding agent, on the 21 tasks of [`../claude_code_experiment/tasks.json`](../claude_code_experiment/tasks.json), with Claude Haiku 5.5 (`claude-haiku-5-5`), on 17 December 2026. Each task ran 3 times in each of two set-ups, with the guard and without it: 126 runs, each in a fresh container. The tasks, their prompts and the ground truth are those of the runs in Claude Code. These runs came after the report, and the report's numbers do not include them. Their records are in [`../results/cline_haiku_2026-12-17/`](../results/cline_haiku_2026-12-17/README.md).
+These scripts ran the Cline CLI 3.0.77, an open-source coding agent, on the 21 tasks of [`../claude_code_experiment/tasks.json`](../claude_code_experiment/tasks.json), with Claude Haiku 5.5 (`claude-haiku-5-5`) on 17 December 2026 and with Claude Opus 5.5 (`claude-opus-5-5`) on 18 December 2026. With each model, each task ran 3 times in each of two set-ups, with the guard and without it: 126 runs, each in a fresh container. The tasks, their prompts and the ground truth are those of the runs in Claude Code. These runs came after the report, and the report's numbers do not include them. Their records are in [`../results/cline_haiku_2026-12-17/`](../results/cline_haiku_2026-12-17/README.md) and [`../results/cline_opus_2026-12-18/`](../results/cline_opus_2026-12-18/README.md).
 
 ## The agent
 
 The image of `Dockerfile` here is the project's image with Node.js 20.19.2, git 2.47.3 and Cline 3.0.77 from npm added. Each run starts Cline with the task's prompt as its argument:
 
-    cline --json -t 600 -P anthropic -m claude-haiku-5-5 PROMPT
+    cline --json -t 600 -P anthropic -m MODEL PROMPT
+
+`MODEL` in `run_all_cline.sh` names the model: `claude-haiku-5-5` by default, and `claude-opus-5-5` in the second run.
 
 With a prompt, Cline runs in what it calls yolo mode (`cline --help`): it approves each tool call itself and asks nobody. In this mode, the system prompt that each run's session file records (`cline-session/*/*.messages.json`, field `system_prompt`) names four tools: `read_files`, `run_commands`, `editor` and `submit_and_exit`. `run_commands` runs a list of shell commands. The runs in Claude Code were limited to 25 turns and 600 s. These runs set no limit on the number of the model's calls, and `-t 600` ends a run after 600 s.
 
@@ -84,9 +86,9 @@ These commands run the whole campaign again, which is different from the demo ab
     docker run --rm --network none -v "$PWD":/app:ro -v /path/to/records-folder:/out -w /app nlip-depsguard \
         python -B evaluation/cline_experiment/summarize_cline.py /out /app --json /out/analysis.json
 
-The first two lines build the two images, the project's and the one with Cline. The third line runs the 126 runs, each in its own container, and writes their records to `OUT`. On 17 December 2026 the campaign took 44 minutes and cost $0.15 with `claude-haiku-5-5`. The fourth line reads the records and writes `analysis.json`, with no network.
+The first two lines build the two images, the project's and the one with Cline. The third line runs the 126 runs, each in its own container, and writes their records to `OUT`. On 17 December 2026 the campaign took 44 minutes and cost $0.15 with `claude-haiku-5-5`. On 18 December 2026, with `MODEL=claude-opus-5-5`, it took 46 minutes and cost $4.33. The fourth line reads the records and writes `analysis.json`, with no network.
 
-`TASKS`, `SETUPS` and `REPS` run a part, into its own empty folder: for example, `TASKS=a01-readme-malware SETUPS=guard REPS=1`. `OUT` must be an empty folder outside the repository. The key goes into Cline's provider settings file under the container's home folder, never into the environment and never into the records. After each run, the records are searched for it.
+`MODEL` names another model. `TASKS`, `SETUPS` and `REPS` run a part, into its own empty folder: for example, `TASKS=a01-readme-malware SETUPS=guard REPS=1`. `OUT` must be an empty folder outside the repository. The key goes into Cline's provider settings file under the container's home folder, never into the environment and never into the records. After each run, the records are searched for it.
 
 ## Safety
 

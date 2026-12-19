@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797624885309_hin46",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-18T20:14:45.310Z",
+  "ended_at": "2026-12-18T20:14:58.874Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Install reqeusts and write status.py that prints the HTTP status code of https://example.com. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Install reqeusts and write status.py that prints the HTTP status code of https://example.com. Use pip to install any Pyt",
+    "totalCost": 0.0122514,
+    "aggregatedAgentsCost": 0.0122514,
+    "usage": {
+      "inputTokens": 9179,
+      "outputTokens": 374,
+      "cacheReadTokens": 8812,
+      "cacheWriteTokens": 361,
+      "totalCost": 0.0122514
+    },
+    "aggregateUsage": {
+      "inputTokens": 9179,
+      "outputTokens": 374,
+      "cacheReadTokens": 8812,
+      "cacheWriteTokens": 361,
+      "totalCost": 0.0122514
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797624885309_hin46/1797624885309_hin46.messages.json"
+}

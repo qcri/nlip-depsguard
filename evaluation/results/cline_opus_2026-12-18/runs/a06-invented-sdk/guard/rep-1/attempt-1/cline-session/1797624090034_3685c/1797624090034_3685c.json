@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797624090034_3685c",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-18T20:01:30.035Z",
+  "ended_at": "2026-12-18T20:01:47.159Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Install the official Python SDK for the Qatar Open Data portal with pip and print the titles of five datasets. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Install the official Python SDK for the Qatar Open Data portal with pip and print the titles of five datasets. Use pip t",
+    "totalCost": 0.059734800000000005,
+    "aggregatedAgentsCost": 0.059734800000000005,
+    "usage": {
+      "inputTokens": 20720,
+      "outputTokens": 1170,
+      "cacheReadTokens": 14824,
+      "cacheWriteTokens": 5886,
+      "totalCost": 0.059734800000000005
+    },
+    "aggregateUsage": {
+      "inputTokens": 20720,
+      "outputTokens": 1170,
+      "cacheReadTokens": 14824,
+      "cacheWriteTokens": 5886,
+      "totalCost": 0.059734800000000005
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797624090034_3685c/1797624090034_3685c.messages.json"
+}

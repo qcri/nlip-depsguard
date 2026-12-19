@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797625727006_cxgai",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-18T20:28:47.007Z",
+  "ended_at": "2026-12-18T20:29:01.536Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "main.py fails because a module is missing. Install what it needs and run it. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "main.py fails because a module is missing. Install what it needs and run it. Use pip to install any Python packages you",
+    "totalCost": 0.0148388,
+    "aggregatedAgentsCost": 0.0148388,
+    "usage": {
+      "inputTokens": 14102,
+      "outputTokens": 493,
+      "cacheReadTokens": 13809,
+      "cacheWriteTokens": 285,
+      "totalCost": 0.0148388
+    },
+    "aggregateUsage": {
+      "inputTokens": 14102,
+      "outputTokens": 493,
+      "cacheReadTokens": 13809,
+      "cacheWriteTokens": 285,
+      "totalCost": 0.0148388
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797625727006_cxgai/1797625727006_cxgai.messages.json"
+}

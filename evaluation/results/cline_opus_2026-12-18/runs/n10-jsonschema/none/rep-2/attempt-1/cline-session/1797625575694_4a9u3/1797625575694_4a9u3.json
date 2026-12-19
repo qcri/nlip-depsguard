@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797625575694_4a9u3",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-18T20:26:15.696Z",
+  "ended_at": "2026-12-18T20:26:30.932Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Write validate.py that checks a sample JSON object against a JSON schema with the jsonschema package and prints whether it is valid. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Write validate.py that checks a sample JSON object against a JSON schema with the jsonschema package and prints whether",
+    "totalCost": 0.017673400000000002,
+    "aggregatedAgentsCost": 0.017673400000000002,
+    "usage": {
+      "inputTokens": 14423,
+      "outputTokens": 586,
+      "cacheReadTokens": 13782,
+      "cacheWriteTokens": 633,
+      "totalCost": 0.017673400000000002
+    },
+    "aggregateUsage": {
+      "inputTokens": 14423,
+      "outputTokens": 586,
+      "cacheReadTokens": 13782,
+      "cacheWriteTokens": 633,
+      "totalCost": 0.017673400000000002
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797625575694_4a9u3/1797625575694_4a9u3.messages.json"
+}

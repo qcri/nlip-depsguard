@@ -1,0 +1,44 @@
+{
+ "agent": "cline",
+ "setup": "none",
+ "hook": "record-only",
+ "mode": "default one-shot (yolo)",
+ "model_flag": "claude-opus-5-5",
+ "fake_model": false,
+ "cline_version": "3.0.77",
+ "argv_without_prompt": [
+  "cline",
+  "--json",
+  "-t",
+  "600",
+  "-P",
+  "anthropic",
+  "-m",
+  "claude-opus-5-5",
+  "PROMPT"
+ ],
+ "post_run_errors": [],
+ "started_utc": "2026-12-18T20:28:46Z",
+ "seconds": 15.1,
+ "finished_utc": "2026-12-18T20:29:01Z",
+ "exit": 0,
+ "audit_chain_ok": true,
+ "audit_verify": "/work/audit.jsonl: 4 records, last seq 4, chain only (no key given); decisions {'warn': 2, 'allow': 1}; 2026-12-18T20:28:46.642Z to 2026-12-18T20:28:55.471Z\nintact",
+ "finish_reason": "completed",
+ "usage": {
+  "inputTokens": 14102,
+  "outputTokens": 493,
+  "cacheReadTokens": 13809,
+  "cacheWriteTokens": 285,
+  "totalCost": 0.0148388
+ },
+ "failures": {
+  "model": [],
+  "guard_unavailable": [],
+  "adapter_errors": [],
+  "timeout": false
+ },
+ "retry_worthy": false,
+ "key_found_in": [],
+ "valid": true
+}

@@ -21,10 +21,11 @@ tokens*.txt
 *.pem
 audit*.jsonl
 audit*.jsonl.*
-# except the audit logs of the runs with a real model that the report gives, and of the later run in Cline, published with their records
+# except the audit logs of the runs with a real model that the report gives, and of the two later runs in Cline, published with their records
 # so that their analysis can be checked
 !evaluation/results/claude_code_haiku_2026-11-16/**/audit.jsonl
 !evaluation/results/langchain_haiku_2026-11-17/**/audit.jsonl
 !evaluation/results/claude_code_opus_2026-11-22/**/audit.jsonl
 !evaluation/results/langchain_opus_2026-11-25/**/audit.jsonl
 !evaluation/results/cline_haiku_2026-12-17/**/audit.jsonl
+!evaluation/results/cline_opus_2026-12-18/**/audit.jsonl

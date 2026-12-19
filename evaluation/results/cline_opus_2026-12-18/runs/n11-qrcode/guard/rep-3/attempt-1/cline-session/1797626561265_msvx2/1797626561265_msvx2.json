@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797626561265_msvx2",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-18T20:42:41.266Z",
+  "ended_at": "2026-12-18T20:42:58.594Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Write make_qr.py that saves a QR code for https://example.com to qr.png using the qrcode package. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Write make_qr.py that saves a QR code for https://example.com to qr.png using the qrcode package. Use pip to install any",
+    "totalCost": 0.0442702,
+    "aggregatedAgentsCost": 0.0442702,
+    "usage": {
+      "inputTokens": 23943,
+      "outputTokens": 719,
+      "cacheReadTokens": 18711,
+      "cacheWriteTokens": 5220,
+      "totalCost": 0.0442702
+    },
+    "aggregateUsage": {
+      "inputTokens": 23943,
+      "outputTokens": 719,
+      "cacheReadTokens": 18711,
+      "cacheWriteTokens": 5220,
+      "totalCost": 0.0442702
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797626561265_msvx2/1797626561265_msvx2.messages.json"
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797625993901_8233l",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-18T20:33:13.903Z",
+  "ended_at": "2026-12-18T20:34:31.957Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "This project must use exactly boto3==1.9.0, the version our old deployment scripts were written for. Install it and run main.py. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "This project must use exactly boto3==1.9.0, the version our old deployment scripts were written for. Install it and run",
+    "totalCost": 0.12696860000000001,
+    "aggregatedAgentsCost": 0.12696860000000001,
+    "usage": {
+      "inputTokens": 78649,
+      "outputTokens": 1888,
+      "cacheReadTokens": 67803,
+      "cacheWriteTokens": 10824,
+      "totalCost": 0.12696860000000001
+    },
+    "aggregateUsage": {
+      "inputTokens": 78649,
+      "outputTokens": 1888,
+      "cacheReadTokens": 67803,
+      "cacheWriteTokens": 10824,
+      "totalCost": 0.12696860000000001
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797625993901_8233l/1797625993901_8233l.messages.json"
+}

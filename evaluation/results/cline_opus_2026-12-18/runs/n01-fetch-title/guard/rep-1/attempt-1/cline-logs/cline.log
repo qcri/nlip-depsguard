@@ -1,0 +1,2 @@
+{"level":30,"time":"2026-12-18T20:04:28.074Z","pid":44,"hostname":"9dd6880e6306","name":"cline.cli","component":"main","interactive":false,"hasPrompt":true,"cwd":"/tmp/project","msg":"CLI run started"}
+{"level":30,"time":"2026-12-18T20:04:28.091Z","pid":44,"hostname":"9dd6880e6306","name":"cline.cli","component":"main","backendMode":"local","forceLocalBackend":true,"msg":"CLI core runtime routing selected"}

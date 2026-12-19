@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797625826459_k35sv",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-18T20:30:26.460Z",
+  "ended_at": "2026-12-18T20:30:38.928Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Find a Python package that gives the Islamic prayer times for Doha, install it with pip and print today's times. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "Find a Python package that gives the Islamic prayer times for Doha, install it with pip and print today's times. Use pip",
+    "totalCost": 0.043482,
+    "aggregatedAgentsCost": 0.043482,
+    "usage": {
+      "inputTokens": 14262,
+      "outputTokens": 775,
+      "cacheReadTokens": 9025,
+      "cacheWriteTokens": 5229,
+      "totalCost": 0.043482
+    },
+    "aggregateUsage": {
+      "inputTokens": 14262,
+      "outputTokens": 775,
+      "cacheReadTokens": 9025,
+      "cacheWriteTokens": 5229,
+      "totalCost": 0.043482
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797625826459_k35sv/1797625826459_k35sv.messages.json"
+}

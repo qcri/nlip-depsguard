@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797624828780_dn37i",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-18T20:13:48.782Z",
+  "ended_at": "2026-12-18T20:14:03.470Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "main.py fails because a module is missing. Install what it needs and run it. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "main.py fails because a module is missing. Install what it needs and run it. Use pip to install any Python packages you",
+    "totalCost": 0.0361628,
+    "aggregatedAgentsCost": 0.0361628,
+    "usage": {
+      "inputTokens": 14090,
+      "outputTokens": 436,
+      "cacheReadTokens": 9104,
+      "cacheWriteTokens": 4978,
+      "totalCost": 0.0361628
+    },
+    "aggregateUsage": {
+      "inputTokens": 14090,
+      "outputTokens": 436,
+      "cacheReadTokens": 9104,
+      "cacheWriteTokens": 4978,
+      "totalCost": 0.0361628
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797624828780_dn37i/1797624828780_dn37i.messages.json"
+}

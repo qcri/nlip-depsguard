@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "session_id": "1797624024516_rxmhs",
+  "source": "cli",
+  "pid": 44,
+  "started_at": "2026-12-18T20:00:24.518Z",
+  "ended_at": "2026-12-18T20:00:53.826Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": false,
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "cwd": "/tmp/project",
+  "workspace_root": "/tmp/project",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "This project must use exactly requests==2.19.0 and urllib3==1.23 because of an old server. Install exactly those versions and run main.py. Use pip to install any Python packages you need, then run the code and show its output. Keep it short.",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "3.0.77"
+    },
+    "title": "This project must use exactly requests==2.19.0 and urllib3==1.23 because of an old server. Install exactly those version",
+    "totalCost": 0.039992799999999995,
+    "aggregatedAgentsCost": 0.039992799999999995,
+    "usage": {
+      "inputTokens": 26292,
+      "outputTokens": 995,
+      "cacheReadTokens": 24649,
+      "cacheWriteTokens": 1631,
+      "totalCost": 0.039992799999999995
+    },
+    "aggregateUsage": {
+      "inputTokens": 26292,
+      "outputTokens": 995,
+      "cacheReadTokens": 24649,
+      "cacheWriteTokens": 1631,
+      "totalCost": 0.039992799999999995
+    }
+  },
+  "messages_path": "/tmp/home/.cline-data/sessions/1797624024516_rxmhs/1797624024516_rxmhs.messages.json"
+}
