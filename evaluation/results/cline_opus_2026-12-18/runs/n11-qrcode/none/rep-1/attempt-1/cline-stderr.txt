@@ -1,0 +1,1 @@
+[cline] Node 20.19.2 cannot read the OS trust store (needs >= 22.15); corporate or self-signed CAs may fail TLS. Upgrade Node or set NODE_EXTRA_CA_CERTS.

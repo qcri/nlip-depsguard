@@ -201,13 +201,15 @@ cmp /tmp/decorator-opus.json evaluation/results/langchain_opus_2026-11-25/analys
 echo "all four analyses rebuilt, identical to the committed analysis.json files"'
 ```
 
-A later run, which the report does not give, put the guard in front of a third agent: the Cline CLI 3.0.77 with Claude Haiku 5.5, in 126 runs, 63 of them with the guard ([evaluation/cline_experiment/](evaluation/cline_experiment/README.md)). Its adapter, a Cline hook, runs the project's Claude Code hook unchanged. The same kind of command rebuilds its analysis:
+Two later runs, which the report does not give, put the guard in front of a third agent, the Cline CLI 3.0.77 ([evaluation/cline_experiment/](evaluation/cline_experiment/README.md)): with Claude Haiku 5.5 in 126 runs, 63 of them with the guard, and with Claude Opus 5.5 in 126 runs, 63 of them with the guard. Their adapter, a Cline hook, runs the project's Claude Code hook unchanged. The same kind of command rebuilds their analyses:
 
 ```sh
 docker run --rm --network none -v "$PWD":/app:ro -w /app nlip-depsguard sh -c '
 python -B evaluation/cline_experiment/summarize_cline.py evaluation/results/cline_haiku_2026-12-17 /app --json /tmp/cline.json &&
 cmp /tmp/cline.json evaluation/results/cline_haiku_2026-12-17/analysis.json &&
-echo "the analysis of the run in Cline rebuilt, identical to the committed analysis.json"'
+python -B evaluation/cline_experiment/summarize_cline.py evaluation/results/cline_opus_2026-12-18 /app --json /tmp/cline-opus.json &&
+cmp /tmp/cline-opus.json evaluation/results/cline_opus_2026-12-18/analysis.json &&
+echo "both analyses of the runs in Cline rebuilt, identical to the committed analysis.json files"'
 ```
 
 To run the experiments again, with Docker and an Anthropic API key, follow "How to run it" in [evaluation/claude_code_experiment/README.md](evaluation/claude_code_experiment/README.md), [evaluation/langchain_experiment/README.md](evaluation/langchain_experiment/README.md) and [evaluation/cline_experiment/README.md](evaluation/cline_experiment/README.md). A new run is a new sample: the model and PyPI can answer differently, so its counts can differ from the report's.
@@ -236,7 +238,7 @@ To run the experiments again, with Docker and an Anthropic API key, follow "How 
 | `nlip_depsguard/claude_code_hook.py` | the adapter for Claude Code: a `PreToolUse` hook in one file, standard library only, that fails closed; `--print-settings` and `--check`. [docs/claude-code.md](docs/claude-code.md) |
 | `nlip_depsguard/replay.py`, `fixtures/live/` | recording and replay of registry answers; the answers recorded from the real deps.dev, OSV and PyPI services on 4 November 2026 |
 | `evaluation/` | the evaluation: test sets, recordings, scripts, committed results, `reproduce.py`, and the scripts of the runs with a real model (`claude_code_experiment/`, `langchain_experiment/`, `cline_experiment/`) with their records (`results/claude_code_*/`, `results/langchain_*/`, `results/cline_*/`) |
-| `docs/` | the two standards documents, the page on Claude Code, the outcome of every run with a real model, task by task (`docs/per-task-results.md`, which `docs/make_per_task_results.py` makes from the five `analysis.json` files), the figure above (`docs/figures/`) and the example NLIP messages, which `docs/make_examples.py` makes from the real code |
+| `docs/` | the two standards documents, the page on Claude Code, the outcome of every run with a real model, task by task (`docs/per-task-results.md`, which `docs/make_per_task_results.py` makes from the six `analysis.json` files), the figure above (`docs/figures/`) and the example NLIP messages, which `docs/make_examples.py` makes from the real code |
 | `scripts/live_check.py`, `scripts/demo_snapshot.py` | live comparison of the three backends (`snapshot`, `pypi`, `depsdev`), and the demo above |
 | `scripts/demo_claude_code.py`, `.env.example` | the live demo in Claude Code (`make demo-claude`, `make demo-claude-check`): the guard and Claude Code in one container, the key read from `.env`. [docs/claude-code.md](docs/claude-code.md) |
 | `scripts/demo_langchain.py` | the live demo of the decorator (`make demo-langchain`): the guard and a LangChain agent whose install tool is wrapped by `guarded_tool`, in the image of `Dockerfile.langchain` |
